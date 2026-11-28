@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-28 23:03 UTC
+Updated: 2026-11-28 23:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           168090
+pools seen           168138
 passed SCOUT         360
   killed by SCORE    42
   killed by AUDIT    113
 FINAL PASS           205
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   165918
-  few_unique_buyers           157559
-  liquidity_low               155680
-  volume_below_liquidity      117281
-  sells_dominate               45480
-  wash_churn                   35842
-  overheated                   15503
+  too_young                   165966
+  few_unique_buyers           157604
+  liquidity_low               155726
+  volume_below_liquidity      117316
+  sells_dominate               45496
+  wash_churn                   35857
+  overheated                   15509
   missing                       4468
   too_old                       1483
   copy_trade                      73
 
-OUTCOMES (median price change from first sighting / first pass; 10223 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10227 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  205    -5.0%   -17.3%   -43.9%   -85.9%    60%
-SCOUT PASS, killed later    155    +7.7%   +15.3%    -7.2%   -74.6%    43%
-KILLED (tracked)          22810    +0.2%   -55.6%   -85.1%    -0.4%    26%
+SCOUT PASS, killed later    155    +7.7%   +15.3%    -6.9%   -74.6%    43%
+KILLED (tracked)          22815    +0.2%   -55.7%   -85.1%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,7 +45,7 @@ sells_dominate                  3    -75.0%       -      67%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+       107    -48.2%    -93.6%    50%
+80+       107    -46.1%    -93.6%    50%
 70-79     149    -50.8%    -77.7%    54%
 60-69      77    -32.0%    -92.1%    53%
 <60        27     -7.2%    -63.7%    48%
@@ -53,8 +53,8 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1433     +0.6%     -9.2%    -58.9%    24%
-<15%      409     +5.9%    -25.2%    -57.7%    31%
+none     1433     +0.6%     -9.1%    -58.9%    24%
+<15%      409     +6.0%    -25.2%    -57.7%    31%
 15-30%     44     -0.2%     -2.9%     +1.0%    45%
 30%+       40     -0.7%     -1.4%     +0.5%    40%
 bundled     n   +1h med   +4h med  +24h med   rug%
@@ -70,18 +70,18 @@ tokens analysed: 1738 | helius credits today: 9053/25000
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
    -6%     12%  205    22%     -9.5%   -14.9%   -99.7%
-   -6%     20%  205    24%     -9.5%   -15.0%   -99.7%
-   -6%     30%  205    22%     -9.9%   -15.7%   -99.7%
-  -10%     12%  205    26%     -9.7%   -17.1%   -99.7%
-  -10%     20%  205    28%     -9.8%   -17.8%   -99.7%
+   -6%     20%  205    24%     -9.4%   -15.0%   -99.7%
+   -6%     30%  205    22%     -9.8%   -15.7%   -99.7%
+  -10%     12%  205    26%     -9.6%   -17.1%   -99.7%
+  -10%     20%  205    28%     -9.7%   -17.8%   -99.7%
   -10%     30%  205    26%    -10.0%   -18.7%   -99.7%
-  -15%     12%  205    29%    -10.0%   -20.1%   -99.7%
-  -15%     20%  205    33%     -9.9%   -21.0%   -99.7%
-  -15%     30%  205    30%    -10.4%   -21.3%   -99.7%
-  -25%     12%  205    33%    -12.2%   -21.3%   -99.7%
-  -25%     20%  205    38%    -12.8%   -29.5%   -99.7%
-  -25%     30%  205    35%    -14.0%   -30.9%   -99.7%
-  best so far: stop -6%, trail from +20% -> avg -9.5% per trade over n=205
+  -15%     12%  205    29%     -9.9%   -20.1%   -99.7%
+  -15%     20%  205    33%     -9.8%   -21.0%   -99.7%
+  -15%     30%  205    30%    -10.3%   -21.3%   -99.7%
+  -25%     12%  205    33%    -12.1%   -21.3%   -99.7%
+  -25%     20%  205    38%    -12.7%   -29.5%   -99.7%
+  -25%     30%  205    35%    -13.9%   -30.9%   -99.7%
+  best so far: stop -6%, trail from +20% -> avg -9.4% per trade over n=205
 
 ================================================================
 PAPER BOOKS COMPARED (A and B: same sizing/exits, only the entry differs;
@@ -89,26 +89,26 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $235.02       $290.02       $362.56
-return                        -53.0%        -42.0%        -27.5%
-closed trades                    146           111            32
+equity                       $237.32       $290.02       $359.20
+return                        -52.5%        -42.0%        -28.2%
+closed trades                    146           111            33
 win rate                         21%           22%           12%
 avg net / trade               -10.0%         -9.5%        -20.1%
-expectancy $/trade            $-1.84        $-1.89        $-4.40
+expectancy $/trade            $-1.84        $-1.89        $-4.37
 max drawdown                  -57.9%        -49.4%        -29.1%
-open now                           1             0             2
+open now                           1             0             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-11-06 08:00 UTC
 ================================================================
-equity $235.02 (-53.0%) | cash $220.49 | open 1 | max drawdown -57.9%
+equity $237.32 (-52.5%) | cash $220.49 | open 1 | max drawdown -57.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 146 | win 31/146 (21%) | avg net -10.0% | realized $-267.91 | expectancy $-1.84/trade
 exits: stop 109, trail 36, dead_no_route 1
 open:
-  nelson       cost $11.60  now $14.53 (+25.3%)  held 0.7h
+  nelson       cost $11.60  now $16.83 (+45.1%)  held 0.9h
 last trades:
   MoonBoy      $11.60 -> $10.25 (-11.6%)  stop  0.3h
   STEADY       $11.53 -> $8.80 (-23.7%)  stop  0.2h
@@ -118,7 +118,7 @@ last trades:
   WLFI         $11.03 -> $9.02 (-18.3%)  stop  0.7h
   Artcoin      $10.93 -> $25.71 (+135.3%)  trail  1.5h
   CEO          $11.67 -> $10.33 (-11.5%)  stop  1.0h
-signals skipped by the sizer/risk rules: already_traded_token 794, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 795, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -143,16 +143,14 @@ signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 458, dail
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-11-24 09:00 UTC
 ================================================================
-equity $362.56 (-27.5%) | cash $319.39 | open 2 | max drawdown -29.1%
+equity $359.20 (-28.2%) | cash $334.15 | open 1 | max drawdown -29.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 32 | win 4/32 (12%) | avg net -20.1% | realized $-140.73 | expectancy $-4.40/trade
-exits: mirror_sell 30, stop 2
-  (n=32 < 100: noise, not evidence)
+closed 33 | win 4/33 (12%) | avg net -20.1% | realized $-144.10 | expectancy $-4.37/trade
+exits: mirror_sell 31, stop 2
+  (n=33 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.05 (+15.2%)  held 53.4h
-  CONTROLLER   cost $18.13  now $18.13 (+0.0%)  held 0.1h
+  santa        cost $21.75  now $25.05 (+15.2%)  held 53.5h
 last trades:
-  WARENBUFET   $19.59 -> $18.12 (-7.5%)  mirror_sell  1.2h
   RWA          $19.52 -> $13.92 (-28.7%)  mirror_sell  0.0h
   VIctory      $19.24 -> $14.02 (-27.1%)  mirror_sell  0.2h
   DOJODOG      $18.98 -> $12.96 (-31.7%)  mirror_sell  0.0h
@@ -160,13 +158,14 @@ last trades:
   Solve        $18.32 -> $17.53 (-4.3%)  mirror_sell  0.3h
   Solve        $18.32 -> $16.93 (-7.6%)  mirror_sell  0.3h
   ACTX         $18.22 -> $16.38 (-10.1%)  mirror_sell  0.0h
+  CONTROLLER   $18.13 -> $14.77 (-18.5%)  mirror_sell  0.2h
 signals skipped by the sizer/risk rules: copy:liquidity_too_low 268, copy:no_pool 57, daily_loss_limit 53, copy:no_price_at_delay 31
 
-BOOK C per wallet  (watching 3 wallets, 1883 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 1884 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             4     0    0%   -21.2%   -17.47
-HSq83t…YPbW   v2-near-hold4      22     2   14%   -13.8%   -61.43
 EDBMUo…Zfj7   t2-GTAVI/XV-a       6     0   17%   -42.4%   -61.84
+HSq83t…YPbW   v2-near-hold4      23     1   13%   -14.0%   -64.79
 Drop wallets with negative expectancy after ~20 copied trades each.
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
