@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-28 21:32 UTC
+Updated: 2026-11-28 21:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           167555
+pools seen           167610
 passed SCOUT         359
   killed by SCORE    42
   killed by AUDIT    113
 FINAL PASS           204
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   165390
-  few_unique_buyers           157057
-  liquidity_low               155176
-  volume_below_liquidity      116893
-  sells_dominate               45326
-  wash_churn                   35720
-  overheated                   15455
-  missing                       4457
+  too_young                   165445
+  few_unique_buyers           157109
+  liquidity_low               155224
+  volume_below_liquidity      116927
+  sells_dominate               45341
+  wash_churn                   35727
+  overheated                   15461
+  missing                       4463
   too_old                       1479
   copy_trade                      70
 
-OUTCOMES (median price change from first sighting / first pass; 10154 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10156 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  204    -5.2%   -18.2%   -43.9%   -85.9%    60%
 SCOUT PASS, killed later    155    +7.7%   +15.3%    -7.2%   -74.6%    43%
-KILLED (tracked)          22747    +0.2%   -55.7%   -85.0%    -0.4%    26%
+KILLED (tracked)          22755    +0.2%   -55.7%   -85.0%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -80,7 +80,7 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     30%  204    29%    -10.9%   -21.4%   -99.7%
   -25%     12%  204    32%    -12.4%   -21.3%   -99.7%
   -25%     20%  204    37%    -13.2%   -29.5%   -99.7%
-  -25%     30%  204    34%    -14.4%   -30.9%   -99.7%
+  -25%     30%  204    34%    -14.5%   -30.9%   -99.7%
   best so far: stop -6%, trail from +20% -> avg -9.7% per trade over n=204
 
 ================================================================
@@ -89,28 +89,25 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $232.79       $290.02       $366.78
-return                        -53.4%        -42.0%        -26.6%
-closed trades                    145           111            29
+equity                       $232.09       $290.02       $366.78
+return                        -53.6%        -42.0%        -26.6%
+closed trades                    146           111            29
 win rate                         21%           22%           14%
 avg net / trade               -10.0%         -9.5%        -21.4%
 expectancy $/trade            $-1.84        $-1.89        $-4.71
 max drawdown                  -57.9%        -49.4%        -27.2%
-open now                           1             0             1
+open now                           0             0             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-11-06 08:00 UTC
 ================================================================
-equity $232.79 (-53.4%) | cash $221.76 | open 1 | max drawdown -57.9%
+equity $232.09 (-53.6%) | cash $232.09 | open 0 | max drawdown -57.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 145 | win 31/145 (21%) | avg net -10.0% | realized $-266.57 | expectancy $-1.84/trade
-exits: stop 108, trail 36, dead_no_route 1
-open:
-  CEO          cost $11.67  now $11.03 (-5.5%)  held 0.9h
+closed 146 | win 31/146 (21%) | avg net -10.0% | realized $-267.91 | expectancy $-1.84/trade
+exits: stop 109, trail 36, dead_no_route 1
 last trades:
-  Zhaki        $12.38 -> $9.55 (-22.9%)  stop  0.2h
   MoonBoy      $11.60 -> $10.25 (-11.6%)  stop  0.3h
   STEADY       $11.53 -> $8.80 (-23.7%)  stop  0.2h
   MAYA         $11.40 -> $8.34 (-26.9%)  stop  0.2h
@@ -118,7 +115,8 @@ last trades:
   SPSC         $11.18 -> $8.27 (-26.0%)  stop  0.3h
   WLFI         $11.03 -> $9.02 (-18.3%)  stop  0.7h
   Artcoin      $10.93 -> $25.71 (+135.3%)  trail  1.5h
-signals skipped by the sizer/risk rules: already_traded_token 781, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
+  CEO          $11.67 -> $10.33 (-11.5%)  stop  1.0h
+signals skipped by the sizer/risk rules: already_traded_token 782, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -149,7 +147,7 @@ closed 29 | win 4/29 (14%) | avg net -21.4% | realized $-136.71 | expectancy $-4
 exits: mirror_sell 27, stop 2
   (n=29 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.23 (+16.0%)  held 51.9h
+  santa        cost $21.75  now $25.23 (+16.0%)  held 52.0h
 last trades:
   HUSS         $19.58 -> $17.36 (-11.3%)  mirror_sell  0.5h
   RALLY        $19.45 -> $26.94 (+38.5%)  mirror_sell  0.5h
