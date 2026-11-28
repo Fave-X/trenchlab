@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-28 20:22 UTC
+Updated: 2026-11-28 20:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           167170
+pools seen           167233
 passed SCOUT         358
   killed by SCORE    42
   killed by AUDIT    113
 FINAL PASS           203
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   165010
-  few_unique_buyers           156696
-  liquidity_low               154831
-  volume_below_liquidity      116634
-  sells_dominate               45214
-  wash_churn                   35611
-  overheated                   15415
-  missing                       4436
+  too_young                   165072
+  few_unique_buyers           156755
+  liquidity_low               154874
+  volume_below_liquidity      116660
+  sells_dominate               45234
+  wash_churn                   35634
+  overheated                   15421
+  missing                       4455
   too_old                       1479
   copy_trade                      69
 
-OUTCOMES (median price change from first sighting / first pass; 10138 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10142 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  203    -5.3%   -18.2%   -43.9%   -85.6%    60%
 SCOUT PASS, killed later    155    +7.7%   +15.3%    -7.2%   -74.6%    43%
-KILLED (tracked)          22708    +0.2%   -55.6%   -85.0%    -0.4%    26%
+KILLED (tracked)          22714    +0.2%   -55.6%   -85.0%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -116,7 +116,7 @@ last trades:
   SPSC         $11.18 -> $8.27 (-26.0%)  stop  0.3h
   WLFI         $11.03 -> $9.02 (-18.3%)  stop  0.7h
   Artcoin      $10.93 -> $25.71 (+135.3%)  trail  1.5h
-signals skipped by the sizer/risk rules: already_traded_token 773, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 774, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -147,7 +147,7 @@ closed 28 | win 4/28 (14%) | avg net -20.9% | realized $-129.96 | expectancy $-4
 exits: mirror_sell 26, stop 2
   (n=28 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.23 (+16.0%)  held 50.7h
+  santa        cost $21.75  now $25.23 (+16.0%)  held 50.9h
 last trades:
   BUIDL        $19.62 -> $18.95 (-3.4%)  mirror_sell  0.3h
   HUSS         $19.58 -> $17.36 (-11.3%)  mirror_sell  0.5h
