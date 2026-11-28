@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-11-28 23:42 UTC
+Updated: 2026-11-28 23:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           168292
-passed SCOUT         360
+pools seen           168336
+passed SCOUT         361
   killed by SCORE    42
   killed by AUDIT    113
-FINAL PASS           205
+FINAL PASS           206
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   166119
-  few_unique_buyers           157749
-  liquidity_low               155875
-  volume_below_liquidity      117437
-  sells_dominate               45556
-  wash_churn                   35888
-  overheated                   15526
+  too_young                   166163
+  few_unique_buyers           157792
+  liquidity_low               155918
+  volume_below_liquidity      117470
+  sells_dominate               45567
+  wash_churn                   35902
+  overheated                   15528
   missing                       4468
   too_old                       1484
   copy_trade                      73
 
 OUTCOMES (median price change from first sighting / first pass; 10232 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                  205    -5.0%   -16.1%   -43.9%   -85.6%    60%
+FINAL PASS                  206    -5.0%   -16.1%   -43.9%   -85.6%    59%
 SCOUT PASS, killed later    155    +7.7%   +15.3%    -6.9%   -74.6%    43%
-KILLED (tracked)          22832    +0.3%   -55.7%   -85.1%    -0.4%    26%
+KILLED (tracked)          22834    +0.3%   -55.7%   -85.1%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     679    -81.5%    -68.9%    20%
+too_young                     678    -81.5%    -68.9%    21%
 copy_trade                     73    -68.7%    -94.2%    10%
 wash_churn                     66     -1.1%    -85.6%    24%
 too_old                        53     -0.6%     -0.4%    11%
@@ -47,7 +47,7 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+       107    -46.1%    -93.4%    50%
 70-79     150    -50.8%    -77.7%    54%
-60-69      76    -32.0%    -92.1%    54%
+60-69      77    -32.0%    -92.1%    53%
 <60        27     -7.2%    -63.7%    48%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
@@ -96,17 +96,19 @@ win rate                         22%           22%           12%
 avg net / trade                -9.7%         -9.5%        -20.1%
 expectancy $/trade            $-1.79        $-1.89        $-4.37
 max drawdown                  -57.9%        -49.4%        -29.1%
-open now                           0             0             1
+open now                           1             0             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-11-06 08:00 UTC
 ================================================================
-equity $236.71 (-52.7%) | cash $236.71 | open 0 | max drawdown -57.9%
+equity $236.71 (-52.7%) | cash $224.87 | open 1 | max drawdown -57.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 147 | win 32/147 (22%) | avg net -9.7% | realized $-263.29 | expectancy $-1.79/trade
 exits: stop 109, trail 37, dead_no_route 1
+open:
+  KarenBench   cost $11.84  now $11.84 (+0.0%)  held 0.0h
 last trades:
   STEADY       $11.53 -> $8.80 (-23.7%)  stop  0.2h
   MAYA         $11.40 -> $8.34 (-26.9%)  stop  0.2h
@@ -147,7 +149,7 @@ closed 33 | win 4/33 (12%) | avg net -20.1% | realized $-144.10 | expectancy $-4
 exits: mirror_sell 31, stop 2
   (n=33 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.05 (+15.2%)  held 54.0h
+  santa        cost $21.75  now $25.05 (+15.2%)  held 54.2h
 last trades:
   RWA          $19.52 -> $13.92 (-28.7%)  mirror_sell  0.0h
   VIctory      $19.24 -> $14.02 (-27.1%)  mirror_sell  0.2h
