@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-11-28 20:32 UTC
+Updated: 2026-11-28 20:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           167233
-passed SCOUT         358
+pools seen           167291
+passed SCOUT         359
   killed by SCORE    42
   killed by AUDIT    113
-FINAL PASS           203
+FINAL PASS           204
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   165072
-  few_unique_buyers           156755
-  liquidity_low               154874
-  volume_below_liquidity      116660
-  sells_dominate               45234
-  wash_churn                   35634
-  overheated                   15421
+  too_young                   165130
+  few_unique_buyers           156810
+  liquidity_low               154929
+  volume_below_liquidity      116709
+  sells_dominate               45248
+  wash_churn                   35647
+  overheated                   15425
   missing                       4455
   too_old                       1479
   copy_trade                      69
 
 OUTCOMES (median price change from first sighting / first pass; 10142 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                  203    -5.3%   -18.2%   -43.9%   -85.6%    60%
+FINAL PASS                  204    -5.3%   -18.2%   -43.9%   -85.9%    60%
 SCOUT PASS, killed later    155    +7.7%   +15.3%    -7.2%   -74.6%    43%
-KILLED (tracked)          22714    +0.2%   -55.6%   -85.0%    -0.4%    26%
+KILLED (tracked)          22720    +0.2%   -55.7%   -85.0%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     674    -81.5%    -68.9%    21%
+too_young                     675    -81.5%    -68.9%    21%
 copy_trade                     69    -69.0%    -94.2%    10%
 wash_churn                     64     -1.1%    -85.6%    25%
 too_old                        52     -0.6%     -0.4%    10%
@@ -47,25 +47,25 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+       107    -49.4%    -93.6%    50%
 70-79     148    -50.8%    -78.0%    55%
-60-69      76    -32.0%    -92.1%    54%
+60-69      77    -32.0%    -89.4%    53%
 <60        27     -7.2%    -63.7%    48%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1427     +0.6%     -9.2%    -58.9%    24%
-<15%      405     +5.6%    -26.5%    -57.5%    32%
+none     1428     +0.6%     -9.2%    -59.3%    24%
+<15%      407     +5.9%    -25.2%    -57.5%    31%
 15-30%     44     -0.2%     -2.9%     +1.0%    45%
 30%+       40     -0.7%     -1.4%     +0.5%    40%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none     1233     +0.4%     -2.1%    -44.5%    23%
-<20%      607     +5.1%    -62.2%    -92.9%    26%
+none     1236     +0.4%     -2.1%    -45.0%    23%
+<20%      607     +5.1%    -61.6%    -92.9%    26%
 20%+       76     +4.3%    -99.0%  +1071.7%    82%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     1845     +0.7%     -7.4%    -50.6%    25%
+<20%     1848     +0.7%     -7.3%    -51.4%    25%
 20-40%     42     -0.4%    -99.3%    -99.1%    81%
 40%+       29    -97.5%    -99.4%  +1071.7%    76%
-tokens analysed: 1729 | helius credits today: 8373/25000
+tokens analysed: 1731 | helius credits today: 8520/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -96,17 +96,19 @@ win rate                         21%           22%           14%
 avg net / trade               -10.0%         -9.5%        -20.9%
 expectancy $/trade            $-1.84        $-1.89        $-4.64
 max drawdown                  -57.9%        -49.4%        -25.8%
-open now                           0             0             1
+open now                           1             0             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-11-06 08:00 UTC
 ================================================================
-equity $233.43 (-53.3%) | cash $233.43 | open 0 | max drawdown -57.9%
+equity $233.43 (-53.3%) | cash $221.76 | open 1 | max drawdown -57.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 145 | win 31/145 (21%) | avg net -10.0% | realized $-266.57 | expectancy $-1.84/trade
 exits: stop 108, trail 36, dead_no_route 1
+open:
+  CEO          cost $11.67  now $11.67 (+0.0%)  held 0.0h
 last trades:
   Zhaki        $12.38 -> $9.55 (-22.9%)  stop  0.2h
   MoonBoy      $11.60 -> $10.25 (-11.6%)  stop  0.3h
@@ -116,7 +118,7 @@ last trades:
   SPSC         $11.18 -> $8.27 (-26.0%)  stop  0.3h
   WLFI         $11.03 -> $9.02 (-18.3%)  stop  0.7h
   Artcoin      $10.93 -> $25.71 (+135.3%)  trail  1.5h
-signals skipped by the sizer/risk rules: already_traded_token 774, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 775, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -147,7 +149,7 @@ closed 28 | win 4/28 (14%) | avg net -20.9% | realized $-129.96 | expectancy $-4
 exits: mirror_sell 26, stop 2
   (n=28 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.23 (+16.0%)  held 50.9h
+  santa        cost $21.75  now $25.23 (+16.0%)  held 51.0h
 last trades:
   BUIDL        $19.62 -> $18.95 (-3.4%)  mirror_sell  0.3h
   HUSS         $19.58 -> $17.36 (-11.3%)  mirror_sell  0.5h
