@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-28 19:22 UTC
+Updated: 2026-11-28 19:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           166874
+pools seen           166934
 passed SCOUT         358
   killed by SCORE    42
   killed by AUDIT    113
 FINAL PASS           203
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   164714
-  few_unique_buyers           156413
-  liquidity_low               154543
-  volume_below_liquidity      116416
-  sells_dominate               45133
-  wash_churn                   35543
-  overheated                   15383
+  too_young                   164774
+  few_unique_buyers           156471
+  liquidity_low               154603
+  volume_below_liquidity      116464
+  sells_dominate               45147
+  wash_churn                   35561
+  overheated                   15394
   missing                       4436
   too_old                       1479
   copy_trade                      69
 
-OUTCOMES (median price change from first sighting / first pass; 10128 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10129 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  203    -5.3%   -18.2%   -43.9%   -85.3%    60%
 SCOUT PASS, killed later    155    +7.7%   +15.2%    -7.2%   -74.6%    43%
-KILLED (tracked)          22675    +0.2%   -55.6%   -84.9%    -0.4%    26%
+KILLED (tracked)          22679    +0.2%   -55.7%   -84.9%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,7 +53,7 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1422     +0.5%     -9.1%    -57.5%    24%
+none     1422     +0.5%     -9.2%    -57.5%    24%
 <15%      405     +5.6%    -26.5%    -57.5%    31%
 15-30%     44     -0.2%     -2.9%     +1.0%    45%
 30%+       40     -0.7%     -1.4%     +0.5%    40%
@@ -89,8 +89,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $233.43       $294.89       $379.54
-return                        -53.3%        -41.0%        -24.1%
+equity                       $233.43       $295.69       $379.54
+return                        -53.3%        -40.9%        -24.1%
 closed trades                    145           110            27
 win rate                         21%           22%           15%
 avg net / trade               -10.0%         -9.4%        -20.5%
@@ -122,12 +122,12 @@ signals skipped by the sizer/risk rules: already_traded_token 768, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-11-07 04:00 UTC
 ================================================================
-equity $294.89 (-41.0%) | cash $278.59 | open 1 | max drawdown -49.4%
+equity $295.69 (-40.9%) | cash $278.59 | open 1 | max drawdown -49.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 110 | win 24/110 (22%) | avg net -9.4% | realized $-206.75 | expectancy $-1.88/trade
 exits: stop 85, trail 25
 open:
-  Artcoin      cost $14.66  now $16.30 (+11.2%)  held 0.4h
+  Artcoin      cost $14.66  now $17.10 (+16.6%)  held 0.5h
 last trades:
   DragonRiders $14.14 -> $16.08 (+13.7%)  trail  3.3h
   Fireball     $14.30 -> $11.10 (-22.3%)  stop  0.3h
@@ -149,7 +149,7 @@ closed 27 | win 4/27 (15%) | avg net -20.5% | realized $-123.94 | expectancy $-4
 exits: mirror_sell 25, stop 2
   (n=27 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.23 (+16.0%)  held 49.7h
+  santa        cost $21.75  now $25.23 (+16.0%)  held 49.9h
 last trades:
   ukiki        $20.04 -> $11.38 (-43.2%)  mirror_sell  0.0h
   BUIDL        $19.62 -> $18.95 (-3.4%)  mirror_sell  0.3h
