@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-28 21:52 UTC
+Updated: 2026-11-28 22:03 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           167672
+pools seen           167737
 passed SCOUT         359
   killed by SCORE    42
   killed by AUDIT    113
 FINAL PASS           204
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   165506
-  few_unique_buyers           157169
-  liquidity_low               155284
-  volume_below_liquidity      116968
-  sells_dominate               45357
-  wash_churn                   35739
-  overheated                   15468
+  too_young                   165571
+  few_unique_buyers           157224
+  liquidity_low               155347
+  volume_below_liquidity      117017
+  sells_dominate               45376
+  wash_churn                   35757
+  overheated                   15472
   missing                       4463
   too_old                       1480
   copy_trade                      70
 
-OUTCOMES (median price change from first sighting / first pass; 10158 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10160 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  204    -5.2%   -17.3%   -43.9%   -85.9%    60%
 SCOUT PASS, killed later    155    +7.7%   +15.3%    -7.2%   -74.6%    43%
-KILLED (tracked)          22758    +0.3%   -55.6%   -85.0%    -0.4%    26%
+KILLED (tracked)          22768    +0.3%   -55.6%   -85.0%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -36,7 +36,7 @@ rule                            n   +4h med  +24h med   rug%
 too_young                     676    -81.5%    -68.9%    21%
 copy_trade                     70    -69.0%    -94.2%    10%
 wash_churn                     66     -1.1%    -85.6%    24%
-too_old                        52     -0.6%     -0.4%    10%
+too_old                        52     -0.6%     -0.4%    12%
 liquidity_low                  37    -68.7%    -72.0%    57%
 overheated                     21     -3.6%    -56.0%    38%
 volume_below_liquidity          9     -2.8%    +40.3%    33%
@@ -77,10 +77,10 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     30%  204    25%    -10.2%   -18.9%   -99.7%
   -15%     12%  204    29%    -10.2%   -20.1%   -99.7%
   -15%     20%  204    32%    -10.3%   -21.0%   -99.7%
-  -15%     30%  204    29%    -10.9%   -21.4%   -99.7%
+  -15%     30%  204    29%    -10.8%   -21.4%   -99.7%
   -25%     12%  204    32%    -12.4%   -21.3%   -99.7%
   -25%     20%  204    37%    -13.2%   -29.5%   -99.7%
-  -25%     30%  204    34%    -14.5%   -30.9%   -99.7%
+  -25%     30%  204    34%    -14.4%   -30.9%   -99.7%
   best so far: stop -6%, trail from +20% -> avg -9.7% per trade over n=204
 
 ================================================================
@@ -116,7 +116,7 @@ last trades:
   WLFI         $11.03 -> $9.02 (-18.3%)  stop  0.7h
   Artcoin      $10.93 -> $25.71 (+135.3%)  trail  1.5h
   CEO          $11.67 -> $10.33 (-11.5%)  stop  1.0h
-signals skipped by the sizer/risk rules: already_traded_token 783, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 784, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -147,7 +147,7 @@ closed 29 | win 4/29 (14%) | avg net -21.4% | realized $-136.71 | expectancy $-4
 exits: mirror_sell 27, stop 2
   (n=29 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $24.81 (+14.1%)  held 52.2h
+  santa        cost $21.75  now $24.81 (+14.1%)  held 52.4h
 last trades:
   HUSS         $19.58 -> $17.36 (-11.3%)  mirror_sell  0.5h
   RALLY        $19.45 -> $26.94 (+38.5%)  mirror_sell  0.5h
