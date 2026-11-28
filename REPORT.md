@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-28 19:52 UTC
+Updated: 2026-11-28 20:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           167035
+pools seen           167081
 passed SCOUT         358
   killed by SCORE    42
   killed by AUDIT    113
 FINAL PASS           203
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   164875
-  few_unique_buyers           156569
-  liquidity_low               154701
-  volume_below_liquidity      116539
-  sells_dominate               45176
-  wash_churn                   35583
-  overheated                   15404
+  too_young                   164921
+  few_unique_buyers           156613
+  liquidity_low               154747
+  volume_below_liquidity      116571
+  sells_dominate               45192
+  wash_churn                   35590
+  overheated                   15406
   missing                       4436
   too_old                       1479
   copy_trade                      69
 
-OUTCOMES (median price change from first sighting / first pass; 10132 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10136 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                  203    -5.3%   -18.2%   -43.9%   -85.3%    60%
+FINAL PASS                  203    -5.3%   -18.2%   -43.9%   -85.6%    60%
 SCOUT PASS, killed later    155    +7.7%   +15.2%    -7.2%   -74.6%    43%
-KILLED (tracked)          22690    +0.2%   -55.7%   -84.9%    -0.4%    26%
+KILLED (tracked)          22693    +0.2%   -55.7%   -85.0%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,7 +45,7 @@ sells_dominate                  3    -75.0%       -      67%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+       107    -49.4%    -93.4%    50%
+80+       107    -49.4%    -93.6%    50%
 70-79     148    -50.8%    -78.0%    55%
 60-69      76    -32.0%    -92.1%    54%
 <60        27     -7.2%    -63.7%    48%
@@ -53,16 +53,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1424     +0.6%     -9.2%    -57.5%    24%
-<15%      405     +5.6%    -26.5%    -57.5%    31%
+none     1424     +0.6%     -9.2%    -58.9%    24%
+<15%      405     +5.6%    -26.5%    -57.5%    32%
 15-30%     44     -0.2%     -2.9%     +1.0%    45%
 30%+       40     -0.7%     -1.4%     +0.5%    40%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none     1230     +0.3%     -2.1%    -43.5%    23%
+none     1230     +0.3%     -2.1%    -44.5%    23%
 <20%      607     +5.1%    -62.2%    -92.9%    26%
 20%+       76     +4.3%    -99.0%  +1071.7%    82%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     1842     +0.7%     -7.4%    -49.8%    25%
+<20%     1842     +0.7%     -7.4%    -50.6%    25%
 20-40%     42     -0.4%    -99.3%    -99.1%    81%
 40%+       29    -97.5%    -99.4%  +1071.7%    76%
 tokens analysed: 1726 | helius credits today: 8233/25000
@@ -89,7 +89,7 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $233.43       $292.45       $373.52
+equity                       $233.43       $292.33       $373.52
 return                        -53.3%        -41.5%        -25.3%
 closed trades                    145           110            28
 win rate                         21%           22%           14%
@@ -116,18 +116,18 @@ last trades:
   SPSC         $11.18 -> $8.27 (-26.0%)  stop  0.3h
   WLFI         $11.03 -> $9.02 (-18.3%)  stop  0.7h
   Artcoin      $10.93 -> $25.71 (+135.3%)  trail  1.5h
-signals skipped by the sizer/risk rules: already_traded_token 770, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 771, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-11-07 04:00 UTC
 ================================================================
-equity $292.45 (-41.5%) | cash $278.59 | open 1 | max drawdown -49.4%
+equity $292.33 (-41.5%) | cash $278.59 | open 1 | max drawdown -49.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 110 | win 24/110 (22%) | avg net -9.4% | realized $-206.75 | expectancy $-1.88/trade
 exits: stop 85, trail 25
 open:
-  Artcoin      cost $14.66  now $13.86 (-5.5%)  held 0.9h
+  Artcoin      cost $14.66  now $13.74 (-6.3%)  held 1.0h
 last trades:
   DragonRiders $14.14 -> $16.08 (+13.7%)  trail  3.3h
   Fireball     $14.30 -> $11.10 (-22.3%)  stop  0.3h
@@ -149,7 +149,7 @@ closed 28 | win 4/28 (14%) | avg net -20.9% | realized $-129.96 | expectancy $-4
 exits: mirror_sell 26, stop 2
   (n=28 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.23 (+16.0%)  held 50.2h
+  santa        cost $21.75  now $25.23 (+16.0%)  held 50.4h
 last trades:
   BUIDL        $19.62 -> $18.95 (-3.4%)  mirror_sell  0.3h
   HUSS         $19.58 -> $17.36 (-11.3%)  mirror_sell  0.5h
