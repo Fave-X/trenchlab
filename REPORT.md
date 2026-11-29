@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-11-29 10:33 UTC
+Updated: 2026-11-29 10:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           171470
+pools seen           171518
 passed SCOUT         375
   killed by SCORE    45
   killed by AUDIT    123
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   169278
-  few_unique_buyers           160716
-  liquidity_low               158836
-  volume_below_liquidity      119567
-  sells_dominate               46426
-  wash_churn                   36682
-  overheated                   15834
+  too_young                   169326
+  few_unique_buyers           160763
+  liquidity_low               158881
+  volume_below_liquidity      119607
+  sells_dominate               46438
+  wash_churn                   36687
+  overheated                   15839
   missing                       4519
   too_old                       1488
   copy_trade                      77
 
-OUTCOMES (median price change from first sighting / first pass; 10446 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10455 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -40.8%   -85.3%    59%
 SCOUT PASS, killed later    168    +9.5%   +16.2%    -2.3%   -74.6%    40%
-KILLED (tracked)          23235    +0.3%   -55.6%   -85.3%    -0.3%    26%
+KILLED (tracked)          23241    +0.3%   -55.6%   -85.4%    -0.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     707    -78.3%    -68.9%    20%
+too_young                     707    -79.3%    -68.9%    20%
 copy_trade                     77    -68.3%    -90.7%     9%
 wash_churn                     68     -0.5%    -85.6%    24%
 too_old                        53     -0.6%     -0.4%    11%
@@ -59,7 +59,7 @@ none     1478     +0.8%     -7.4%    -57.5%    24%
 30%+       40     -0.7%     -1.4%     +0.5%    40%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none     1281     +0.5%     -1.8%    -42.6%    23%
-<20%      642     +8.0%    -60.6%    -93.0%    25%
+<20%      642     +8.1%    -60.6%    -93.0%    25%
 20%+       78     +4.3%    -99.0%  +1071.7%    81%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%     1923     +1.0%     -6.0%    -49.1%    24%
@@ -89,14 +89,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $235.49       $287.31       $331.45
-return                        -52.9%        -42.5%        -33.7%
-closed trades                    149           112            37
+equity                       $235.49       $285.54       $331.45
+return                        -52.9%        -42.9%        -33.7%
+closed trades                    149           113            37
 win rate                         22%           21%           11%
 avg net / trade                -9.6%         -9.6%        -22.2%
 expectancy $/trade            $-1.78        $-1.90        $-4.64
 max drawdown                  -57.9%        -49.4%        -34.2%
-open now                           0             1             1
+open now                           0             0             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -122,14 +122,11 @@ signals skipped by the sizer/risk rules: already_traded_token 806, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-11-07 04:00 UTC
 ================================================================
-equity $287.31 (-42.5%) | cash $272.94 | open 1 | max drawdown -49.4%
+equity $285.54 (-42.9%) | cash $285.54 | open 0 | max drawdown -49.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 112 | win 24/112 (21%) | avg net -9.6% | realized $-212.69 | expectancy $-1.90/trade
-exits: stop 87, trail 25
-open:
-  MemeGuys     cost $14.37  now $14.37 (+0.0%)  held 0.1h
+closed 113 | win 24/113 (21%) | avg net -9.6% | realized $-214.46 | expectancy $-1.90/trade
+exits: stop 88, trail 25
 last trades:
-  DIHBALL      $14.30 -> $9.82 (-31.3%)  stop  0.2h
   Split        $13.92 -> $10.35 (-25.6%)  stop  0.7h
   MEMECARD     $13.92 -> $20.01 (+43.7%)  trail  1.3h
   MoonBoy      $14.05 -> $25.11 (+78.7%)  trail  0.8h
@@ -137,6 +134,7 @@ last trades:
   STEADY       $14.83 -> $11.52 (-22.3%)  stop  0.2h
   Artcoin      $14.66 -> $11.43 (-22.1%)  stop  1.3h
   Fortnite2    $14.50 -> $11.79 (-18.7%)  stop  0.3h
+  MemeGuys     $14.37 -> $12.60 (-12.3%)  stop  0.2h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 458, daily_loss_limit 269, setup_rejected:dumping_now 188, setup_rejected:sellers_dominate_now 149, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 61, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 33, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
@@ -149,7 +147,7 @@ closed 37 | win 4/37 (11%) | avg net -22.2% | realized $-171.78 | expectancy $-4
 exits: mirror_sell 35, stop 2
   (n=37 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $24.98 (+14.8%)  held 64.9h
+  santa        cost $21.75  now $24.98 (+14.8%)  held 65.0h
 last trades:
   Solve        $18.32 -> $17.53 (-4.3%)  mirror_sell  0.3h
   Solve        $18.32 -> $16.93 (-7.6%)  mirror_sell  0.3h
