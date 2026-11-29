@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-29 10:12 UTC
+Updated: 2026-11-29 10:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           171387
+pools seen           171428
 passed SCOUT         374
   killed by SCORE    45
   killed by AUDIT    122
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   169195
-  few_unique_buyers           160636
-  liquidity_low               158759
-  volume_below_liquidity      119502
-  sells_dominate               46409
-  wash_churn                   36662
-  overheated                   15831
-  missing                       4518
+  too_young                   169236
+  few_unique_buyers           160676
+  liquidity_low               158796
+  volume_below_liquidity      119532
+  sells_dominate               46414
+  wash_churn                   36673
+  overheated                   15833
+  missing                       4519
   too_old                       1488
   copy_trade                      77
 
-OUTCOMES (median price change from first sighting / first pass; 10443 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10446 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -40.8%   -85.3%    59%
-SCOUT PASS, killed later    167    +9.0%   +16.2%    -2.3%   -74.6%    41%
-KILLED (tracked)          23224    +0.3%   -55.6%   -85.3%    -0.3%    26%
+SCOUT PASS, killed later    167    +9.3%   +16.2%    -2.3%   -74.6%    41%
+KILLED (tracked)          23230    +0.3%   -55.6%   -85.3%    -0.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1476     +0.8%     -7.4%    -57.5%    24%
+none     1477     +0.8%     -7.4%    -57.5%    24%
 <15%      433     +7.9%    -22.8%    -57.7%    30%
 15-30%     49     -0.1%     -2.1%     +0.4%    43%
 30%+       40     -0.7%     -1.4%     +0.5%    40%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none     1279     +0.5%     -1.8%    -42.6%    23%
+none     1280     +0.5%     -1.8%    -42.6%    23%
 <20%      641     +8.0%    -60.6%    -93.0%    25%
 20%+       78     +4.3%    -99.0%  +1071.7%    81%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     1920     +1.0%     -6.0%    -49.1%    24%
+<20%     1921     +1.0%     -6.0%    -49.1%    24%
 20-40%     44     -0.7%    -99.2%    -99.5%    77%
 40%+       34    -96.5%    -99.4%  +1071.7%    71%
-tokens analysed: 1809 | helius credits today: 4436/25000
+tokens analysed: 1810 | helius credits today: 4497/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -89,7 +89,7 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $235.49       $287.31       $331.54
+equity                       $235.49       $287.31       $331.45
 return                        -52.9%        -42.5%        -33.7%
 closed trades                    149           112            37
 win rate                         22%           21%           11%
@@ -141,13 +141,13 @@ signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 458, dail
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-11-24 09:00 UTC
 ================================================================
-equity $331.54 (-33.7%) | cash $306.47 | open 1 | max drawdown -34.2%
+equity $331.45 (-33.7%) | cash $306.47 | open 1 | max drawdown -34.2%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 37 | win 4/37 (11%) | avg net -22.2% | realized $-171.78 | expectancy $-4.64/trade
 exits: mirror_sell 35, stop 2
   (n=37 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.07 (+15.3%)  held 64.5h
+  santa        cost $21.75  now $24.98 (+14.8%)  held 64.7h
 last trades:
   Solve        $18.32 -> $17.53 (-4.3%)  mirror_sell  0.3h
   Solve        $18.32 -> $16.93 (-7.6%)  mirror_sell  0.3h
