@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-11-29 16:22 UTC
+Updated: 2026-11-29 16:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           173313
+pools seen           173347
 passed SCOUT         377
   killed by SCORE    45
   killed by AUDIT    125
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   171109
-  few_unique_buyers           162462
-  liquidity_low               160571
-  volume_below_liquidity      120881
-  sells_dominate               46966
-  wash_churn                   37136
-  overheated                   16021
+  too_young                   171143
+  few_unique_buyers           162495
+  liquidity_low               160603
+  volume_below_liquidity      120910
+  sells_dominate               46972
+  wash_churn                   37141
+  overheated                   16023
   missing                       4554
   too_old                       1491
   copy_trade                      78
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 10552 pools had 
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -40.8%   -85.3%    59%
 SCOUT PASS, killed later    170    +9.9%   +16.5%    -2.3%   -74.6%    40%
-KILLED (tracked)          23432    +0.3%   -55.5%   -85.4%    -0.3%    26%
+KILLED (tracked)          23434    +0.3%   -55.5%   -85.4%    -0.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -56,7 +56,7 @@ cluster     n   +1h med   +4h med  +24h med   rug%
 none     1491     +0.9%     -7.3%    -57.5%    24%
 <15%      452     +7.9%    -14.9%    -57.7%    29%
 15-30%     47     -0.1%     -7.9%     +0.4%    45%
-30%+       42     -0.6%     -1.4%     +0.5%    38%
+30%+       42     -0.6%     -1.1%     +0.5%    38%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none     1298     +0.5%     -1.7%    -42.6%    23%
 <20%      654     +8.2%    -58.5%    -93.0%    25%
@@ -147,7 +147,7 @@ closed 38 | win 5/38 (13%) | avg net -20.8% | realized $-166.96 | expectancy $-4
 exits: mirror_sell 36, stop 2
   (n=38 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $24.98 (+14.8%)  held 70.7h
+  santa        cost $21.75  now $24.98 (+14.8%)  held 70.9h
 last trades:
   Solve        $18.32 -> $16.93 (-7.6%)  mirror_sell  0.3h
   ACTX         $18.22 -> $16.38 (-10.1%)  mirror_sell  0.0h
