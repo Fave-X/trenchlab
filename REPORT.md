@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-29 17:12 UTC
+Updated: 2026-11-29 17:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           173554
+pools seen           173602
 passed SCOUT         378
   killed by SCORE    45
   killed by AUDIT    126
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   171348
-  few_unique_buyers           162686
-  liquidity_low               160799
-  volume_below_liquidity      121059
-  sells_dominate               47029
-  wash_churn                   37186
-  overheated                   16040
-  missing                       4554
+  too_young                   171396
+  few_unique_buyers           162734
+  liquidity_low               160846
+  volume_below_liquidity      121099
+  sells_dominate               47041
+  wash_churn                   37197
+  overheated                   16044
+  missing                       4555
   too_old                       1492
   copy_trade                      78
 
-OUTCOMES (median price change from first sighting / first pass; 10562 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10565 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -40.8%   -85.3%    59%
-SCOUT PASS, killed later    171    +9.9%   +16.5%    -2.3%   -74.6%    40%
-KILLED (tracked)          23464    +0.3%   -55.5%   -85.4%    -0.3%    26%
+SCOUT PASS, killed later    171   +10.0%   +16.5%    -2.3%   -74.6%    40%
+KILLED (tracked)          23468    +0.3%   -55.5%   -85.4%    -0.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,7 +45,7 @@ sells_dominate                  3    -75.0%       -      67%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+       115    -43.9%    -93.4%    46%
+80+       115    -43.9%    -93.4%    47%
 70-79     157    -44.3%    -77.5%    53%
 60-69      77    -30.1%    -92.1%    55%
 <60        29     -6.1%    -63.7%    45%
@@ -147,7 +147,7 @@ closed 38 | win 5/38 (13%) | avg net -20.8% | realized $-166.96 | expectancy $-4
 exits: mirror_sell 36, stop 2
   (n=38 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.89 (+19.0%)  held 71.5h
+  santa        cost $21.75  now $25.89 (+19.0%)  held 71.7h
 last trades:
   Solve        $18.32 -> $16.93 (-7.6%)  mirror_sell  0.3h
   ACTX         $18.22 -> $16.38 (-10.1%)  mirror_sell  0.0h
