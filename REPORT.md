@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-11-29 01:52 UTC
+Updated: 2026-11-29 02:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           168921
+pools seen           168976
 passed SCOUT         365
   killed by SCORE    44
   killed by AUDIT    114
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   166742
-  few_unique_buyers           158341
-  liquidity_low               156466
-  volume_below_liquidity      117853
-  sells_dominate               45719
-  wash_churn                   36053
-  overheated                   15579
+  too_young                   166797
+  few_unique_buyers           158393
+  liquidity_low               156520
+  volume_below_liquidity      117895
+  sells_dominate               45739
+  wash_churn                   36068
+  overheated                   15582
   missing                       4481
   too_old                       1484
   copy_trade                      75
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 10255 pools had 
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.9%   -43.2%   -85.3%    59%
 SCOUT PASS, killed later    158    +7.6%   +15.0%    -6.9%   -74.6%    42%
-KILLED (tracked)          22891    +0.3%   -55.7%   -85.1%    -0.4%    26%
+KILLED (tracked)          22895    +0.3%   -55.6%   -85.1%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1442     +0.7%     -8.9%    -56.1%    24%
-<15%      413     +5.9%    -22.8%    -57.7%    31%
-15-30%     46     -0.1%     -2.9%     +1.0%    43%
+none     1440     +0.7%     -8.9%    -57.5%    24%
+<15%      415     +6.0%    -22.8%    -57.7%    31%
+15-30%     47     -0.1%     -7.9%     +0.4%    43%
 30%+       40     -0.7%     -1.4%     +0.5%    40%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none     1247     +0.4%     -2.0%    -42.6%    23%
-<20%      617     +5.6%    -60.8%    -93.0%    26%
+<20%      618     +5.6%    -60.9%    -93.0%    26%
 20%+       77     +2.6%    -99.0%  +1071.7%    81%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     1867     +0.8%     -6.9%    -49.1%    24%
+<20%     1868     +0.8%     -6.9%    -49.1%    24%
 20-40%     43     -0.4%    -99.3%    -99.5%    79%
-40%+       31    -96.5%    -99.4%  +1071.7%    71%
-tokens analysed: 1753 | helius credits today: 869/25000
+40%+       31    -91.9%    -99.4%  +1071.7%    71%
+tokens analysed: 1754 | helius credits today: 1069/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -89,14 +89,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $235.49       $288.58       $341.52
-return                        -52.9%        -42.3%        -31.7%
-closed trades                    149           111            35
-win rate                         22%           22%           11%
-avg net / trade                -9.6%         -9.5%        -21.8%
-expectancy $/trade            $-1.78        $-1.89        $-4.62
+equity                       $235.49       $287.31       $341.52
+return                        -52.9%        -42.5%        -31.7%
+closed trades                    149           112            35
+win rate                         22%           21%           11%
+avg net / trade                -9.6%         -9.6%        -21.8%
+expectancy $/trade            $-1.78        $-1.90        $-4.62
 max drawdown                  -57.9%        -49.4%        -32.2%
-open now                           0             1             1
+open now                           0             0             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -122,14 +122,11 @@ signals skipped by the sizer/risk rules: already_traded_token 806, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-11-07 04:00 UTC
 ================================================================
-equity $288.58 (-42.3%) | cash $275.52 | open 1 | max drawdown -49.4%
+equity $287.31 (-42.5%) | cash $287.31 | open 0 | max drawdown -49.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 111 | win 24/111 (22%) | avg net -9.5% | realized $-209.98 | expectancy $-1.89/trade
-exits: stop 86, trail 25
-open:
-  Fortnite2    cost $14.50  now $13.07 (-9.9%)  held 0.2h
+closed 112 | win 24/112 (21%) | avg net -9.6% | realized $-212.69 | expectancy $-1.90/trade
+exits: stop 87, trail 25
 last trades:
-  Fireball     $14.30 -> $11.10 (-22.3%)  stop  0.3h
   DIHBALL      $14.30 -> $9.82 (-31.3%)  stop  0.2h
   Split        $13.92 -> $10.35 (-25.6%)  stop  0.7h
   MEMECARD     $13.92 -> $20.01 (+43.7%)  trail  1.3h
@@ -137,6 +134,7 @@ last trades:
   NBA          $14.60 -> $19.15 (+31.2%)  trail  1.3h
   STEADY       $14.83 -> $11.52 (-22.3%)  stop  0.2h
   Artcoin      $14.66 -> $11.43 (-22.1%)  stop  1.3h
+  Fortnite2    $14.50 -> $11.79 (-18.7%)  stop  0.3h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 458, daily_loss_limit 269, setup_rejected:dumping_now 185, setup_rejected:sellers_dominate_now 149, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 61, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, setup_rejected:unknown:rugcheck_no_report 15, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
@@ -149,7 +147,7 @@ closed 35 | win 4/35 (11%) | avg net -21.8% | realized $-161.77 | expectancy $-4
 exits: mirror_sell 33, stop 2
   (n=35 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.05 (+15.2%)  held 56.2h
+  santa        cost $21.75  now $25.05 (+15.2%)  held 56.4h
 last trades:
   DOJODOG      $18.98 -> $12.96 (-31.7%)  mirror_sell  0.0h
   WINTER       $18.68 -> $11.93 (-36.1%)  mirror_sell  0.2h
