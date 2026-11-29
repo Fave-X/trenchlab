@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-29 02:12 UTC
+Updated: 2026-11-29 02:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           169023
+pools seen           169073
 passed SCOUT         367
   killed by SCORE    44
   killed by AUDIT    116
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   166843
-  few_unique_buyers           158440
-  liquidity_low               156566
-  volume_below_liquidity      117928
-  sells_dominate               45754
-  wash_churn                   36083
-  overheated                   15583
+  too_young                   166893
+  few_unique_buyers           158488
+  liquidity_low               156614
+  volume_below_liquidity      117961
+  sells_dominate               45764
+  wash_churn                   36095
+  overheated                   15590
   missing                       4481
   too_old                       1484
   copy_trade                      75
 
-OUTCOMES (median price change from first sighting / first pass; 10262 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10264 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                  207    -5.0%   -14.9%   -43.2%   -85.3%    59%
-SCOUT PASS, killed later    160    +8.0%   +15.0%    -6.9%   -74.6%    41%
-KILLED (tracked)          22896    +0.3%   -55.6%   -85.2%    -0.4%    26%
+FINAL PASS                  207    -5.0%   -14.7%   -43.2%   -85.3%    59%
+SCOUT PASS, killed later    160    +8.0%   +15.1%    -6.9%   -74.6%    41%
+KILLED (tracked)          22903    +0.3%   -55.6%   -85.2%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -63,7 +63,7 @@ none     1248     +0.4%     -2.0%    -42.6%    23%
 20%+       77     +2.6%    -99.0%  +1071.7%    81%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%     1869     +0.8%     -6.9%    -49.1%    24%
-20-40%     43     -0.4%    -99.3%    -99.5%    79%
+20-40%     43     -0.7%    -99.3%    -99.5%    79%
 40%+       31    -91.9%    -99.4%  +1071.7%    71%
 tokens analysed: 1755 | helius credits today: 1130/25000
 
@@ -147,7 +147,7 @@ closed 35 | win 4/35 (11%) | avg net -21.8% | realized $-161.77 | expectancy $-4
 exits: mirror_sell 33, stop 2
   (n=35 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.05 (+15.2%)  held 56.5h
+  santa        cost $21.75  now $25.05 (+15.2%)  held 56.7h
 last trades:
   DOJODOG      $18.98 -> $12.96 (-31.7%)  mirror_sell  0.0h
   WINTER       $18.68 -> $11.93 (-36.1%)  mirror_sell  0.2h
