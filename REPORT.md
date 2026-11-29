@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-11-29 12:39 UTC
+Updated: 2026-11-29 12:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           172164
+pools seen           172204
 passed SCOUT         376
   killed by SCORE    45
   killed by AUDIT    124
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   169967
-  few_unique_buyers           161380
-  liquidity_low               159499
-  volume_below_liquidity      120088
-  sells_dominate               46623
-  wash_churn                   36867
-  overheated                   15911
+  too_young                   170007
+  few_unique_buyers           161417
+  liquidity_low               159539
+  volume_below_liquidity      120111
+  sells_dominate               46634
+  wash_churn                   36876
+  overheated                   15916
   missing                       4525
   too_old                       1491
   copy_trade                      77
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 10502 pools had 
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -40.8%   -85.3%    59%
 SCOUT PASS, killed later    169    +9.7%   +16.4%    -2.3%   -74.6%    40%
-KILLED (tracked)          23308    +0.3%   -55.6%   -85.4%    -0.3%    26%
+KILLED (tracked)          23314    +0.3%   -55.6%   -85.4%    -0.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -64,7 +64,7 @@ none     1285     +0.5%     -1.8%    -42.6%    23%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%     1930     +1.1%     -6.0%    -49.1%    24%
 20-40%     44     -0.7%    -99.2%    -99.5%    80%
-40%+       35    -96.5%    -99.4%  +1071.7%    69%
+40%+       35    -91.9%    -99.4%  +1071.7%    69%
 tokens analysed: 1820 | helius credits today: 5157/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
