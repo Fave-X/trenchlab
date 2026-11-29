@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-29 12:42 UTC
+Updated: 2026-11-29 12:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           172204
+pools seen           172239
 passed SCOUT         376
   killed by SCORE    45
   killed by AUDIT    124
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   170007
-  few_unique_buyers           161417
-  liquidity_low               159539
-  volume_below_liquidity      120111
-  sells_dominate               46634
-  wash_churn                   36876
-  overheated                   15916
+  too_young                   170041
+  few_unique_buyers           161449
+  liquidity_low               159572
+  volume_below_liquidity      120136
+  sells_dominate               46644
+  wash_churn                   36888
+  overheated                   15917
   missing                       4525
   too_old                       1491
   copy_trade                      77
 
-OUTCOMES (median price change from first sighting / first pass; 10502 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10506 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -40.8%   -85.3%    59%
 SCOUT PASS, killed later    169    +9.7%   +16.4%    -2.3%   -74.6%    40%
-KILLED (tracked)          23314    +0.3%   -55.6%   -85.4%    -0.3%    26%
+KILLED (tracked)          23318    +0.3%   -55.6%   -85.4%    -0.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -135,7 +135,7 @@ last trades:
   Artcoin      $14.66 -> $11.43 (-22.1%)  stop  1.3h
   Fortnite2    $14.50 -> $11.79 (-18.7%)  stop  0.3h
   MemeGuys     $14.37 -> $12.60 (-12.3%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 458, daily_loss_limit 269, setup_rejected:dumping_now 188, setup_rejected:sellers_dominate_now 151, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 61, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 33, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 458, daily_loss_limit 269, setup_rejected:dumping_now 188, setup_rejected:sellers_dominate_now 151, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 61, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 34, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -147,7 +147,7 @@ closed 37 | win 4/37 (11%) | avg net -22.2% | realized $-171.78 | expectancy $-4
 exits: mirror_sell 35, stop 2
   (n=37 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $24.98 (+14.8%)  held 67.0h
+  santa        cost $21.75  now $24.98 (+14.8%)  held 67.2h
 last trades:
   Solve        $18.32 -> $17.53 (-4.3%)  mirror_sell  0.3h
   Solve        $18.32 -> $16.93 (-7.6%)  mirror_sell  0.3h
