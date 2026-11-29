@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-29 10:42 UTC
+Updated: 2026-11-29 10:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           171518
+pools seen           171577
 passed SCOUT         375
   killed by SCORE    45
   killed by AUDIT    123
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   169326
-  few_unique_buyers           160763
-  liquidity_low               158881
-  volume_below_liquidity      119607
-  sells_dominate               46438
-  wash_churn                   36687
-  overheated                   15839
+  too_young                   169385
+  few_unique_buyers           160820
+  liquidity_low               158937
+  volume_below_liquidity      119656
+  sells_dominate               46452
+  wash_churn                   36705
+  overheated                   15843
   missing                       4519
   too_old                       1488
   copy_trade                      77
 
-OUTCOMES (median price change from first sighting / first pass; 10455 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10456 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -40.8%   -85.3%    59%
 SCOUT PASS, killed later    168    +9.5%   +16.2%    -2.3%   -74.6%    40%
-KILLED (tracked)          23241    +0.3%   -55.6%   -85.4%    -0.3%    26%
+KILLED (tracked)          23246    +0.3%   -55.6%   -85.4%    -0.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -147,7 +147,7 @@ closed 37 | win 4/37 (11%) | avg net -22.2% | realized $-171.78 | expectancy $-4
 exits: mirror_sell 35, stop 2
   (n=37 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $24.98 (+14.8%)  held 65.0h
+  santa        cost $21.75  now $24.98 (+14.8%)  held 65.2h
 last trades:
   Solve        $18.32 -> $17.53 (-4.3%)  mirror_sell  0.3h
   Solve        $18.32 -> $16.93 (-7.6%)  mirror_sell  0.3h
