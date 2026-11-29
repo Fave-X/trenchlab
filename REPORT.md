@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-29 03:12 UTC
+Updated: 2026-11-29 03:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           169325
+pools seen           169376
 passed SCOUT         368
   killed by SCORE    45
   killed by AUDIT    116
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   167143
-  few_unique_buyers           158722
-  liquidity_low               156854
-  volume_below_liquidity      118121
-  sells_dominate               45856
-  wash_churn                   36157
-  overheated                   15612
+  too_young                   167193
+  few_unique_buyers           158769
+  liquidity_low               156901
+  volume_below_liquidity      118155
+  sells_dominate               45869
+  wash_churn                   36175
+  overheated                   15619
   missing                       4481
-  too_old                       1485
+  too_old                       1486
   copy_trade                      75
 
 OUTCOMES (median price change from first sighting / first pass; 10279 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -42.6%   -85.3%    59%
 SCOUT PASS, killed later    161    +8.3%   +15.2%    -6.9%   -74.6%    42%
-KILLED (tracked)          22930    +0.3%   -55.6%   -85.2%    -0.4%    26%
+KILLED (tracked)          22941    +0.3%   -55.6%   -85.2%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -147,7 +147,7 @@ closed 35 | win 4/35 (11%) | avg net -21.8% | realized $-161.77 | expectancy $-4
 exits: mirror_sell 33, stop 2
   (n=35 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.05 (+15.2%)  held 57.5h
+  santa        cost $21.75  now $25.05 (+15.2%)  held 57.7h
 last trades:
   DOJODOG      $18.98 -> $12.96 (-31.7%)  mirror_sell  0.0h
   WINTER       $18.68 -> $11.93 (-36.1%)  mirror_sell  0.2h
