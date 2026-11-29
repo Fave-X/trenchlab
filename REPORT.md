@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-11-29 02:42 UTC
+Updated: 2026-11-29 02:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           169161
+pools seen           169218
 passed SCOUT         368
   killed by SCORE    45
   killed by AUDIT    116
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   166981
-  few_unique_buyers           158570
-  liquidity_low               156699
-  volume_below_liquidity      118011
-  sells_dominate               45791
-  wash_churn                   36118
-  overheated                   15599
+  too_young                   167038
+  few_unique_buyers           158623
+  liquidity_low               156753
+  volume_below_liquidity      118050
+  sells_dominate               45807
+  wash_churn                   36132
+  overheated                   15603
   missing                       4481
   too_old                       1484
   copy_trade                      75
 
-OUTCOMES (median price change from first sighting / first pass; 10269 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10270 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -42.6%   -85.3%    59%
 SCOUT PASS, killed later    161    +8.3%   +15.2%    -6.9%   -74.6%    42%
-KILLED (tracked)          22909    +0.3%   -55.6%   -85.2%    -0.4%    26%
+KILLED (tracked)          22917    +0.3%   -55.6%   -85.2%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     682    -78.3%    -68.9%    20%
+too_young                     684    -78.3%    -68.9%    20%
 copy_trade                     75    -68.3%    -94.2%     9%
 wash_churn                     66     -1.0%    -85.6%    24%
 too_old                        53     -0.6%     -0.4%    11%
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1442     +0.7%     -8.9%    -57.5%    24%
+none     1444     +0.7%     -8.9%    -57.5%    24%
 <15%      414     +6.0%    -24.4%    -57.7%    31%
 15-30%     49     -0.1%     -2.1%     +0.4%    43%
 30%+       40     -0.7%     -1.4%     +0.5%    40%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none     1249     +0.4%     -2.0%    -42.6%    23%
+none     1251     +0.4%     -2.0%    -42.6%    23%
 <20%      619     +5.6%    -60.9%    -93.0%    26%
 20%+       77     +2.6%    -99.0%  +1071.7%    82%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     1871     +0.8%     -7.1%    -49.1%    24%
+<20%     1872     +0.8%     -7.1%    -49.1%    24%
 20-40%     43     -0.7%    -99.3%    -99.5%    79%
-40%+       31    -91.9%    -99.4%  +1071.7%    74%
-tokens analysed: 1757 | helius credits today: 1321/25000
+40%+       32    -91.9%    -99.4%  +1071.7%    72%
+tokens analysed: 1759 | helius credits today: 1411/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -147,7 +147,7 @@ closed 35 | win 4/35 (11%) | avg net -21.8% | realized $-161.77 | expectancy $-4
 exits: mirror_sell 33, stop 2
   (n=35 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.05 (+15.2%)  held 57.0h
+  santa        cost $21.75  now $25.05 (+15.2%)  held 57.2h
 last trades:
   DOJODOG      $18.98 -> $12.96 (-31.7%)  mirror_sell  0.0h
   WINTER       $18.68 -> $11.93 (-36.1%)  mirror_sell  0.2h
