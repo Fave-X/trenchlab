@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-11-29 18:02 UTC
+Updated: 2026-11-29 18:13 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           173769
-passed SCOUT         378
+pools seen           173818
+passed SCOUT         379
   killed by SCORE    45
-  killed by AUDIT    126
+  killed by AUDIT    127
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   171563
-  few_unique_buyers           162893
-  liquidity_low               161000
-  volume_below_liquidity      121237
-  sells_dominate               47082
-  wash_churn                   37223
-  overheated                   16057
+  too_young                   171611
+  few_unique_buyers           162938
+  liquidity_low               161044
+  volume_below_liquidity      121271
+  sells_dominate               47105
+  wash_churn                   37239
+  overheated                   16062
   missing                       4561
-  too_old                       1492
+  too_old                       1493
   copy_trade                      78
 
-OUTCOMES (median price change from first sighting / first pass; 10573 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10576 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -40.8%   -84.3%    59%
-SCOUT PASS, killed later    171   +10.0%   +16.5%    -2.3%   -74.6%    40%
-KILLED (tracked)          23490    +0.3%   -55.4%   -85.4%    -0.3%    26%
+SCOUT PASS, killed later    172   +10.1%   +16.5%    -2.3%   -74.6%    40%
+KILLED (tracked)          23497    +0.3%   -55.4%   -85.4%    -0.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     719    -77.2%    -68.9%    20%
+too_young                     721    -77.2%    -68.9%    20%
 copy_trade                     78    -68.3%    -90.7%     9%
 wash_churn                     69     +0.0%    -85.6%    23%
 too_old                        53     -0.6%     -0.4%    11%
@@ -47,25 +47,25 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+       115    -43.9%    -93.3%    47%
 70-79     157    -44.3%    -77.5%    53%
-60-69      77    -30.1%    -92.1%    55%
+60-69      78    -30.1%    -92.1%    54%
 <60        29     -6.1%    -63.7%    45%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1496     +0.9%     -7.3%    -56.1%    24%
-<15%      454     +7.9%    -14.2%    -57.7%    29%
+none     1498     +0.9%     -7.3%    -56.1%    24%
+<15%      455     +7.9%    -14.2%    -57.7%    29%
 15-30%     47     -0.1%     -7.9%     +0.4%    45%
 30%+       42     -0.6%     -0.9%     +0.5%    38%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none     1302     +0.5%     -1.7%    -42.1%    23%
+none     1304     +0.6%     -1.7%    -42.1%    23%
 <20%      657     +8.2%    -58.4%    -93.0%    25%
-20%+       80     +4.3%    -99.0%  +1071.7%    79%
+20%+       81     +4.3%    -99.0%  +1071.7%    78%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     1957     +1.1%     -5.1%    -48.4%    24%
+<20%     1959     +1.1%     -5.1%    -48.4%    24%
 20-40%     44     -0.7%    -99.2%    -99.5%    80%
-40%+       38    -87.3%    -99.4%  +1071.7%    63%
-tokens analysed: 1849 | helius credits today: 7247/25000
+40%+       39    -87.3%    -99.4%  +1071.7%    62%
+tokens analysed: 1852 | helius credits today: 7423/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
