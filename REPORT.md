@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-29 15:03 UTC
+Updated: 2026-11-29 15:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           172893
+pools seen           172942
 passed SCOUT         377
   killed by SCORE    45
   killed by AUDIT    125
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   170690
-  few_unique_buyers           162058
-  liquidity_low               160189
-  volume_below_liquidity      120605
-  sells_dominate               46815
-  wash_churn                   37051
-  overheated                   15979
-  missing                       4530
+  too_young                   170738
+  few_unique_buyers           162105
+  liquidity_low               160217
+  volume_below_liquidity      120615
+  sells_dominate               46834
+  wash_churn                   37061
+  overheated                   15989
+  missing                       4551
   too_old                       1491
   copy_trade                      78
 
-OUTCOMES (median price change from first sighting / first pass; 10540 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10541 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -40.8%   -85.3%    59%
 SCOUT PASS, killed later    170    +9.9%   +16.5%    -2.3%   -74.6%    40%
-KILLED (tracked)          23393    +0.3%   -55.4%   -85.4%    -0.3%    26%
+KILLED (tracked)          23397    +0.3%   -55.4%   -85.4%    -0.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -89,8 +89,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $235.49       $285.38       $336.27
-return                        -52.9%        -42.9%        -32.7%
+equity                       $235.49       $286.65       $336.27
+return                        -52.9%        -42.7%        -32.7%
 closed trades                    149           114            38
 win rate                         22%           21%           13%
 avg net / trade                -9.6%         -9.7%        -20.8%
@@ -122,12 +122,12 @@ signals skipped by the sizer/risk rules: already_traded_token 806, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-11-07 04:00 UTC
 ================================================================
-equity $285.38 (-42.9%) | cash $268.28 | open 1 | max drawdown -49.4%
+equity $286.65 (-42.7%) | cash $268.28 | open 1 | max drawdown -49.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 114 | win 24/114 (21%) | avg net -9.7% | realized $-217.41 | expectancy $-1.91/trade
 exits: stop 89, trail 25
 open:
-  CEO          cost $14.31  now $17.09 (+19.5%)  held 1.7h
+  CEO          cost $14.31  now $18.37 (+28.4%)  held 1.9h
 last trades:
   MEMECARD     $13.92 -> $20.01 (+43.7%)  trail  1.3h
   MoonBoy      $14.05 -> $25.11 (+78.7%)  trail  0.8h
@@ -149,7 +149,7 @@ closed 38 | win 5/38 (13%) | avg net -20.8% | realized $-166.96 | expectancy $-4
 exits: mirror_sell 36, stop 2
   (n=38 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $24.98 (+14.8%)  held 69.4h
+  santa        cost $21.75  now $24.98 (+14.8%)  held 69.5h
 last trades:
   Solve        $18.32 -> $16.93 (-7.6%)  mirror_sell  0.3h
   ACTX         $18.22 -> $16.38 (-10.1%)  mirror_sell  0.0h
