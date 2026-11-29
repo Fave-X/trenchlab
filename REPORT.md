@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-29 17:32 UTC
+Updated: 2026-11-29 17:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           173646
+pools seen           173686
 passed SCOUT         378
   killed by SCORE    45
   killed by AUDIT    126
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   171440
-  few_unique_buyers           162777
-  liquidity_low               160885
-  volume_below_liquidity      121131
-  sells_dominate               47052
-  wash_churn                   37202
-  overheated                   16047
-  missing                       4558
+  too_young                   171480
+  few_unique_buyers           162815
+  liquidity_low               160923
+  volume_below_liquidity      121166
+  sells_dominate               47060
+  wash_churn                   37209
+  overheated                   16050
+  missing                       4559
   too_old                       1492
   copy_trade                      78
 
-OUTCOMES (median price change from first sighting / first pass; 10566 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10569 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -40.8%   -85.3%    59%
 SCOUT PASS, killed later    171   +10.0%   +16.5%    -2.3%   -74.6%    40%
-KILLED (tracked)          23472    +0.3%   -55.5%   -85.4%    -0.3%    26%
+KILLED (tracked)          23476    +0.3%   -55.4%   -85.4%    -0.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -91,12 +91,12 @@ C copies watched wallets with a 30s delay and mirror exits)
 started                  11-06 08:00   11-07 04:00   11-24 09:00
 equity                       $235.49       $288.55       $337.18
 return                        -52.9%        -42.3%        -32.6%
-closed trades                    149           115            38
-win rate                         22%           22%           13%
-avg net / trade                -9.6%         -9.2%        -20.8%
-expectancy $/trade            $-1.78        $-1.84        $-4.39
+closed trades                    149           115            39
+win rate                         22%           22%           15%
+avg net / trade                -9.6%         -9.2%        -19.8%
+expectancy $/trade            $-1.78        $-1.84        $-4.17
 max drawdown                  -57.9%        -49.4%        -34.2%
-open now                           0             0             1
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -141,15 +141,12 @@ signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 458, dail
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-11-24 09:00 UTC
 ================================================================
-equity $337.18 (-32.6%) | cash $311.29 | open 1 | max drawdown -34.2%
+equity $337.18 (-32.6%) | cash $337.18 | open 0 | max drawdown -34.2%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 38 | win 5/38 (13%) | avg net -20.8% | realized $-166.96 | expectancy $-4.39/trade
-exits: mirror_sell 36, stop 2
-  (n=38 < 100: noise, not evidence)
-open:
-  santa        cost $21.75  now $25.89 (+19.0%)  held 71.9h
+closed 39 | win 6/39 (15%) | avg net -19.8% | realized $-162.82 | expectancy $-4.17/trade
+exits: mirror_sell 36, stop 2, time 1
+  (n=39 < 100: noise, not evidence)
 last trades:
-  Solve        $18.32 -> $16.93 (-7.6%)  mirror_sell  0.3h
   ACTX         $18.22 -> $16.38 (-10.1%)  mirror_sell  0.0h
   CONTROLLER   $18.13 -> $14.77 (-18.5%)  mirror_sell  0.2h
   FAUCET       $17.96 -> $10.44 (-41.9%)  mirror_sell  0.0h
@@ -157,13 +154,14 @@ last trades:
   beanies      $17.08 -> $9.89 (-42.1%)  mirror_sell  0.3h
   丁未           $16.72 -> $13.91 (-16.8%)  mirror_sell  0.0h
   pStocks      $16.57 -> $21.39 (+29.1%)  mirror_sell  0.2h
+  santa        $21.75 -> $25.89 (+19.0%)  time  72.0h
 signals skipped by the sizer/risk rules: copy:liquidity_too_low 270, copy:no_pool 57, daily_loss_limit 53, copy:no_price_at_delay 31
 
 BOOK C per wallet  (watching 3 wallets, 1899 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             4     0    0%   -21.2%   -17.47
 EDBMUo…Zfj7   t2-GTAVI/XV-a       6     0   17%   -42.4%   -61.84
-HSq83t…YPbW   v2-near-hold4      28     1   14%   -16.1%   -87.65
+HSq83t…YPbW   v2-near-hold4      29     0   17%   -14.9%   -83.51
 Drop wallets with negative expectancy after ~20 copied trades each.
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
