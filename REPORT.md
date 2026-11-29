@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-29 18:42 UTC
+Updated: 2026-11-29 18:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           173961
+pools seen           174021
 passed SCOUT         379
   killed by SCORE    45
   killed by AUDIT    127
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   171753
-  few_unique_buyers           163073
-  liquidity_low               161181
-  volume_below_liquidity      121375
-  sells_dominate               47160
-  wash_churn                   37276
-  overheated                   16077
+  too_young                   171813
+  few_unique_buyers           163130
+  liquidity_low               161238
+  volume_below_liquidity      121424
+  sells_dominate               47180
+  wash_churn                   37288
+  overheated                   16085
   missing                       4562
   too_old                       1493
   copy_trade                      79
 
-OUTCOMES (median price change from first sighting / first pass; 10586 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10589 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -40.8%   -84.3%    59%
 SCOUT PASS, killed later    172   +10.1%   +16.5%    -2.3%   -74.6%    40%
-KILLED (tracked)          23506    +0.3%   -55.4%   -85.4%    -0.3%    26%
+KILLED (tracked)          23513    +0.3%   -55.5%   -85.4%    -0.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -155,9 +155,9 @@ last trades:
   pStocks      $16.57 -> $21.39 (+29.1%)  mirror_sell  0.2h
   santa        $21.75 -> $25.89 (+19.0%)  time  72.0h
   DREAM        $16.86 -> $11.63 (-31.0%)  mirror_sell  0.2h
-signals skipped by the sizer/risk rules: copy:liquidity_too_low 270, copy:no_pool 57, daily_loss_limit 53, copy:no_price_at_delay 31
+signals skipped by the sizer/risk rules: copy:liquidity_too_low 271, copy:no_pool 57, daily_loss_limit 53, copy:no_price_at_delay 31
 
-BOOK C per wallet  (watching 3 wallets, 1904 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 1905 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             4     0    0%   -21.2%   -17.47
 EDBMUo…Zfj7   t2-GTAVI/XV-a       6     0   17%   -42.4%   -61.84
