@@ -1,41 +1,41 @@
 # TrenchLab report
 
-Updated: 2026-11-29 05:42 UTC
+Updated: 2026-11-29 05:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           170103
+pools seen           170150
 passed SCOUT         371
   killed by SCORE    45
   killed by AUDIT    119
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   167916
-  few_unique_buyers           159441
-  liquidity_low               157567
-  volume_below_liquidity      118641
-  sells_dominate               46072
-  wash_churn                   36337
+  too_young                   167962
+  few_unique_buyers           159486
+  liquidity_low               157613
+  volume_below_liquidity      118674
+  sells_dominate               46086
+  wash_churn                   36345
   overheated                   15697
   missing                       4499
   too_old                       1486
   copy_trade                      76
 
-OUTCOMES (median price change from first sighting / first pass; 10371 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10373 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.7%   -40.8%   -85.3%    59%
 SCOUT PASS, killed later    164    +8.6%   +15.7%    -5.2%   -74.6%    41%
-KILLED (tracked)          23051    +0.3%   -55.6%   -85.1%    -0.4%    26%
+KILLED (tracked)          23055    +0.3%   -55.6%   -85.1%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     692    -77.2%    -68.9%    20%
+too_young                     692    -77.2%    -68.9%    21%
 copy_trade                     76    -68.3%    -92.5%     9%
-wash_churn                     66     -1.0%    -85.6%    24%
+wash_churn                     67     -1.0%    -85.6%    24%
 too_old                        53     -0.6%     -0.4%    11%
 liquidity_low                  38    -68.7%    -72.0%    55%
 overheated                     22     -3.6%    -56.0%    36%
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1464     +0.7%     -7.5%    -57.5%    24%
+none     1465     +0.7%     -7.5%    -57.5%    24%
 <15%      417     +7.5%    -24.3%    -57.7%    31%
 15-30%     49     -0.1%     -2.1%     +0.4%    43%
 30%+       40     -0.7%     -1.4%     +0.5%    40%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none     1268     +0.4%     -1.8%    -42.6%    23%
-<20%      624     +6.7%    -60.7%    -93.0%    26%
+<20%      625     +6.7%    -60.7%    -93.0%    26%
 20%+       78     +4.3%    -99.1%  +1071.7%    81%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     1893     +0.9%     -6.4%    -49.1%    24%
+<20%     1894     +0.9%     -6.4%    -49.1%    24%
 20-40%     44     -0.7%    -99.2%    -99.5%    77%
 40%+       33    -96.5%    -99.4%  +1071.7%    73%
-tokens analysed: 1781 | helius credits today: 2670/25000
+tokens analysed: 1782 | helius credits today: 2725/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -147,7 +147,7 @@ closed 36 | win 4/36 (11%) | avg net -22.3% | realized $-168.97 | expectancy $-4
 exits: mirror_sell 34, stop 2
   (n=36 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.05 (+15.2%)  held 60.0h
+  santa        cost $21.75  now $25.05 (+15.2%)  held 60.2h
 last trades:
   WINTER       $18.68 -> $11.93 (-36.1%)  mirror_sell  0.2h
   Solve        $18.32 -> $17.53 (-4.3%)  mirror_sell  0.3h
