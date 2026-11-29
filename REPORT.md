@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-29 01:43 UTC
+Updated: 2026-11-29 01:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           168860
+pools seen           168921
 passed SCOUT         365
   killed by SCORE    44
   killed by AUDIT    114
 FINAL PASS           207
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   166681
-  few_unique_buyers           158281
-  liquidity_low               156407
-  volume_below_liquidity      117814
-  sells_dominate               45706
-  wash_churn                   36031
-  overheated                   15571
+  too_young                   166742
+  few_unique_buyers           158341
+  liquidity_low               156466
+  volume_below_liquidity      117853
+  sells_dominate               45719
+  wash_churn                   36053
+  overheated                   15579
   missing                       4481
   too_old                       1484
   copy_trade                      75
 
-OUTCOMES (median price change from first sighting / first pass; 10252 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10255 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  207    -5.0%   -14.9%   -43.2%   -85.3%    59%
-SCOUT PASS, killed later    158    +7.6%   +15.1%    -6.9%   -74.6%    42%
-KILLED (tracked)          22885    +0.3%   -55.7%   -85.1%    -0.4%    26%
+SCOUT PASS, killed later    158    +7.6%   +15.0%    -6.9%   -74.6%    42%
+KILLED (tracked)          22891    +0.3%   -55.7%   -85.1%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -60,11 +60,11 @@ none     1442     +0.7%     -8.9%    -56.1%    24%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none     1247     +0.4%     -2.0%    -42.6%    23%
 <20%      617     +5.6%    -60.8%    -93.0%    26%
-20%+       77     +4.3%    -99.0%  +1071.7%    81%
+20%+       77     +2.6%    -99.0%  +1071.7%    81%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%     1867     +0.8%     -6.9%    -49.1%    24%
 20-40%     43     -0.4%    -99.3%    -99.5%    79%
-40%+       31    -97.5%    -99.4%  +1071.7%    71%
+40%+       31    -96.5%    -99.4%  +1071.7%    71%
 tokens analysed: 1753 | helius credits today: 869/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
@@ -89,8 +89,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $235.49       $290.02       $341.52
-return                        -52.9%        -42.0%        -31.7%
+equity                       $235.49       $288.58       $341.52
+return                        -52.9%        -42.3%        -31.7%
 closed trades                    149           111            35
 win rate                         22%           22%           11%
 avg net / trade                -9.6%         -9.5%        -21.8%
@@ -122,12 +122,12 @@ signals skipped by the sizer/risk rules: already_traded_token 806, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-11-07 04:00 UTC
 ================================================================
-equity $290.02 (-42.0%) | cash $275.52 | open 1 | max drawdown -49.4%
+equity $288.58 (-42.3%) | cash $275.52 | open 1 | max drawdown -49.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 111 | win 24/111 (22%) | avg net -9.5% | realized $-209.98 | expectancy $-1.89/trade
 exits: stop 86, trail 25
 open:
-  Fortnite2    cost $14.50  now $14.50 (+0.0%)  held 0.0h
+  Fortnite2    cost $14.50  now $13.07 (-9.9%)  held 0.2h
 last trades:
   Fireball     $14.30 -> $11.10 (-22.3%)  stop  0.3h
   DIHBALL      $14.30 -> $9.82 (-31.3%)  stop  0.2h
@@ -149,7 +149,7 @@ closed 35 | win 4/35 (11%) | avg net -21.8% | realized $-161.77 | expectancy $-4
 exits: mirror_sell 33, stop 2
   (n=35 < 100: noise, not evidence)
 open:
-  santa        cost $21.75  now $25.05 (+15.2%)  held 56.0h
+  santa        cost $21.75  now $25.05 (+15.2%)  held 56.2h
 last trades:
   DOJODOG      $18.98 -> $12.96 (-31.7%)  mirror_sell  0.0h
   WINTER       $18.68 -> $11.93 (-36.1%)  mirror_sell  0.2h
