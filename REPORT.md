@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-30 01:19 UTC
+Updated: 2026-11-30 01:29 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           175950
-passed SCOUT         383
+pools seen           175977
+passed SCOUT         384
   killed by SCORE    45
-  killed by AUDIT    130
+  killed by AUDIT    131
 FINAL PASS           208
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   173732
-  few_unique_buyers           164949
-  liquidity_low               163060
-  volume_below_liquidity      122839
-  sells_dominate               47710
-  wash_churn                   37659
-  overheated                   16266
-  missing                       4586
+  too_young                   173759
+  few_unique_buyers           164976
+  liquidity_low               163074
+  volume_below_liquidity      122853
+  sells_dominate               47721
+  wash_churn                   37664
+  overheated                   16268
+  missing                       4595
   too_old                       1496
   copy_trade                      82
 
 OUTCOMES (median price change from first sighting / first pass; 10692 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  208    -5.2%   -14.9%   -40.4%   -83.3%    59%
-SCOUT PASS, killed later    175   +10.0%   +16.6%    -0.5%   -63.7%    40%
-KILLED (tracked)          23746    +0.4%   -55.0%   -85.4%    -0.2%    26%
+SCOUT PASS, killed later    176    +9.9%   +16.6%    -0.5%   -63.7%    40%
+KILLED (tracked)          23750    +0.4%   -55.0%   -85.4%    -0.2%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -46,7 +46,7 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+       116    -43.3%    -93.2%    47%
-70-79     159    -43.9%    -77.5%    53%
+70-79     160    -43.9%    -77.5%    52%
 60-69      79    -28.8%    -89.4%    53%
 <60        29     -6.1%    -63.7%    45%
 
