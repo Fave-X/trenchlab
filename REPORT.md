@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-11-30 00:58 UTC
+Updated: 2026-11-30 01:08 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           175873
+pools seen           175914
 passed SCOUT         383
   killed by SCORE    45
   killed by AUDIT    130
 FINAL PASS           208
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   173656
-  few_unique_buyers           164874
-  liquidity_low               162988
-  volume_below_liquidity      122782
-  sells_dominate               47696
-  wash_churn                   37641
-  overheated                   16255
+  too_young                   173697
+  few_unique_buyers           164914
+  liquidity_low               163028
+  volume_below_liquidity      122812
+  sells_dominate               47703
+  wash_churn                   37653
+  overheated                   16264
   missing                       4584
   too_old                       1495
   copy_trade                      82
 
-OUTCOMES (median price change from first sighting / first pass; 10689 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10692 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  208    -5.2%   -14.9%   -40.4%   -83.3%    59%
 SCOUT PASS, killed later    175   +10.0%   +16.6%    -0.5%   -63.7%    40%
-KILLED (tracked)          23735    +0.4%   -55.0%   -85.4%    -0.2%    26%
+KILLED (tracked)          23741    +0.4%   -55.0%   -85.4%    -0.2%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -54,7 +54,7 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none     1508     +0.9%     -7.2%    -53.4%    24%
-<15%      469     +8.5%    -12.1%    -57.7%    29%
+<15%      469     +8.5%    -11.7%    -57.7%    29%
 15-30%     48     -0.1%     -7.9%     +0.4%    44%
 30%+       43     -0.5%     -0.9%     +0.5%    37%
 bundled     n   +1h med   +4h med  +24h med   rug%
@@ -135,7 +135,7 @@ last trades:
   MemeGuys     $14.37 -> $12.60 (-12.3%)  stop  0.2h
   MoonDoge     $14.28 -> $11.33 (-20.6%)  stop  0.7h
   CEO          $14.31 -> $20.27 (+41.7%)  trail  2.5h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 462, daily_loss_limit 269, setup_rejected:dumping_now 188, setup_rejected:sellers_dominate_now 151, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 62, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 35, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 462, daily_loss_limit 269, setup_rejected:dumping_now 188, setup_rejected:sellers_dominate_now 151, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 62, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 36, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
