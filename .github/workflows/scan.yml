@@ -15,7 +15,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 9
+    timeout-minutes: 14
     env:
       GH_TOKEN: ${{ github.token }}
       HELIUS_API_KEY: ${{ secrets.HELIUS_API_KEY }}
@@ -35,6 +35,11 @@ jobs:
             --notes "Rolling database store. trenchlab.db.gz is overwritten every run. Not a software release."
           if gh release download data -p trenchlab.db.gz --clobber; then gunzip -f trenchlab.db.gz; fi
           ls -la trenchlab.db 2>/dev/null || echo "no database yet - starting fresh"
+          # refuse to run on a damaged database (a damaged one must never be scanned or saved again)
+          if [ -f trenchlab.db ]; then
+            python -c "import sqlite3,sys; r=sqlite3.connect('trenchlab.db').execute('pragma quick_check').fetchall(); print('quick_check:', r[:3]); sys.exit(0 if r==[('ok',)] else 1)" \
+              || { echo '::error::stored database failed its integrity check - restore a backup-*.db.gz'; exit 1; }
+          fi
 
       - name: First-run probe (saves raw API samples for field checking)
         if: ${{ hashFiles('probe/*.json') == '' }}
@@ -51,10 +56,14 @@ jobs:
               echo '```'; python -m trenchlab report --db trenchlab.db; echo '```'; } > REPORT.md
           fi
 
+      # Only save after a scan that finished cleanly AND leaves an intact file. A run killed by the
+      # timeout used to save a half-written database here (the cause of the 30 Nov corruption).
       - name: Save database to the 'data' release
-        if: always()
+        if: success()
         run: |
           if [ -f trenchlab.db ]; then
+            python -c "import sqlite3,sys; r=sqlite3.connect('trenchlab.db').execute('pragma quick_check').fetchall(); sys.exit(0 if r==[('ok',)] else 1)" \
+              || { echo '::error::database damaged after scan - NOT saving'; exit 1; }
             gzip -kf trenchlab.db
             gh release upload data trenchlab.db.gz --clobber
             # rolling daily backup, one slot per weekday (7 days of history); only in the last UTC hour
