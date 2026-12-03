@@ -1,0 +1,52 @@
+name: trench-repair-db
+
+# One-off: rebuild the stored database from a good backup + the salvageable part of the damaged one.
+# Run it by hand (Actions > trench-repair-db > Run workflow). Queues behind any running scan.
+on:
+  workflow_dispatch:
+    inputs:
+      good_backup:
+        description: "Asset holding the last good database"
+        default: "backup-Sun.db.gz"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trench-scan
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download good backup and damaged live copy
+        run: |
+          mkdir -p /tmp/repair && cd /tmp/repair
+          gh release download data -p "${{ inputs.good_backup }}" -O good.db.gz --repo "$GITHUB_REPOSITORY"
+          gh release download data -p trenchlab.db.gz -O damaged.db.gz --repo "$GITHUB_REPOSITORY"
+          gunzip -f good.db.gz damaged.db.gz
+          ls -la
+          python -c "import sqlite3,sys; r=sqlite3.connect('good.db').execute('pragma quick_check').fetchall(); print('good backup:', r[:2]); sys.exit(0 if r==[('ok',)] else 1)"
+          python -c "import sqlite3; print('damaged copy quick_check:', sqlite3.connect('damaged.db').execute('pragma quick_check').fetchall()[:1])" || true
+
+      - name: Rebuild
+        run: python research/repair_db.py /tmp/repair/good.db /tmp/repair/damaged.db /tmp/repair/trenchlab.db
+
+      - name: Check the rebuilt database with the real report code
+        run: python -m trenchlab report --db /tmp/repair/trenchlab.db | grep -E "reconciles|equity|closed " | head -12
+
+      - name: Save as the live database
+        run: |
+          cd /tmp/repair
+          gzip -kf trenchlab.db
+          gh release upload data trenchlab.db.gz --clobber --repo "$GITHUB_REPOSITORY"
+          ls -la trenchlab.db.gz
