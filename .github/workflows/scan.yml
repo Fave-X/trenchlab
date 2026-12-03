@@ -48,6 +48,9 @@ jobs:
       - name: Scan
         run: python -m trenchlab scan --db trenchlab.db
 
+      - name: Compact old price samples (>7d)
+        run: python -m trenchlab compact --db trenchlab.db
+
       - name: Report
         if: always()
         run: |

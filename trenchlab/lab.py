@@ -83,6 +83,94 @@ def simulate_exit(samples, entry_ts, entry_price, stop_pct, trail_act_pct, trail
     return exit_price * (1 - half) / entry_eff - 1, reason
 
 
+def summarize_pool(p, raw, cfg):
+    """Compute per-pool outcome summary from raw price samples."""
+    samples = reliable(raw, p["first_price"])
+    had_data_gap = int(len(raw) != len(samples))
+    if p["first_pass_ts"]:
+        ref_ts, ref_p = p["first_pass_ts"], p["first_pass_price"]
+    else:
+        ref_ts, ref_p = p["first_seen_ts"], p["first_price"]
+    prices = [s["price_usd"] for s in samples if s["price_usd"] is not None]
+    min_price = min(prices) if prices else None
+    max_price = max(prices) if prices else None
+    if not samples or not ref_p:
+        rets = {name: None for name, _ in HORIZONS}
+        rug = None
+    else:
+        rets = {}
+        for name, h in HORIZONS:
+            px = price_at(samples, ref_ts, h)
+            rets[name] = None if px is None else px / ref_p - 1
+        rug = is_rugged(samples, ref_ts, ref_p, p["first_liq"], cfg)
+    return len(samples), had_data_gap, rets, rug, min_price, max_price
+
+
+def compact_samples(db, cfg, now, keep_days=7.0, vacuum=None, vacuum_min_rows=50000, vacuum_freelist_frac=0.20):
+    """Summarize outcomes for finished non-FINAL-PASS pools older than keep_days and prune raw samples."""
+    cutoff = now - keep_days * 86400
+    candidates = db.conn.execute(
+        """SELECT p.*
+           FROM pools p
+           WHERE p.first_pass_ts IS NULL
+             AND COALESCE(p.track_until_ts, 0) < ?
+             AND COALESCE(p.first_seen_ts, 0) < ?
+             AND p.pool_address NOT IN (SELECT pool_address FROM paper_positions WHERE exit_ts IS NULL)
+             AND p.pool_address NOT IN (SELECT pool_address FROM pool_outcomes)
+             AND EXISTS (SELECT 1 FROM samples s WHERE s.pool_address = p.pool_address)""",
+        (cutoff, cutoff),
+    ).fetchall()
+
+    n_pools = 0
+    samples_deleted = 0
+    for p in candidates:
+        addr = p["pool_address"]
+        n_samples, had_gap, rets, rug, min_p, max_p = summarize_pool(p, db.samples_for(addr), cfg)
+        db.conn.execute(
+            "INSERT OR IGNORE INTO pool_outcomes VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+            (addr, n_samples, had_gap, rets["15m"], rets["1h"], rets["4h"], rets["24h"],
+             None if rug is None else int(rug), min_p, max_p, now),
+        )
+        samples_deleted += db.conn.execute("DELETE FROM samples WHERE pool_address=?", (addr,)).rowcount
+        n_pools += 1
+        if n_pools % 1000 == 0:
+            db.commit()
+    db.commit()
+
+    stragglers_deleted = db.conn.execute(
+        """DELETE FROM samples
+           WHERE ts < ?
+             AND pool_address IN (SELECT pool_address FROM pool_outcomes)
+             AND pool_address NOT IN (SELECT pool_address FROM paper_positions WHERE exit_ts IS NULL)""",
+        (cutoff,),
+    ).rowcount
+    orphans_deleted = db.conn.execute(
+        """DELETE FROM samples
+           WHERE ts < ?
+             AND pool_address NOT IN (SELECT pool_address FROM pools)""",
+        (cutoff,),
+    ).rowcount
+    db.commit()
+
+    total_deleted = samples_deleted + stragglers_deleted + orphans_deleted
+    page_count = db.conn.execute("PRAGMA page_count").fetchone()[0]
+    freelist = db.conn.execute("PRAGMA freelist_count").fetchone()[0]
+    did_vacuum = False
+    if vacuum is True or (
+        vacuum is None and (total_deleted >= vacuum_min_rows or (page_count > 0 and freelist / page_count >= vacuum_freelist_frac))
+    ):
+        db.conn.execute("VACUUM")
+        did_vacuum = True
+
+    return {
+        "pools": n_pools,
+        "samples_deleted": samples_deleted,
+        "stragglers_deleted": stragglers_deleted,
+        "orphans_deleted": orphans_deleted,
+        "vacuumed": did_vacuum,
+    }
+
+
 def _med(xs):
     return statistics.median(xs) if xs else None
 
@@ -136,16 +224,30 @@ def build_report(db, cfg, now):
     # ---------- outcomes by group ----------
     groups = defaultdict(list)
     data_gaps = 0
+    outcomes = db.all_outcomes()
+    sampled = db.sampled_addresses()
     for p in pools:
-        raw = db.samples_for(p["pool_address"])
-        samples = reliable(raw, p["first_price"])
-        data_gaps += len(raw) != len(samples)
+        addr = p["pool_address"]
         if p["first_pass_ts"]:
             g = "FINAL PASS"
             ref_ts, ref_p = p["first_pass_ts"], p["first_pass_price"]
         else:
-            g = "SCOUT PASS, killed later" if p["pool_address"] in scout_passed else "KILLED (tracked)"
+            g = "SCOUT PASS, killed later" if addr in scout_passed else "KILLED (tracked)"
             ref_ts, ref_p = p["first_seen_ts"], p["first_price"]
+        if not p["first_pass_ts"] and addr in outcomes:
+            o = outcomes[addr]
+            data_gaps += int(bool(o["had_data_gap"]))
+            if not (o["n_samples"] or 0) or not ref_p:
+                continue
+            rets = {"15m": o["ret_15m"], "1h": o["ret_1h"], "4h": o["ret_4h"], "24h": o["ret_24h"]}
+            rug = None if o["rugged"] is None else bool(o["rugged"])
+            groups[g].append((p, rets, rug))
+            continue
+        if addr not in sampled:
+            continue
+        raw = db.samples_for(addr)
+        samples = reliable(raw, p["first_price"])
+        data_gaps += len(raw) != len(samples)
         if not samples or not ref_p:
             continue
         rets = {}

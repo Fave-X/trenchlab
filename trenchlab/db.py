@@ -126,6 +126,19 @@ CREATE TABLE IF NOT EXISTS alerts (
     pool_address    TEXT PRIMARY KEY,
     ts              REAL
 );
+CREATE TABLE IF NOT EXISTS pool_outcomes (
+    pool_address    TEXT PRIMARY KEY,
+    n_samples       INTEGER,
+    had_data_gap    INTEGER,
+    ret_15m         REAL,
+    ret_1h          REAL,
+    ret_4h          REAL,
+    ret_24h         REAL,
+    rugged          INTEGER,
+    min_price       REAL,
+    max_price       REAL,
+    summarized_ts   REAL
+);
 """
 
 
@@ -209,6 +222,7 @@ class DB:
                WHERE pool_address=? AND first_pass_ts IS NULL""",
             (ts, price, score, addr),
         )
+        self.conn.execute("DELETE FROM pool_outcomes WHERE pool_address=?", (addr,))
 
     def set_audit(self, addr, passed, kills, notes):
         self.conn.execute(
@@ -404,6 +418,12 @@ class DB:
 
     def all_pools(self):
         return self.conn.execute("SELECT * FROM pools").fetchall()
+
+    def all_outcomes(self):
+        return {r["pool_address"]: r for r in self.conn.execute("SELECT * FROM pool_outcomes")}
+
+    def sampled_addresses(self):
+        return {r[0] for r in self.conn.execute("SELECT DISTINCT pool_address FROM samples")}
 
     # ---- cabal finder ----
     @staticmethod

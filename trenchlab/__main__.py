@@ -17,7 +17,7 @@ from .audit import Auditor, RUGCHECK, GOPLUS
 from .db import DB
 from .scanner import run_cycle
 from .filters import buys_per_buyer
-from .lab import build_report
+from .lab import build_report, compact_samples
 from .cluster import CabalFinder
 from .paper import PaperTrader
 from .notify import telegram
@@ -67,11 +67,14 @@ def print_table(rows, show_all=False, now=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="trenchlab")
-    ap.add_argument("cmd", choices=["scan", "run", "report", "probe", "wallets", "wallets2", "alive"])
+    ap.add_argument("cmd", choices=["scan", "run", "report", "probe", "wallets", "wallets2", "alive", "compact"])
     ap.add_argument("mint", nargs="?")
     ap.add_argument("--config", default="config.json")
     ap.add_argument("--db", default="trenchlab.db")
     ap.add_argument("--all", action="store_true", help="also show killed pools in the table")
+    ap.add_argument("--keep-days", type=float, default=7.0)
+    ap.add_argument("--vacuum", action="store_true")
+    ap.add_argument("--no-vacuum", action="store_true")
     args = ap.parse_args(argv)
 
     cfg = load_cfg(args.config)
@@ -128,13 +131,28 @@ def main(argv=None):
         dead = [r[0] for r in db.conn.execute(
             """SELECT p.token_mint FROM pools p
                WHERE p.first_liq >= 30000 AND p.token_mint LIKE '%pump' AND p.first_seen_ts >= ?
-                 AND EXISTS (SELECT 1 FROM samples s WHERE s.pool_address = p.pool_address
-                             AND s.price_usd <= p.first_price * 0.1)
+                 AND (EXISTS (SELECT 1 FROM samples s WHERE s.pool_address = p.pool_address
+                              AND s.price_usd <= p.first_price * 0.1)
+                      OR EXISTS (SELECT 1 FROM pool_outcomes o WHERE o.pool_address = p.pool_address
+                                 AND o.min_price IS NOT NULL AND o.min_price <= p.first_price * 0.1))
                GROUP BY p.token_mint ORDER BY p.first_seen_ts DESC LIMIT ?""",
             (time.time() - 14 * 86400, n))]
         print(f"[wallets] {len(winners)} winners, {len(dead)} dead control tokens")
         rows = walletfinder.run(cfg, winners, dead)
         print(f"[wallets] wrote {len(rows)} rows; copy candidates: {sum(r['copy_candidate'] == 'YES' for r in rows)}")
+        return 0
+    if args.cmd == "compact":
+        before_mb = os.path.getsize(args.db) / 1e6 if os.path.exists(args.db) else 0.0
+        vac = True if args.vacuum else (False if args.no_vacuum else None)
+        stats = compact_samples(db, cfg, time.time(), keep_days=args.keep_days, vacuum=vac)
+        db.conn.close()
+        after_mb = os.path.getsize(args.db) / 1e6 if os.path.exists(args.db) else 0.0
+        total_del = stats["samples_deleted"] + stats["stragglers_deleted"] + stats["orphans_deleted"]
+        print(
+            f"[compact] summarized {stats['pools']} pools, deleted {total_del} samples "
+            f"(stragglers {stats['stragglers_deleted']}, orphans {stats['orphans_deleted']}), "
+            f"db {before_mb:.1f}MB -> {after_mb:.1f}MB (vacuum={stats['vacuumed']})"
+        )
         return 0
     if args.cmd == "report":
         print(build_report(db, cfg, time.time()))
