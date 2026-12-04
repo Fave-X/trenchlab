@@ -1,41 +1,41 @@
 # TrenchLab report
 
-Updated: 2026-12-04 07:33 UTC
+Updated: 2026-12-04 07:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           188013
+pools seen           188072
 passed SCOUT         411
   killed by SCORE    51
   killed by AUDIT    145
 FINAL PASS           215
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   185616
-  few_unique_buyers           176274
-  liquidity_low               173564
-  volume_below_liquidity      130453
-  sells_dominate               51235
-  wash_churn                   40501
-  overheated                   17489
+  too_young                   185672
+  few_unique_buyers           176327
+  liquidity_low               173619
+  volume_below_liquidity      130498
+  sells_dominate               51254
+  wash_churn                   40521
+  overheated                   17494
   missing                       5558
-  too_old                       1586
+  too_old                       1588
   copy_trade                     100
 
-OUTCOMES (median price change from first sighting / first pass; 11441 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11444 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  215    -4.9%   -13.2%   -40.0%   -83.3%    58%
 SCOUT PASS, killed later    196   +10.3%   +18.7%    +0.0%   -63.7%    39%
-KILLED (tracked)          25142    +0.5%   -54.0%   -85.8%    -0.1%    26%
+KILLED (tracked)          25151    +0.5%   -54.0%   -85.8%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                     812    -81.5%    -68.9%    19%
 copy_trade                    100    -50.6%    -65.0%     8%
-wash_churn                     89     +0.0%    -85.6%    22%
+wash_churn                     90     +0.0%    -85.6%    22%
 too_old                        56     -0.6%     -0.4%    11%
 liquidity_low                  41    -69.9%    -72.0%    56%
 overheated                     26     -3.6%    -56.0%    35%
@@ -54,18 +54,18 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none     1632     +1.1%     -6.9%    -53.4%    23%
-<15%      566    +10.7%    -11.2%    -57.7%    26%
+<15%      567    +10.7%    -11.2%    -57.7%    26%
 15-30%     51     -0.1%    -13.0%     +0.4%    47%
 30%+       45     -0.4%     -0.9%     +0.5%    38%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none     1430     +0.7%     -1.6%    -40.1%    22%
-<20%      772    +13.4%    -58.5%    -93.0%    23%
+<20%      773    +13.4%    -58.5%    -93.0%    23%
 20%+       92     +7.8%    -99.0%  +1071.7%    76%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     2201     +2.6%     -4.4%    -46.0%    23%
+<20%     2202     +2.6%     -4.4%    -46.0%    23%
 20-40%     45     -1.5%    -99.4%    -99.5%    82%
 40%+       48    -24.0%    -99.4%  +1071.7%    58%
-tokens analysed: 2095 | helius credits today: 3159/25000
+tokens analysed: 2096 | helius credits today: 3276/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -89,8 +89,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $190.39       $272.07       $232.79
-return                        -61.9%        -45.6%        -53.4%
+equity                       $190.39       $272.07       $232.39
+return                        -61.9%        -45.6%        -53.5%
 closed trades                    157           119            58
 win rate                         21%           22%           16%
 avg net / trade               -11.8%         -9.9%        -25.8%
@@ -135,19 +135,19 @@ last trades:
   qOMPUTE      $14.49 -> $0.00 (-100.0%)  stop  1.3h
   MARS         $14.64 -> $13.17 (-10.1%)  stop  0.5h
   Jordglob     $13.70 -> $11.87 (-13.3%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 273, setup_rejected:dumping_now 189, setup_rejected:sellers_dominate_now 151, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 62, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 274, setup_rejected:dumping_now 189, setup_rejected:sellers_dominate_now 151, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 62, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-11-24 09:00 UTC
 ================================================================
-equity $232.79 (-53.4%) | cash $221.15 | open 1 | max drawdown -55.3%
+equity $232.39 (-53.5%) | cash $221.15 | open 1 | max drawdown -55.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 58 | win 9/58 (16%) | avg net -25.8% | realized $-267.21 | expectancy $-4.61/trade
 exits: mirror_sell 53, stop 4, time 1
   (n=58 < 100: noise, not evidence)
 open:
-  MEME         cost $11.64  now $11.64 (+0.0%)  held 0.0h
+  MEME         cost $11.64  now $11.24 (-3.4%)  held 0.2h
 last trades:
   BART         $12.84 -> $0.00 (-100.0%)  mirror_sell  0.2h
   UNPAIR       $12.20 -> $5.80 (-52.5%)  mirror_sell  0.0h
