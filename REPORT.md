@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-04 19:22 UTC
+Updated: 2026-12-04 19:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           191681
+pools seen           191739
 passed SCOUT         417
   killed by SCORE    52
   killed by AUDIT    147
 FINAL PASS           218
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   189245
-  few_unique_buyers           179752
-  liquidity_low               176989
-  volume_below_liquidity      133094
-  sells_dominate               52303
-  wash_churn                   41381
-  overheated                   17821
+  too_young                   189303
+  few_unique_buyers           179808
+  liquidity_low               177046
+  volume_below_liquidity      133136
+  sells_dominate               52320
+  wash_churn                   41398
+  overheated                   17827
   missing                       5657
   too_old                       1605
   copy_trade                     105
 
-OUTCOMES (median price change from first sighting / first pass; 11667 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11668 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  218    -5.0%   -13.0%   -40.0%   -83.3%    58%
 SCOUT PASS, killed later    199   +10.1%   +18.4%    +0.0%   -63.7%    39%
-KILLED (tracked)          25561    +0.5%   -53.0%   -86.0%    -0.1%    26%
+KILLED (tracked)          25565    +0.5%   -53.0%   -86.0%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -79,7 +79,7 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     20%  218    32%    -10.5%   -21.0%   -99.7%
   -15%     30%  218    30%    -10.9%   -21.4%   -99.7%
   -25%     12%  218    32%    -12.6%   -21.3%   -99.7%
-  -25%     20%  218    38%    -13.0%   -29.5%   -99.7%
+  -25%     20%  218    38%    -12.9%   -29.5%   -99.7%
   -25%     30%  218    35%    -14.0%   -30.8%   -99.7%
   best so far: stop -6%, trail from +12% -> avg -9.9% per trade over n=218
 
@@ -135,7 +135,7 @@ last trades:
   qOMPUTE      $14.49 -> $0.00 (-100.0%)  stop  1.3h
   MARS         $14.64 -> $13.17 (-10.1%)  stop  0.5h
   Jordglob     $13.70 -> $11.87 (-13.3%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 289, setup_rejected:dumping_now 194, setup_rejected:sellers_dominate_now 163, setup_rejected:b_bundled 128, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 67, setup_rejected:lp_not_locked 57, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 289, setup_rejected:dumping_now 194, setup_rejected:sellers_dominate_now 163, setup_rejected:b_bundled 129, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 67, setup_rejected:lp_not_locked 58, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
