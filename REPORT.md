@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-04 05:52 UTC
+Updated: 2026-12-04 06:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           187542
+pools seen           187586
 passed SCOUT         411
   killed by SCORE    51
   killed by AUDIT    145
 FINAL PASS           215
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   185154
-  few_unique_buyers           175826
-  liquidity_low               173124
-  volume_below_liquidity      130124
-  sells_dominate               51086
-  wash_churn                   40388
-  overheated                   17434
-  missing                       5546
+  too_young                   185198
+  few_unique_buyers           175868
+  liquidity_low               173166
+  volume_below_liquidity      130156
+  sells_dominate               51096
+  wash_churn                   40400
+  overheated                   17441
+  missing                       5547
   too_old                       1581
   copy_trade                      99
 
-OUTCOMES (median price change from first sighting / first pass; 11406 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11410 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  215    -4.9%   -13.2%   -40.0%   -83.3%    58%
 SCOUT PASS, killed later    196   +10.3%   +18.7%    +0.0%   -63.7%    39%
-KILLED (tracked)          25092    +0.5%   -54.2%   -85.9%    -0.1%    26%
+KILLED (tracked)          25096    +0.4%   -54.2%   -85.9%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     810    -80.4%    -68.9%    19%
+too_young                     810    -81.5%    -68.9%    19%
 copy_trade                     99    -66.4%    -65.0%     8%
 wash_churn                     89     -0.5%    -85.6%    22%
 too_old                        56     -0.6%     -0.4%    11%
