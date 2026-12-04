@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-04 16:42 UTC
+Updated: 2026-12-04 16:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           190839
+pools seen           190886
 passed SCOUT         416
   killed by SCORE    52
   killed by AUDIT    147
 FINAL PASS           217
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   188410
-  few_unique_buyers           178937
-  liquidity_low               176205
-  volume_below_liquidity      132482
-  sells_dominate               52042
-  wash_churn                   41185
-  overheated                   17763
-  missing                       5617
+  too_young                   188457
+  few_unique_buyers           178980
+  liquidity_low               176248
+  volume_below_liquidity      132517
+  sells_dominate               52062
+  wash_churn                   41202
+  overheated                   17766
+  missing                       5619
   too_old                       1603
   copy_trade                     105
 
-OUTCOMES (median price change from first sighting / first pass; 11625 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11627 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  217    -5.0%   -13.2%   -40.0%   -83.3%    58%
 SCOUT PASS, killed later    199   +10.1%   +18.4%    +0.0%   -63.7%    39%
-KILLED (tracked)          25492    +0.5%   -53.0%   -85.9%    -0.1%    26%
+KILLED (tracked)          25496    +0.5%   -53.0%   -85.8%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     831    -81.5%    -68.9%    19%
+too_young                     832    -81.5%    -68.9%    19%
 copy_trade                    105    -65.1%    -65.0%     8%
 wash_churn                     91     +0.0%    -85.6%    22%
 too_old                        56     -0.6%     -0.4%    11%
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1649     +1.2%     -7.2%    -53.4%    23%
+none     1650     +1.2%     -7.2%    -53.4%    23%
 <15%      584    +11.8%    -11.7%    -57.7%    26%
 15-30%     52     -0.1%     -7.9%     +0.4%    46%
 30%+       45     -0.4%     -0.9%     +0.5%    38%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none     1444     +0.7%     -1.6%    -40.1%    22%
+none     1445     +0.7%     -1.6%    -40.1%    22%
 <20%      794    +15.1%    -58.5%    -93.0%    23%
 20%+       92     +7.8%    -99.0%  +1071.7%    76%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%     2236     +2.9%     -4.5%    -46.0%    23%
 20-40%     46     -1.5%    -99.4%    -99.5%    80%
-40%+       48    -24.0%    -99.4%  +1071.7%    60%
-tokens analysed: 2130 | helius credits today: 5426/25000
+40%+       49    -24.0%    -99.4%  +1071.7%    59%
+tokens analysed: 2131 | helius credits today: 5516/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -116,7 +116,7 @@ last trades:
   QI           $9.57 -> $8.53 (-10.8%)  stop  0.5h
   Jesus        $9.52 -> $7.90 (-17.0%)  stop  0.2h
   HI           $9.44 -> $6.62 (-29.9%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 878, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 879, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -135,7 +135,7 @@ last trades:
   qOMPUTE      $14.49 -> $0.00 (-100.0%)  stop  1.3h
   MARS         $14.64 -> $13.17 (-10.1%)  stop  0.5h
   Jordglob     $13.70 -> $11.87 (-13.3%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 286, setup_rejected:dumping_now 192, setup_rejected:sellers_dominate_now 155, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 67, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 287, setup_rejected:dumping_now 192, setup_rejected:sellers_dominate_now 155, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 67, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
