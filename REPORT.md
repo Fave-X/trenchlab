@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-04 03:12 UTC
+Updated: 2026-12-04 03:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           186742
+pools seen           186791
 passed SCOUT         408
   killed by SCORE    50
   killed by AUDIT    144
 FINAL PASS           214
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   184359
-  few_unique_buyers           175084
-  liquidity_low               172393
-  volume_below_liquidity      129615
-  sells_dominate               50902
-  wash_churn                   40194
-  overheated                   17339
+  too_young                   184407
+  few_unique_buyers           175132
+  liquidity_low               172442
+  volume_below_liquidity      129651
+  sells_dominate               50910
+  wash_churn                   40204
+  overheated                   17344
   missing                       5519
-  too_old                       1579
+  too_old                       1580
   copy_trade                      99
 
-OUTCOMES (median price change from first sighting / first pass; 11349 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11354 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                  214    -5.0%   -13.3%   -40.0%   -83.3%    58%
+FINAL PASS                  214    -5.0%   -13.3%   -39.9%   -83.3%    58%
 SCOUT PASS, killed later    194   +10.1%   +18.0%    +0.0%   -63.7%    40%
-KILLED (tracked)          24997    +0.4%   -54.2%   -85.8%    -0.1%    26%
+KILLED (tracked)          25001    +0.4%   -54.2%   -85.7%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -46,23 +46,23 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+       129    -42.6%    -93.2%    44%
-70-79     165    -40.8%    -77.7%    54%
+70-79     165    -40.4%    -77.7%    54%
 60-69      83    -28.3%    -86.7%    52%
 <60        31     -2.3%    -63.7%    42%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1614     +1.0%     -6.9%    -53.4%    23%
+none     1614     +1.0%     -6.7%    -53.4%    23%
 <15%      555    +10.6%    -11.7%    -57.7%    26%
 15-30%     51     -0.1%    -13.0%     +0.4%    47%
 30%+       45     -0.4%     -0.9%     +0.5%    38%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none     1413     +0.6%     -1.5%    -40.1%    22%
-<20%      760    +12.3%    -60.6%    -93.0%    24%
+<20%      760    +12.3%    -59.6%    -93.0%    24%
 20%+       92     +7.8%    -99.0%  +1071.7%    76%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     2173     +2.2%     -4.5%    -46.0%    23%
+<20%     2173     +2.2%     -4.4%    -46.0%    23%
 20-40%     45     -1.5%    -99.3%    -99.5%    82%
 40%+       47    -48.1%    -99.4%  +1071.7%    60%
 tokens analysed: 2066 | helius credits today: 1373/25000
@@ -89,14 +89,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $191.43       $273.90       $224.99
-return                        -61.7%        -45.2%        -55.0%
-closed trades                    156           118            56
-win rate                         21%           22%           12%
-avg net / trade               -11.8%         -9.9%        -28.0%
-expectancy $/trade            $-1.98        $-1.92        $-4.91
+equity                       $191.43       $273.90       $229.27
+return                        -61.7%        -45.2%        -54.1%
+closed trades                    156           118            57
+win rate                         21%           22%           14%
+avg net / trade               -11.8%         -9.9%        -26.8%
+expectancy $/trade            $-1.98        $-1.92        $-4.75
 max drawdown                  -97.6%        -49.6%        -55.3%
-open now                           0             0             1
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -141,15 +141,12 @@ signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, dail
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-11-24 09:00 UTC
 ================================================================
-equity $224.99 (-55.0%) | cash $213.74 | open 1 | max drawdown -55.3%
+equity $229.27 (-54.1%) | cash $229.27 | open 0 | max drawdown -55.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 56 | win 7/56 (12%) | avg net -28.0% | realized $-275.01 | expectancy $-4.91/trade
-exits: mirror_sell 51, stop 4, time 1
-  (n=56 < 100: noise, not evidence)
-open:
-  KROG         cost $11.25  now $11.25 (+0.0%)  held 0.0h
+closed 57 | win 8/57 (14%) | avg net -26.8% | realized $-270.73 | expectancy $-4.75/trade
+exits: mirror_sell 52, stop 4, time 1
+  (n=57 < 100: noise, not evidence)
 last trades:
-  MiHaoPepe    $13.65 -> $0.00 (-100.0%)  stop  0.3h
   Mirumi       $12.97 -> $10.47 (-19.3%)  mirror_sell  0.0h
   BART         $12.84 -> $0.00 (-100.0%)  mirror_sell  0.2h
   UNPAIR       $12.20 -> $5.80 (-52.5%)  mirror_sell  0.0h
@@ -157,13 +154,14 @@ last trades:
   ANSEM        $11.67 -> $9.97 (-14.6%)  mirror_sell  0.0h
   Jordglob     $11.59 -> $8.77 (-24.3%)  mirror_sell  0.2h
   Bob          $11.45 -> $7.49 (-34.6%)  mirror_sell  0.0h
+  KROG         $11.25 -> $15.53 (+38.0%)  mirror_sell  0.2h
 signals skipped by the sizer/risk rules: copy:liquidity_too_low 271, daily_loss_limit 62, copy:no_pool 58, copy:no_price_at_delay 31
 
-BOOK C per wallet  (watching 3 wallets, 1974 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 1975 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             4     0    0%   -21.2%   -17.47
 EDBMUo…Zfj7   t2-GTAVI/XV-a       6     0   17%   -42.4%   -61.84
-HSq83t…YPbW   v2-near-hold4      46     1   13%   -26.7%  -195.71
+HSq83t…YPbW   v2-near-hold4      47     0   15%   -25.3%  -191.43
 Drop wallets with negative expectancy after ~20 copied trades each.
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
