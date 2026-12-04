@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-04 08:12 UTC
+Updated: 2026-12-04 08:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           188208
+pools seen           188257
 passed SCOUT         412
   killed by SCORE    51
   killed by AUDIT    145
 FINAL PASS           216
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   185803
-  few_unique_buyers           176454
-  liquidity_low               173738
-  volume_below_liquidity      130591
-  sells_dominate               51290
-  wash_churn                   40549
-  overheated                   17507
-  missing                       5563
+  too_young                   185852
+  few_unique_buyers           176500
+  liquidity_low               173781
+  volume_below_liquidity      130621
+  sells_dominate               51301
+  wash_churn                   40562
+  overheated                   17516
+  missing                       5568
   too_old                       1592
   copy_trade                     100
 
-OUTCOMES (median price change from first sighting / first pass; 11453 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11454 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                  216    -4.9%   -13.2%   -40.0%   -83.3%    58%
+FINAL PASS                  216    -5.0%   -13.2%   -40.0%   -83.3%    58%
 SCOUT PASS, killed later    196   +10.3%   +18.7%    +0.0%   -63.7%    40%
-KILLED (tracked)          25174    +0.5%   -53.9%   -85.9%    -0.1%    26%
+KILLED (tracked)          25180    +0.5%   -54.0%   -85.9%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -89,7 +89,7 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $188.78       $272.07       $232.64
+equity                       $188.78       $272.07       $232.51
 return                        -62.2%        -45.6%        -53.5%
 closed trades                    158           119            58
 win rate                         21%           22%           16%
@@ -116,7 +116,7 @@ last trades:
   QLESS        $9.76 -> $6.08 (-37.7%)  stop  0.2h
   QI           $9.57 -> $8.53 (-10.8%)  stop  0.5h
   Jesus        $9.52 -> $7.90 (-17.0%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 857, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 858, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -141,13 +141,13 @@ signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, dail
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-11-24 09:00 UTC
 ================================================================
-equity $232.64 (-53.5%) | cash $221.15 | open 1 | max drawdown -55.3%
+equity $232.51 (-53.5%) | cash $221.15 | open 1 | max drawdown -55.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 58 | win 9/58 (16%) | avg net -25.8% | realized $-267.21 | expectancy $-4.61/trade
 exits: mirror_sell 53, stop 4, time 1
   (n=58 < 100: noise, not evidence)
 open:
-  MEME         cost $11.64  now $11.49 (-1.3%)  held 0.7h
+  MEME         cost $11.64  now $11.35 (-2.5%)  held 0.9h
 last trades:
   BART         $12.84 -> $0.00 (-100.0%)  mirror_sell  0.2h
   UNPAIR       $12.20 -> $5.80 (-52.5%)  mirror_sell  0.0h
