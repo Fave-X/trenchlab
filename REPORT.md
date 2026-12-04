@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-04 12:42 UTC
+Updated: 2026-12-04 12:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           189642
+pools seen           189685
 passed SCOUT         414
   killed by SCORE    52
   killed by AUDIT    145
 FINAL PASS           217
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   187224
-  few_unique_buyers           177815
-  liquidity_low               175070
-  volume_below_liquidity      131643
-  sells_dominate               51708
-  wash_churn                   40906
-  overheated                   17643
+  too_young                   187266
+  few_unique_buyers           177858
+  liquidity_low               175109
+  volume_below_liquidity      131681
+  sells_dominate               51712
+  wash_churn                   40921
+  overheated                   17649
   missing                       5603
-  too_old                       1601
+  too_old                       1602
   copy_trade                     100
 
-OUTCOMES (median price change from first sighting / first pass; 11549 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11553 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  217    -5.0%   -13.2%   -39.9%   -83.3%    58%
 SCOUT PASS, killed later    197   +10.1%   +18.7%    +0.0%   -63.7%    40%
-KILLED (tracked)          25335    +0.5%   -53.6%   -85.9%    -0.1%    26%
+KILLED (tracked)          25342    +0.5%   -53.6%   -85.9%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -116,7 +116,7 @@ last trades:
   QI           $9.57 -> $8.53 (-10.8%)  stop  0.5h
   Jesus        $9.52 -> $7.90 (-17.0%)  stop  0.2h
   HI           $9.44 -> $6.62 (-29.9%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 875, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 876, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
