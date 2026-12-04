@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-04 13:02 UTC
+Updated: 2026-12-04 13:13 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           189732
+pools seen           189780
 passed SCOUT         414
   killed by SCORE    52
   killed by AUDIT    145
 FINAL PASS           217
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   187313
-  few_unique_buyers           177900
-  liquidity_low               175152
-  volume_below_liquidity      131709
-  sells_dominate               51728
-  wash_churn                   40942
-  overheated                   17653
+  too_young                   187360
+  few_unique_buyers           177945
+  liquidity_low               175198
+  volume_below_liquidity      131743
+  sells_dominate               51745
+  wash_churn                   40953
+  overheated                   17660
   missing                       5603
   too_old                       1602
-  copy_trade                     100
+  copy_trade                     101
 
-OUTCOMES (median price change from first sighting / first pass; 11557 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11559 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  217    -5.0%   -13.2%   -39.9%   -83.3%    58%
 SCOUT PASS, killed later    197   +10.1%   +18.7%    +0.0%   -63.7%    40%
-KILLED (tracked)          25349    +0.5%   -53.6%   -85.8%    -0.1%    26%
+KILLED (tracked)          25359    +0.5%   -53.6%   -85.8%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                     827    -81.5%    -68.9%    19%
-copy_trade                    100    -65.1%    -65.0%     8%
+copy_trade                    101    -65.1%    -65.0%     8%
 wash_churn                     90     +0.0%    -85.6%    22%
 too_old                        56     -0.6%     -0.4%    11%
 liquidity_low                  41    -69.9%    -72.0%    56%
@@ -96,7 +96,7 @@ win rate                         21%           22%           15%
 avg net / trade               -11.9%         -9.9%        -25.4%
 expectancy $/trade            $-1.98        $-1.92        $-4.51
 max drawdown                  -97.7%        -49.9%        -55.3%
-open now                           0             0             0
+open now                           0             0             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -135,17 +135,19 @@ last trades:
   qOMPUTE      $14.49 -> $0.00 (-100.0%)  stop  1.3h
   MARS         $14.64 -> $13.17 (-10.1%)  stop  0.5h
   Jordglob     $13.70 -> $11.87 (-13.3%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 281, setup_rejected:dumping_now 191, setup_rejected:sellers_dominate_now 151, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 64, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 281, setup_rejected:dumping_now 191, setup_rejected:sellers_dominate_now 151, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 65, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-11-24 09:00 UTC
 ================================================================
-equity $229.36 (-54.1%) | cash $229.36 | open 0 | max drawdown -55.3%
+equity $229.36 (-54.1%) | cash $217.89 | open 1 | max drawdown -55.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 60 | win 9/60 (15%) | avg net -25.4% | realized $-270.64 | expectancy $-4.51/trade
 exits: mirror_sell 55, stop 4, time 1
   (n=60 < 100: noise, not evidence)
+open:
+  Prian        cost $11.47  now $11.47 (+0.0%)  held 0.1h
 last trades:
   Tinfoil      $11.88 -> $7.71 (-35.1%)  mirror_sell  0.2h
   ANSEM        $11.67 -> $9.97 (-14.6%)  mirror_sell  0.0h
@@ -157,11 +159,11 @@ last trades:
   MEME         $11.64 -> $10.49 (-9.9%)  mirror_sell  2.0h
 signals skipped by the sizer/risk rules: copy:liquidity_too_low 271, daily_loss_limit 62, copy:no_pool 58, copy:no_price_at_delay 31
 
-BOOK C per wallet  (watching 3 wallets, 1985 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 1986 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             4     0    0%   -21.2%   -17.47
 EDBMUo…Zfj7   t2-GTAVI/XV-a       6     0   17%   -42.4%   -61.84
-HSq83t…YPbW   v2-near-hold4      50     0   16%   -23.7%  -191.33
+HSq83t…YPbW   v2-near-hold4      50     1   16%   -23.7%  -191.33
 Drop wallets with negative expectancy after ~20 copied trades each.
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
