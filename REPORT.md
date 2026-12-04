@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-03 23:51 UTC
+Updated: 2026-12-04 00:01 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           185713
+pools seen           185762
 passed SCOUT         404
   killed by SCORE    50
   killed by AUDIT    142
 FINAL PASS           212
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   183350
-  few_unique_buyers           174114
-  liquidity_low               171460
-  volume_below_liquidity      128936
-  sells_dominate               50639
-  wash_churn                   39932
-  overheated                   17228
+  too_young                   183398
+  few_unique_buyers           174162
+  liquidity_low               171509
+  volume_below_liquidity      128970
+  sells_dominate               50648
+  wash_churn                   39950
+  overheated                   17234
   missing                       5478
   too_old                       1571
   copy_trade                      96
 
-OUTCOMES (median price change from first sighting / first pass; 11289 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11293 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  212    -5.0%   -13.9%   -40.0%   -83.3%    58%
 SCOUT PASS, killed later    192   +10.1%   +17.9%    +0.0%   -63.7%    40%
-KILLED (tracked)          24870    +0.5%   -54.1%   -85.9%    -0.1%    26%
+KILLED (tracked)          24872    +0.5%   -54.0%   -85.9%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1601     +1.0%     -6.7%    -53.4%    23%
+none     1601     +0.9%     -6.7%    -53.4%    23%
 <15%      546     +9.6%    -12.6%    -57.7%    27%
 15-30%     51     -0.1%    -13.0%     +0.4%    47%
 30%+       45     -0.4%     -1.1%     +0.5%    38%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none     1403     +0.7%     -1.5%    -40.1%    22%
+none     1403     +0.6%     -1.5%    -40.1%    22%
 <20%      748    +11.8%    -59.6%    -93.0%    24%
 20%+       92     +7.8%    -99.0%  +1071.7%    76%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     2152     +2.1%     -4.5%    -46.0%    23%
+<20%     2152     +2.0%     -4.5%    -46.0%    23%
 20-40%     45     +0.9%    -99.4%    -99.5%    80%
 40%+       46    -24.0%    -99.4%  +1071.7%    59%
-tokens analysed: 2044 | helius credits today: 1065/25000
+tokens analysed: 2044 | helius credits today: 0/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -89,14 +89,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $196.10       $293.58       $233.47
-return                        -60.8%        -41.3%        -53.3%
-closed trades                    154           115            53
+equity                       $196.10       $289.87       $233.47
+return                        -60.8%        -42.0%        -53.3%
+closed trades                    154           116            53
 win rate                         21%           22%           13%
-avg net / trade               -11.6%         -9.2%        -28.2%
-expectancy $/trade            $-1.97        $-1.84        $-5.03
+avg net / trade               -11.6%         -9.1%        -28.2%
+expectancy $/trade            $-1.97        $-1.81        $-5.03
 max drawdown                  -97.6%        -49.4%        -53.6%
-open now                           0             1             0
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -116,20 +116,17 @@ last trades:
   INFINITE     $11.00 -> $0.00 (-100.0%)  stop  0.2h
   PEGE         $10.45 -> $0.15 (-98.5%)  stop  0.5h
   OPCAT        $9.93 -> $7.41 (-25.4%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 843, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 844, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-11-07 04:00 UTC
 ================================================================
-equity $293.58 (-41.3%) | cash $274.12 | open 1 | max drawdown -49.4%
+equity $289.87 (-42.0%) | cash $289.87 | open 0 | max drawdown -49.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 115 | win 25/115 (22%) | avg net -9.2% | realized $-211.45 | expectancy $-1.84/trade
-exits: stop 89, trail 26
-open:
-  OPCAT        cost $14.43  now $19.46 (+34.8%)  held 0.2h
+closed 116 | win 26/116 (22%) | avg net -9.1% | realized $-210.13 | expectancy $-1.81/trade
+exits: stop 89, trail 27
 last trades:
-  MoonBoy      $14.05 -> $25.11 (+78.7%)  trail  0.8h
   NBA          $14.60 -> $19.15 (+31.2%)  trail  1.3h
   STEADY       $14.83 -> $11.52 (-22.3%)  stop  0.2h
   Artcoin      $14.66 -> $11.43 (-22.1%)  stop  1.3h
@@ -137,6 +134,7 @@ last trades:
   MemeGuys     $14.37 -> $12.60 (-12.3%)  stop  0.2h
   MoonDoge     $14.28 -> $11.33 (-20.6%)  stop  0.7h
   CEO          $14.31 -> $20.27 (+41.7%)  trail  2.5h
+  OPCAT        $14.43 -> $15.74 (+9.1%)  trail  0.3h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 269, setup_rejected:dumping_now 189, setup_rejected:sellers_dominate_now 151, setup_rejected:b_bundled 124, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 62, setup_rejected:lp_not_locked 55, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
