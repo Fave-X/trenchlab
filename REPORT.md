@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-04 09:32 UTC
+Updated: 2026-12-04 09:39 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           188655
+pools seen           188702
 passed SCOUT         412
   killed by SCORE    51
   killed by AUDIT    145
 FINAL PASS           216
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   186250
-  few_unique_buyers           176876
-  liquidity_low               174154
-  volume_below_liquidity      130897
-  sells_dominate               51404
-  wash_churn                   40676
-  overheated                   17552
+  too_young                   186297
+  few_unique_buyers           176921
+  liquidity_low               174198
+  volume_below_liquidity      130935
+  sells_dominate               51420
+  wash_churn                   40689
+  overheated                   17553
   missing                       5575
   too_old                       1592
   copy_trade                     100
 
-OUTCOMES (median price change from first sighting / first pass; 11479 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11484 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  216    -5.0%   -13.0%   -40.0%   -83.3%    58%
 SCOUT PASS, killed later    196   +10.3%   +18.7%    +0.0%   -63.7%    40%
-KILLED (tracked)          25228    +0.5%   -53.8%   -85.9%    -0.1%    26%
+KILLED (tracked)          25234    +0.5%   -53.8%   -85.9%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -59,7 +59,7 @@ none     1637     +1.2%     -7.2%    -53.4%    23%
 30%+       45     -0.4%     -0.9%     +0.5%    38%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none     1434     +0.7%     -1.6%    -40.1%    22%
-<20%      777    +13.4%    -58.4%    -93.0%    23%
+<20%      777    +13.4%    -58.5%    -93.0%    23%
 20%+       92     +7.8%    -99.0%  +1071.7%    76%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%     2210     +2.7%     -4.5%    -46.0%    23%
@@ -116,7 +116,7 @@ last trades:
   QLESS        $9.76 -> $6.08 (-37.7%)  stop  0.2h
   QI           $9.57 -> $8.53 (-10.8%)  stop  0.5h
   Jesus        $9.52 -> $7.90 (-17.0%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 863, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 864, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
