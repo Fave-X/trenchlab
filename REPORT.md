@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-04 16:22 UTC
+Updated: 2026-12-04 16:33 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           190717
+pools seen           190777
 passed SCOUT         416
   killed by SCORE    52
   killed by AUDIT    147
 FINAL PASS           217
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   188291
-  few_unique_buyers           178826
-  liquidity_low               176086
-  volume_below_liquidity      132390
-  sells_dominate               52013
-  wash_churn                   41168
-  overheated                   17758
+  too_young                   188349
+  few_unique_buyers           178877
+  liquidity_low               176143
+  volume_below_liquidity      132423
+  sells_dominate               52033
+  wash_churn                   41182
+  overheated                   17760
   missing                       5617
   too_old                       1603
-  copy_trade                     103
+  copy_trade                     105
 
-OUTCOMES (median price change from first sighting / first pass; 11622 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11623 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  217    -5.0%   -13.2%   -40.0%   -83.3%    58%
 SCOUT PASS, killed later    199   +10.1%   +18.4%    +0.0%   -63.7%    39%
-KILLED (tracked)          25483    +0.5%   -53.1%   -85.9%    -0.1%    26%
+KILLED (tracked)          25492    +0.5%   -53.1%   -85.9%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                     831    -81.5%    -68.9%    19%
-copy_trade                    103    -65.1%    -65.0%     8%
+copy_trade                    105    -65.1%    -65.0%     8%
 wash_churn                     91     +0.0%    -85.6%    22%
 too_old                        56     -0.6%     -0.4%    11%
 liquidity_low                  41    -69.9%    -72.0%    56%
@@ -89,14 +89,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $185.95       $272.07       $227.88
-return                        -62.8%        -45.6%        -54.4%
-closed trades                    159           119            63
+equity                       $185.95       $272.07       $227.09
+return                        -62.8%        -45.6%        -54.6%
+closed trades                    159           119            64
 win rate                         21%           22%           16%
-avg net / trade               -11.9%         -9.9%        -24.4%
-expectancy $/trade            $-1.98        $-1.92        $-4.32
+avg net / trade               -11.9%         -9.9%        -24.1%
+expectancy $/trade            $-1.98        $-1.92        $-4.26
 max drawdown                  -97.7%        -49.9%        -55.3%
-open now                           0             0             0
+open now                           0             0             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -141,13 +141,14 @@ signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, dail
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-11-24 09:00 UTC
 ================================================================
-equity $227.88 (-54.4%) | cash $227.88 | open 0 | max drawdown -55.3%
+equity $227.09 (-54.6%) | cash $215.74 | open 1 | max drawdown -55.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 63 | win 10/63 (16%) | avg net -24.4% | realized $-272.12 | expectancy $-4.32/trade
-exits: mirror_sell 58, stop 4, time 1
-  (n=63 < 100: noise, not evidence)
+closed 64 | win 10/64 (16%) | avg net -24.1% | realized $-272.91 | expectancy $-4.26/trade
+exits: mirror_sell 59, stop 4, time 1
+  (n=64 < 100: noise, not evidence)
+open:
+  miao         cost $11.35  now $11.35 (+0.0%)  held 0.1h
 last trades:
-  Bob          $11.45 -> $7.49 (-34.6%)  mirror_sell  0.0h
   KROG         $11.25 -> $15.53 (+38.0%)  mirror_sell  0.2h
   毒うさぎ         $11.46 -> $14.98 (+30.7%)  mirror_sell  0.2h
   SHELDON      $11.63 -> $9.35 (-19.6%)  mirror_sell  0.0h
@@ -155,13 +156,14 @@ last trades:
   Prian        $11.47 -> $17.90 (+56.1%)  mirror_sell  0.3h
   PQC          $11.79 -> $6.14 (-47.9%)  mirror_sell  0.0h
   VERD         $11.51 -> $9.24 (-19.7%)  mirror_sell  0.0h
+  miao         $11.39 -> $10.60 (-6.9%)  mirror_sell  0.0h
 signals skipped by the sizer/risk rules: copy:liquidity_too_low 271, daily_loss_limit 62, copy:no_pool 58, copy:no_price_at_delay 31
 
-BOOK C per wallet  (watching 3 wallets, 1994 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 1997 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             4     0    0%   -21.2%   -17.47
 EDBMUo…Zfj7   t2-GTAVI/XV-a       6     0   17%   -42.4%   -61.84
-HSq83t…YPbW   v2-near-hold4      53     0   17%   -22.6%  -192.82
+HSq83t…YPbW   v2-near-hold4      54     1   17%   -22.3%  -193.60
 Drop wallets with negative expectancy after ~20 copied trades each.
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
