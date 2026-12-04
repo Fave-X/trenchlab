@@ -1,30 +1,30 @@
 # TrenchLab report
 
-Updated: 2026-12-04 23:01 UTC
+Updated: 2026-12-04 23:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           192764
+pools seen           192805
 passed SCOUT         420
   killed by SCORE    52
   killed by AUDIT    149
 FINAL PASS           219
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   190323
-  few_unique_buyers           180808
-  liquidity_low               177989
-  volume_below_liquidity      133872
-  sells_dominate               52640
-  wash_churn                   41618
-  overheated                   17915
+  too_young                   190364
+  few_unique_buyers           180849
+  liquidity_low               178030
+  volume_below_liquidity      133909
+  sells_dominate               52649
+  wash_churn                   41624
+  overheated                   17919
   missing                       5718
   too_old                       1607
   copy_trade                     105
 
-OUTCOMES (median price change from first sighting / first pass; 11705 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11707 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  219    -4.9%   -13.2%   -39.9%   -83.3%    58%
 SCOUT PASS, killed later    201   +10.1%   +17.9%    +0.0%   -63.7%    39%
@@ -59,10 +59,10 @@ none     1656     +1.2%     -7.2%    -54.9%    23%
 30%+       45     -0.4%     -0.9%     +0.5%    38%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none     1453     +0.7%     -1.6%    -41.6%    22%
-<20%      798    +15.0%    -58.5%    -93.0%    24%
+<20%      798    +15.1%    -58.5%    -93.0%    24%
 20%+       92     +7.8%    -99.0%  +1071.7%    76%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     2246     +2.9%     -4.5%    -47.5%    23%
+<20%     2246     +3.0%     -4.5%    -47.5%    23%
 20-40%     47     -3.9%    -99.4%    -99.5%    81%
 40%+       50    -29.3%    -99.4%  +1071.7%    60%
 tokens analysed: 2141 | helius credits today: 6511/25000
