@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-04 01:41 UTC
+Updated: 2026-12-04 01:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           186286
+pools seen           186338
 passed SCOUT         407
   killed by SCORE    50
   killed by AUDIT    143
 FINAL PASS           214
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   183916
-  few_unique_buyers           174656
-  liquidity_low               171985
-  volume_below_liquidity      129314
-  sells_dominate               50787
-  wash_churn                   40083
-  overheated                   17290
-  missing                       5497
+  too_young                   183968
+  few_unique_buyers           174707
+  liquidity_low               172031
+  volume_below_liquidity      129355
+  sells_dominate               50800
+  wash_churn                   40103
+  overheated                   17294
+  missing                       5499
   too_old                       1574
   copy_trade                      97
 
-OUTCOMES (median price change from first sighting / first pass; 11323 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11326 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  214    -5.0%   -13.2%   -40.0%   -83.3%    58%
 SCOUT PASS, killed later    193   +10.1%   +17.9%    +0.0%   -63.7%    40%
-KILLED (tracked)          24936    +0.4%   -54.1%   -85.9%    -0.1%    26%
+KILLED (tracked)          24943    +0.4%   -54.2%   -85.9%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -72,16 +72,16 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
    -6%     12%  214    22%     -9.7%   -14.8%   -99.7%
    -6%     20%  214    24%     -9.8%   -15.0%   -99.7%
    -6%     30%  214    21%    -10.1%   -15.7%   -99.7%
-  -10%     12%  214    26%     -9.4%   -17.1%   -99.7%
-  -10%     20%  214    28%     -9.5%   -17.8%   -99.7%
-  -10%     30%  214    26%     -9.6%   -18.7%   -99.7%
-  -15%     12%  214    29%     -9.7%   -20.0%   -99.7%
-  -15%     20%  214    33%     -9.6%   -21.0%   -99.7%
-  -15%     30%  214    30%    -10.0%   -21.4%   -99.7%
-  -25%     12%  214    32%    -11.8%   -21.0%   -99.7%
-  -25%     20%  214    38%    -12.2%   -29.4%   -99.7%
-  -25%     30%  214    35%    -13.2%   -30.9%   -99.7%
-  best so far: stop -10%, trail from +12% -> avg -9.4% per trade over n=214
+  -10%     12%  214    26%     -9.2%   -17.1%   -99.7%
+  -10%     20%  214    28%     -9.4%   -17.8%   -99.7%
+  -10%     30%  214    26%     -9.5%   -18.7%   -99.7%
+  -15%     12%  214    29%     -9.6%   -20.0%   -99.7%
+  -15%     20%  214    33%     -9.5%   -21.0%   -99.7%
+  -15%     30%  214    30%     -9.9%   -21.4%   -99.7%
+  -25%     12%  214    32%    -11.7%   -21.0%   -99.7%
+  -25%     20%  214    38%    -12.1%   -29.4%   -99.7%
+  -25%     30%  214    35%    -13.1%   -30.9%   -99.7%
+  best so far: stop -10%, trail from +12% -> avg -9.2% per trade over n=214
 
 ================================================================
 PAPER BOOKS COMPARED (A and B: same sizing/exits, only the entry differs;
@@ -89,8 +89,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $191.43       $290.36       $231.77
-return                        -61.7%        -41.9%        -53.6%
+equity                       $191.43       $292.74       $231.77
+return                        -61.7%        -41.5%        -53.6%
 closed trades                    156           116            54
 win rate                         21%           22%           13%
 avg net / trade               -11.8%         -9.1%        -27.9%
@@ -122,12 +122,12 @@ signals skipped by the sizer/risk rules: already_traded_token 855, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-11-07 04:00 UTC
 ================================================================
-equity $290.36 (-41.9%) | cash $275.38 | open 1 | max drawdown -49.4%
+equity $292.74 (-41.5%) | cash $275.38 | open 1 | max drawdown -49.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 116 | win 26/116 (22%) | avg net -9.1% | realized $-210.13 | expectancy $-1.81/trade
 exits: stop 89, trail 27
 open:
-  qOMPUTE      cost $14.49  now $14.99 (+3.4%)  held 0.5h
+  qOMPUTE      cost $14.49  now $17.36 (+19.8%)  held 0.7h
 last trades:
   NBA          $14.60 -> $19.15 (+31.2%)  trail  1.3h
   STEADY       $14.83 -> $11.52 (-22.3%)  stop  0.2h
