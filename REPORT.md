@@ -1,41 +1,41 @@
 # TrenchLab report
 
-Updated: 2026-12-04 03:22 UTC
+Updated: 2026-12-04 03:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           186791
+pools seen           186832
 passed SCOUT         408
   killed by SCORE    50
   killed by AUDIT    144
 FINAL PASS           214
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   184407
-  few_unique_buyers           175132
-  liquidity_low               172442
-  volume_below_liquidity      129651
-  sells_dominate               50910
-  wash_churn                   40204
-  overheated                   17344
+  too_young                   184445
+  few_unique_buyers           175169
+  liquidity_low               172480
+  volume_below_liquidity      129678
+  sells_dominate               50921
+  wash_churn                   40214
+  overheated                   17347
   missing                       5519
   too_old                       1580
   copy_trade                      99
 
-OUTCOMES (median price change from first sighting / first pass; 11354 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11361 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  214    -5.0%   -13.3%   -39.9%   -83.3%    58%
 SCOUT PASS, killed later    194   +10.1%   +18.0%    +0.0%   -63.7%    40%
-KILLED (tracked)          25001    +0.4%   -54.2%   -85.7%    -0.1%    26%
+KILLED (tracked)          25006    +0.4%   -54.2%   -85.7%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                     805    -80.4%    -68.9%    20%
 copy_trade                     99    -68.3%    -65.0%     8%
-wash_churn                     88     -0.5%    -85.6%    23%
+wash_churn                     89     -0.5%    -85.6%    22%
 too_old                        56     -0.6%     -0.4%    11%
 liquidity_low                  41    -69.9%    -72.0%    56%
 overheated                     26     -3.6%    -56.0%    35%
@@ -54,18 +54,18 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none     1614     +1.0%     -6.7%    -53.4%    23%
-<15%      555    +10.6%    -11.7%    -57.7%    26%
+<15%      556    +10.6%    -11.7%    -57.7%    26%
 15-30%     51     -0.1%    -13.0%     +0.4%    47%
 30%+       45     -0.4%     -0.9%     +0.5%    38%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none     1413     +0.6%     -1.5%    -40.1%    22%
-<20%      760    +12.3%    -59.6%    -93.0%    24%
+<20%      761    +12.3%    -59.6%    -93.0%    24%
 20%+       92     +7.8%    -99.0%  +1071.7%    76%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     2173     +2.2%     -4.4%    -46.0%    23%
+<20%     2174     +2.2%     -4.4%    -46.0%    23%
 20-40%     45     -1.5%    -99.3%    -99.5%    82%
 40%+       47    -48.1%    -99.4%  +1071.7%    60%
-tokens analysed: 2066 | helius credits today: 1373/25000
+tokens analysed: 2067 | helius credits today: 1417/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -157,7 +157,7 @@ last trades:
   KROG         $11.25 -> $15.53 (+38.0%)  mirror_sell  0.2h
 signals skipped by the sizer/risk rules: copy:liquidity_too_low 271, daily_loss_limit 62, copy:no_pool 58, copy:no_price_at_delay 31
 
-BOOK C per wallet  (watching 3 wallets, 1975 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 1976 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             4     0    0%   -21.2%   -17.47
 EDBMUo…Zfj7   t2-GTAVI/XV-a       6     0   17%   -42.4%   -61.84
