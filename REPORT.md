@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-04 06:32 UTC
+Updated: 2026-12-04 06:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           187743
+pools seen           187792
 passed SCOUT         411
   killed by SCORE    51
   killed by AUDIT    145
 FINAL PASS           215
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   185354
-  few_unique_buyers           176014
-  liquidity_low               173316
-  volume_below_liquidity      130263
-  sells_dominate               51150
-  wash_churn                   40435
-  overheated                   17456
-  missing                       5547
-  too_old                       1582
+  too_young                   185401
+  few_unique_buyers           176061
+  liquidity_low               173357
+  volume_below_liquidity      130290
+  sells_dominate               51166
+  wash_churn                   40448
+  overheated                   17466
+  missing                       5553
+  too_old                       1583
   copy_trade                      99
 
-OUTCOMES (median price change from first sighting / first pass; 11423 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11429 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  215    -4.9%   -13.2%   -40.0%   -83.3%    58%
 SCOUT PASS, killed later    196   +10.3%   +18.7%    +0.0%   -63.7%    39%
-KILLED (tracked)          25115    +0.5%   -54.1%   -85.9%    -0.1%    26%
+KILLED (tracked)          25119    +0.5%   -54.1%   -85.9%    -0.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -78,7 +78,7 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     12%  215    28%    -10.6%   -20.1%   -99.7%
   -15%     20%  215    32%    -10.5%   -21.0%   -99.7%
   -15%     30%  215    30%    -11.0%   -21.4%   -99.7%
-  -25%     12%  215    32%    -12.7%   -21.3%   -99.7%
+  -25%     12%  215    32%    -12.8%   -21.3%   -99.7%
   -25%     20%  215    37%    -13.1%   -29.5%   -99.7%
   -25%     30%  215    34%    -14.2%   -30.9%   -99.7%
   best so far: stop -6%, trail from +12% -> avg -9.7% per trade over n=215
