@@ -1,31 +1,31 @@
 # TrenchLab report
 
-Updated: 2026-12-05 16:51 UTC
+Updated: 2026-12-05 17:01 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           1429
+pools seen           1486
 passed SCOUT         0
   killed by SCORE    0
   killed by AUDIT    0
 FINAL PASS           0
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers             1349
-  too_young                     1280
-  liquidity_low                 1236
-  volume_below_liquidity        1008
-  sells_dominate                 470
-  wash_churn                     380
+  few_unique_buyers             1403
+  too_young                     1337
+  liquidity_low                 1293
+  volume_below_liquidity        1053
+  sells_dominate                 484
+  wash_churn                     389
   too_old                        137
-  overheated                     112
+  overheated                     118
   missing                         64
 
 OUTCOMES (median price change from first sighting / first pass; 54 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-KILLED (tracked)            237    +0.1%    +0.4%    -2.5%      -       8%
+KILLED (tracked)            243    +0.1%    +0.5%    -0.6%      -       7%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -56,13 +56,13 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $500.00       $495.69       $500.00
-return                         +0.0%         -0.9%         +0.0%
+equity                       $500.00       $495.07       $500.00
+return                         +0.0%         -1.0%         +0.0%
 closed trades                      0             1             0
 win rate                           -            0%             -
 avg net / trade                    -        -13.7%             -
 expectancy $/trade                 -        $-3.43             -
-max drawdown                    0.0%         -1.3%          0.0%
+max drawdown                    0.0%         -1.4%          0.0%
 open now                           0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
@@ -77,13 +77,13 @@ ledger reconciles: YES (cash + open cost = start + realized P&L)
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $495.69 (-0.9%) | cash $471.74 | open 1 | max drawdown -1.3%
+equity $495.07 (-1.0%) | cash $471.74 | open 1 | max drawdown -1.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 1 | win 0/1 (0%) | avg net -13.7% | realized $-3.43 | expectancy $-3.43/trade
 exits: stop 1
   (n=1 < 100: noise, not evidence)
 open:
-  QAURA        cost $24.83  now $23.95 (-3.5%)  held 0.2h
+  QAURA        cost $24.83  now $23.33 (-6.1%)  held 0.4h
 last trades:
   QBTC         $25.00 -> $21.57 (-13.7%)  stop  0.3h
 signals skipped by the sizer/risk rules: setup_rejected:dumping_now 2, cooldown_after_loss 1
