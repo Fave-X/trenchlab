@@ -1,31 +1,31 @@
 # TrenchLab report
 
-Updated: 2026-12-05 15:51 UTC
+Updated: 2026-12-05 16:01 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           1112
+pools seen           1156
 passed SCOUT         0
   killed by SCORE    0
   killed by AUDIT    0
 FINAL PASS           0
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers             1045
-  too_young                      975
-  liquidity_low                  948
-  volume_below_liquidity         800
-  sells_dominate                 374
-  wash_churn                     302
-  too_old                        126
-  overheated                      91
+  few_unique_buyers             1087
+  too_young                     1017
+  liquidity_low                  991
+  volume_below_liquidity         828
+  sells_dominate                 388
+  wash_churn                     314
+  too_old                        128
+  overheated                      92
   missing                         52
 
-OUTCOMES (median price change from first sighting / first pass; 50 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 54 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-KILLED (tracked)            200    +0.0%    +0.3%      -        -       8%
+KILLED (tracked)            203    +0.0%    +0.3%      -        -       8%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -56,8 +56,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $500.00       $500.00       $500.00
-return                         +0.0%         +0.0%         +0.0%
+equity                       $500.00       $502.01       $500.00
+return                         +0.0%         +0.4%         +0.0%
 closed trades                      0             0             0
 win rate                           -             -             -
 avg net / trade                    -             -             -
@@ -77,10 +77,10 @@ ledger reconciles: YES (cash + open cost = start + realized P&L)
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $500.00 (+0.0%) | cash $475.00 | open 1 | max drawdown 0.0%
+equity $502.01 (+0.4%) | cash $475.00 | open 1 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 open:
-  QBTC         cost $25.00  now $25.00 (+0.0%)  held 0.0h
+  QBTC         cost $25.00  now $27.01 (+8.0%)  held 0.2h
 signals skipped by the sizer/risk rules: setup_rejected:dumping_now 2
 
 ================================================================
