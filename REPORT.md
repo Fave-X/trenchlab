@@ -1,31 +1,31 @@
 # TrenchLab report
 
-Updated: 2026-12-05 15:41 UTC
+Updated: 2026-12-05 15:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           1066
+pools seen           1112
 passed SCOUT         0
   killed by SCORE    0
   killed by AUDIT    0
 FINAL PASS           0
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers             1003
-  too_young                      931
-  liquidity_low                  906
-  volume_below_liquidity         773
-  sells_dominate                 361
-  wash_churn                     285
-  too_old                        124
-  overheated                      87
+  few_unique_buyers             1045
+  too_young                      975
+  liquidity_low                  948
+  volume_below_liquidity         800
+  sells_dominate                 374
+  wash_churn                     302
+  too_old                        126
+  overheated                      91
   missing                         52
 
-OUTCOMES (median price change from first sighting / first pass; 49 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 50 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-KILLED (tracked)            192    +0.0%    +0.4%      -        -       7%
+KILLED (tracked)            200    +0.0%    +0.3%      -        -       8%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -38,14 +38,14 @@ liquidity_low                   1       -         -       0%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none        7    +10.7%       -         -       0%
-<15%        3    +25.4%       -         -       0%
+none        9     -7.7%       -         -       0%
+<15%        3    +28.3%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none        7    +10.7%       -         -       0%
-<20%        3    +47.0%       -         -       0%
+none        9     -7.7%       -         -       0%
+<20%        3    +39.1%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       10    +18.1%       -         -       0%
-tokens analysed: 10 | helius credits today: 564/25000
+<20%       12    +18.1%       -         -       0%
+tokens analysed: 12 | helius credits today: 654/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   no passes with price data yet - let it collect for a few days
@@ -63,7 +63,7 @@ win rate                           -             -             -
 avg net / trade                    -             -             -
 expectancy $/trade                 -             -             -
 max drawdown                    0.0%          0.0%          0.0%
-open now                           0             0             0
+open now                           0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -75,10 +75,12 @@ ledger reconciles: YES (cash + open cost = start + realized P&L)
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
-  pricing: - | start $500.00 on 2026-12-05 12:40 UTC
+  pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
+equity $500.00 (+0.0%) | cash $475.00 | open 1 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
+open:
+  QBTC         cost $25.00  now $25.00 (+0.0%)  held 0.0h
 signals skipped by the sizer/risk rules: setup_rejected:dumping_now 2
 
 ================================================================
