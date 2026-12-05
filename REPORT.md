@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-05 02:42 UTC
+Updated: 2026-12-05 02:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           193914
+pools seen           193949
 passed SCOUT         420
   killed by SCORE    52
   killed by AUDIT    149
 FINAL PASS           219
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   191456
-  few_unique_buyers           181923
-  liquidity_low               179010
-  volume_below_liquidity      134612
-  sells_dominate               53020
-  wash_churn                   41906
-  overheated                   18014
-  missing                       5819
+  too_young                   191491
+  few_unique_buyers           181957
+  liquidity_low               179044
+  volume_below_liquidity      134633
+  sells_dominate               53027
+  wash_churn                   41919
+  overheated                   18016
+  missing                       5820
   too_old                       1620
   copy_trade                     105
 
-OUTCOMES (median price change from first sighting / first pass; 11764 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11766 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  219    -4.9%   -13.2%   -40.0%   -83.3%    58%
 SCOUT PASS, killed later    201   +10.1%   +17.9%    -0.5%   -52.9%    39%
-KILLED (tracked)          25726    +0.5%   -53.0%   -86.1%    -0.3%    26%
+KILLED (tracked)          25729    +0.5%   -53.0%   -86.1%    -0.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -89,14 +89,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $180.97       $271.39       $224.08
-return                        -63.8%        -45.7%        -55.2%
-closed trades                    161           119            65
+equity                       $180.97       $269.83       $224.08
+return                        -63.8%        -46.0%        -55.2%
+closed trades                    161           120            65
 win rate                         20%           22%           15%
 avg net / trade               -12.1%         -9.9%        -24.2%
 expectancy $/trade            $-1.98        $-1.92        $-4.24
-max drawdown                  -97.8%        -50.2%        -55.5%
-open now                           0             1             0
+max drawdown                  -97.8%        -50.4%        -55.5%
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -122,14 +122,11 @@ signals skipped by the sizer/risk rules: already_traded_token 884, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-11-07 04:00 UTC
 ================================================================
-equity $271.39 (-45.7%) | cash $258.47 | open 1 | max drawdown -50.2%
+equity $269.83 (-46.0%) | cash $269.83 | open 0 | max drawdown -50.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 119 | win 26/119 (22%) | avg net -9.9% | realized $-227.93 | expectancy $-1.92/trade
-exits: stop 92, trail 27
-open:
-  Jesus        cost $13.60  now $12.91 (-5.1%)  held 0.4h
+closed 120 | win 26/120 (22%) | avg net -9.9% | realized $-230.17 | expectancy $-1.92/trade
+exits: stop 93, trail 27
 last trades:
-  Fortnite2    $14.50 -> $11.79 (-18.7%)  stop  0.3h
   MemeGuys     $14.37 -> $12.60 (-12.3%)  stop  0.2h
   MoonDoge     $14.28 -> $11.33 (-20.6%)  stop  0.7h
   CEO          $14.31 -> $20.27 (+41.7%)  trail  2.5h
@@ -137,7 +134,8 @@ last trades:
   qOMPUTE      $14.49 -> $0.00 (-100.0%)  stop  1.3h
   MARS         $14.64 -> $13.17 (-10.1%)  stop  0.5h
   Jordglob     $13.70 -> $11.87 (-13.3%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 295, setup_rejected:dumping_now 197, setup_rejected:sellers_dominate_now 169, setup_rejected:b_bundled 145, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 67, setup_rejected:lp_not_locked 63, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
+  Jesus        $13.60 -> $11.36 (-16.5%)  stop  0.5h
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 295, setup_rejected:dumping_now 198, setup_rejected:sellers_dominate_now 169, setup_rejected:b_bundled 146, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 67, setup_rejected:lp_not_locked 63, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
