@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-05 04:22 UTC
+Updated: 2026-12-05 04:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           194383
+pools seen           194434
 passed SCOUT         422
   killed by SCORE    52
   killed by AUDIT    150
 FINAL PASS           220
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   191922
-  few_unique_buyers           182368
-  liquidity_low               179447
-  volume_below_liquidity      134923
-  sells_dominate               53171
-  wash_churn                   42027
-  overheated                   18054
+  too_young                   191973
+  few_unique_buyers           182416
+  liquidity_low               179497
+  volume_below_liquidity      134966
+  sells_dominate               53185
+  wash_churn                   42045
+  overheated                   18061
   missing                       5837
   too_old                       1620
   copy_trade                     105
 
-OUTCOMES (median price change from first sighting / first pass; 11785 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11788 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  220    -4.9%   -13.2%   -40.0%   -83.0%    58%
 SCOUT PASS, killed later    202   +10.3%   +18.0%    -0.5%   -52.9%    39%
-KILLED (tracked)          25778    +0.5%   -53.1%   -86.1%    -0.4%    26%
+KILLED (tracked)          25784    +0.5%   -53.1%   -86.1%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -69,19 +69,19 @@ tokens analysed: 2151 | helius credits today: 904/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%  219    21%    -10.0%   -14.9%   -99.7%
-   -6%     20%  219    23%    -10.1%   -15.1%   -99.7%
-   -6%     30%  219    21%    -10.4%   -15.9%   -99.7%
-  -10%     12%  219    25%    -10.5%   -17.5%   -99.7%
-  -10%     20%  219    27%    -10.7%   -17.8%   -99.7%
-  -10%     30%  219    25%    -10.8%   -18.7%   -99.7%
-  -15%     12%  219    28%    -10.7%   -20.1%   -99.7%
-  -15%     20%  219    32%    -10.6%   -21.0%   -99.7%
-  -15%     30%  219    30%    -11.0%   -21.4%   -99.7%
-  -25%     12%  219    32%    -12.7%   -21.3%   -99.7%
-  -25%     20%  219    37%    -13.2%   -29.6%   -99.7%
-  -25%     30%  219    34%    -14.2%   -30.9%   -99.7%
-  best so far: stop -6%, trail from +12% -> avg -10.0% per trade over n=219
+   -6%     12%  220    21%    -10.1%   -15.0%   -99.7%
+   -6%     20%  220    23%    -10.1%   -15.1%   -99.7%
+   -6%     30%  220    21%    -10.4%   -16.1%   -99.7%
+  -10%     12%  220    25%    -10.6%   -17.5%   -99.7%
+  -10%     20%  220    27%    -10.7%   -18.0%   -99.7%
+  -10%     30%  220    25%    -10.8%   -18.9%   -99.7%
+  -15%     12%  220    28%    -10.7%   -20.0%   -99.7%
+  -15%     20%  220    32%    -10.7%   -21.0%   -99.7%
+  -15%     30%  220    30%    -11.1%   -21.4%   -99.7%
+  -25%     12%  220    31%    -12.8%   -21.3%   -99.7%
+  -25%     20%  220    37%    -13.2%   -29.6%   -99.7%
+  -25%     30%  220    34%    -14.3%   -30.8%   -99.7%
+  best so far: stop -6%, trail from +12% -> avg -10.1% per trade over n=220
 
 ================================================================
 PAPER BOOKS COMPARED (A and B: same sizing/exits, only the entry differs;
@@ -89,28 +89,25 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $180.97       $272.73       $224.08
-return                        -63.8%        -45.5%        -55.2%
-closed trades                    161           120            65
+equity                       $179.29       $270.12       $224.08
+return                        -64.1%        -46.0%        -55.2%
+closed trades                    162           121            65
 win rate                         20%           22%           15%
-avg net / trade               -12.1%         -9.9%        -24.2%
-expectancy $/trade            $-1.98        $-1.92        $-4.24
+avg net / trade               -12.2%         -9.8%        -24.2%
+expectancy $/trade            $-1.98        $-1.90        $-4.24
 max drawdown                  -97.8%        -50.4%        -55.5%
-open now                           1             1             0
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-11-06 08:00 UTC
 ================================================================
-equity $180.97 (-63.8%) | cash $171.92 | open 1 | max drawdown -97.8%
+equity $179.29 (-64.1%) | cash $179.29 | open 0 | max drawdown -97.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 161 | win 33/161 (20%) | avg net -12.1% | realized $-319.03 | expectancy $-1.98/trade
-exits: stop 122, trail 38, dead_no_route 1
-open:
-  P=NIS        cost $9.05  now $9.05 (+0.0%)  held 0.0h
+closed 162 | win 33/162 (20%) | avg net -12.2% | realized $-320.71 | expectancy $-1.98/trade
+exits: stop 123, trail 38, dead_no_route 1
 last trades:
-  OPCAT        $9.93 -> $7.41 (-25.4%)  stop  0.2h
   qOMPUTE      $9.80 -> $8.81 (-10.1%)  stop  0.2h
   QLESS        $9.76 -> $6.08 (-37.7%)  stop  0.2h
   QI           $9.57 -> $8.53 (-10.8%)  stop  0.5h
@@ -118,20 +115,18 @@ last trades:
   HI           $9.44 -> $6.62 (-29.9%)  stop  0.2h
   Suzy         $9.30 -> $7.77 (-16.4%)  stop  0.7h
   JESUSINU     $9.22 -> $5.77 (-37.4%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 884, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
+  P=NIS        $9.05 -> $7.37 (-18.6%)  stop  0.2h
+signals skipped by the sizer/risk rules: already_traded_token 885, daily_loss_limit 341, cooldown_after_loss 29, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-11-07 04:00 UTC
 ================================================================
-equity $272.73 (-45.5%) | cash $256.34 | open 1 | max drawdown -50.4%
+equity $270.12 (-46.0%) | cash $270.12 | open 0 | max drawdown -50.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 120 | win 26/120 (22%) | avg net -9.9% | realized $-230.17 | expectancy $-1.92/trade
-exits: stop 93, trail 27
-open:
-  P=NIS        cost $13.49  now $16.38 (+21.4%)  held 0.9h
+closed 121 | win 27/121 (22%) | avg net -9.8% | realized $-229.88 | expectancy $-1.90/trade
+exits: stop 93, trail 28
 last trades:
-  MemeGuys     $14.37 -> $12.60 (-12.3%)  stop  0.2h
   MoonDoge     $14.28 -> $11.33 (-20.6%)  stop  0.7h
   CEO          $14.31 -> $20.27 (+41.7%)  trail  2.5h
   OPCAT        $14.43 -> $15.74 (+9.1%)  trail  0.3h
@@ -139,7 +134,8 @@ last trades:
   MARS         $14.64 -> $13.17 (-10.1%)  stop  0.5h
   Jordglob     $13.70 -> $11.87 (-13.3%)  stop  0.2h
   Jesus        $13.60 -> $11.36 (-16.5%)  stop  0.5h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 479, daily_loss_limit 295, setup_rejected:dumping_now 198, setup_rejected:sellers_dominate_now 172, setup_rejected:b_bundled 146, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 67, setup_rejected:lp_not_locked 63, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
+  P=NIS        $13.49 -> $13.78 (+2.2%)  trail  1.0h
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 480, daily_loss_limit 295, setup_rejected:dumping_now 198, setup_rejected:sellers_dominate_now 172, setup_rejected:b_bundled 147, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 67, setup_rejected:lp_not_locked 63, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
