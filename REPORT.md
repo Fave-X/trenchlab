@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-05 08:32 UTC
+Updated: 2026-12-05 08:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           195693
+pools seen           195742
 passed SCOUT         425
   killed by SCORE    52
   killed by AUDIT    150
 FINAL PASS           223
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   193218
-  few_unique_buyers           183611
-  liquidity_low               180658
-  volume_below_liquidity      135819
-  sells_dominate               53529
-  wash_churn                   42432
-  overheated                   18190
+  too_young                   193266
+  few_unique_buyers           183656
+  liquidity_low               180705
+  volume_below_liquidity      135856
+  sells_dominate               53539
+  wash_churn                   42445
+  overheated                   18199
   missing                       5891
   too_old                       1628
   copy_trade                     105
 
-OUTCOMES (median price change from first sighting / first pass; 11859 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11862 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  223    -4.4%   -13.0%   -39.9%   -82.6%    57%
 SCOUT PASS, killed later    202   +10.3%   +18.0%    +0.0%   -52.9%    39%
-KILLED (tracked)          25913    +0.5%   -52.8%   -86.2%    -0.4%    26%
+KILLED (tracked)          25922    +0.5%   -52.9%   -86.2%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -89,8 +89,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  11-06 08:00   11-07 04:00   11-24 09:00
-equity                       $181.59       $271.05       $224.08
-return                        -63.7%        -45.8%        -55.2%
+equity                       $181.59       $270.39       $224.08
+return                        -63.7%        -45.9%        -55.2%
 closed trades                    164           122            65
 win rate                         21%           23%           15%
 avg net / trade               -11.9%         -9.7%        -24.2%
@@ -116,18 +116,18 @@ last trades:
   P=NIS        $9.05 -> $7.37 (-18.6%)  stop  0.2h
   bro          $8.96 -> $10.18 (+13.6%)  trail  0.3h
   QAURA        $9.03 -> $10.11 (+11.9%)  trail  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 909, daily_loss_limit 341, cooldown_after_loss 32, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 910, daily_loss_limit 341, cooldown_after_loss 32, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-11-07 04:00 UTC
 ================================================================
-equity $271.05 (-45.8%) | cash $257.50 | open 1 | max drawdown -50.4%
+equity $270.39 (-45.9%) | cash $257.50 | open 1 | max drawdown -50.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 122 | win 28/122 (23%) | avg net -9.7% | realized $-228.95 | expectancy $-1.88/trade
 exits: stop 93, trail 29
 open:
-  QBTC         cost $13.55  now $13.55 (+0.0%)  held 0.0h
+  QBTC         cost $13.55  now $12.89 (-4.8%)  held 0.2h
 last trades:
   CEO          $14.31 -> $20.27 (+41.7%)  trail  2.5h
   OPCAT        $14.43 -> $15.74 (+9.1%)  trail  0.3h
@@ -137,7 +137,7 @@ last trades:
   Jesus        $13.60 -> $11.36 (-16.5%)  stop  0.5h
   P=NIS        $13.49 -> $13.78 (+2.2%)  trail  1.0h
   QAURA        $13.51 -> $14.43 (+6.8%)  trail  1.3h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 484, daily_loss_limit 295, setup_rejected:dumping_now 200, setup_rejected:sellers_dominate_now 176, setup_rejected:b_bundled 160, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 70, setup_rejected:lp_not_locked 63, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 484, daily_loss_limit 295, setup_rejected:dumping_now 200, setup_rejected:sellers_dominate_now 176, setup_rejected:b_bundled 161, setup_rejected:volume_dried_up 71, setup_rejected:operator_cluster 71, setup_rejected:lp_not_locked 63, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
