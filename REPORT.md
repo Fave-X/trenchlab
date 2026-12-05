@@ -1,50 +1,50 @@
 # TrenchLab report
 
-Updated: 2026-12-05 16:31 UTC
+Updated: 2026-12-05 16:41 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           1308
+pools seen           1369
 passed SCOUT         0
   killed by SCORE    0
   killed by AUDIT    0
 FINAL PASS           0
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers             1232
-  too_young                     1160
-  liquidity_low                 1126
-  volume_below_liquidity         935
-  sells_dominate                 438
-  wash_churn                     354
-  too_old                        136
-  overheated                     103
-  missing                         55
+  few_unique_buyers             1290
+  too_young                     1220
+  liquidity_low                 1177
+  volume_below_liquidity         969
+  sells_dominate                 451
+  wash_churn                     369
+  too_old                        137
+  overheated                     109
+  missing                         64
 
 OUTCOMES (median price change from first sighting / first pass; 54 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-KILLED (tracked)            225    +0.0%    +0.3%      -        -       8%
+KILLED (tracked)            231    +0.1%    +0.4%    -2.5%      -       8%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 wash_churn                      4       -         -       0%
-too_old                         2       -         -       0%
+too_old                         2    -13.8%       -       0%
 too_young                       2       -         -       0%
-liquidity_low                   1       -         -       0%
+liquidity_low                   1    +46.8%       -       0%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       12     -5.0%       -         -       0%
+none       12    +17.0%    -35.5%       -       0%
 <15%        3    +28.3%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       12     -5.0%       -         -       0%
+none       12    +17.0%    -35.5%       -       0%
 <20%        3    +39.1%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       15    +17.8%       -         -       0%
+<20%       15    +24.1%    -35.5%       -       0%
 tokens analysed: 14 | helius credits today: 792/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
@@ -63,7 +63,7 @@ win rate                           -            0%             -
 avg net / trade                    -        -13.7%             -
 expectancy $/trade                 -        $-3.43             -
 max drawdown                    0.0%         -1.1%          0.0%
-open now                           0             0             0
+open now                           0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -77,11 +77,13 @@ ledger reconciles: YES (cash + open cost = start + realized P&L)
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $496.57 (-0.7%) | cash $496.57 | open 0 | max drawdown -1.1%
+equity $496.57 (-0.7%) | cash $471.74 | open 1 | max drawdown -1.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 1 | win 0/1 (0%) | avg net -13.7% | realized $-3.43 | expectancy $-3.43/trade
 exits: stop 1
   (n=1 < 100: noise, not evidence)
+open:
+  QAURA        cost $24.83  now $24.83 (+0.0%)  held 0.0h
 last trades:
   QBTC         $25.00 -> $21.57 (-13.7%)  stop  0.3h
 signals skipped by the sizer/risk rules: setup_rejected:dumping_now 2, cooldown_after_loss 1
