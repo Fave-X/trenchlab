@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-05 09:02 UTC
+Updated: 2026-12-05 09:05 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           195854
+pools seen           195867
 passed SCOUT         425
   killed by SCORE    52
   killed by AUDIT    150
 FINAL PASS           223
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   193377
-  few_unique_buyers           183763
-  liquidity_low               180813
-  volume_below_liquidity      135927
-  sells_dominate               53570
-  wash_churn                   42467
-  overheated                   18206
+  too_young                   193390
+  few_unique_buyers           183773
+  liquidity_low               180826
+  volume_below_liquidity      135937
+  sells_dominate               53574
+  wash_churn                   42470
+  overheated                   18209
   missing                       5891
   too_old                       1629
   copy_trade                     105
 
-OUTCOMES (median price change from first sighting / first pass; 11867 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11875 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  223    -4.4%   -13.0%   -39.6%   -82.6%    57%
 SCOUT PASS, killed later    202   +10.3%   +18.0%    +0.0%   -52.9%    39%
-KILLED (tracked)          25934    +0.6%   -52.8%   -86.2%    -0.4%    26%
+KILLED (tracked)          25938    +0.6%   -52.9%   -86.3%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                     841    -81.9%    -68.9%    19%
-copy_trade                    105    -65.1%    -49.2%     8%
+copy_trade                    105    -65.1%    -65.0%     8%
 wash_churn                     98     -0.5%    -97.5%    23%
 too_old                        56     -0.6%     -0.4%    12%
 liquidity_low                  43    -72.2%    -72.0%    58%
@@ -135,7 +135,7 @@ last trades:
   P=NIS        $13.49 -> $13.78 (+2.2%)  trail  1.0h
   QAURA        $13.51 -> $14.43 (+6.8%)  trail  1.3h
   QBTC         $13.55 -> $11.08 (-18.2%)  stop  0.5h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 484, daily_loss_limit 295, setup_rejected:dumping_now 201, setup_rejected:sellers_dominate_now 176, setup_rejected:b_bundled 162, setup_rejected:volume_dried_up 72, setup_rejected:operator_cluster 71, setup_rejected:lp_not_locked 63, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 484, daily_loss_limit 295, setup_rejected:dumping_now 201, setup_rejected:sellers_dominate_now 176, setup_rejected:b_bundled 163, setup_rejected:volume_dried_up 73, setup_rejected:operator_cluster 71, setup_rejected:lp_not_locked 63, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
