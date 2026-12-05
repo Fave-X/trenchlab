@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-05 11:21 UTC
+Updated: 2026-12-05 11:31 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           196601
+pools seen           196644
 passed SCOUT         425
   killed by SCORE    52
   killed by AUDIT    150
 FINAL PASS           223
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   194114
-  few_unique_buyers           184477
-  liquidity_low               181523
-  volume_below_liquidity      136448
-  sells_dominate               53783
-  wash_churn                   42659
-  overheated                   18282
+  too_young                   194157
+  few_unique_buyers           184519
+  liquidity_low               181564
+  volume_below_liquidity      136483
+  sells_dominate               53791
+  wash_churn                   42670
+  overheated                   18287
   missing                       5905
   too_old                       1638
   copy_trade                     105
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 11916 pools had 
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  223    -4.4%   -12.8%   -39.6%   -82.6%    57%
 SCOUT PASS, killed later    202   +10.3%   +18.0%    +0.0%   -52.9%    39%
-KILLED (tracked)          26017    +0.6%   -52.6%   -86.1%    -0.4%    26%
+KILLED (tracked)          26022    +0.6%   -52.6%   -86.1%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -116,7 +116,7 @@ last trades:
   P=NIS        $9.05 -> $7.37 (-18.6%)  stop  0.2h
   bro          $8.96 -> $10.18 (+13.6%)  trail  0.3h
   QAURA        $9.03 -> $10.11 (+11.9%)  trail  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 915, daily_loss_limit 341, cooldown_after_loss 32, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 916, daily_loss_limit 341, cooldown_after_loss 32, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
