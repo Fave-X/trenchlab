@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-05 07:32 UTC
+Updated: 2026-12-05 07:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           195387
+pools seen           195433
 passed SCOUT         425
   killed by SCORE    53
   killed by AUDIT    150
 FINAL PASS           222
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   192913
-  few_unique_buyers           183319
-  liquidity_low               180395
-  volume_below_liquidity      135635
-  sells_dominate               53444
-  wash_churn                   42336
-  overheated                   18162
-  missing                       5856
+  too_young                   192959
+  few_unique_buyers           183365
+  liquidity_low               180426
+  volume_below_liquidity      135659
+  sells_dominate               53454
+  wash_churn                   42342
+  overheated                   18166
+  missing                       5871
   too_old                       1628
   copy_trade                     105
 
-OUTCOMES (median price change from first sighting / first pass; 11843 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11849 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                  222    -4.7%   -13.0%   -40.0%   -83.0%    58%
 SCOUT PASS, killed later    203   +10.5%   +18.4%    +0.0%   -52.9%    39%
-KILLED (tracked)          25881    +0.5%   -52.9%   -86.1%    -0.4%    26%
+KILLED (tracked)          25884    +0.5%   -53.0%   -86.2%    -0.4%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -116,7 +116,7 @@ last trades:
   JESUSINU     $9.22 -> $5.77 (-37.4%)  stop  0.2h
   P=NIS        $9.05 -> $7.37 (-18.6%)  stop  0.2h
   bro          $8.96 -> $10.18 (+13.6%)  trail  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 902, daily_loss_limit 341, cooldown_after_loss 32, max_open_positions 5
+signals skipped by the sizer/risk rules: already_traded_token 903, daily_loss_limit 341, cooldown_after_loss 32, max_open_positions 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
