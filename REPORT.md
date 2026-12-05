@@ -1,32 +1,32 @@
 # TrenchLab report
 
-Updated: 2026-12-05 00:11 UTC
+Updated: 2026-12-05 00:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           193085
+pools seen           193126
 passed SCOUT         420
   killed by SCORE    52
   killed by AUDIT    149
 FINAL PASS           219
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                   190638
-  few_unique_buyers           181120
-  liquidity_low               178289
-  volume_below_liquidity      134085
-  sells_dominate               52749
-  wash_churn                   41701
-  overheated                   17943
-  missing                       5733
+  too_young                   190679
+  few_unique_buyers           181161
+  liquidity_low               178314
+  volume_below_liquidity      134103
+  sells_dominate               52766
+  wash_churn                   41712
+  overheated                   17944
+  missing                       5749
   too_old                       1612
   copy_trade                     105
 
-OUTCOMES (median price change from first sighting / first pass; 11712 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 11713 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                  219    -4.9%   -13.2%   -40.0%   -83.0%    58%
+FINAL PASS                  219    -4.9%   -13.2%   -40.0%   -83.3%    58%
 SCOUT PASS, killed later    201   +10.1%   +17.9%    +0.0%   -63.7%    39%
 KILLED (tracked)          25654    +0.5%   -53.1%   -86.1%    -0.1%    26%
 
@@ -47,22 +47,22 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+       129    -43.3%    -93.2%    44%
 70-79     173    -42.3%    -78.0%    54%
-60-69      86    -27.8%    -86.7%    50%
+60-69      86    -27.8%    -89.4%    50%
 <60        32     +0.6%    -63.7%    41%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none     1657     +1.2%     -7.3%    -56.1%    23%
+none     1657     +1.2%     -7.3%    -57.5%    23%
 <15%      591    +11.6%    -13.1%    -57.7%    26%
 15-30%     52     -0.1%     -7.9%     +0.4%    46%
 30%+       45     -0.4%     -0.9%     +0.5%    38%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none     1455     +0.7%     -1.6%    -41.6%    22%
+none     1455     +0.7%     -1.6%    -42.1%    22%
 <20%      798    +15.1%    -59.6%    -92.9%    24%
 20%+       92     +7.8%    -99.0%  +1071.7%    76%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%     2248     +3.0%     -4.5%    -48.4%    23%
+<20%     2248     +2.9%     -4.5%    -49.1%    23%
 20-40%     47     -3.9%    -99.4%    -99.5%    81%
 40%+       50    -29.3%    -99.4%  +1071.7%    62%
 tokens analysed: 2141 | helius credits today: 0/25000
@@ -135,7 +135,7 @@ last trades:
   qOMPUTE      $14.49 -> $0.00 (-100.0%)  stop  1.3h
   MARS         $14.64 -> $13.17 (-10.1%)  stop  0.5h
   Jordglob     $13.70 -> $11.87 (-13.3%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 295, setup_rejected:dumping_now 195, setup_rejected:sellers_dominate_now 165, setup_rejected:b_bundled 139, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 67, setup_rejected:lp_not_locked 60, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 477, daily_loss_limit 295, setup_rejected:dumping_now 195, setup_rejected:sellers_dominate_now 166, setup_rejected:b_bundled 139, setup_rejected:operator_cluster 71, setup_rejected:volume_dried_up 67, setup_rejected:lp_not_locked 60, setup_rejected:clustered_supply 47, setup_rejected:unknown:rugcheck_no_report 37, setup_rejected:top10_concentrated 33, setup_rejected:bundled_buys 24, setup_rejected:b_received 20, cooldown_after_loss 12, setup_rejected:rc_danger:Low Liquidity 11, setup_rejected:rc_danger:Creator history of rugged tokens 7, setup_rejected:unknown:lp_lock 6, setup_rejected:b_fresh 1, max_open_positions 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
