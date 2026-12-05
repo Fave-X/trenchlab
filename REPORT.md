@@ -1,33 +1,33 @@
 # TrenchLab report
 
-Updated: 2026-12-05 23:51 UTC
+Updated: 2026-12-05 23:59 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           3597
+pools seen           3643
 passed SCOUT         2
   killed by SCORE    0
   killed by AUDIT    1
 FINAL PASS           1
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers             3396
-  too_young                     3391
-  liquidity_low                 3238
-  volume_below_liquidity        2511
-  sells_dominate                1079
-  wash_churn                     941
-  overheated                     328
+  few_unique_buyers             3442
+  too_young                     3437
+  liquidity_low                 3284
+  volume_below_liquidity        2547
+  sells_dominate                1086
+  wash_churn                     953
+  overheated                     334
   too_old                        182
   missing                        140
 
-OUTCOMES (median price change from first sighting / first pass; 192 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 197 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    1   -11.1%      -        -        -       0%
+FINAL PASS                    1   -11.1%   +34.7%      -        -       0%
 SCOUT PASS, killed later      1   +13.1%   +42.5%      -        -       0%
-KILLED (tracked)            486    +0.2%    +0.1%    +0.0%      -      17%
+KILLED (tracked)            488    +0.2%    +0.0%    +0.0%      -      18%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,13 +45,13 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       36     +5.4%    -19.7%       -      14%
+none       36    +10.7%    -19.7%       -      14%
 <15%       18    +25.4%     +5.8%       -      11%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none       37     +4.8%     -0.6%       -      11%
-<20%       17    +37.8%    +75.3%       -      18%
+<20%       17    +36.2%    +75.3%       -      18%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       51    +19.5%     -0.1%       -      10%
+<20%       51    +21.4%     -0.1%       -      10%
 20-40%      3    -99.6%    -99.5%       -      67%
 tokens analysed: 48 | helius credits today: 2867/25000
 
