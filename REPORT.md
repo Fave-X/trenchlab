@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-06 17:22 UTC
+Updated: 2026-12-06 17:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8912
+pools seen           8954
 passed SCOUT         11
   killed by SCORE    0
   killed by AUDIT    5
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8603
-  few_unique_buyers             8442
-  liquidity_low                 8187
-  volume_below_liquidity        6293
-  sells_dominate                2612
-  wash_churn                    2290
-  overheated                     828
+  too_young                     8645
+  few_unique_buyers             8481
+  liquidity_low                 8227
+  volume_below_liquidity        6320
+  sells_dominate                2626
+  wash_churn                    2298
+  overheated                     834
   missing                        286
   too_old                        263
   copy_trade                       4
 
-OUTCOMES (median price change from first sighting / first pass; 482 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 484 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -4.7%   +16.6%    -5.2%      -      17%
 SCOUT PASS, killed later      5   +13.1%   +42.5%    +6.4%      -      20%
-KILLED (tracked)           1054    +0.7%    +0.0%    -1.0%    +9.5%    24%
+KILLED (tracked)           1062    +0.7%    +0.0%    -1.1%    +9.5%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -111,7 +111,7 @@ last trades:
   qrBTC        $24.92 -> $22.33 (-10.4%)  stop  2.7h
   Blip         $24.52 -> $21.41 (-12.7%)  stop  0.2h
   QROLL        $24.36 -> $17.45 (-28.4%)  stop  0.5h
-signals skipped by the sizer/risk rules: already_traded_token 22
+signals skipped by the sizer/risk rules: already_traded_token 24
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
