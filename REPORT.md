@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-06 17:41 UTC
+Updated: 2026-12-06 17:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9015
+pools seen           9077
 passed SCOUT         11
   killed by SCORE    0
   killed by AUDIT    5
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8706
-  few_unique_buyers             8541
-  liquidity_low                 8288
-  volume_below_liquidity        6374
-  sells_dominate                2643
-  wash_churn                    2308
-  overheated                     839
+  too_young                     8768
+  few_unique_buyers             8597
+  liquidity_low                 8348
+  volume_below_liquidity        6424
+  sells_dominate                2652
+  wash_churn                    2322
+  overheated                     848
   missing                        286
   too_old                        263
   copy_trade                       4
 
-OUTCOMES (median price change from first sighting / first pass; 484 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 495 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    6    -4.7%   +16.6%    -5.2%      -      17%
+FINAL PASS                    6    -4.7%   +18.0%    -5.2%      -      17%
 SCOUT PASS, killed later      5   +13.1%   +42.5%    +6.4%      -      20%
-KILLED (tracked)           1069    +0.7%    +0.0%    -1.2%    +9.3%    23%
+KILLED (tracked)           1077    +0.7%    +0.0%    -1.1%    +9.3%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -50,11 +50,11 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       72     +9.8%     -1.0%     +2.0%    22%
-<15%       44    +25.6%     +3.0%     +6.2%     7%
+none       72    +10.7%     -1.0%     +2.0%    22%
+<15%       44    +26.9%     +3.0%     +6.2%     7%
 30%+        2    +23.8%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       74     +1.5%     +0.1%     +3.8%    16%
+none       74     +1.6%     +0.1%     +3.8%    16%
 <20%       41    +32.2%    -69.1%       -      17%
 20%+        3    +28.6%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
@@ -111,7 +111,7 @@ last trades:
   qrBTC        $24.92 -> $22.33 (-10.4%)  stop  2.7h
   Blip         $24.52 -> $21.41 (-12.7%)  stop  0.2h
   QROLL        $24.36 -> $17.45 (-28.4%)  stop  0.5h
-signals skipped by the sizer/risk rules: already_traded_token 25
+signals skipped by the sizer/risk rules: already_traded_token 26
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
