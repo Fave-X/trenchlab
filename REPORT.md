@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-06 11:01 UTC
+Updated: 2026-12-06 11:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           6992
+pools seen           7034
 passed SCOUT         6
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     6719
-  few_unique_buyers             6631
-  liquidity_low                 6422
-  volume_below_liquidity        4946
-  sells_dominate                2063
-  wash_churn                    1891
-  overheated                     647
+  too_young                     6761
+  few_unique_buyers             6672
+  liquidity_low                 6462
+  volume_below_liquidity        4974
+  sells_dominate                2076
+  wash_churn                    1904
+  overheated                     652
   too_old                        232
   missing                        216
   copy_trade                       3
 
-OUTCOMES (median price change from first sighting / first pass; 370 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 375 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    -6.1%   +12.7%    -5.2%      -       0%
 SCOUT PASS, killed later      2   +10.9%   +33.3%  -100.0%      -      50%
-KILLED (tracked)            836    +0.4%    +0.0%    -0.9%      -      21%
+KILLED (tracked)            840    +0.4%    +0.0%    -0.9%      -      22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      20    -99.6%       -      25%
+too_young                      21    -99.6%       -      24%
 wash_churn                     12    -11.5%       -       8%
 too_old                         4     -0.6%       -       0%
 copy_trade                      3    -63.1%       -       0%
@@ -50,16 +50,16 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none       60    +12.8%    -13.8%       -      18%
-<15%       35    +24.2%     +2.9%       -       6%
+<15%       37    +24.2%     +2.9%       -       5%
 30%+        1    +23.8%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none       62     +3.3%     -0.6%       -      15%
-<20%       32    +32.2%    -69.1%       -      12%
+<20%       34    +32.2%    -69.1%       -      12%
 20%+        2    +28.6%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       92    +23.2%     -0.1%       -      10%
+<20%       94    +23.2%     -0.1%       -      10%
 20-40%      4    -99.6%    -99.6%       -     100%
-tokens analysed: 86 | helius credits today: 2276/25000
+tokens analysed: 88 | helius credits today: 2367/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -74,7 +74,7 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     30%    4    25%    -17.9%   -20.8%   -36.3%
   -25%     12%    4    50%    -10.2%    -3.7%   -36.3%
   -25%     20%    4    50%    -16.4%   -16.0%   -36.3%
-  -25%     30%    4    25%    -18.4%   -21.8%   -36.3%
+  -25%     30%    4    25%    -19.6%   -24.2%   -36.3%
   best so far: stop -10%, trail from +12% -> avg -4.8% per trade over n=4
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -84,14 +84,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $490.40       $484.35       $484.96
-return                         -1.9%         -3.1%         -3.0%
-closed trades                      4             4             3
+equity                       $490.40       $483.14       $484.96
+return                         -1.9%         -3.4%         -3.0%
+closed trades                      4             5             3
 win rate                         25%            0%           33%
-avg net / trade                -9.6%        -14.5%        -19.6%
-expectancy $/trade            $-2.40        $-3.57        $-5.01
-max drawdown                   -2.7%         -3.5%         -5.3%
-open now                           0             1             0
+avg net / trade                -9.6%        -13.6%        -19.6%
+expectancy $/trade            $-2.40        $-3.37        $-5.01
+max drawdown                   -2.7%         -3.8%         -5.3%
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -114,18 +114,17 @@ signals skipped by the sizer/risk rules: already_traded_token 14
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $484.35 (-3.1%) | cash $461.09 | open 1 | max drawdown -3.5%
+equity $483.14 (-3.4%) | cash $483.14 | open 0 | max drawdown -3.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 4 | win 0/4 (0%) | avg net -14.5% | realized $-14.30 | expectancy $-3.57/trade
-exits: stop 4
-  (n=4 < 100: noise, not evidence)
-open:
-  qrBTC        cost $24.61  now $23.26 (-5.5%)  held 1.4h
+closed 5 | win 0/5 (0%) | avg net -13.6% | realized $-16.86 | expectancy $-3.37/trade
+exits: stop 5
+  (n=5 < 100: noise, not evidence)
 last trades:
   QBTC         $25.00 -> $21.57 (-13.7%)  stop  0.3h
   QAURA        $24.83 -> $22.17 (-10.7%)  stop  0.5h
   P=NIS        $24.70 -> $21.26 (-13.9%)  stop  0.7h
   PMC          $24.52 -> $19.75 (-19.4%)  stop  1.2h
+  qrBTC        $24.61 -> $22.05 (-10.4%)  stop  1.5h
 signals skipped by the sizer/risk rules: setup_rejected:dumping_now 5, setup_rejected:b_bundled 2, cooldown_after_loss 1
 
 ================================================================
