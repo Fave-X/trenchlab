@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-06 02:42 UTC
+Updated: 2026-12-06 02:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           4528
+pools seen           4571
 passed SCOUT         3
   killed by SCORE    0
   killed by AUDIT    1
 FINAL PASS           2
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     4297
-  few_unique_buyers             4288
-  liquidity_low                 4099
-  volume_below_liquidity        3172
-  sells_dominate                1331
-  wash_churn                    1204
-  overheated                     422
-  too_old                        205
-  missing                        174
+  too_young                     4339
+  few_unique_buyers             4330
+  liquidity_low                 4133
+  volume_below_liquidity        3195
+  sells_dominate                1346
+  wash_churn                    1209
+  overheated                     427
+  too_old                        206
+  missing                        181
   copy_trade                       1
 
 OUTCOMES (median price change from first sighting / first pass; 236 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    2    +7.3%   +34.7%      -        -       0%
 SCOUT PASS, killed later      1   +13.1%   +42.5%      -        -       0%
-KILLED (tracked)            579    +0.2%    +0.0%    -0.0%      -      20%
+KILLED (tracked)            584    +0.2%    +0.0%    -0.0%      -      20%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -62,17 +62,17 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
    -6%     12%    2    50%     -4.6%    -4.6%   -12.1%
    -6%     20%    2    50%     -4.6%    -4.6%   -12.1%
-   -6%     30%    2     0%     -8.2%    -8.2%   -12.1%
+   -6%     30%    2    50%     +1.8%    +1.8%   -12.1%
   -10%     12%    2    50%     -5.9%    -5.9%   -14.6%
   -10%     20%    2    50%     -5.9%    -5.9%   -14.6%
-  -10%     30%    2     0%     -9.4%    -9.4%   -14.6%
+  -10%     30%    2    50%     +0.6%    +0.6%   -14.6%
   -15%     12%    2    50%    -16.7%   -16.7%   -36.3%
   -15%     20%    2    50%    -16.7%   -16.7%   -36.3%
-  -15%     30%    2     0%    -20.3%   -20.3%   -36.3%
+  -15%     30%    2    50%    -10.3%   -10.3%   -36.3%
   -25%     12%    2    50%    -16.7%   -16.7%   -36.3%
   -25%     20%    2    50%    -16.7%   -16.7%   -36.3%
-  -25%     30%    2     0%    -20.3%   -20.3%   -36.3%
-  best so far: stop -6%, trail from +12% -> avg -4.6% per trade over n=2
+  -25%     30%    2    50%    -10.3%   -10.3%   -36.3%
+  best so far: stop -6%, trail from +30% -> avg +1.8% per trade over n=2
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -103,7 +103,7 @@ exits: stop 1, trail 1
 last trades:
   MEMESTONK    $25.00 -> $22.29 (-10.8%)  stop  0.2h
   Blep         $24.86 -> $25.90 (+4.2%)  trail  0.5h
-signals skipped by the sizer/risk rules: already_traded_token 7
+signals skipped by the sizer/risk rules: already_traded_token 8
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
