@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-06 19:02 UTC
+Updated: 2026-12-06 19:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9475
+pools seen           9535
 passed SCOUT         11
   killed by SCORE    0
   killed by AUDIT    5
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9159
-  few_unique_buyers             8968
-  liquidity_low                 8723
-  volume_below_liquidity        6702
-  sells_dominate                2754
-  wash_churn                    2402
-  overheated                     895
-  missing                        290
-  too_old                        265
+  too_young                     9217
+  few_unique_buyers             9025
+  liquidity_low                 8779
+  volume_below_liquidity        6747
+  sells_dominate                2779
+  wash_churn                    2417
+  overheated                     900
+  missing                        291
+  too_old                        267
   copy_trade                       4
 
-OUTCOMES (median price change from first sighting / first pass; 529 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 531 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -4.7%   +18.0%    -5.2%      -      17%
-SCOUT PASS, killed later      5   +13.1%   +42.5%    +6.4%      -      40%
-KILLED (tracked)           1136    +0.7%    +0.0%    -1.5%    +9.5%    24%
+SCOUT PASS, killed later      5   +13.1%   +42.5%   -99.9%      -      40%
+KILLED (tracked)           1142    +0.7%    +0.0%    -1.4%    +9.1%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -43,24 +43,24 @@ volume_below_liquidity          1       -         -       0%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+         4    +57.7%       -      25%
+80+         4     +2.4%       -      25%
 70-79       4    +34.9%       -       0%
 60-69       3    -37.2%       -      67%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       77    +12.8%     -2.0%     +2.0%    23%
-<15%       48    +26.9%     +3.0%     +6.2%     8%
+none       77    +12.8%     -3.0%     +1.8%    23%
+<15%       49    +26.9%     +3.0%     +6.2%     8%
 30%+        2    +23.8%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       79     +3.3%     +0.0%     +3.8%    18%
-<20%       45    +32.1%    -69.1%       -      18%
+none       79     +3.3%     +0.0%     +3.1%    18%
+<20%       46    +32.1%    -69.1%       -      17%
 20%+        3    +28.6%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      123    +23.3%     +0.2%     +3.8%    15%
+<20%      124    +23.3%     +0.1%     +3.1%    15%
 20-40%      4    -99.6%    -99.6%       -     100%
-tokens analysed: 113 | helius credits today: 3928/25000
+tokens analysed: 114 | helius credits today: 3962/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -111,7 +111,7 @@ last trades:
   qrBTC        $24.92 -> $22.33 (-10.4%)  stop  2.7h
   Blip         $24.52 -> $21.41 (-12.7%)  stop  0.2h
   QROLL        $24.36 -> $17.45 (-28.4%)  stop  0.5h
-signals skipped by the sizer/risk rules: already_traded_token 30
+signals skipped by the sizer/risk rules: already_traded_token 31
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -144,8 +144,9 @@ last trades:
   DICKBUTT     $24.56 -> $7.06 (-71.3%)  mirror_sell  0.2h
   CURV         $23.68 -> $35.01 (+47.9%)  mirror_sell  0.2h
   HALLEYS      $24.25 -> $18.72 (-22.8%)  mirror_sell  2.2h
+signals skipped by the sizer/risk rules: copy:no_price_at_delay 1
 
-BOOK C per wallet  (watching 3 wallets, 12 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 13 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             1     0    0%   -35.5%    -8.87
 HSq83t…YPbW   v2-near-hold4       3     0   33%   -15.4%   -11.70
