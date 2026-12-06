@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-06 07:14 UTC
+Updated: 2026-12-06 07:21 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           5891
+pools seen           5936
 passed SCOUT         6
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     5630
-  few_unique_buyers             5585
-  liquidity_low                 5376
-  volume_below_liquidity        4125
-  sells_dominate                1731
-  wash_churn                    1594
-  overheated                     548
+  too_young                     5675
+  few_unique_buyers             5627
+  liquidity_low                 5418
+  volume_below_liquidity        4158
+  sells_dominate                1740
+  wash_churn                    1608
+  overheated                     558
   too_old                        224
   missing                        204
   copy_trade                       2
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 309 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    -6.1%   +12.7%   +18.7%      -       0%
 SCOUT PASS, killed later      2   +10.9%   +33.3%  -100.0%      -      50%
-KILLED (tracked)            720    +0.2%    -0.0%    -0.6%      -      21%
+KILLED (tracked)            726    +0.2%    -0.0%    -0.6%      -      20%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -68,13 +68,13 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
    -6%     30%    4    25%     -6.3%    -9.7%   -12.1%
   -10%     12%    4    50%     -4.8%    -3.7%   -14.6%
   -10%     20%    4    50%     -8.0%    -6.1%   -22.5%
-  -10%     30%    4    25%     -9.9%   -11.8%   -22.5%
+  -10%     30%    4    25%     -9.8%   -11.6%   -22.5%
   -15%     12%    4    50%    -10.2%    -3.7%   -36.3%
   -15%     20%    4    50%    -13.4%   -10.1%   -36.3%
-  -15%     30%    4    25%    -15.4%   -15.8%   -36.3%
+  -15%     30%    4    25%    -15.3%   -15.6%   -36.3%
   -25%     12%    4    50%    -10.2%    -3.7%   -36.3%
   -25%     20%    4    50%    -16.4%   -16.0%   -36.3%
-  -25%     30%    4    25%    -18.3%   -21.7%   -36.3%
+  -25%     30%    4    25%    -18.2%   -21.5%   -36.3%
   best so far: stop -10%, trail from +12% -> avg -4.8% per trade over n=4
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
