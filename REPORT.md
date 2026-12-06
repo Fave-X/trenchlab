@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-06 23:12 UTC
+Updated: 2026-12-06 23:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           10764
+pools seen           10809
 passed SCOUT         13
   killed by SCORE    0
   killed by AUDIT    5
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    10413
-  few_unique_buyers            10167
-  liquidity_low                 9907
-  volume_below_liquidity        7638
-  sells_dominate                3152
-  wash_churn                    2663
-  overheated                    1013
+  too_young                    10458
+  few_unique_buyers            10209
+  liquidity_low                 9950
+  volume_below_liquidity        7676
+  sells_dominate                3165
+  wash_churn                    2668
+  overheated                    1016
   missing                        334
   too_old                        294
   copy_trade                       9
 
-OUTCOMES (median price change from first sighting / first pass; 599 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 617 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    8    -6.0%   +18.0%    +0.7%   -94.0%    38%
+FINAL PASS                    8    -4.7%   +18.0%    +0.7%   -94.0%    50%
 SCOUT PASS, killed later      5   +13.1%   +42.5%   -99.9%      -      40%
-KILLED (tracked)           1303    +0.7%    -0.0%    -3.0%   +10.0%    24%
+KILLED (tracked)           1306    +0.7%    -0.0%    -3.3%    +9.5%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      33    -99.6%       -      27%
+too_young                      34    -99.6%       -      26%
 wash_churn                     15    -11.5%       -       7%
 copy_trade                      9    -56.2%       -       0%
 too_old                         6     -0.6%    -66.9%     0%
@@ -46,38 +46,38 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         4    +57.7%       -      50%
 70-79       5    +17.0%    -94.0%    20%
-60-69       4    -37.2%       -      50%
+60-69       4    -37.2%       -      75%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       86    +13.7%     -2.0%     +1.7%    22%
-<15%       57    +24.2%     +3.0%     +6.2%    18%
+none       87    +13.7%     -2.0%     +1.5%    22%
+<15%       58    +24.2%     +3.0%     +6.2%    19%
 30%+        2    +23.8%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       88     +2.4%     +0.0%     +3.1%    17%
-<20%       53    +30.9%    -70.7%    -94.0%    25%
+none       88     +2.4%     +0.0%     +2.3%    18%
+<20%       55    +30.9%    -70.7%    -94.0%    24%
 20%+        4    +23.8%       -         -      25%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      141    +22.0%     +0.0%     +2.3%    18%
+<20%      143    +22.0%     +0.0%     +2.3%    18%
 20-40%      4    -99.6%    -99.6%       -     100%
-tokens analysed: 131 | helius credits today: 5053/25000
+tokens analysed: 133 | helius credits today: 5149/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%    8    25%    -13.5%   -11.0%   -66.8%
-   -6%     20%    8    25%    -13.5%   -11.0%   -66.8%
-   -6%     30%    8    25%    -13.1%   -11.0%   -66.8%
-  -10%     12%    8    38%    -12.3%   -11.7%   -66.8%
-  -10%     20%    8    38%    -13.9%   -14.2%   -66.8%
-  -10%     30%    8    25%    -15.5%   -14.5%   -66.8%
-  -15%     12%    8    50%    -10.3%    -3.7%   -66.8%
-  -15%     20%    8    50%    -11.9%   -10.1%   -66.8%
-  -15%     30%    8    38%    -14.1%   -20.8%   -66.8%
-  -25%     12%    8    50%    -10.3%    -3.7%   -66.8%
-  -25%     20%    8    50%    -13.3%   -13.5%   -66.8%
-  -25%     30%    8    38%    -17.1%   -30.4%   -66.8%
-  best so far: stop -15%, trail from +12% -> avg -10.3% per trade over n=8
+   -6%     12%    8    25%    -16.1%   -11.0%   -66.8%
+   -6%     20%    8    25%    -16.1%   -11.0%   -66.8%
+   -6%     30%    8    25%    -15.7%   -11.0%   -66.8%
+  -10%     12%    8    38%    -14.9%   -11.7%   -66.8%
+  -10%     20%    8    38%    -16.5%   -14.2%   -66.8%
+  -10%     30%    8    25%    -18.2%   -14.5%   -66.8%
+  -15%     12%    8    50%    -12.9%    -3.7%   -66.8%
+  -15%     20%    8    50%    -14.5%   -10.1%   -66.8%
+  -15%     30%    8    38%    -16.7%   -20.8%   -66.8%
+  -25%     12%    8    50%    -12.9%    -3.7%   -66.8%
+  -25%     20%    8    50%    -16.0%   -13.5%   -66.8%
+  -25%     30%    8    38%    -19.7%   -30.4%   -66.8%
+  best so far: stop -15%, trail from +12% -> avg -12.9% per trade over n=8
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -112,7 +112,7 @@ last trades:
   qrBTC        $24.92 -> $22.33 (-10.4%)  stop  2.7h
   Blip         $24.52 -> $21.41 (-12.7%)  stop  0.2h
   QROLL        $24.36 -> $17.45 (-28.4%)  stop  0.5h
-signals skipped by the sizer/risk rules: already_traded_token 37, daily_loss_limit 3
+signals skipped by the sizer/risk rules: already_traded_token 37, daily_loss_limit 4
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
