@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-06 11:22 UTC
+Updated: 2026-12-06 11:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           7094
+pools seen           7149
 passed SCOUT         6
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     6819
-  few_unique_buyers             6727
-  liquidity_low                 6517
-  volume_below_liquidity        5017
-  sells_dominate                2093
-  wash_churn                    1915
-  overheated                     657
+  too_young                     6874
+  few_unique_buyers             6779
+  liquidity_low                 6569
+  volume_below_liquidity        5057
+  sells_dominate                2107
+  wash_churn                    1928
+  overheated                     662
   too_old                        233
   missing                        216
   copy_trade                       4
 
-OUTCOMES (median price change from first sighting / first pass; 377 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 381 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    -6.1%   +12.7%    -5.2%      -       0%
 SCOUT PASS, killed later      2   +10.9%   +33.3%  -100.0%      -      50%
-KILLED (tracked)            850    +0.4%    +0.0%    -0.9%      -      22%
+KILLED (tracked)            856    +0.4%    +0.0%    -0.8%      -      22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -74,7 +74,7 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     30%    4    25%    -17.9%   -20.8%   -36.3%
   -25%     12%    4    50%    -10.2%    -3.7%   -36.3%
   -25%     20%    4    50%    -16.4%   -16.0%   -36.3%
-  -25%     30%    4    25%    -20.3%   -25.6%   -36.3%
+  -25%     30%    4    25%    -20.2%   -25.4%   -36.3%
   best so far: stop -10%, trail from +12% -> avg -4.8% per trade over n=4
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -84,8 +84,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $490.40       $483.14       $484.96
-return                         -1.9%         -3.4%         -3.0%
+equity                       $490.40       $483.14       $484.64
+return                         -1.9%         -3.4%         -3.1%
 closed trades                      4             5             3
 win rate                         25%            0%           33%
 avg net / trade                -9.6%        -13.6%        -19.6%
@@ -131,13 +131,13 @@ signals skipped by the sizer/risk rules: setup_rejected:dumping_now 5, setup_rej
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $484.96 (-3.0%) | cash $460.71 | open 1 | max drawdown -5.3%
+equity $484.64 (-3.1%) | cash $460.71 | open 1 | max drawdown -5.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 3 | win 1/3 (33%) | avg net -19.6% | realized $-15.04 | expectancy $-5.01/trade
 exits: mirror_sell 3
   (n=3 < 100: noise, not evidence)
 open:
-  HALLEYS      cost $24.25  now $24.25 (+0.0%)  held 0.0h
+  HALLEYS      cost $24.25  now $23.93 (-1.3%)  held 0.2h
 last trades:
   Trev         $25.00 -> $16.13 (-35.5%)  mirror_sell  0.0h
   DICKBUTT     $24.56 -> $7.06 (-71.3%)  mirror_sell  0.2h
