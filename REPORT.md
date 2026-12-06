@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-06 16:22 UTC
+Updated: 2026-12-06 16:27 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8615
+pools seen           8649
 passed SCOUT         9
   killed by SCORE    0
   killed by AUDIT    4
 FINAL PASS           5
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8309
-  few_unique_buyers             8161
-  liquidity_low                 7930
-  volume_below_liquidity        6094
-  sells_dominate                2513
-  wash_churn                    2241
-  overheated                     803
+  too_young                     8343
+  few_unique_buyers             8193
+  liquidity_low                 7963
+  volume_below_liquidity        6114
+  sells_dominate                2523
+  wash_churn                    2249
+  overheated                     807
   too_old                        261
   missing                        260
   copy_trade                       4
 
-OUTCOMES (median price change from first sighting / first pass; 464 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 472 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    5    -6.0%   +16.6%    -5.2%      -       0%
 SCOUT PASS, killed later      4   +14.2%   +45.1%  -100.0%      -      25%
-KILLED (tracked)           1024    +0.7%    +0.0%    -0.8%    +9.5%    22%
+KILLED (tracked)           1028    +0.7%    +0.0%    -1.0%    +9.5%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -36,7 +36,7 @@ rule                            n   +4h med  +24h med   rug%
 too_young                      25    -99.6%       -      24%
 wash_churn                     13    -11.5%       -       8%
 too_old                         4     -0.6%    -66.9%     0%
-copy_trade                      4    -63.1%       -       0%
+copy_trade                      4    -56.2%       -       0%
 liquidity_low                   2    -25.0%       -     100%
 
 SCORE CHECK: scout passers by score (higher buckets should do better;
