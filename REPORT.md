@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-06 08:22 UTC
+Updated: 2026-12-06 08:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           6245
+pools seen           6306
 passed SCOUT         6
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     5981
-  few_unique_buyers             5927
-  liquidity_low                 5720
-  volume_below_liquidity        4395
-  sells_dominate                1839
-  wash_churn                    1698
-  overheated                     589
+  too_young                     6042
+  few_unique_buyers             5986
+  liquidity_low                 5778
+  volume_below_liquidity        4434
+  sells_dominate                1860
+  wash_churn                    1717
+  overheated                     593
   too_old                        226
   missing                        204
   copy_trade                       2
 
-OUTCOMES (median price change from first sighting / first pass; 329 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 331 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    -6.1%   +12.7%    +2.4%      -       0%
 SCOUT PASS, killed later      2   +10.9%   +33.3%  -100.0%      -      50%
-KILLED (tracked)            758    +0.3%    +0.0%    -0.7%      -      21%
+KILLED (tracked)            763    +0.3%    +0.0%    -0.7%      -      21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -71,10 +71,10 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     30%    4    25%    -11.3%   -14.5%   -22.5%
   -15%     12%    4    50%    -10.2%    -3.7%   -36.3%
   -15%     20%    4    50%    -13.4%   -10.1%   -36.3%
-  -15%     30%    4    25%    -17.2%   -19.4%   -36.3%
+  -15%     30%    4    25%    -17.9%   -20.8%   -36.3%
   -25%     12%    4    50%    -10.2%    -3.7%   -36.3%
   -25%     20%    4    50%    -16.4%   -16.0%   -36.3%
-  -25%     30%    4    25%    -20.1%   -25.3%   -36.3%
+  -25%     30%    4    25%    -20.8%   -26.7%   -36.3%
   best so far: stop -10%, trail from +12% -> avg -4.8% per trade over n=4
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -108,7 +108,7 @@ last trades:
   Blep         $24.86 -> $25.90 (+4.2%)  trail  0.5h
   PMC          $24.92 -> $19.57 (-21.5%)  stop  0.5h
   qrBTC        $24.92 -> $22.33 (-10.4%)  stop  2.7h
-signals skipped by the sizer/risk rules: already_traded_token 13
+signals skipped by the sizer/risk rules: already_traded_token 14
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -123,7 +123,7 @@ last trades:
   QBTC         $25.00 -> $21.57 (-13.7%)  stop  0.3h
   QAURA        $24.83 -> $22.17 (-10.7%)  stop  0.5h
   P=NIS        $24.70 -> $21.26 (-13.9%)  stop  0.7h
-signals skipped by the sizer/risk rules: setup_rejected:dumping_now 4, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:dumping_now 5, setup_rejected:b_bundled 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
