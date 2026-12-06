@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-06 21:32 UTC
+Updated: 2026-12-06 21:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           10234
+pools seen           10292
 passed SCOUT         11
   killed by SCORE    0
   killed by AUDIT    5
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9907
-  few_unique_buyers             9676
-  liquidity_low                 9434
-  volume_below_liquidity        7272
-  sells_dominate                2991
-  wash_churn                    2575
-  overheated                     974
-  missing                        300
+  too_young                     9965
+  few_unique_buyers             9732
+  liquidity_low                 9472
+  volume_below_liquidity        7301
+  sells_dominate                3012
+  wash_churn                    2587
+  overheated                     976
+  missing                        319
   too_old                        272
   copy_trade                       7
 
-OUTCOMES (median price change from first sighting / first pass; 571 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 576 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -4.7%   +18.0%    +0.7%      -      17%
 SCOUT PASS, killed later      5   +13.1%   +42.5%   -99.9%      -      40%
-KILLED (tracked)           1229    +0.8%    -0.0%    -2.7%    +7.9%    24%
+KILLED (tracked)           1231    +0.8%    -0.0%    -2.7%    +7.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -112,7 +112,7 @@ last trades:
   qrBTC        $24.92 -> $22.33 (-10.4%)  stop  2.7h
   Blip         $24.52 -> $21.41 (-12.7%)  stop  0.2h
   QROLL        $24.36 -> $17.45 (-28.4%)  stop  0.5h
-signals skipped by the sizer/risk rules: already_traded_token 34
+signals skipped by the sizer/risk rules: already_traded_token 35
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
