@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-06 09:52 UTC
+Updated: 2026-12-06 10:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           6669
+pools seen           6722
 passed SCOUT         6
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     6400
-  few_unique_buyers             6317
-  liquidity_low                 6120
-  volume_below_liquidity        4701
-  sells_dominate                1960
-  wash_churn                    1823
-  overheated                     624
-  too_old                        230
+  too_young                     6452
+  few_unique_buyers             6368
+  liquidity_low                 6172
+  volume_below_liquidity        4751
+  sells_dominate                1989
+  wash_churn                    1830
+  overheated                     628
+  too_old                        231
   missing                        205
   copy_trade                       3
 
-OUTCOMES (median price change from first sighting / first pass; 351 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 357 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    -6.1%   +12.7%    -5.2%      -       0%
 SCOUT PASS, killed later      2   +10.9%   +33.3%  -100.0%      -      50%
-KILLED (tracked)            808    +0.4%    +0.0%    -0.7%      -      21%
+KILLED (tracked)            812    +0.4%    +0.0%    -0.7%      -      21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -49,12 +49,12 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       60    +12.2%    -13.8%       -      18%
-<15%       34    +24.2%     +3.0%       -       6%
+none       60    +12.8%    -13.8%       -      18%
+<15%       34    +24.8%     +3.0%       -       6%
 30%+        1    +23.8%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none       62     +3.3%     -1.0%       -      15%
-<20%       31    +32.1%    -69.1%       -      13%
+<20%       31    +32.2%    -69.1%       -      13%
 20%+        2    +28.6%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%       91    +23.3%     -0.3%       -      10%
@@ -74,7 +74,7 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     30%    4    25%    -17.9%   -20.8%   -36.3%
   -25%     12%    4    50%    -10.2%    -3.7%   -36.3%
   -25%     20%    4    50%    -16.4%   -16.0%   -36.3%
-  -25%     30%    4    50%    -12.5%   -14.0%   -36.3%
+  -25%     30%    4    50%    -13.6%   -14.0%   -36.3%
   best so far: stop -10%, trail from +12% -> avg -4.8% per trade over n=4
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -84,8 +84,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $490.40       $490.43       $484.96
-return                         -1.9%         -1.9%         -3.0%
+equity                       $490.40       $489.28       $484.96
+return                         -1.9%         -2.1%         -3.0%
 closed trades                      4             4             3
 win rate                         25%            0%           33%
 avg net / trade                -9.6%        -14.5%        -19.6%
@@ -114,13 +114,13 @@ signals skipped by the sizer/risk rules: already_traded_token 14
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $490.43 (-1.9%) | cash $461.09 | open 1 | max drawdown -2.6%
+equity $489.28 (-2.1%) | cash $461.09 | open 1 | max drawdown -2.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 4 | win 0/4 (0%) | avg net -14.5% | realized $-14.30 | expectancy $-3.57/trade
 exits: stop 4
   (n=4 < 100: noise, not evidence)
 open:
-  qrBTC        cost $24.61  now $29.34 (+19.2%)  held 0.2h
+  qrBTC        cost $24.61  now $28.19 (+14.5%)  held 0.4h
 last trades:
   QBTC         $25.00 -> $21.57 (-13.7%)  stop  0.3h
   QAURA        $24.83 -> $22.17 (-10.7%)  stop  0.5h
