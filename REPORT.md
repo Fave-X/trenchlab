@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-06 17:12 UTC
+Updated: 2026-12-06 17:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8872
+pools seen           8912
 passed SCOUT         11
   killed by SCORE    0
   killed by AUDIT    5
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8564
-  few_unique_buyers             8405
-  liquidity_low                 8159
-  volume_below_liquidity        6268
-  sells_dominate                2601
-  wash_churn                    2289
-  overheated                     822
-  missing                        277
-  too_old                        262
+  too_young                     8603
+  few_unique_buyers             8442
+  liquidity_low                 8187
+  volume_below_liquidity        6293
+  sells_dominate                2612
+  wash_churn                    2290
+  overheated                     828
+  missing                        286
+  too_old                        263
   copy_trade                       4
 
-OUTCOMES (median price change from first sighting / first pass; 481 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 482 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -4.7%   +16.6%    -5.2%      -      17%
-SCOUT PASS, killed later      5   +13.1%   +42.5%  -100.0%      -      20%
-KILLED (tracked)           1049    +0.7%    +0.0%    -1.0%    +9.5%    23%
+SCOUT PASS, killed later      5   +13.1%   +42.5%    +6.4%      -      20%
+KILLED (tracked)           1054    +0.7%    +0.0%    -1.0%    +9.5%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -43,24 +43,24 @@ volume_below_liquidity          1       -         -       0%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+         4     +2.4%       -       0%
+80+         4    +57.7%       -       0%
 70-79       4    +34.9%       -       0%
 60-69       3    -37.2%       -      67%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       67    +13.7%    -13.2%    -82.7%    24%
-<15%       43    +25.6%     +3.0%     +6.2%     7%
+none       72     +9.8%     -1.0%    -32.4%    22%
+<15%       44    +25.6%     +3.0%     +6.2%     7%
 30%+        2    +23.8%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       69     +3.5%     +0.0%     +4.5%    17%
-<20%       40    +32.2%    -69.1%       -      18%
+none       74     +1.5%     +0.1%     +3.9%    16%
+<20%       41    +32.2%    -69.1%       -      17%
 20%+        3    +28.6%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      108    +23.8%     +0.0%     +4.5%    14%
+<20%      114    +22.6%     +0.4%     +3.9%    13%
 20-40%      4    -99.6%    -99.6%       -     100%
-tokens analysed: 102 | helius credits today: 3349/25000
+tokens analysed: 104 | helius credits today: 3470/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -111,7 +111,7 @@ last trades:
   qrBTC        $24.92 -> $22.33 (-10.4%)  stop  2.7h
   Blip         $24.52 -> $21.41 (-12.7%)  stop  0.2h
   QROLL        $24.36 -> $17.45 (-28.4%)  stop  0.5h
-signals skipped by the sizer/risk rules: already_traded_token 20
+signals skipped by the sizer/risk rules: already_traded_token 22
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
