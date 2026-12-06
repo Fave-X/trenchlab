@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-06 16:32 UTC
+Updated: 2026-12-06 16:41 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8703
-passed SCOUT         9
+pools seen           8743
+passed SCOUT         10
   killed by SCORE    0
   killed by AUDIT    4
-FINAL PASS           5
+FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8396
-  few_unique_buyers             8244
-  liquidity_low                 8014
-  volume_below_liquidity        6153
-  sells_dominate                2542
-  wash_churn                    2267
-  overheated                     812
+  too_young                     8436
+  few_unique_buyers             8281
+  liquidity_low                 8052
+  volume_below_liquidity        6183
+  sells_dominate                2555
+  wash_churn                    2274
+  overheated                     816
   too_old                        262
   missing                        260
   copy_trade                       4
 
 OUTCOMES (median price change from first sighting / first pass; 473 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    5    -6.0%   +16.6%    -5.2%      -       0%
+FINAL PASS                    6    -6.0%   +16.6%    -5.2%      -       0%
 SCOUT PASS, killed later      4   +14.2%   +45.1%  -100.0%      -      25%
-KILLED (tracked)           1033    +0.7%    +0.0%    -1.0%    +9.5%    23%
+KILLED (tracked)           1037    +0.7%    +0.0%    -1.0%    +9.5%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -43,21 +43,21 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         2     +2.4%       -       0%
-70-79       4    +34.9%       -       0%
+70-79       5    +34.9%       -       0%
 60-69       3    -37.2%       -      33%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       67    +16.6%    -13.0%    -82.7%    21%
+none       67    +13.7%    -13.0%    -82.7%    21%
 <15%       42    +25.6%     +2.9%     +6.2%     7%
 30%+        2    +23.8%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       69     +5.0%     +0.0%     +4.5%    16%
+none       69     +3.5%     +0.0%     +4.5%    16%
 <20%       39    +32.2%    -69.1%       -      15%
 20%+        3    +28.6%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      107    +23.6%     +0.0%     +4.5%    12%
+<20%      107    +23.8%     +0.0%     +4.5%    12%
 20-40%      4    -99.6%    -99.6%       -     100%
 tokens analysed: 101 | helius credits today: 3250/25000
 
@@ -91,18 +91,20 @@ win rate                         20%            0%           25%
 avg net / trade               -10.2%        -13.6%        -20.4%
 expectancy $/trade            $-2.54        $-3.37        $-5.14
 max drawdown                   -3.3%         -3.8%         -5.3%
-open now                           0             0             0
+open now                           1             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $487.29 (-2.5%) | cash $487.29 | open 0 | max drawdown -3.3%
+equity $487.29 (-2.5%) | cash $462.93 | open 1 | max drawdown -3.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 5 | win 1/5 (20%) | avg net -10.2% | realized $-12.71 | expectancy $-2.54/trade
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
+open:
+  QROLL        cost $24.36  now $24.36 (+0.0%)  held 0.0h
 last trades:
   MEMESTONK    $25.00 -> $22.29 (-10.8%)  stop  0.2h
   Blep         $24.86 -> $25.90 (+4.2%)  trail  0.5h
