@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-06 13:32 UTC
+Updated: 2026-12-06 13:41 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           7780
+pools seen           7836
 passed SCOUT         6
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     7493
-  few_unique_buyers             7376
-  liquidity_low                 7146
-  volume_below_liquidity        5487
-  sells_dominate                2266
-  wash_churn                    2103
-  overheated                     726
-  too_old                        244
-  missing                        241
+  too_young                     7548
+  few_unique_buyers             7428
+  liquidity_low                 7199
+  volume_below_liquidity        5525
+  sells_dominate                2283
+  wash_churn                    2118
+  overheated                     736
+  too_old                        245
+  missing                        243
   copy_trade                       4
 
 OUTCOMES (median price change from first sighting / first pass; 410 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    -6.1%   +12.7%    -5.2%      -       0%
 SCOUT PASS, killed later      2   +10.9%   +33.3%  -100.0%      -      50%
-KILLED (tracked)            932    +0.6%    +0.0%    -0.6%    +7.8%    21%
+KILLED (tracked)            935    +0.6%    +0.0%    -0.6%    +7.9%    21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -125,7 +125,7 @@ last trades:
   P=NIS        $24.70 -> $21.26 (-13.9%)  stop  0.7h
   PMC          $24.52 -> $19.75 (-19.4%)  stop  1.2h
   qrBTC        $24.61 -> $22.05 (-10.4%)  stop  1.5h
-signals skipped by the sizer/risk rules: setup_rejected:dumping_now 5, setup_rejected:b_bundled 2, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:dumping_now 5, setup_rejected:b_bundled 2, setup_rejected:sellers_dominate_now 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
