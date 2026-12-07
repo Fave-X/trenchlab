@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 19:42 UTC
+Updated: 2026-12-07 19:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           16904
+pools seen           16948
 passed SCOUT         27
   killed by SCORE    2
   killed by AUDIT    13
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    16439
-  few_unique_buyers            15947
-  liquidity_low                15696
-  volume_below_liquidity       12047
-  sells_dominate                5071
-  wash_churn                    4013
-  overheated                    1597
+  too_young                    16483
+  few_unique_buyers            15991
+  liquidity_low                15740
+  volume_below_liquidity       12079
+  sells_dominate                5085
+  wash_churn                    4025
+  overheated                    1599
   missing                        439
   too_old                        365
   copy_trade                      14
 
-OUTCOMES (median price change from first sighting / first pass; 972 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 980 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    -4.7%    +2.3%   -12.7%   -96.7%    67%
 SCOUT PASS, killed later     15   +10.1%   +31.5%   +19.2%      -      20%
-KILLED (tracked)           2015    +1.4%    -0.2%   -13.5%    +8.7%    25%
+KILLED (tracked)           2019    +1.4%    -0.2%   -13.8%    +8.7%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -63,7 +63,7 @@ none      143     +1.1%     -0.2%     +2.3%    20%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      235    +20.7%     -1.0%     +2.3%    20%
 20-40%      4    -99.6%    -99.6%       -     100%
-tokens analysed: 221 | helius credits today: 5559/25000
+tokens analysed: 221 | helius credits today: 5639/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -88,8 +88,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $446.83       $484.66       $441.69
-return                        -10.6%         -3.1%        -11.7%
+equity                       $446.83       $482.77       $441.69
+return                        -10.6%         -3.4%        -11.7%
 closed trades                     10            11            15
 win rate                         20%           27%           20%
 avg net / trade               -22.2%         -5.6%        -16.3%
@@ -122,13 +122,13 @@ signals skipped by the sizer/risk rules: already_traded_token 58, daily_loss_lim
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $484.66 (-3.1%) | cash $460.43 | open 1 | max drawdown -5.4%
+equity $482.77 (-3.4%) | cash $460.43 | open 1 | max drawdown -5.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 11 | win 3/11 (27%) | avg net -5.6% | realized $-15.34 | expectancy $-1.39/trade
 exits: stop 8, trail 3
   (n=11 < 100: noise, not evidence)
 open:
-  SANTAHAT     cost $24.23  now $24.23 (+0.0%)  held 0.0h
+  SANTAHAT     cost $24.23  now $22.34 (-7.8%)  held 0.2h
 last trades:
   PMC          $24.52 -> $19.75 (-19.4%)  stop  1.2h
   qrBTC        $24.61 -> $22.05 (-10.4%)  stop  1.5h
