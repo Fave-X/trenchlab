@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 18:52 UTC
+Updated: 2026-12-07 19:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           16695
+pools seen           16749
 passed SCOUT         26
   killed by SCORE    2
   killed by AUDIT    12
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    16231
-  few_unique_buyers            15755
-  liquidity_low                15494
-  volume_below_liquidity       11908
-  sells_dominate                5015
-  wash_churn                    3954
-  overheated                    1569
+  too_young                    16285
+  few_unique_buyers            15804
+  liquidity_low                15546
+  volume_below_liquidity       11941
+  sells_dominate                5028
+  wash_churn                    3966
+  overheated                    1577
   missing                        437
   too_old                        365
   copy_trade                      14
 
-OUTCOMES (median price change from first sighting / first pass; 959 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 964 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    -4.7%    +2.3%   -12.7%   -96.7%    67%
 SCOUT PASS, killed later     14    +9.5%   +29.8%   +19.2%      -      21%
-KILLED (tracked)           1991    +1.4%    -0.2%   -13.8%    +8.7%    25%
+KILLED (tracked)           2001    +1.4%    -0.2%   -13.8%    +8.7%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -116,7 +116,7 @@ last trades:
   BITCOINER    $23.51 -> $19.35 (-17.7%)  stop  0.2h
   SATINU       $23.30 -> $24.10 (+3.4%)  trail  1.3h
   BI           $23.34 -> $3.40 (-85.4%)  stop  0.7h
-signals skipped by the sizer/risk rules: already_traded_token 58, daily_loss_limit 15
+signals skipped by the sizer/risk rules: already_traded_token 58, daily_loss_limit 16
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
