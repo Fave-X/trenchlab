@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 10:12 UTC
+Updated: 2026-12-07 10:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           14126
+pools seen           14166
 passed SCOUT         23
   killed by SCORE    2
   killed by AUDIT    10
 FINAL PASS           11
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    13711
-  few_unique_buyers            13311
-  liquidity_low                13093
-  volume_below_liquidity       10081
-  sells_dominate                4219
-  wash_churn                    3453
-  overheated                    1349
+  too_young                    13751
+  few_unique_buyers            13349
+  liquidity_low                13132
+  volume_below_liquidity       10104
+  sells_dominate                4228
+  wash_churn                    3463
+  overheated                    1352
   missing                        372
   too_old                        332
   copy_trade                      12
 
-OUTCOMES (median price change from first sighting / first pass; 791 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 793 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   11    -3.4%    +8.8%    -6.9%   -96.9%    64%
 SCOUT PASS, killed later     12   +11.6%   +37.0%   +75.7%      -      25%
-KILLED (tracked)           1692    +1.2%    -0.1%    -8.6%    +9.3%    26%
+KILLED (tracked)           1699    +1.2%    -0.1%    -8.7%    +9.3%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -136,7 +136,7 @@ last trades:
   BITCOINER    $23.77 -> $21.37 (-10.1%)  stop  0.3h
   SATINU       $23.77 -> $25.74 (+8.3%)  trail  0.5h
   MEME         $23.75 -> $32.44 (+36.6%)  trail  1.2h
-signals skipped by the sizer/risk rules: setup_rejected:dumping_now 10, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 4, setup_rejected:volume_dried_up 2, setup_rejected:b_bundled 2, max_open_positions 2
+signals skipped by the sizer/risk rules: setup_rejected:dumping_now 10, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 4, setup_rejected:volume_dried_up 2, setup_rejected:b_bundled 2, max_open_positions 2, setup_rejected:few_buyers_now 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
