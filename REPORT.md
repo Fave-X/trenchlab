@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 14:52 UTC
+Updated: 2026-12-07 15:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           15482
+pools seen           15521
 passed SCOUT         24
   killed by SCORE    2
   killed by AUDIT    11
 FINAL PASS           11
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    15051
-  few_unique_buyers            14593
-  liquidity_low                14355
-  volume_below_liquidity       11036
-  sells_dominate                4636
-  wash_churn                    3729
-  overheated                    1463
+  too_young                    15090
+  few_unique_buyers            14631
+  liquidity_low                14394
+  volume_below_liquidity       11066
+  sells_dominate                4646
+  wash_churn                    3739
+  overheated                    1468
   missing                        413
   too_old                        344
   copy_trade                      13
 
-OUTCOMES (median price change from first sighting / first pass; 874 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 876 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   11    -3.4%    +8.8%   -12.7%   -96.9%    73%
+FINAL PASS                   11    -3.4%    +8.8%   -12.7%   -94.0%    73%
 SCOUT PASS, killed later     13   +10.1%   +31.5%   +19.2%      -      23%
-KILLED (tracked)           1851    +1.3%    -0.2%   -10.7%    +9.3%    25%
+KILLED (tracked)           1853    +1.3%    -0.2%   -10.8%    +9.3%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,7 +45,7 @@ sells_dominate                  1    +37.6%       -       0%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+        11    -18.2%    -93.9%    36%
+80+        11    -18.2%    +33.3%    36%
 70-79       7     +0.0%    -94.0%    43%
 60-69       4    -66.4%    -99.8%   100%
 <60         2    +95.7%       -       0%
@@ -53,7 +53,7 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      136    +16.6%     -2.3%     -1.7%    22%
+none      136    +16.6%     -2.3%     +1.4%    22%
 <15%       81    +26.6%     +1.5%     +5.1%    20%
 30%+        4    -37.4%       -         -      25%
 bundled     n   +1h med   +4h med  +24h med   rug%
