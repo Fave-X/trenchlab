@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-07 19:52 UTC
+Updated: 2026-12-07 20:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           16948
+pools seen           17006
 passed SCOUT         27
   killed by SCORE    2
   killed by AUDIT    13
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    16483
-  few_unique_buyers            15991
-  liquidity_low                15740
-  volume_below_liquidity       12079
-  sells_dominate                5085
-  wash_churn                    4025
-  overheated                    1599
+  too_young                    16540
+  few_unique_buyers            16044
+  liquidity_low                15796
+  volume_below_liquidity       12119
+  sells_dominate                5093
+  wash_churn                    4043
+  overheated                    1605
   missing                        439
   too_old                        365
   copy_trade                      14
 
-OUTCOMES (median price change from first sighting / first pass; 980 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1008 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    -4.7%    +2.3%   -12.7%   -96.7%    67%
 SCOUT PASS, killed later     15   +10.1%   +31.5%   +19.2%      -      20%
-KILLED (tracked)           2019    +1.4%    -0.2%   -13.8%    +8.7%    25%
+KILLED (tracked)           2025    +1.4%    -0.2%   -13.8%    +8.7%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      51    -99.6%       -      29%
-wash_churn                     23    -99.9%       -       9%
+wash_churn                     24    -99.9%       -       8%
 copy_trade                     14    -38.2%       -       0%
 too_old                        10     -2.3%    -31.0%     0%
 liquidity_low                   7     -6.0%       -      71%
@@ -53,17 +53,17 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      148    +13.2%     -2.4%     -1.7%    22%
+none      150    +13.2%     -2.4%     -1.7%    22%
 <15%       85    +25.5%     +0.9%     +5.1%    20%
 30%+        6     -0.3%    -98.6%       -      17%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      143     +1.1%     -0.2%     +2.3%    20%
-<20%       90    +30.6%    -71.4%    -94.0%    22%
+none      144     +1.1%     -0.2%     +2.3%    20%
+<20%       91    +30.6%    -71.4%    -94.0%    22%
 20%+        6    -37.4%    -99.2%       -      33%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      235    +20.7%     -1.0%     +2.3%    20%
+<20%      237    +20.7%     -1.0%     +2.3%    20%
 20-40%      4    -99.6%    -99.6%       -     100%
-tokens analysed: 221 | helius credits today: 5639/25000
+tokens analysed: 223 | helius credits today: 5773/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -88,14 +88,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $446.83       $482.77       $441.69
-return                        -10.6%         -3.4%        -11.7%
-closed trades                     10            11            15
-win rate                         20%           27%           20%
-avg net / trade               -22.2%         -5.6%        -16.3%
-expectancy $/trade            $-5.32        $-1.39        $-3.89
+equity                       $446.83       $478.53       $441.69
+return                        -10.6%         -4.3%        -11.7%
+closed trades                     10            12            15
+win rate                         20%           25%           20%
+avg net / trade               -22.2%         -7.2%        -16.3%
+expectancy $/trade            $-5.32        $-1.79        $-3.89
 max drawdown                  -11.3%         -5.4%        -11.7%
-open now                           0             1             0
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -122,15 +122,12 @@ signals skipped by the sizer/risk rules: already_traded_token 58, daily_loss_lim
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $482.77 (-3.4%) | cash $460.43 | open 1 | max drawdown -5.4%
+equity $478.53 (-4.3%) | cash $478.53 | open 0 | max drawdown -5.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 11 | win 3/11 (27%) | avg net -5.6% | realized $-15.34 | expectancy $-1.39/trade
-exits: stop 8, trail 3
-  (n=11 < 100: noise, not evidence)
-open:
-  SANTAHAT     cost $24.23  now $22.34 (-7.8%)  held 0.2h
+closed 12 | win 3/12 (25%) | avg net -7.2% | realized $-21.47 | expectancy $-1.79/trade
+exits: stop 9, trail 3
+  (n=12 < 100: noise, not evidence)
 last trades:
-  PMC          $24.52 -> $19.75 (-19.4%)  stop  1.2h
   qrBTC        $24.61 -> $22.05 (-10.4%)  stop  1.5h
   WBTC         $24.16 -> $19.06 (-21.1%)  stop  0.3h
   BI           $23.90 -> $21.27 (-11.0%)  stop  0.5h
@@ -138,6 +135,7 @@ last trades:
   SATINU       $23.77 -> $25.74 (+8.3%)  trail  0.5h
   MEME         $23.75 -> $32.44 (+36.6%)  trail  1.2h
   Poppy        $24.18 -> $25.18 (+4.1%)  trail  0.5h
+  SANTAHAT     $24.23 -> $18.10 (-25.3%)  stop  0.3h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 12, setup_rejected:dumping_now 12, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 4, setup_rejected:volume_dried_up 2, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
