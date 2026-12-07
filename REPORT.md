@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 05:32 UTC
+Updated: 2026-12-07 05:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           12647
+pools seen           12697
 passed SCOUT         20
   killed by SCORE    2
   killed by AUDIT    9
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    12258
-  few_unique_buyers            11943
-  liquidity_low                11685
-  volume_below_liquidity        9043
-  sells_dominate                3788
-  wash_churn                    3097
-  overheated                    1196
+  too_young                    12308
+  few_unique_buyers            11988
+  liquidity_low                11734
+  volume_below_liquidity        9077
+  sells_dominate                3802
+  wash_churn                    3115
+  overheated                    1200
   missing                        361
   too_old                        318
   copy_trade                      11
 
-OUTCOMES (median price change from first sighting / first pass; 716 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 718 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    9    -6.0%    +8.8%    -6.9%   -94.0%    67%
-SCOUT PASS, killed later     11   +13.1%   +47.8%    +6.5%      -      18%
-KILLED (tracked)           1508    +0.9%    -0.0%    -5.3%   +10.0%    26%
+FINAL PASS                    9    -6.0%    +8.8%    -6.9%   -96.9%    67%
+SCOUT PASS, killed later     11   +13.1%   +45.1%    +6.5%      -      18%
+KILLED (tracked)           1516    +0.9%    -0.1%    -6.9%   +10.0%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -37,7 +37,7 @@ too_young                      40    -99.6%       -      25%
 wash_churn                     18    -99.9%       -      11%
 copy_trade                     11    -38.2%       -       0%
 too_old                         8     -1.5%    -66.9%     0%
-liquidity_low                   5     +2.1%       -      60%
+liquidity_low                   5    -42.6%       -      60%
 volume_below_liquidity          1    +12.0%       -     100%
 overheated                      1       -         -       0%
 
@@ -52,17 +52,17 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      110    +16.5%     -2.8%     +1.4%    22%
+none      110    +19.3%     -2.8%    -32.0%    22%
 <15%       69    +25.6%     +2.0%     +5.1%    19%
 30%+        2    +23.8%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      107     +1.6%     -0.1%     +2.3%    20%
+none      107     +2.4%     -0.1%     +2.2%    20%
 <20%       70    +31.6%    -98.5%    -94.0%    21%
 20%+        4    +23.8%    -99.7%       -      25%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      177    +24.0%     -0.6%     +2.2%    19%
+<20%      177    +23.8%     -0.6%     +2.0%    19%
 20-40%      4    -99.6%    -99.6%       -     100%
-tokens analysed: 165 | helius credits today: 1697/25000
+tokens analysed: 165 | helius credits today: 1726/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -115,7 +115,7 @@ last trades:
   QROLL        $24.36 -> $17.45 (-28.4%)  stop  0.5h
   WBTC         $24.02 -> $13.76 (-42.7%)  stop  0.2h
   BITCOINER    $23.51 -> $19.35 (-17.7%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 50, daily_loss_limit 6
+signals skipped by the sizer/risk rules: already_traded_token 51, daily_loss_limit 6
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
