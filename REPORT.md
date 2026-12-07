@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 09:02 UTC
+Updated: 2026-12-07 09:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           13755
+pools seen           13809
 passed SCOUT         23
   killed by SCORE    2
   killed by AUDIT    10
 FINAL PASS           11
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    13347
-  few_unique_buyers            12972
-  liquidity_low                12737
-  volume_below_liquidity        9821
-  sells_dominate                4112
-  wash_churn                    3363
-  overheated                    1316
+  too_young                    13400
+  few_unique_buyers            13019
+  liquidity_low                12789
+  volume_below_liquidity        9861
+  sells_dominate                4127
+  wash_churn                    3378
+  overheated                    1319
   missing                        368
-  too_old                        329
+  too_old                        330
   copy_trade                      12
 
-OUTCOMES (median price change from first sighting / first pass; 772 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 774 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   11    -3.4%    +8.8%   -12.7%   -96.9%    64%
 SCOUT PASS, killed later     12   +11.6%   +37.0%   +75.7%      -      17%
-KILLED (tracked)           1649    +1.2%    -0.1%    -7.6%    +9.1%    26%
+KILLED (tracked)           1657    +1.2%    -0.1%    -7.8%    +9.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -88,8 +88,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $446.83       $491.54       $453.88
-return                        -10.6%         -1.7%         -9.2%
+equity                       $446.83       $488.55       $453.88
+return                        -10.6%         -2.3%         -9.2%
 closed trades                     10             9            13
 win rate                         20%           11%           23%
 avg net / trade               -22.2%        -11.4%        -14.6%
@@ -122,13 +122,13 @@ signals skipped by the sizer/risk rules: already_traded_token 56, daily_loss_lim
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $491.54 (-1.7%) | cash $451.23 | open 1 | max drawdown -5.4%
+equity $488.55 (-2.3%) | cash $451.23 | open 1 | max drawdown -5.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 9 | win 1/9 (11%) | avg net -11.4% | realized $-25.02 | expectancy $-2.78/trade
 exits: stop 8, trail 1
   (n=9 < 100: noise, not evidence)
 open:
-  MEME         cost $23.75  now $40.32 (+69.8%)  held 0.7h
+  MEME         cost $23.75  now $37.32 (+57.2%)  held 0.9h
 last trades:
   QAURA        $24.83 -> $22.17 (-10.7%)  stop  0.5h
   P=NIS        $24.70 -> $21.26 (-13.9%)  stop  0.7h
