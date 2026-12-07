@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 18:02 UTC
+Updated: 2026-12-07 18:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           16444
+pools seen           16486
 passed SCOUT         26
   killed by SCORE    2
   killed by AUDIT    12
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    15984
-  few_unique_buyers            15514
-  liquidity_low                15259
-  volume_below_liquidity       11745
-  sells_dominate                4937
-  wash_churn                    3915
-  overheated                    1551
+  too_young                    16024
+  few_unique_buyers            15555
+  liquidity_low                15300
+  volume_below_liquidity       11782
+  sells_dominate                4945
+  wash_churn                    3918
+  overheated                    1554
   missing                        430
-  too_old                        364
+  too_old                        365
   copy_trade                      14
 
-OUTCOMES (median price change from first sighting / first pass; 949 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 952 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    -4.7%    +8.8%   -12.7%   -96.7%    67%
 SCOUT PASS, killed later     14    +9.5%   +29.8%   +19.2%      -      21%
-KILLED (tracked)           1966    +1.4%    -0.2%   -13.0%    +9.1%    25%
+KILLED (tracked)           1970    +1.4%    -0.2%   -13.0%    +9.1%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -55,13 +55,13 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      144    +16.0%     -2.4%     -1.7%    22%
 <15%       83    +25.6%     +1.5%     +5.1%    20%
-30%+        6    -37.4%    -98.6%       -      17%
+30%+        6     -0.3%    -98.6%       -      17%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      140     +1.5%     -0.2%     +2.3%    20%
+none      140     +1.3%     -0.2%     +2.3%    20%
 <20%       87    +30.6%    -71.1%    -94.0%    23%
 20%+        6    -37.4%    -99.2%       -      33%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      229    +21.6%     -1.0%     +2.3%    20%
+<20%      229    +21.3%     -1.0%     +2.3%    20%
 20-40%      4    -99.6%    -99.6%       -     100%
 tokens analysed: 215 | helius credits today: 5149/25000
 
@@ -88,8 +88,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $446.83       $483.67       $441.69
-return                        -10.6%         -3.3%        -11.7%
+equity                       $446.83       $489.58       $441.69
+return                        -10.6%         -2.1%        -11.7%
 closed trades                     10            10            15
 win rate                         20%           20%           20%
 avg net / trade               -22.2%         -6.6%        -16.3%
@@ -116,19 +116,19 @@ last trades:
   BITCOINER    $23.51 -> $19.35 (-17.7%)  stop  0.2h
   SATINU       $23.30 -> $24.10 (+3.4%)  trail  1.3h
   BI           $23.34 -> $3.40 (-85.4%)  stop  0.7h
-signals skipped by the sizer/risk rules: already_traded_token 58, daily_loss_limit 10
+signals skipped by the sizer/risk rules: already_traded_token 58, daily_loss_limit 11
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $483.67 (-3.3%) | cash $459.49 | open 1 | max drawdown -5.4%
+equity $489.58 (-2.1%) | cash $459.49 | open 1 | max drawdown -5.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 10 | win 2/10 (20%) | avg net -6.6% | realized $-16.33 | expectancy $-1.63/trade
 exits: stop 8, trail 2
   (n=10 < 100: noise, not evidence)
 open:
-  Poppy        cost $24.18  now $24.18 (+0.0%)  held 0.0h
+  Poppy        cost $24.18  now $30.09 (+24.4%)  held 0.2h
 last trades:
   P=NIS        $24.70 -> $21.26 (-13.9%)  stop  0.7h
   PMC          $24.52 -> $19.75 (-19.4%)  stop  1.2h
