@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 19:02 UTC
+Updated: 2026-12-07 19:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           16749
+pools seen           16793
 passed SCOUT         26
   killed by SCORE    2
   killed by AUDIT    12
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    16285
-  few_unique_buyers            15804
-  liquidity_low                15546
-  volume_below_liquidity       11941
-  sells_dominate                5028
-  wash_churn                    3966
-  overheated                    1577
-  missing                        437
+  too_young                    16329
+  few_unique_buyers            15845
+  liquidity_low                15587
+  volume_below_liquidity       11972
+  sells_dominate                5043
+  wash_churn                    3976
+  overheated                    1581
+  missing                        439
   too_old                        365
   copy_trade                      14
 
-OUTCOMES (median price change from first sighting / first pass; 964 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 971 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    -4.7%    +2.3%   -12.7%   -96.7%    67%
 SCOUT PASS, killed later     14    +9.5%   +29.8%   +19.2%      -      21%
-KILLED (tracked)           2001    +1.4%    -0.2%   -13.8%    +8.7%    25%
+KILLED (tracked)           2005    +1.4%    -0.2%   -14.1%    +8.7%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -37,7 +37,7 @@ too_young                      51    -99.6%       -      29%
 wash_churn                     22    -99.9%       -       9%
 copy_trade                     14    -38.2%       -       0%
 too_old                        10     -2.3%    -31.0%     0%
-liquidity_low                   7     -6.0%       -      57%
+liquidity_low                   7     -6.0%       -      71%
 volume_below_liquidity          3    +12.0%       -      67%
 overheated                      1       -         -       0%
 sells_dominate                  1    +37.6%       -       0%
