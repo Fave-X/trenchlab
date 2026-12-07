@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-07 19:12 UTC
+Updated: 2026-12-07 19:36 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           16793
-passed SCOUT         26
+pools seen           16843
+passed SCOUT         27
   killed by SCORE    2
-  killed by AUDIT    12
+  killed by AUDIT    13
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    16329
-  few_unique_buyers            15845
-  liquidity_low                15587
-  volume_below_liquidity       11972
-  sells_dominate                5043
-  wash_churn                    3976
-  overheated                    1581
+  too_young                    16378
+  few_unique_buyers            15888
+  liquidity_low                15635
+  volume_below_liquidity       12006
+  sells_dominate                5051
+  wash_churn                    3992
+  overheated                    1590
   missing                        439
   too_old                        365
   copy_trade                      14
@@ -27,14 +27,14 @@ top kill reasons at first sighting (a pool can have several):
 OUTCOMES (median price change from first sighting / first pass; 971 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    -4.7%    +2.3%   -12.7%   -96.7%    67%
-SCOUT PASS, killed later     14    +9.5%   +29.8%   +19.2%      -      21%
-KILLED (tracked)           2005    +1.4%    -0.2%   -14.1%    +8.7%    25%
+SCOUT PASS, killed later     15   +10.1%   +31.5%   +19.2%      -      20%
+KILLED (tracked)           2010    +1.4%    -0.2%   -13.2%    +8.7%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      51    -99.6%       -      29%
-wash_churn                     22    -99.9%       -       9%
+wash_churn                     23    -99.9%       -       9%
 copy_trade                     14    -38.2%       -       0%
 too_old                        10     -2.3%    -31.0%     0%
 liquidity_low                   7     -6.0%       -      71%
@@ -46,24 +46,24 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        12    -18.2%    +33.3%    33%
-70-79       8     +0.0%    -96.7%    38%
+70-79       9     +0.0%    -96.7%    33%
 60-69       4    -66.4%    -99.8%   100%
 <60         2    +95.7%       -       0%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      146    +13.7%     -2.4%     -1.7%    23%
-<15%       84    +25.5%     +0.9%     +5.1%    20%
+none      148    +13.2%     -2.4%     -1.7%    22%
+<15%       85    +25.5%     +0.9%     +5.1%    20%
 30%+        6     -0.3%    -98.6%       -      17%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      142     +1.1%     -0.2%     +2.3%    20%
-<20%       88    +30.6%    -71.4%    -94.0%    23%
+none      143     +1.1%     -0.2%     +2.3%    20%
+<20%       90    +30.6%    -71.4%    -94.0%    22%
 20%+        6    -37.4%    -99.2%       -      33%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      232    +20.4%     -1.0%     +2.3%    20%
+<20%      235    +20.7%     -1.0%     +2.3%    20%
 20-40%      4    -99.6%    -99.6%       -     100%
-tokens analysed: 218 | helius credits today: 5384/25000
+tokens analysed: 221 | helius credits today: 5559/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -136,7 +136,7 @@ last trades:
   SATINU       $23.77 -> $25.74 (+8.3%)  trail  0.5h
   MEME         $23.75 -> $32.44 (+36.6%)  trail  1.2h
   Poppy        $24.18 -> $25.18 (+4.1%)  trail  0.5h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 12, setup_rejected:dumping_now 11, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 4, setup_rejected:volume_dried_up 2, setup_rejected:b_bundled 2, max_open_positions 2
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 12, setup_rejected:dumping_now 12, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 4, setup_rejected:volume_dried_up 2, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
