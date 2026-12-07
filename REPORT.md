@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 00:02 UTC
+Updated: 2026-12-07 00:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11022
+pools seen           11068
 passed SCOUT         14
   killed by SCORE    0
   killed by AUDIT    6
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    10667
-  few_unique_buyers            10410
-  liquidity_low                10155
-  volume_below_liquidity        7847
-  sells_dominate                3227
-  wash_churn                    2695
-  overheated                    1038
-  missing                        334
-  too_old                        295
+  too_young                    10710
+  few_unique_buyers            10453
+  liquidity_low                10198
+  volume_below_liquidity        7879
+  sells_dominate                3246
+  wash_churn                    2707
+  overheated                    1042
+  missing                        335
+  too_old                        298
   copy_trade                      10
 
-OUTCOMES (median price change from first sighting / first pass; 622 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 632 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    8    -4.7%   +16.6%    +0.7%   -94.0%    50%
+FINAL PASS                    8    -4.7%   +12.7%    +0.7%   -94.0%    50%
 SCOUT PASS, killed later      6   +14.2%   +42.5%   -99.9%      -      33%
-KILLED (tracked)           1322    +0.7%    +0.0%    -3.6%   +10.0%    24%
+KILLED (tracked)           1328    +0.7%    +0.0%    -3.9%   +10.4%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -38,7 +38,7 @@ wash_churn                     16    -11.5%       -       6%
 copy_trade                     10    -56.2%       -       0%
 too_old                         6     -0.6%    -66.9%     0%
 liquidity_low                   3    -42.6%       -      67%
-volume_below_liquidity          1    +12.0%       -       0%
+volume_below_liquidity          1    +12.0%       -     100%
 overheated                      1       -         -       0%
 
 SCORE CHECK: scout passers by score (higher buckets should do better;
@@ -51,15 +51,15 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       90    +13.7%     -2.0%     +1.5%    21%
-<15%       58    +24.8%     +3.0%     +6.2%    19%
+none       90    +13.2%     -2.0%     +1.5%    21%
+<15%       58    +24.8%     +3.0%     +6.2%    21%
 30%+        2    +23.8%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       91     +1.6%     +0.0%     +2.3%    18%
-<20%       55    +30.9%    -70.7%    -94.0%    24%
+none       91     +1.5%     +0.0%     +2.3%    18%
+<20%       55    +30.9%    -70.7%    -94.0%    25%
 20%+        4    +23.8%       -         -      25%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      146    +22.6%     +0.0%     +2.3%    18%
+<20%      146    +22.0%     +0.0%     +2.3%    18%
 20-40%      4    -99.6%    -99.6%       -     100%
 tokens analysed: 136 | helius credits today: 47/25000
 
@@ -86,27 +86,25 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $480.38       $483.14       $461.35
-return                         -3.9%         -3.4%         -7.7%
-closed trades                      6             5            11
-win rate                         17%            0%           27%
-avg net / trade               -13.3%        -13.6%        -14.3%
-expectancy $/trade            $-3.27        $-3.37        $-3.51
-max drawdown                   -4.6%         -3.8%         -7.7%
-open now                           1             0             0
+equity                       $470.13       $483.14       $461.35
+return                         -6.0%         -3.4%         -7.7%
+closed trades                      7             5            11
+win rate                         14%            0%           27%
+avg net / trade               -17.5%        -13.6%        -14.3%
+expectancy $/trade            $-4.27        $-3.37        $-3.51
+max drawdown                   -6.7%         -3.8%         -7.7%
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $480.38 (-3.9%) | cash $456.36 | open 1 | max drawdown -4.6%
+equity $470.13 (-6.0%) | cash $470.13 | open 0 | max drawdown -6.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 6 | win 1/6 (17%) | avg net -13.3% | realized $-19.62 | expectancy $-3.27/trade
-exits: stop 5, trail 1
-  (n=6 < 100: noise, not evidence)
-open:
-  WBTC         cost $24.02  now $24.02 (+0.0%)  held 0.0h
+closed 7 | win 1/7 (14%) | avg net -17.5% | realized $-29.87 | expectancy $-4.27/trade
+exits: stop 6, trail 1
+  (n=7 < 100: noise, not evidence)
 last trades:
   MEMESTONK    $25.00 -> $22.29 (-10.8%)  stop  0.2h
   Blep         $24.86 -> $25.90 (+4.2%)  trail  0.5h
@@ -114,7 +112,8 @@ last trades:
   qrBTC        $24.92 -> $22.33 (-10.4%)  stop  2.7h
   Blip         $24.52 -> $21.41 (-12.7%)  stop  0.2h
   QROLL        $24.36 -> $17.45 (-28.4%)  stop  0.5h
-signals skipped by the sizer/risk rules: already_traded_token 37, daily_loss_limit 6
+  WBTC         $24.02 -> $13.76 (-42.7%)  stop  0.2h
+signals skipped by the sizer/risk rules: already_traded_token 38, daily_loss_limit 6
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
