@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 00:32 UTC
+Updated: 2026-12-07 00:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11160
+pools seen           11215
 passed SCOUT         14
   killed by SCORE    0
   killed by AUDIT    6
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    10800
-  few_unique_buyers            10536
-  liquidity_low                10282
-  volume_below_liquidity        7946
-  sells_dominate                3276
-  wash_churn                    2724
-  overheated                    1050
-  missing                        338
+  too_young                    10854
+  few_unique_buyers            10588
+  liquidity_low                10333
+  volume_below_liquidity        7988
+  sells_dominate                3300
+  wash_churn                    2737
+  overheated                    1054
+  missing                        341
   too_old                        299
   copy_trade                      11
 
-OUTCOMES (median price change from first sighting / first pass; 632 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 634 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    8    -4.7%   +12.7%    +0.7%   -94.0%    50%
 SCOUT PASS, killed later      6   +14.2%   +45.1%   -99.9%      -      33%
-KILLED (tracked)           1342    +0.7%    -0.0%    -4.2%   +10.7%    24%
+KILLED (tracked)           1349    +0.7%    -0.0%    -4.2%   +10.7%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -37,7 +37,7 @@ too_young                      35    -99.6%       -      29%
 wash_churn                     16    -11.5%       -      12%
 copy_trade                     11    -38.2%       -       0%
 too_old                         6     -0.6%    -66.9%     0%
-liquidity_low                   3    -42.6%       -      67%
+liquidity_low                   4    -42.6%       -      50%
 volume_below_liquidity          1    +12.0%       -     100%
 overheated                      1       -         -       0%
 
@@ -51,15 +51,15 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       90    +13.7%     -2.0%     +1.5%    23%
-<15%       59    +24.8%     +2.9%     +6.2%    20%
+none       90    +13.2%     -2.0%     +1.5%    23%
+<15%       59    +24.8%     +2.9%     +6.2%    22%
 30%+        2    +23.8%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       91     +1.5%     +0.0%     +2.3%    20%
-<20%       56    +31.2%    -70.7%    -94.0%    25%
+none       91     +1.6%     +0.0%     +2.3%    20%
+<20%       56    +31.2%    -70.7%    -94.0%    27%
 20%+        4    +23.8%    -99.7%       -      25%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      147    +22.6%     +0.0%     +2.3%    20%
+<20%      147    +22.0%     +0.0%     +2.3%    20%
 20-40%      4    -99.6%    -99.6%       -     100%
 tokens analysed: 137 | helius credits today: 81/25000
 
@@ -113,7 +113,7 @@ last trades:
   Blip         $24.52 -> $21.41 (-12.7%)  stop  0.2h
   QROLL        $24.36 -> $17.45 (-28.4%)  stop  0.5h
   WBTC         $24.02 -> $13.76 (-42.7%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 40, daily_loss_limit 6
+signals skipped by the sizer/risk rules: already_traded_token 41, daily_loss_limit 6
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -142,7 +142,7 @@ closed 11 | win 3/11 (27%) | avg net -14.3% | realized $-38.65 | expectancy $-3.
 exits: mirror_sell 11
   (n=11 < 100: noise, not evidence)
 open:
-  FOMOMISS     cost $23.07  now $28.78 (+24.8%)  held 0.2h
+  FOMOMISS     cost $23.07  now $28.78 (+24.8%)  held 0.4h
 last trades:
   HALLEYS      $24.25 -> $18.72 (-22.8%)  mirror_sell  2.2h
   CAT          $23.97 -> $22.36 (-6.7%)  mirror_sell  0.0h
