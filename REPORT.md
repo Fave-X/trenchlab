@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 01:02 UTC
+Updated: 2026-12-07 01:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11316
+pools seen           11366
 passed SCOUT         14
   killed by SCORE    0
   killed by AUDIT    6
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    10955
-  few_unique_buyers            10680
-  liquidity_low                10430
-  volume_below_liquidity        8060
-  sells_dominate                3335
-  wash_churn                    2763
-  overheated                    1068
+  too_young                    11003
+  few_unique_buyers            10727
+  liquidity_low                10478
+  volume_below_liquidity        8099
+  sells_dominate                3351
+  wash_churn                    2777
+  overheated                    1075
   missing                        341
-  too_old                        299
+  too_old                        301
   copy_trade                      11
 
-OUTCOMES (median price change from first sighting / first pass; 635 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 637 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    8    -4.7%   +12.7%    +0.7%   -94.0%    50%
 SCOUT PASS, killed later      6   +14.2%   +45.1%   -99.9%      -      33%
-KILLED (tracked)           1357    +0.7%    -0.0%    -4.3%   +10.7%    24%
+KILLED (tracked)           1363    +0.7%    -0.0%    -4.3%   +10.7%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -86,14 +86,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $470.13       $481.82       $467.06
-return                         -6.0%         -3.6%         -6.6%
-closed trades                      7             5            11
+equity                       $470.13       $478.04       $467.05
+return                         -6.0%         -4.4%         -6.6%
+closed trades                      7             6            11
 win rate                         14%            0%           27%
-avg net / trade               -17.5%        -13.6%        -14.3%
-expectancy $/trade            $-4.27        $-3.37        $-3.51
-max drawdown                   -6.7%         -4.0%         -7.7%
-open now                           0             1             1
+avg net / trade               -17.5%        -14.9%        -14.3%
+expectancy $/trade            $-4.27        $-3.66        $-3.51
+max drawdown                   -6.7%         -4.8%         -7.7%
+open now                           0             0             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -119,32 +119,31 @@ signals skipped by the sizer/risk rules: already_traded_token 42, daily_loss_lim
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $481.82 (-3.6%) | cash $458.98 | open 1 | max drawdown -4.0%
+equity $478.04 (-4.4%) | cash $478.04 | open 0 | max drawdown -4.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 5 | win 0/5 (0%) | avg net -13.6% | realized $-16.86 | expectancy $-3.37/trade
-exits: stop 5
-  (n=5 < 100: noise, not evidence)
-open:
-  WBTC         cost $24.16  now $22.83 (-5.5%)  held 0.2h
+closed 6 | win 0/6 (0%) | avg net -14.9% | realized $-21.96 | expectancy $-3.66/trade
+exits: stop 6
+  (n=6 < 100: noise, not evidence)
 last trades:
   QBTC         $25.00 -> $21.57 (-13.7%)  stop  0.3h
   QAURA        $24.83 -> $22.17 (-10.7%)  stop  0.5h
   P=NIS        $24.70 -> $21.26 (-13.9%)  stop  0.7h
   PMC          $24.52 -> $19.75 (-19.4%)  stop  1.2h
   qrBTC        $24.61 -> $22.05 (-10.4%)  stop  1.5h
+  WBTC         $24.16 -> $19.06 (-21.1%)  stop  0.3h
 signals skipped by the sizer/risk rules: setup_rejected:dumping_now 5, setup_rejected:sellers_dominate_now 4, setup_rejected:b_bundled 2, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $467.06 (-6.6%) | cash $438.28 | open 1 | max drawdown -7.7%
+equity $467.05 (-6.6%) | cash $438.28 | open 1 | max drawdown -7.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 11 | win 3/11 (27%) | avg net -14.3% | realized $-38.65 | expectancy $-3.51/trade
 exits: mirror_sell 11
   (n=11 < 100: noise, not evidence)
 open:
-  FOMOMISS     cost $23.07  now $28.78 (+24.8%)  held 0.7h
+  FOMOMISS     cost $23.07  now $28.77 (+24.7%)  held 0.9h
 last trades:
   HALLEYS      $24.25 -> $18.72 (-22.8%)  mirror_sell  2.2h
   CAT          $23.97 -> $22.36 (-6.7%)  mirror_sell  0.0h
