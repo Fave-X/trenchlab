@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 12:42 UTC
+Updated: 2026-12-07 12:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           14823
+pools seen           14865
 passed SCOUT         24
   killed by SCORE    2
   killed by AUDIT    11
 FINAL PASS           11
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    14398
-  few_unique_buyers            13966
-  liquidity_low                13748
-  volume_below_liquidity       10573
-  sells_dominate                4445
-  wash_churn                    3584
-  overheated                    1409
-  missing                        384
+  too_young                    14440
+  few_unique_buyers            14006
+  liquidity_low                13788
+  volume_below_liquidity       10601
+  sells_dominate                4459
+  wash_churn                    3594
+  overheated                    1411
+  missing                        386
   too_old                        339
   copy_trade                      13
 
-OUTCOMES (median price change from first sighting / first pass; 839 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 843 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   11    -3.4%    +8.8%   -12.7%   -96.9%    73%
 SCOUT PASS, killed later     13   +10.1%   +31.5%   +38.4%      -      23%
-KILLED (tracked)           1774    +1.2%    -0.1%   -10.1%    +9.3%    25%
+KILLED (tracked)           1777    +1.2%    -0.1%   -10.2%    +9.3%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,17 +53,17 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      129    +19.3%     -2.4%     -1.7%    22%
+none      130    +19.3%     -2.4%     -1.7%    22%
 <15%       79    +26.6%     +1.5%     +5.1%    20%
-30%+        4    +23.8%       -         -      25%
+30%+        4    -37.4%       -         -      25%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      123     +3.5%     -0.1%     +2.3%    20%
+none      124     +3.5%     -0.1%     +2.3%    20%
 <20%       83    +31.6%    -71.1%    -94.0%    23%
-20%+        6    +23.8%    -99.7%       -      33%
+20%+        6    -37.4%    -99.7%       -      33%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      208    +23.6%     -1.0%     +2.3%    20%
+<20%      209    +23.4%     -1.0%     +2.3%    20%
 20-40%      4    -99.6%    -99.6%       -     100%
-tokens analysed: 195 | helius credits today: 3719/25000
+tokens analysed: 196 | helius credits today: 3794/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -116,7 +116,7 @@ last trades:
   BITCOINER    $23.51 -> $19.35 (-17.7%)  stop  0.2h
   SATINU       $23.30 -> $24.10 (+3.4%)  trail  1.3h
   BI           $23.34 -> $3.40 (-85.4%)  stop  0.7h
-signals skipped by the sizer/risk rules: already_traded_token 56, daily_loss_limit 6
+signals skipped by the sizer/risk rules: already_traded_token 57, daily_loss_limit 6
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
