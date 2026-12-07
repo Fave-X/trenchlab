@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 20:12 UTC
+Updated: 2026-12-07 20:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           17063
+pools seen           17125
 passed SCOUT         27
   killed by SCORE    2
   killed by AUDIT    13
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    16596
-  few_unique_buyers            16098
-  liquidity_low                15851
-  volume_below_liquidity       12161
-  sells_dominate                5110
-  wash_churn                    4057
-  overheated                    1609
-  missing                        440
+  too_young                    16658
+  few_unique_buyers            16156
+  liquidity_low                15911
+  volume_below_liquidity       12209
+  sells_dominate                5129
+  wash_churn                    4071
+  overheated                    1614
+  missing                        442
   too_old                        366
   copy_trade                      14
 
-OUTCOMES (median price change from first sighting / first pass; 1008 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1009 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    -4.7%    +2.3%   -12.7%   -96.7%    67%
 SCOUT PASS, killed later     15   +10.1%   +31.5%   +19.2%      -      20%
-KILLED (tracked)           2034    +1.4%    -0.2%   -13.8%    +8.3%    25%
+KILLED (tracked)           2039    +1.4%    -0.2%   -13.8%    +8.3%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -158,7 +158,7 @@ last trades:
   BACKPAY      $22.31 -> $17.78 (-20.3%)  mirror_sell  0.0h
 signals skipped by the sizer/risk rules: copy:no_price_at_delay 2
 
-BOOK C per wallet  (watching 3 wallets, 62 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 63 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             1     0    0%   -35.5%    -8.87
 HSq83t…YPbW   v2-near-hold4      14     0   21%   -14.9%   -49.43
