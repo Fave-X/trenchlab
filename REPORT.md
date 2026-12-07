@@ -1,41 +1,41 @@
 # TrenchLab report
 
-Updated: 2026-12-07 16:52 UTC
+Updated: 2026-12-07 17:03 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           16138
+pools seen           16185
 passed SCOUT         25
   killed by SCORE    2
   killed by AUDIT    12
 FINAL PASS           11
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    15687
-  few_unique_buyers            15223
-  liquidity_low                14968
-  volume_below_liquidity       11530
-  sells_dominate                4832
-  wash_churn                    3866
-  overheated                    1520
+  too_young                    15733
+  few_unique_buyers            15266
+  liquidity_low                15009
+  volume_below_liquidity       11556
+  sells_dominate                4845
+  wash_churn                    3878
+  overheated                    1524
   missing                        429
   too_old                        357
-  copy_trade                      13
+  copy_trade                      14
 
 OUTCOMES (median price change from first sighting / first pass; 927 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   11    -3.4%    +8.8%   -12.7%   -94.0%    73%
+FINAL PASS                   11    -3.4%    +8.8%   -12.7%   -96.7%    73%
 SCOUT PASS, killed later     14    +9.5%   +31.5%   +19.2%      -      21%
-KILLED (tracked)           1926    +1.4%    -0.2%   -12.8%    +9.1%    25%
+KILLED (tracked)           1935    +1.4%    -0.2%   -13.0%    +9.1%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      49    -99.6%       -      27%
+too_young                      50    -99.6%       -      26%
 wash_churn                     22    -99.9%       -       9%
-copy_trade                     13    -38.2%       -       0%
+copy_trade                     14    -38.2%       -       0%
 too_old                         9     -2.3%    -31.0%     0%
 liquidity_low                   6     -6.0%       -      50%
 volume_below_liquidity          3    +12.2%       -      33%
@@ -46,24 +46,24 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        12    -18.2%    +33.3%    33%
-70-79       7     +0.0%    -94.0%    43%
+70-79       7     +0.0%    -96.7%    43%
 60-69       4    -66.4%    -99.8%   100%
 <60         2    +95.7%       -       0%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      140    +16.6%     -2.4%     +1.4%    21%
+none      141    +16.6%     -2.4%     -1.7%    21%
 <15%       81    +25.6%     +1.5%     +5.1%    20%
 30%+        4    -37.4%    -98.6%       -      25%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      133     +1.6%     -0.2%     +2.3%    20%
+none      134     +1.6%     -0.2%     +2.3%    19%
 <20%       86    +30.6%    -71.1%    -94.0%    22%
 20%+        6    -37.4%    -99.2%       -      33%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      221    +22.0%     -1.0%     +2.3%    19%
+<20%      222    +22.0%     -1.0%     +2.3%    19%
 20-40%      4    -99.6%    -99.6%       -     100%
-tokens analysed: 208 | helius credits today: 4649/25000
+tokens analysed: 209 | helius credits today: 4740/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -88,13 +88,13 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $446.83       $483.67       $446.23
-return                        -10.6%         -3.3%        -10.8%
-closed trades                     10            10            14
-win rate                         20%           20%           21%
-avg net / trade               -22.2%         -6.6%        -16.0%
-expectancy $/trade            $-5.32        $-1.63        $-3.84
-max drawdown                  -11.3%         -5.4%        -10.8%
+equity                       $446.83       $483.67       $441.69
+return                        -10.6%         -3.3%        -11.7%
+closed trades                     10            10            15
+win rate                         20%           20%           20%
+avg net / trade               -22.2%         -6.6%        -16.3%
+expectancy $/trade            $-5.32        $-1.63        $-3.89
+max drawdown                  -11.3%         -5.4%        -11.7%
 open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
@@ -142,13 +142,12 @@ signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 12, setup
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $446.23 (-10.8%) | cash $446.23 | open 0 | max drawdown -10.8%
+equity $441.69 (-11.7%) | cash $441.69 | open 0 | max drawdown -11.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 14 | win 3/14 (21%) | avg net -16.0% | realized $-53.77 | expectancy $-3.84/trade
-exits: mirror_sell 14
-  (n=14 < 100: noise, not evidence)
+closed 15 | win 3/15 (20%) | avg net -16.3% | realized $-58.31 | expectancy $-3.89/trade
+exits: mirror_sell 15
+  (n=15 < 100: noise, not evidence)
 last trades:
-  ZRADAR       $23.68 -> $32.43 (+36.9%)  mirror_sell  0.2h
   Auralico     $24.12 -> $14.30 (-40.7%)  mirror_sell  0.0h
   Pregnant     $23.63 -> $25.51 (+7.9%)  mirror_sell  0.2h
   PREGNANT     $23.72 -> $15.51 (-34.6%)  mirror_sell  0.2h
@@ -156,12 +155,13 @@ last trades:
   FOMOMISS     $23.07 -> $21.16 (-8.3%)  mirror_sell  1.0h
   Pumpmas      $22.97 -> $17.41 (-24.2%)  mirror_sell  0.0h
   QS           $22.69 -> $15.04 (-33.7%)  mirror_sell  0.2h
+  BACKPAY      $22.31 -> $17.78 (-20.3%)  mirror_sell  0.0h
 signals skipped by the sizer/risk rules: copy:no_price_at_delay 2
 
-BOOK C per wallet  (watching 3 wallets, 60 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 62 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             1     0    0%   -35.5%    -8.87
-HSq83t…YPbW   v2-near-hold4      13     0   23%   -14.5%   -44.90
+HSq83t…YPbW   v2-near-hold4      14     0   21%   -14.9%   -49.43
 Drop wallets with negative expectancy after ~20 copied trades each.
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
