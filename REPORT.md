@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-07 01:22 UTC
+Updated: 2026-12-07 01:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11421
+pools seen           11453
 passed SCOUT         14
   killed by SCORE    0
   killed by AUDIT    6
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    11057
-  few_unique_buyers            10777
-  liquidity_low                10529
-  volume_below_liquidity        8144
-  sells_dominate                3369
-  wash_churn                    2792
+  too_young                    11088
+  few_unique_buyers            10807
+  liquidity_low                10560
+  volume_below_liquidity        8168
+  sells_dominate                3390
+  wash_churn                    2796
   overheated                    1082
   missing                        341
-  too_old                        301
+  too_old                        302
   copy_trade                      11
 
-OUTCOMES (median price change from first sighting / first pass; 638 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 642 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    8    -4.7%   +12.7%    +0.7%   -94.0%    50%
 SCOUT PASS, killed later      6   +14.2%   +45.1%   -99.9%      -      33%
-KILLED (tracked)           1375    +0.7%    -0.0%    -4.3%   +10.7%    24%
+KILLED (tracked)           1378    +0.7%    -0.0%    -4.5%   +10.7%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -37,7 +37,7 @@ too_young                      36    -99.6%       -      28%
 wash_churn                     16    -11.5%       -      12%
 copy_trade                     11    -38.2%       -       0%
 too_old                         6     -1.0%    -66.9%     0%
-liquidity_low                   5    -42.6%       -      40%
+liquidity_low                   5    -42.6%       -      60%
 volume_below_liquidity          1    +12.0%       -     100%
 overheated                      1       -         -       0%
 
