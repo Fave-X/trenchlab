@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-08 12:12 UTC
+Updated: 2026-12-08 12:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           21931
-passed SCOUT         40
+pools seen           21989
+passed SCOUT         41
   killed by SCORE    2
-  killed by AUDIT    18
+  killed by AUDIT    19
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    21408
-  few_unique_buyers            20641
-  liquidity_low                20444
-  volume_below_liquidity       15454
-  sells_dominate                6448
-  wash_churn                    5162
-  overheated                    2068
-  missing                        490
+  too_young                    21466
+  few_unique_buyers            20693
+  liquidity_low                20492
+  volume_below_liquidity       15485
+  sells_dominate                6467
+  wash_churn                    5175
+  overheated                    2076
+  missing                        497
   too_old                        404
   copy_trade                      17
 
-OUTCOMES (median price change from first sighting / first pass; 1300 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1303 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -26.0%   -94.0%    60%
-SCOUT PASS, killed later     20   +11.6%   +34.6%   +38.4%   -99.9%    25%
-KILLED (tracked)           2620    +2.5%    -0.2%   -17.5%    +7.9%    24%
+SCOUT PASS, killed later     21   +10.1%   +34.6%   +38.4%   -99.9%    24%
+KILLED (tracked)           2627    +2.5%    -0.2%   -17.3%    +7.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      79    -99.6%       -      24%
+too_young                      78    -99.6%       -      24%
 wash_churn                     30     +1.0%       -      10%
 copy_trade                     17    -38.2%    -45.9%     0%
 too_old                        11     -2.1%    -31.0%     0%
@@ -45,7 +45,7 @@ sells_dominate                  1    +37.6%       -     100%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+        15    +30.2%    -83.5%    27%
+80+        16    +30.2%    -83.5%    25%
 70-79      15     -3.1%    -94.0%    40%
 60-69       8    -26.0%    -99.8%    62%
 <60         2    +95.7%    -99.9%   100%
