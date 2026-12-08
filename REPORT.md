@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-08 03:42 UTC
+Updated: 2026-12-08 03:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           19369
+pools seen           19407
 passed SCOUT         36
-  killed by SCORE    3
+  killed by SCORE    2
   killed by AUDIT    16
-FINAL PASS           17
+FINAL PASS           18
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    18874
-  few_unique_buyers            18249
-  liquidity_low                18024
-  volume_below_liquidity       13748
-  sells_dominate                5776
-  wash_churn                    4509
-  overheated                    1824
+  too_young                    18912
+  few_unique_buyers            18285
+  liquidity_low                18061
+  volume_below_liquidity       13781
+  sells_dominate                5790
+  wash_churn                    4516
+  overheated                    1829
   missing                        478
   too_old                        385
   copy_trade                      15
 
-OUTCOMES (median price change from first sighting / first pass; 1121 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1122 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   17    -6.0%   -19.6%   -21.2%   -99.4%    65%
-SCOUT PASS, killed later     19   +10.1%   +29.8%   +22.9%   -99.9%    26%
-KILLED (tracked)           2291    +1.5%    -0.3%   -16.5%    +8.1%    25%
+FINAL PASS                   18    -6.0%   -19.6%   -21.2%   -99.4%    61%
+SCOUT PASS, killed later     18    +9.5%   +29.8%   +22.9%   -99.9%    28%
+KILLED (tracked)           2296    +1.5%    -0.3%   -16.5%    +8.1%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -47,21 +47,21 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        13     +2.4%    -93.9%    31%
 70-79      14     -1.0%    -96.7%    36%
-60-69       6    -33.5%    -99.8%    83%
-<60         3    +95.7%    -99.9%    67%
+60-69       7    -33.5%    -99.8%    71%
+<60         2    +95.7%    -99.9%   100%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      177    +12.1%     -2.7%     -4.7%    25%
+none      177    +11.5%     -2.7%     -4.7%    25%
 <15%       99    +25.2%     +1.0%     +5.1%    20%
 30%+       10     +0.0%     -0.4%       -      10%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      169     +0.9%     -1.0%     +2.3%    24%
+none      169     +0.8%     -1.0%     +2.3%    24%
 <20%      109    +29.7%    -71.1%    -94.0%    21%
 20%+        8    +23.7%    -99.2%       -      25%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      282    +18.2%     -1.5%     +2.2%    22%
+<20%      282    +17.7%     -1.5%     +2.2%    22%
 20-40%      4    -99.6%    -99.6%       -     100%
 tokens analysed: 268 | helius credits today: 1290/25000
 
@@ -95,18 +95,20 @@ win rate                         17%           21%           25%
 avg net / trade               -22.4%         -8.3%        -12.3%
 expectancy $/trade            $-5.30        $-2.04        $-3.00
 max drawdown                  -13.4%         -6.1%        -11.7%
-open now                           0             0             0
+open now                           1             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $436.36 (-12.7%) | cash $436.36 | open 0 | max drawdown -13.4%
+equity $436.36 (-12.7%) | cash $414.54 | open 1 | max drawdown -13.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 12 | win 2/12 (17%) | avg net -22.4% | realized $-63.64 | expectancy $-5.30/trade
 exits: stop 10, trail 2
   (n=12 < 100: noise, not evidence)
+open:
+  Flokimas     cost $21.82  now $21.82 (+0.0%)  held 0.0h
 last trades:
   Blip         $24.52 -> $21.41 (-12.7%)  stop  0.2h
   QROLL        $24.36 -> $17.45 (-28.4%)  stop  0.5h
