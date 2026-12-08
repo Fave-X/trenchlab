@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-08 15:52 UTC
+Updated: 2026-12-08 16:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           23027
+pools seen           23079
 passed SCOUT         44
   killed by SCORE    3
   killed by AUDIT    21
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    22474
-  few_unique_buyers            21674
-  liquidity_low                21470
-  volume_below_liquidity       16239
-  sells_dominate                6762
-  wash_churn                    5373
-  overheated                    2163
+  too_young                    22525
+  few_unique_buyers            21720
+  liquidity_low                21518
+  volume_below_liquidity       16274
+  sells_dominate                6774
+  wash_churn                    5387
+  overheated                    2165
   missing                        510
   too_old                        430
   copy_trade                      19
 
-OUTCOMES (median price change from first sighting / first pass; 1369 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1370 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -26.0%   -94.0%    60%
 SCOUT PASS, killed later     24   +11.6%   +37.7%   +22.9%   -99.9%    21%
-KILLED (tracked)           2747    +2.4%    -0.2%   -16.4%    +7.9%    24%
+KILLED (tracked)           2757    +2.4%    -0.2%   -16.5%    +7.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      84    -99.6%       -      25%
-wash_churn                     30     +1.0%       -      13%
+too_young                      85    -99.6%       -      25%
+wash_churn                     31    -49.1%       -      13%
 copy_trade                     19    -38.2%    -45.9%     0%
 too_old                        11     -2.1%    -31.0%     0%
 liquidity_low                   9    -52.6%       -      67%
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      199    +12.8%     -2.7%     -4.7%    24%
-<15%      130    +27.6%     +2.0%     +4.9%    18%
+none      200    +12.8%     -2.7%     -4.7%    24%
+<15%      132    +27.6%     +2.0%     +4.9%    17%
 15-30%      3     -0.2%     +0.4%     +1.5%    33%
-30%+       15     +0.0%     +0.0%       -      13%
+30%+       15     +0.0%     -0.2%       -      13%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      193     +0.8%     -0.9%     +2.2%    23%
-<20%      140    +30.1%    -69.1%    -83.6%    19%
-20%+       14    +22.3%    -98.6%       -      21%
+none      194     +0.8%     -0.9%     +2.2%    23%
+<20%      142    +30.1%    -69.1%    -83.6%    18%
+20%+       14    +22.3%    -98.9%       -      21%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      342    +20.0%     -1.0%     +1.8%    20%
+<20%      345    +20.0%     -1.0%     +1.8%    20%
 20-40%      4    -99.6%    -99.6%       -     100%
 40%+        1    +39.8%       -         -       0%
-tokens analysed: 327 | helius credits today: 4856/25000
+tokens analysed: 329 | helius credits today: 5036/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -90,7 +90,7 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $430.10       $463.20       $453.13
+equity                       $430.10       $463.20       $452.92
 return                        -14.0%         -7.4%         -9.4%
 closed trades                     14            18            19
 win rate                         14%           22%           26%
@@ -144,13 +144,13 @@ signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 13, setup
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $453.13 (-9.4%) | cash $433.30 | open 1 | max drawdown -11.7%
+equity $452.92 (-9.4%) | cash $433.30 | open 1 | max drawdown -11.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 19 | win 5/19 (26%) | avg net -9.4% | realized $-43.89 | expectancy $-2.31/trade
 exits: mirror_sell 19
   (n=19 < 100: noise, not evidence)
 open:
-  BONSAI       cost $22.81  now $19.83 (-13.1%)  held 0.9h
+  BONSAI       cost $22.81  now $19.62 (-14.0%)  held 1.0h
 last trades:
   FOMOMISS     $23.07 -> $21.16 (-8.3%)  mirror_sell  1.0h
   Pumpmas      $22.97 -> $17.41 (-24.2%)  mirror_sell  0.0h
