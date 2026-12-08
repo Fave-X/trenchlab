@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-08 15:45 UTC
+Updated: 2026-12-08 15:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           22969
+pools seen           23027
 passed SCOUT         44
   killed by SCORE    3
   killed by AUDIT    21
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    22417
-  few_unique_buyers            21620
-  liquidity_low                21412
-  volume_below_liquidity       16195
-  sells_dominate                6748
-  wash_churn                    5358
-  overheated                    2159
+  too_young                    22474
+  few_unique_buyers            21674
+  liquidity_low                21470
+  volume_below_liquidity       16239
+  sells_dominate                6762
+  wash_churn                    5373
+  overheated                    2163
   missing                        510
-  too_old                        429
+  too_old                        430
   copy_trade                      19
 
 OUTCOMES (median price change from first sighting / first pass; 1369 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -26.0%   -94.0%    60%
 SCOUT PASS, killed later     24   +11.6%   +37.7%   +22.9%   -99.9%    21%
-KILLED (tracked)           2742    +2.3%    -0.2%   -16.4%    +7.9%    24%
+KILLED (tracked)           2747    +2.4%    -0.2%   -16.4%    +7.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,16 +53,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      198    +12.8%     -2.7%     -4.7%    24%
+none      199    +12.8%     -2.7%     -4.7%    24%
 <15%      130    +27.6%     +2.0%     +4.9%    18%
 15-30%      3     -0.2%     +0.4%     +1.5%    33%
 30%+       15     +0.0%     +0.0%       -      13%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      192     +0.8%     -0.9%     +2.2%    23%
+none      193     +0.8%     -0.9%     +2.2%    23%
 <20%      140    +30.1%    -69.1%    -83.6%    19%
 20%+       14    +22.3%    -98.6%       -      21%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      341    +20.0%     -1.0%     +1.8%    21%
+<20%      342    +20.0%     -1.0%     +1.8%    20%
 20-40%      4    -99.6%    -99.6%       -     100%
 40%+        1    +39.8%       -         -       0%
 tokens analysed: 327 | helius credits today: 4856/25000
@@ -150,7 +150,7 @@ closed 19 | win 5/19 (26%) | avg net -9.4% | realized $-43.89 | expectancy $-2.3
 exits: mirror_sell 19
   (n=19 < 100: noise, not evidence)
 open:
-  BONSAI       cost $22.81  now $19.83 (-13.1%)  held 0.8h
+  BONSAI       cost $22.81  now $19.83 (-13.1%)  held 0.9h
 last trades:
   FOMOMISS     $23.07 -> $21.16 (-8.3%)  mirror_sell  1.0h
   Pumpmas      $22.97 -> $17.41 (-24.2%)  mirror_sell  0.0h
