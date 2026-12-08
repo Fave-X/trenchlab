@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-08 03:32 UTC
+Updated: 2026-12-08 03:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           19311
-passed SCOUT         35
-  killed by SCORE    2
+pools seen           19369
+passed SCOUT         36
+  killed by SCORE    3
   killed by AUDIT    16
 FINAL PASS           17
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    18816
-  few_unique_buyers            18193
-  liquidity_low                17968
-  volume_below_liquidity       13710
-  sells_dominate                5760
-  wash_churn                    4492
-  overheated                    1821
-  missing                        477
+  too_young                    18874
+  few_unique_buyers            18249
+  liquidity_low                18024
+  volume_below_liquidity       13748
+  sells_dominate                5776
+  wash_churn                    4509
+  overheated                    1824
+  missing                        478
   too_old                        385
   copy_trade                      15
 
-OUTCOMES (median price change from first sighting / first pass; 1118 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1121 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   17    -6.0%   -19.6%   -21.2%   -99.4%    65%
-SCOUT PASS, killed later     18    +9.5%   +29.8%   +38.4%   -99.9%    28%
-KILLED (tracked)           2288    +1.5%    -0.3%   -16.4%    +8.1%    25%
+SCOUT PASS, killed later     19   +10.1%   +29.8%   +22.9%   -99.9%    26%
+KILLED (tracked)           2291    +1.5%    -0.3%   -16.5%    +8.1%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -46,24 +46,24 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        13     +2.4%    -93.9%    31%
-70-79      14     -2.1%    -96.7%    36%
+70-79      14     -1.0%    -96.7%    36%
 60-69       6    -33.5%    -99.8%    83%
-<60         2    +95.7%    -99.9%   100%
+<60         3    +95.7%    -99.9%    67%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      176    +12.1%     -2.7%     -4.7%    26%
-<15%       98    +25.2%     +0.6%     +5.1%    20%
+none      177    +12.1%     -2.7%     -4.7%    25%
+<15%       99    +25.2%     +1.0%     +5.1%    20%
 30%+       10     +0.0%     -0.4%       -      10%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      168     +0.9%     -1.0%     +2.3%    24%
-<20%      108    +29.7%    -71.4%    -94.0%    21%
+none      169     +0.9%     -1.0%     +2.3%    24%
+<20%      109    +29.7%    -71.1%    -94.0%    21%
 20%+        8    +23.7%    -99.2%       -      25%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      280    +18.2%     -1.9%     +2.2%    22%
+<20%      282    +18.2%     -1.5%     +2.2%    22%
 20-40%      4    -99.6%    -99.6%       -     100%
-tokens analysed: 266 | helius credits today: 1145/25000
+tokens analysed: 268 | helius credits today: 1290/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -156,9 +156,9 @@ last trades:
   QS           $22.69 -> $15.04 (-33.7%)  mirror_sell  0.2h
   BACKPAY      $22.31 -> $17.78 (-20.3%)  mirror_sell  0.0h
   ROACH        $22.08 -> $32.37 (+46.6%)  mirror_sell  0.2h
-signals skipped by the sizer/risk rules: copy:no_price_at_delay 2
+signals skipped by the sizer/risk rules: copy:no_price_at_delay 3
 
-BOOK C per wallet  (watching 3 wallets, 67 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 68 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             1     0    0%   -35.5%    -8.87
 HSq83t…YPbW   v2-near-hold4      15     0   27%   -10.8%   -39.15
