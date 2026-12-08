@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-08 16:02 UTC
+Updated: 2026-12-08 16:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           23079
+pools seen           23123
 passed SCOUT         44
   killed by SCORE    3
   killed by AUDIT    21
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    22525
-  few_unique_buyers            21720
-  liquidity_low                21518
-  volume_below_liquidity       16274
-  sells_dominate                6774
-  wash_churn                    5387
-  overheated                    2165
+  too_young                    22568
+  few_unique_buyers            21763
+  liquidity_low                21560
+  volume_below_liquidity       16309
+  sells_dominate                6792
+  wash_churn                    5399
+  overheated                    2169
   missing                        510
-  too_old                        430
+  too_old                        431
   copy_trade                      19
 
-OUTCOMES (median price change from first sighting / first pass; 1370 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1376 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -26.0%   -94.0%    60%
 SCOUT PASS, killed later     24   +11.6%   +37.7%   +22.9%   -99.9%    21%
-KILLED (tracked)           2757    +2.4%    -0.2%   -16.5%    +7.9%    24%
+KILLED (tracked)           2760    +2.5%    -0.2%   -16.5%    +7.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -90,7 +90,7 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $430.10       $463.20       $452.92
+equity                       $430.10       $463.20       $452.86
 return                        -14.0%         -7.4%         -9.4%
 closed trades                     14            18            19
 win rate                         14%           22%           26%
@@ -144,13 +144,13 @@ signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 13, setup
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $452.92 (-9.4%) | cash $433.30 | open 1 | max drawdown -11.7%
+equity $452.86 (-9.4%) | cash $433.30 | open 1 | max drawdown -11.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 19 | win 5/19 (26%) | avg net -9.4% | realized $-43.89 | expectancy $-2.31/trade
 exits: mirror_sell 19
   (n=19 < 100: noise, not evidence)
 open:
-  BONSAI       cost $22.81  now $19.62 (-14.0%)  held 1.0h
+  BONSAI       cost $22.81  now $19.55 (-14.3%)  held 1.2h
 last trades:
   FOMOMISS     $23.07 -> $21.16 (-8.3%)  mirror_sell  1.0h
   Pumpmas      $22.97 -> $17.41 (-24.2%)  mirror_sell  0.0h
@@ -160,9 +160,9 @@ last trades:
   CRYPTO       $22.60 -> $35.39 (+56.6%)  mirror_sell  0.2h
   Dede         $23.24 -> $16.93 (-27.2%)  mirror_sell  0.0h
   CATMAS       $22.92 -> $20.57 (-10.2%)  mirror_sell  0.7h
-signals skipped by the sizer/risk rules: copy:no_price_at_delay 3
+signals skipped by the sizer/risk rules: copy:no_price_at_delay 3, copy:no_pool 1
 
-BOOK C per wallet  (watching 3 wallets, 79 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 81 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             1     0    0%   -35.5%    -8.87
 HSq83t…YPbW   v2-near-hold4      18     1   28%    -7.9%   -35.01
