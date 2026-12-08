@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-08 08:52 UTC
+Updated: 2026-12-08 09:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           20951
+pools seen           21000
 passed SCOUT         39
   killed by SCORE    2
   killed by AUDIT    17
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    20440
-  few_unique_buyers            19729
-  liquidity_low                19521
-  volume_below_liquidity       14761
-  sells_dominate                6195
-  wash_churn                    4922
-  overheated                    1973
+  too_young                    20488
+  few_unique_buyers            19773
+  liquidity_low                19567
+  volume_below_liquidity       14792
+  sells_dominate                6205
+  wash_churn                    4939
+  overheated                    1980
   missing                        488
-  too_old                        395
+  too_old                        396
   copy_trade                      17
 
-OUTCOMES (median price change from first sighting / first pass; 1231 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1233 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -21.2%   -94.0%    60%
 SCOUT PASS, killed later     19   +10.1%   +31.5%   +22.9%   -99.9%    26%
-KILLED (tracked)           2481    +1.7%    -0.2%   -20.2%    +8.1%    25%
+KILLED (tracked)           2489    +1.8%    -0.2%   -20.2%    +8.1%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -88,14 +88,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $430.10       $471.09       $458.46
-return                        -14.0%         -5.8%         -8.3%
-closed trades                     14            16            18
-win rate                         14%           19%           28%
-avg net / trade               -21.2%         -9.4%         -9.3%
-expectancy $/trade            $-4.99        $-2.28        $-2.31
+equity                       $430.10       $466.05       $458.46
+return                        -14.0%         -6.8%         -8.3%
+closed trades                     14            17            18
+win rate                         14%           24%           28%
+avg net / trade               -21.2%         -8.2%         -9.3%
+expectancy $/trade            $-4.99        $-2.00        $-2.31
 max drawdown                  -14.6%         -7.4%        -11.7%
-open now                           0             1             0
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -122,15 +122,12 @@ signals skipped by the sizer/risk rules: already_traded_token 62, daily_loss_lim
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $471.09 (-5.8%) | cash $440.19 | open 1 | max drawdown -7.4%
+equity $466.05 (-6.8%) | cash $466.05 | open 0 | max drawdown -7.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 16 | win 3/16 (19%) | avg net -9.4% | realized $-36.47 | expectancy $-2.28/trade
-exits: stop 13, trail 3
-  (n=16 < 100: noise, not evidence)
-open:
-  GRINDOOR     cost $23.34  now $30.90 (+32.4%)  held 1.5h
+closed 17 | win 4/17 (24%) | avg net -8.2% | realized $-33.95 | expectancy $-2.00/trade
+exits: stop 13, trail 4
+  (n=17 < 100: noise, not evidence)
 last trades:
-  SATINU       $23.77 -> $25.74 (+8.3%)  trail  0.5h
   MEME         $23.75 -> $32.44 (+36.6%)  trail  1.2h
   Poppy        $24.18 -> $25.18 (+4.1%)  trail  0.5h
   SANTAHAT     $24.23 -> $18.10 (-25.3%)  stop  0.3h
@@ -138,6 +135,7 @@ last trades:
   SOLCAT       $23.72 -> $20.78 (-12.4%)  stop  0.8h
   BitJesus     $23.57 -> $18.99 (-19.4%)  stop  0.2h
   MIM          $23.24 -> $19.94 (-14.2%)  stop  0.2h
+  GRINDOOR     $23.34 -> $25.86 (+10.8%)  trail  1.7h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 12, setup_rejected:dumping_now 12, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 4, setup_rejected:volume_dried_up 2, setup_rejected:lp_not_locked 2, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
