@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-08 07:42 UTC
+Updated: 2026-12-08 07:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           20609
+pools seen           20655
 passed SCOUT         39
   killed by SCORE    2
   killed by AUDIT    17
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    20098
-  few_unique_buyers            19408
-  liquidity_low                19193
-  volume_below_liquidity       14540
-  sells_dominate                6119
-  wash_churn                    4799
-  overheated                    1936
+  too_young                    20144
+  few_unique_buyers            19452
+  liquidity_low                19236
+  volume_below_liquidity       14571
+  sells_dominate                6127
+  wash_churn                    4817
+  overheated                    1941
   missing                        488
   too_old                        395
   copy_trade                      17
 
-OUTCOMES (median price change from first sighting / first pass; 1211 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1215 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   20    -1.6%   -19.6%   -29.7%   -94.0%    60%
+FINAL PASS                   20    -1.6%   -19.6%   -21.2%   -94.0%    60%
 SCOUT PASS, killed later     19   +10.1%   +31.5%   +22.9%   -99.9%    26%
-KILLED (tracked)           2439    +1.7%    -0.2%   -21.3%    +8.1%    25%
+KILLED (tracked)           2444    +1.7%    -0.2%   -21.3%    +8.1%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -47,17 +47,17 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        14     +2.4%    -83.5%    29%
 70-79      15     -2.1%    -94.0%    40%
-60-69       8    -33.5%    -99.8%    62%
+60-69       8    -29.7%    -99.8%    62%
 <60         2    +95.7%    -99.9%   100%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      185    +11.5%     -2.9%     -4.7%    25%
+none      185    +11.5%     -2.7%     -4.7%    25%
 <15%      107    +25.4%     +1.0%     +4.9%    19%
 30%+       11     +0.0%     +0.0%       -       9%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      176     +0.8%     -1.0%     +2.3%    24%
+none      176     +0.8%     -0.9%     +2.3%    24%
 <20%      118    +29.7%    -71.1%    -83.6%    19%
 20%+        9    +23.5%    -99.2%       -      22%
 fresh       n   +1h med   +4h med  +24h med   rug%
@@ -73,12 +73,12 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     12%   20    25%    -18.6%   -15.4%   -66.8%
   -10%     20%   20    25%    -23.4%   -20.6%   -85.4%
   -10%     30%   20    20%    -23.8%   -20.6%   -85.4%
-  -15%     12%   20    35%    -17.8%   -20.6%   -66.8%
-  -15%     20%   20    35%    -22.6%   -23.4%   -85.4%
-  -15%     30%   20    30%    -23.2%   -23.4%   -85.4%
-  -25%     12%   20    35%    -20.4%   -29.0%   -66.8%
-  -25%     20%   20    35%    -25.8%   -30.1%   -85.4%
-  -25%     30%   20    30%    -27.0%   -30.9%   -85.4%
+  -15%     12%   20    35%    -16.9%   -20.6%   -66.8%
+  -15%     20%   20    35%    -21.7%   -23.4%   -85.4%
+  -15%     30%   20    30%    -22.3%   -23.4%   -85.4%
+  -25%     12%   20    35%    -19.5%   -29.0%   -66.8%
+  -25%     20%   20    35%    -24.9%   -30.1%   -85.4%
+  -25%     30%   20    30%    -26.1%   -30.9%   -85.4%
   best so far: stop -6%, trail from +12% -> avg -13.6% per trade over n=20
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -88,14 +88,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $430.10       $469.04       $458.46
-return                        -14.0%         -6.2%         -8.3%
-closed trades                     14            15            18
-win rate                         14%           20%           28%
-avg net / trade               -21.2%         -9.1%         -9.3%
-expectancy $/trade            $-4.99        $-2.21        $-2.31
+equity                       $430.10       $466.60       $458.46
+return                        -14.0%         -6.7%         -8.3%
+closed trades                     14            16            18
+win rate                         14%           19%           28%
+avg net / trade               -21.2%         -9.4%         -9.3%
+expectancy $/trade            $-4.99        $-2.28        $-2.31
 max drawdown                  -14.6%         -7.4%        -11.7%
-open now                           0             2             0
+open now                           0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -122,16 +122,14 @@ signals skipped by the sizer/risk rules: already_traded_token 62, daily_loss_lim
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $469.04 (-6.2%) | cash $420.25 | open 2 | max drawdown -7.4%
+equity $466.60 (-6.7%) | cash $440.19 | open 1 | max drawdown -7.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 15 | win 3/15 (20%) | avg net -9.1% | realized $-33.17 | expectancy $-2.21/trade
-exits: stop 12, trail 3
-  (n=15 < 100: noise, not evidence)
+closed 16 | win 3/16 (19%) | avg net -9.4% | realized $-36.47 | expectancy $-2.28/trade
+exits: stop 13, trail 3
+  (n=16 < 100: noise, not evidence)
 open:
-  GRINDOOR     cost $23.34  now $25.55 (+9.5%)  held 0.4h
-  MIM          cost $23.24  now $23.24 (+0.0%)  held 0.0h
+  GRINDOOR     cost $23.34  now $26.41 (+13.2%)  held 0.5h
 last trades:
-  BITCOINER    $23.77 -> $21.37 (-10.1%)  stop  0.3h
   SATINU       $23.77 -> $25.74 (+8.3%)  trail  0.5h
   MEME         $23.75 -> $32.44 (+36.6%)  trail  1.2h
   Poppy        $24.18 -> $25.18 (+4.1%)  trail  0.5h
@@ -139,6 +137,7 @@ last trades:
   BTC          $23.93 -> $19.75 (-17.5%)  stop  0.2h
   SOLCAT       $23.72 -> $20.78 (-12.4%)  stop  0.8h
   BitJesus     $23.57 -> $18.99 (-19.4%)  stop  0.2h
+  MIM          $23.24 -> $19.94 (-14.2%)  stop  0.2h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 12, setup_rejected:dumping_now 12, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 4, setup_rejected:volume_dried_up 2, setup_rejected:lp_not_locked 2, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
