@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-08 12:02 UTC
+Updated: 2026-12-08 12:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           21884
+pools seen           21931
 passed SCOUT         40
   killed by SCORE    2
   killed by AUDIT    18
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    21361
-  few_unique_buyers            20595
-  liquidity_low                20398
-  volume_below_liquidity       15419
-  sells_dominate                6438
-  wash_churn                    5149
-  overheated                    2067
+  too_young                    21408
+  few_unique_buyers            20641
+  liquidity_low                20444
+  volume_below_liquidity       15454
+  sells_dominate                6448
+  wash_churn                    5162
+  overheated                    2068
   missing                        490
   too_old                        404
   copy_trade                      17
 
-OUTCOMES (median price change from first sighting / first pass; 1297 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1300 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -26.0%   -94.0%    60%
 SCOUT PASS, killed later     20   +11.6%   +34.6%   +38.4%   -99.9%    25%
-KILLED (tracked)           2616    +2.5%    -0.2%   -17.3%    +7.9%    24%
+KILLED (tracked)           2620    +2.5%    -0.2%   -17.5%    +7.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -58,11 +58,11 @@ none      192    +12.1%     -2.7%     -4.7%    25%
 15-30%      2     -0.1%     +0.4%     +1.5%     0%
 30%+       14     +0.0%     +0.0%       -       7%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      185     +0.8%     -0.9%     +2.2%    24%
+none      185     +0.8%     -1.0%     +2.2%    24%
 <20%      133    +30.1%    -67.5%    -83.6%    17%
-20%+       13    +23.5%    -99.2%       -      15%
+20%+       13    +23.4%    -99.2%       -      15%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      326    +19.4%     -1.0%     +1.8%    20%
+<20%      326    +19.5%     -1.0%     +1.8%    20%
 20-40%      4    -99.6%    -99.6%       -     100%
 40%+        1    +39.8%       -         -       0%
 tokens analysed: 312 | helius credits today: 3905/25000
