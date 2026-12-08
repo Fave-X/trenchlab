@@ -1,41 +1,41 @@
 # TrenchLab report
 
-Updated: 2026-12-08 14:52 UTC
+Updated: 2026-12-08 15:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           22697
+pools seen           22740
 passed SCOUT         43
   killed by SCORE    2
   killed by AUDIT    21
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    22156
-  few_unique_buyers            21355
-  liquidity_low                21166
-  volume_below_liquidity       16003
-  sells_dominate                6673
-  wash_churn                    5309
-  overheated                    2137
+  too_young                    22198
+  few_unique_buyers            21397
+  liquidity_low                21208
+  volume_below_liquidity       16031
+  sells_dominate                6684
+  wash_churn                    5317
+  overheated                    2141
   missing                        499
   too_old                        420
-  copy_trade                      18
+  copy_trade                      19
 
-OUTCOMES (median price change from first sighting / first pass; 1330 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1333 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -26.0%   -94.0%    60%
 SCOUT PASS, killed later     23   +13.1%   +31.5%   +38.4%   -99.9%    22%
-KILLED (tracked)           2710    +2.5%    -0.2%   -16.6%    +7.9%    24%
+KILLED (tracked)           2715    +2.5%    -0.2%   -16.5%    +7.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      84    -99.6%       -      24%
 wash_churn                     30     +1.0%       -      13%
-copy_trade                     18    -38.2%    -45.9%     0%
+copy_trade                     19    -38.2%    -45.9%     0%
 too_old                        11     -2.1%    -31.0%     0%
 liquidity_low                   9    -52.6%       -      67%
 volume_below_liquidity          4    +12.2%       -      75%
@@ -97,7 +97,7 @@ win rate                         14%           22%           26%
 avg net / trade               -21.2%         -8.4%         -9.4%
 expectancy $/trade            $-4.99        $-2.04        $-2.31
 max drawdown                  -14.6%         -7.7%        -11.7%
-open now                           0             0             0
+open now                           0             0             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -144,11 +144,13 @@ signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 13, setup
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $456.11 (-8.8%) | cash $456.11 | open 0 | max drawdown -11.7%
+equity $456.11 (-8.8%) | cash $433.30 | open 1 | max drawdown -11.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 19 | win 5/19 (26%) | avg net -9.4% | realized $-43.89 | expectancy $-2.31/trade
 exits: mirror_sell 19
   (n=19 < 100: noise, not evidence)
+open:
+  BONSAI       cost $22.81  now $22.81 (+0.0%)  held 0.0h
 last trades:
   FOMOMISS     $23.07 -> $21.16 (-8.3%)  mirror_sell  1.0h
   Pumpmas      $22.97 -> $17.41 (-24.2%)  mirror_sell  0.0h
@@ -160,10 +162,10 @@ last trades:
   CATMAS       $22.92 -> $20.57 (-10.2%)  mirror_sell  0.7h
 signals skipped by the sizer/risk rules: copy:no_price_at_delay 3
 
-BOOK C per wallet  (watching 3 wallets, 78 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 79 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             1     0    0%   -35.5%    -8.87
-HSq83t…YPbW   v2-near-hold4      18     0   28%    -7.9%   -35.01
+HSq83t…YPbW   v2-near-hold4      18     1   28%    -7.9%   -35.01
 Drop wallets with negative expectancy after ~20 copied trades each.
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
