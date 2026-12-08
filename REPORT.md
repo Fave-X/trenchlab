@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-08 22:33 UTC
+Updated: 2026-12-08 22:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           25126
+pools seen           25183
 passed SCOUT         49
   killed by SCORE    4
   killed by AUDIT    25
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    24547
-  few_unique_buyers            23662
-  liquidity_low                23445
-  volume_below_liquidity       17794
-  sells_dominate                7377
-  wash_churn                    5880
-  overheated                    2351
-  missing                        549
-  too_old                        442
+  too_young                    24603
+  few_unique_buyers            23715
+  liquidity_low                23491
+  volume_below_liquidity       17832
+  sells_dominate                7395
+  wash_churn                    5891
+  overheated                    2356
+  missing                        558
+  too_old                        443
   copy_trade                      24
 
-OUTCOMES (median price change from first sighting / first pass; 1456 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1460 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -26.0%   -94.0%    75%
 SCOUT PASS, killed later     29   +11.6%   +29.8%    +5.7%   -99.9%    24%
-KILLED (tracked)           2953    +2.8%    -0.2%   -15.1%    +7.9%    24%
+KILLED (tracked)           2957    +2.8%    -0.2%   -14.9%    +7.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -54,15 +54,15 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      214    +10.7%     -2.6%    -62.8%    25%
-<15%      147    +26.3%     +1.5%     +5.1%    18%
+<15%      147    +26.5%     +1.5%     +5.1%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       16     +0.0%     -0.2%       -      12%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      208     +0.5%     -0.9%     +1.5%    24%
-<20%      158    +29.5%    -71.4%    -94.0%    19%
+<20%      158    +29.7%    -71.4%    -94.0%    19%
 20%+       14    +22.3%    -98.9%       -      21%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      373    +19.4%     -1.0%     +1.5%    21%
+<20%      373    +19.5%     -1.0%     +1.5%    21%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        2    +39.6%       -         -       0%
 tokens analysed: 357 | helius credits today: 6457/25000
@@ -90,7 +90,7 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $430.10       $460.08       $438.67
+equity                       $430.10       $460.08       $438.53
 return                        -14.0%         -8.0%        -12.3%
 closed trades                     14            19            24
 win rate                         14%           21%           25%
@@ -144,13 +144,13 @@ signals skipped by the sizer/risk rules: setup_rejected:dumping_now 14, setup_re
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $438.67 (-12.3%) | cash $416.74 | open 1 | max drawdown -12.3%
+equity $438.53 (-12.3%) | cash $416.74 | open 1 | max drawdown -12.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 24 | win 6/24 (25%) | avg net -10.6% | realized $-61.33 | expectancy $-2.56/trade
 exits: mirror_sell 24
   (n=24 < 100: noise, not evidence)
 open:
-  CLAV         cost $21.93  now $21.93 (+0.0%)  held 0.0h
+  CLAV         cost $21.93  now $21.79 (-0.6%)  held 0.2h
 last trades:
   CRYPTO       $22.60 -> $35.39 (+56.6%)  mirror_sell  0.2h
   Dede         $23.24 -> $16.93 (-27.2%)  mirror_sell  0.0h
