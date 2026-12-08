@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-08 18:12 UTC
+Updated: 2026-12-08 18:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           23739
+pools seen           23792
 passed SCOUT         46
   killed by SCORE    3
   killed by AUDIT    23
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    23180
-  few_unique_buyers            22358
-  liquidity_low                22133
-  volume_below_liquidity       16776
-  sells_dominate                6951
-  wash_churn                    5545
-  overheated                    2231
+  too_young                    23233
+  few_unique_buyers            22410
+  liquidity_low                22186
+  volume_below_liquidity       16812
+  sells_dominate                6970
+  wash_churn                    5559
+  overheated                    2232
   missing                        528
   too_old                        432
   copy_trade                      19
 
-OUTCOMES (median price change from first sighting / first pass; 1410 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1413 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -26.0%   -93.9%    70%
-SCOUT PASS, killed later     26   +13.1%   +34.6%   +22.9%   -99.9%    27%
-KILLED (tracked)           2823    +2.7%    -0.2%   -16.5%    +7.9%    24%
+SCOUT PASS, killed later     26   +13.1%   +34.6%    +7.4%   -99.9%    27%
+KILLED (tracked)           2823    +2.8%    -0.2%   -16.5%    +7.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -46,7 +46,7 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        18     +4.0%    -83.5%    28%
-70-79      17     -3.1%    -77.0%    47%
+70-79      17    -31.2%    -77.0%    47%
 60-69       8    -26.0%    -99.8%    75%
 <60         3    +95.7%    -99.9%    67%
 
