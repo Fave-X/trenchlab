@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-08 01:22 UTC
+Updated: 2026-12-08 01:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           18615
+pools seen           18661
 passed SCOUT         34
   killed by SCORE    2
   killed by AUDIT    16
 FINAL PASS           16
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    18125
-  few_unique_buyers            17542
-  liquidity_low                17310
-  volume_below_liquidity       13234
-  sells_dominate                5565
-  wash_churn                    4343
-  overheated                    1744
+  too_young                    18171
+  few_unique_buyers            17585
+  liquidity_low                17355
+  volume_below_liquidity       13272
+  sells_dominate                5584
+  wash_churn                    4349
+  overheated                    1747
   missing                        470
   too_old                        384
   copy_trade                      14
 
-OUTCOMES (median price change from first sighting / first pass; 1087 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1088 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   16    -6.1%   -13.5%   -12.7%   -99.4%    62%
 SCOUT PASS, killed later     18    +9.5%   +29.8%   +38.4%   -99.9%    28%
-KILLED (tracked)           2210    +1.2%    -0.3%   -14.5%    +8.1%    25%
+KILLED (tracked)           2219    +1.2%    -0.3%   -14.5%    +8.1%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -55,13 +55,13 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      165    +11.5%     -2.7%     -4.7%    25%
 <15%       95    +25.4%     +1.0%     +5.1%    20%
-30%+        8     -0.3%     -0.4%       -      12%
+30%+        8     -0.2%     -0.4%       -      12%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      158     +1.0%     -1.0%     +2.3%    23%
+none      158     +0.9%     -1.0%     +2.3%    23%
 <20%      104    +30.1%    -71.1%    -94.0%    21%
 20%+        6    -37.4%    -99.2%       -      33%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      264    +18.8%     -1.0%     +2.2%    22%
+<20%      264    +18.3%     -1.0%     +2.2%    22%
 20-40%      4    -99.6%    -99.6%       -     100%
 tokens analysed: 250 | helius credits today: 327/25000
 
@@ -88,8 +88,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $448.85       $471.41       $441.69
-return                        -10.2%         -5.7%        -11.7%
+equity                       $450.48       $471.41       $441.69
+return                         -9.9%         -5.7%        -11.7%
 closed trades                     10            14            15
 win rate                         20%           21%           20%
 avg net / trade               -22.2%         -8.3%        -16.3%
@@ -102,13 +102,13 @@ Judge on expectancy after >=100 trades each, not on win rate or a few days.
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $448.85 (-10.2%) | cash $424.49 | open 1 | max drawdown -11.7%
+equity $450.48 (-9.9%) | cash $424.49 | open 1 | max drawdown -11.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 10 | win 2/10 (20%) | avg net -22.2% | realized $-53.17 | expectancy $-5.32/trade
 exits: stop 8, trail 2
   (n=10 < 100: noise, not evidence)
 open:
-  Poppy        cost $22.34  now $24.36 (+9.1%)  held 0.7h
+  Poppy        cost $22.34  now $25.99 (+16.3%)  held 0.9h
 last trades:
   PMC          $24.92 -> $19.57 (-21.5%)  stop  0.5h
   qrBTC        $24.92 -> $22.33 (-10.4%)  stop  2.7h
