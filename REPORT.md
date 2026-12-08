@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-08 17:32 UTC
+Updated: 2026-12-08 17:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           23532
+pools seen           23578
 passed SCOUT         46
   killed by SCORE    3
   killed by AUDIT    23
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    22974
-  few_unique_buyers            22157
-  liquidity_low                21938
-  volume_below_liquidity       16609
-  sells_dominate                6887
-  wash_churn                    5494
-  overheated                    2209
+  too_young                    23020
+  few_unique_buyers            22199
+  liquidity_low                21983
+  volume_below_liquidity       16645
+  sells_dominate                6898
+  wash_churn                    5508
+  overheated                    2212
   missing                        522
   too_old                        432
   copy_trade                      19
 
-OUTCOMES (median price change from first sighting / first pass; 1394 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1398 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -26.0%   -94.0%    70%
-SCOUT PASS, killed later     26   +13.1%   +34.6%   +22.9%   -99.9%    23%
-KILLED (tracked)           2801    +2.6%    -0.2%   -16.5%    +7.9%    24%
+SCOUT PASS, killed later     26   +13.1%   +34.6%   +22.9%   -99.9%    27%
+KILLED (tracked)           2810    +2.6%    -0.2%   -16.5%    +7.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,7 +45,7 @@ sells_dominate                  1    +37.6%       -     100%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+        18     +4.0%    -83.5%    22%
+80+        18     +4.0%    -83.5%    28%
 70-79      17     -3.1%    -94.0%    47%
 60-69       8    -26.0%    -99.8%    75%
 <60         3    +95.7%    -99.9%    67%
@@ -59,7 +59,7 @@ none      204    +12.8%     -2.7%     -4.7%    25%
 30%+       15     +0.0%     -0.2%       -      13%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      198     +0.8%     -1.0%     +2.2%    24%
-<20%      146    +30.1%    -70.7%    -83.6%    18%
+<20%      146    +30.1%    -70.7%    -83.6%    19%
 20%+       14    +22.3%    -98.9%       -      21%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      353    +20.4%     -1.0%     +1.8%    21%
