@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-08 19:12 UTC
+Updated: 2026-12-08 19:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           24061
+pools seen           24101
 passed SCOUT         46
   killed by SCORE    3
   killed by AUDIT    23
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    23497
-  few_unique_buyers            22661
-  liquidity_low                22442
-  volume_below_liquidity       17011
-  sells_dominate                7059
-  wash_churn                    5636
-  overheated                    2262
+  too_young                    23537
+  few_unique_buyers            22699
+  liquidity_low                22481
+  volume_below_liquidity       17049
+  sells_dominate                7076
+  wash_churn                    5639
+  overheated                    2264
   missing                        528
   too_old                        435
   copy_trade                      20
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 1423 pools had z
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -26.0%   -93.9%    70%
 SCOUT PASS, killed later     26   +13.1%   +34.6%    +7.4%   -99.9%    27%
-KILLED (tracked)           2855    +2.9%    -0.2%   -16.6%    +7.9%    23%
+KILLED (tracked)           2857    +2.9%    -0.2%   -15.1%    +7.9%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -54,7 +54,7 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      205    +13.2%     -2.7%    -32.4%    25%
-<15%      140    +27.1%     +1.0%     +4.9%    18%
+<15%      140    +26.5%     +1.0%     +4.9%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       15     +0.0%     -0.2%       -      13%
 bundled     n   +1h med   +4h med  +24h med   rug%
