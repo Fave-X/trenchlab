@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-08 20:22 UTC
+Updated: 2026-12-08 20:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           24412
+pools seen           24470
 passed SCOUT         47
-  killed by SCORE    3
-  killed by AUDIT    24
+  killed by SCORE    4
+  killed by AUDIT    23
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    23847
-  few_unique_buyers            22998
-  liquidity_low                22763
-  volume_below_liquidity       17278
-  sells_dominate                7175
-  wash_churn                    5706
-  overheated                    2286
+  too_young                    23904
+  few_unique_buyers            23053
+  liquidity_low                22821
+  volume_below_liquidity       17323
+  sells_dominate                7188
+  wash_churn                    5725
+  overheated                    2289
   missing                        548
   too_old                        435
   copy_trade                      21
 
-OUTCOMES (median price change from first sighting / first pass; 1430 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1432 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -26.0%   -93.9%    70%
 SCOUT PASS, killed later     27   +11.6%   +34.6%    +5.7%   -99.9%    26%
-KILLED (tracked)           2880    +3.0%    -0.2%   -14.3%    +7.9%    23%
+KILLED (tracked)           2883    +2.9%    -0.2%   -14.3%    +7.9%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -138,7 +138,7 @@ last trades:
   MIM          $23.24 -> $19.94 (-14.2%)  stop  0.2h
   GRINDOOR     $23.34 -> $25.86 (+10.8%)  trail  1.7h
   Flokimas     $23.30 -> $20.45 (-12.2%)  stop  0.3h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 13, setup_rejected:dumping_now 12, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 4, setup_rejected:volume_dried_up 2, setup_rejected:lp_not_locked 2, setup_rejected:b_bundled 2, max_open_positions 2
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 13, setup_rejected:dumping_now 13, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 4, setup_rejected:volume_dried_up 2, setup_rejected:lp_not_locked 2, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
