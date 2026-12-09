@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-09 16:22 UTC
+Updated: 2026-12-09 16:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           30540
+pools seen           30603
 passed SCOUT         65
   killed by SCORE    4
   killed by AUDIT    34
 FINAL PASS           27
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    29899
-  few_unique_buyers            28761
-  liquidity_low                28518
-  volume_below_liquidity       21605
-  sells_dominate                8943
-  wash_churn                    7326
-  overheated                    2899
+  too_young                    29962
+  few_unique_buyers            28820
+  liquidity_low                28580
+  volume_below_liquidity       21641
+  sells_dominate                8965
+  wash_churn                    7349
+  overheated                    2907
   missing                        643
   too_old                        478
   copy_trade                      27
 
-OUTCOMES (median price change from first sighting / first pass; 1764 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1765 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   27    +0.1%    -8.5%   -22.8%   -99.4%    67%
 SCOUT PASS, killed later     38   +13.1%   +32.5%    +4.0%   -94.4%    24%
-KILLED (tracked)           3568    +4.2%    -0.2%   -25.6%    +7.4%    23%
+KILLED (tracked)           3574    +4.2%    -0.2%   -26.1%    +7.4%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     126    -99.3%       -      21%
+too_young                     126    -99.3%       -      22%
 wash_churn                     38     +1.0%       -      16%
 copy_trade                     27    -38.2%    -45.9%     0%
 too_old                        12     -2.3%     +4.8%     8%
@@ -59,7 +59,7 @@ none      266    +13.7%     -2.4%    -66.2%    24%
 30%+       24     +0.0%     -0.2%       -      17%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      258     +1.2%     -0.3%     -5.2%    24%
-<20%      209    +29.5%    -41.4%    -94.0%    16%
+<20%      209    +29.5%    -41.4%    -94.0%    17%
 20%+       22    +15.3%    -98.8%       -      23%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      481    +21.3%     -0.2%     -5.6%    20%
@@ -138,7 +138,7 @@ last trades:
   Flokimas     $23.30 -> $20.45 (-12.2%)  stop  0.3h
   URANUS       $23.16 -> $20.04 (-13.5%)  stop  0.8h
   BITCAT       $23.00 -> $17.62 (-23.4%)  stop  0.7h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 55, setup_rejected:dumping_now 16, setup_rejected:top10_concentrated 15, setup_rejected:volume_dried_up 10, cooldown_after_loss 9, setup_rejected:lp_not_locked 8, setup_rejected:sellers_dominate_now 7, setup_rejected:b_bundled 2, max_open_positions 2
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 56, setup_rejected:dumping_now 16, setup_rejected:top10_concentrated 15, setup_rejected:volume_dried_up 10, cooldown_after_loss 9, setup_rejected:lp_not_locked 8, setup_rejected:sellers_dominate_now 7, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
