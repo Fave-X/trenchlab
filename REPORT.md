@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 19:02 UTC
+Updated: 2026-12-09 19:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           31334
+pools seen           31381
 passed SCOUT         66
   killed by SCORE    4
   killed by AUDIT    35
 FINAL PASS           27
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    30676
-  few_unique_buyers            29501
-  liquidity_low                29284
-  volume_below_liquidity       22166
-  sells_dominate                9178
-  wash_churn                    7500
-  overheated                    2973
-  missing                        651
-  too_old                        484
+  too_young                    30719
+  few_unique_buyers            29545
+  liquidity_low                29322
+  volume_below_liquidity       22193
+  sells_dominate                9196
+  wash_churn                    7510
+  overheated                    2978
+  missing                        656
+  too_old                        487
   copy_trade                      28
 
 OUTCOMES (median price change from first sighting / first pass; 1792 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   27    +0.1%    -8.5%   -22.5%   -99.4%    67%
 SCOUT PASS, killed later     39   +12.8%   +31.5%    +4.0%   -94.4%    26%
-KILLED (tracked)           3655    +4.2%    -0.2%   -35.4%    +7.4%    24%
+KILLED (tracked)           3664    +4.2%    -0.2%   -34.8%    +7.5%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -90,14 +90,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $423.93       $454.01       $418.25
-return                        -15.2%         -9.2%        -16.3%
-closed trades                     21            20            29
-win rate                         19%           20%           21%
-avg net / trade               -15.5%         -9.4%        -12.1%
+equity                       $423.93       $452.27       $418.25
+return                        -15.2%         -9.5%        -16.3%
+closed trades                     21            21            29
+win rate                         19%           19%           21%
+avg net / trade               -15.5%         -9.5%        -12.1%
 expectancy $/trade            $-3.62        $-2.27        $-2.82
-max drawdown                  -15.9%         -9.6%        -16.3%
-open now                           0             1             0
+max drawdown                  -15.9%         -9.9%        -16.3%
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -118,21 +118,18 @@ last trades:
   BITCAT       $21.25 -> $25.99 (+22.3%)  trail  0.3h
   LDR          $21.49 -> $19.00 (-11.6%)  stop  0.2h
   TWO          $21.37 -> $17.97 (-15.9%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 120, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 1
+signals skipped by the sizer/risk rules: already_traded_token 121, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 1
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $454.01 (-9.2%) | cash $431.97 | open 1 | max drawdown -9.6%
+equity $452.27 (-9.5%) | cash $452.27 | open 0 | max drawdown -9.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 20 | win 4/20 (20%) | avg net -9.4% | realized $-45.30 | expectancy $-2.27/trade
-exits: stop 16, trail 4
-  (n=20 < 100: noise, not evidence)
-open:
-  UEI          cost $22.73  now $22.04 (-3.0%)  held 0.2h
+closed 21 | win 4/21 (19%) | avg net -9.5% | realized $-47.73 | expectancy $-2.27/trade
+exits: stop 17, trail 4
+  (n=21 < 100: noise, not evidence)
 last trades:
-  BTC          $23.93 -> $19.75 (-17.5%)  stop  0.2h
   SOLCAT       $23.72 -> $20.78 (-12.4%)  stop  0.8h
   BitJesus     $23.57 -> $18.99 (-19.4%)  stop  0.2h
   MIM          $23.24 -> $19.94 (-14.2%)  stop  0.2h
@@ -140,6 +137,7 @@ last trades:
   Flokimas     $23.30 -> $20.45 (-12.2%)  stop  0.3h
   URANUS       $23.16 -> $20.04 (-13.5%)  stop  0.8h
   BITCAT       $23.00 -> $17.62 (-23.4%)  stop  0.7h
+  UEI          $22.73 -> $20.30 (-10.7%)  stop  0.3h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 61, setup_rejected:dumping_now 16, setup_rejected:top10_concentrated 15, setup_rejected:volume_dried_up 10, cooldown_after_loss 9, setup_rejected:lp_not_locked 8, setup_rejected:sellers_dominate_now 7, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
