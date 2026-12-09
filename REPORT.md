@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 14:12 UTC
+Updated: 2026-12-09 14:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           29904
+pools seen           29952
 passed SCOUT         64
   killed by SCORE    4
   killed by AUDIT    34
 FINAL PASS           26
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    29276
-  few_unique_buyers            28152
-  liquidity_low                27916
-  volume_below_liquidity       21137
-  sells_dominate                8749
-  wash_churn                    7186
-  overheated                    2851
-  missing                        638
+  too_young                    29324
+  few_unique_buyers            28200
+  liquidity_low                27961
+  volume_below_liquidity       21180
+  sells_dominate                8762
+  wash_churn                    7192
+  overheated                    2853
+  missing                        639
   too_old                        469
   copy_trade                      27
 
-OUTCOMES (median price change from first sighting / first pass; 1726 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1731 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   26    +0.9%    -8.9%   -22.5%   -99.4%    65%
 SCOUT PASS, killed later     38   +13.1%   +32.5%    +5.7%   -99.9%    24%
-KILLED (tracked)           3489    +4.3%    -0.2%   -27.8%    +7.4%    23%
+KILLED (tracked)           3495    +4.2%    -0.2%   -27.8%    +7.4%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -90,13 +90,13 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $427.33       $454.70       $426.50
-return                        -14.5%         -9.1%        -14.7%
+equity                       $427.33       $454.70       $425.85
+return                        -14.5%         -9.1%        -14.8%
 closed trades                     20            20            27
 win rate                         20%           20%           22%
 avg net / trade               -15.5%         -9.4%        -11.5%
 expectancy $/trade            $-3.63        $-2.27        $-2.72
-max drawdown                  -15.7%         -9.4%        -14.7%
+max drawdown                  -15.7%         -9.4%        -14.8%
 open now                           0             0             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
@@ -144,13 +144,13 @@ signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 52, setup
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $426.50 (-14.7%) | cash $405.17 | open 1 | max drawdown -14.7%
+equity $425.85 (-14.8%) | cash $405.17 | open 1 | max drawdown -14.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 27 | win 6/27 (22%) | avg net -11.5% | realized $-73.50 | expectancy $-2.72/trade
 exits: mirror_sell 27
   (n=27 < 100: noise, not evidence)
 open:
-  BitKing      cost $21.33  now $21.33 (+0.0%)  held 0.0h
+  BitKing      cost $21.33  now $20.68 (-3.1%)  held 0.2h
 last trades:
   BONSAI       $22.81 -> $17.59 (-22.9%)  mirror_sell  1.3h
   z0           $22.54 -> $19.45 (-13.7%)  mirror_sell  0.2h
