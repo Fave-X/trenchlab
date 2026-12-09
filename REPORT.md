@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 14:22 UTC
+Updated: 2026-12-09 14:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           29952
+pools seen           29988
 passed SCOUT         64
   killed by SCORE    4
   killed by AUDIT    34
 FINAL PASS           26
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    29324
-  few_unique_buyers            28200
-  liquidity_low                27961
-  volume_below_liquidity       21180
-  sells_dominate                8762
-  wash_churn                    7192
-  overheated                    2853
+  too_young                    29359
+  few_unique_buyers            28232
+  liquidity_low                27995
+  volume_below_liquidity       21204
+  sells_dominate                8770
+  wash_churn                    7203
+  overheated                    2856
   missing                        639
   too_old                        469
   copy_trade                      27
 
-OUTCOMES (median price change from first sighting / first pass; 1731 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1735 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   26    +0.9%    -8.9%   -22.5%   -99.4%    65%
 SCOUT PASS, killed later     38   +13.1%   +32.5%    +5.7%   -99.9%    24%
-KILLED (tracked)           3495    +4.2%    -0.2%   -27.8%    +7.4%    23%
+KILLED (tracked)           3503    +4.2%    -0.2%   -28.2%    +7.4%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -150,7 +150,7 @@ closed 27 | win 6/27 (22%) | avg net -11.5% | realized $-73.50 | expectancy $-2.
 exits: mirror_sell 27
   (n=27 < 100: noise, not evidence)
 open:
-  BitKing      cost $21.33  now $20.68 (-3.1%)  held 0.2h
+  BitKing      cost $21.33  now $20.68 (-3.1%)  held 0.4h
 last trades:
   BONSAI       $22.81 -> $17.59 (-22.9%)  mirror_sell  1.3h
   z0           $22.54 -> $19.45 (-13.7%)  mirror_sell  0.2h
