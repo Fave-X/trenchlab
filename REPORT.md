@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 08:32 UTC
+Updated: 2026-12-09 08:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           28121
+pools seen           28178
 passed SCOUT         61
   killed by SCORE    4
   killed by AUDIT    32
 FINAL PASS           25
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    27506
-  few_unique_buyers            26458
-  liquidity_low                26261
-  volume_below_liquidity       19869
-  sells_dominate                8235
-  wash_churn                    6706
-  overheated                    2663
-  missing                        593
-  too_old                        463
+  too_young                    27562
+  few_unique_buyers            26514
+  liquidity_low                26315
+  volume_below_liquidity       19919
+  sells_dominate                8247
+  wash_churn                    6715
+  overheated                    2666
+  missing                        595
+  too_old                        464
   copy_trade                      26
 
-OUTCOMES (median price change from first sighting / first pass; 1602 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1603 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   25    +1.6%    -9.2%   -22.5%   -99.4%    64%
 SCOUT PASS, killed later     36   +13.1%   +32.5%    +5.7%   -99.9%    25%
-KILLED (tracked)           3290    +3.6%    -0.2%   -22.8%    +7.4%    24%
+KILLED (tracked)           3297    +3.6%    -0.2%   -22.8%    +7.4%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -118,7 +118,7 @@ last trades:
   AMEP         $21.43 -> $25.26 (+17.9%)  trail  0.7h
   RUMORS       $21.27 -> $17.78 (-16.4%)  stop  1.8h
   BITCAT       $21.25 -> $25.99 (+22.3%)  trail  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 106, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 1
+signals skipped by the sizer/risk rules: already_traded_token 107, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 1
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -138,7 +138,7 @@ last trades:
   Flokimas     $23.30 -> $20.45 (-12.2%)  stop  0.3h
   URANUS       $23.16 -> $20.04 (-13.5%)  stop  0.8h
   BITCAT       $23.00 -> $17.62 (-23.4%)  stop  0.7h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 35, setup_rejected:dumping_now 16, setup_rejected:top10_concentrated 15, setup_rejected:volume_dried_up 10, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 7, setup_rejected:lp_not_locked 7, setup_rejected:b_bundled 2, max_open_positions 2
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 36, setup_rejected:dumping_now 16, setup_rejected:top10_concentrated 15, setup_rejected:volume_dried_up 10, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 7, setup_rejected:lp_not_locked 7, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
