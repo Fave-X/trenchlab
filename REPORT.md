@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 15:12 UTC
+Updated: 2026-12-09 15:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           30201
+pools seen           30229
 passed SCOUT         65
   killed by SCORE    4
   killed by AUDIT    34
 FINAL PASS           27
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    29570
-  few_unique_buyers            28436
-  liquidity_low                28197
-  volume_below_liquidity       21357
-  sells_dominate                8830
-  wash_churn                    7254
-  overheated                    2873
+  too_young                    29598
+  few_unique_buyers            28463
+  liquidity_low                28224
+  volume_below_liquidity       21377
+  sells_dominate                8837
+  wash_churn                    7257
+  overheated                    2874
   missing                        640
   too_old                        471
   copy_trade                      27
 
-OUTCOMES (median price change from first sighting / first pass; 1746 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1748 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   27    +0.1%    -8.9%   -22.5%   -99.4%    67%
+FINAL PASS                   27    +0.1%    -8.9%   -22.8%   -99.4%    67%
 SCOUT PASS, killed later     38   +13.1%   +32.5%    +4.0%   -99.9%    24%
-KILLED (tracked)           3530    +4.2%    -0.2%   -30.8%    +7.4%    23%
+KILLED (tracked)           3535    +4.2%    -0.2%   -28.0%    +7.4%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -47,22 +47,22 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        26     +3.6%    -83.5%    23%
 70-79      25    -12.8%    -99.4%    48%
-60-69      11    -29.7%    -99.7%    64%
+60-69      11    -26.4%    -99.7%    64%
 <60         3    +38.4%    -99.9%    67%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      262    +13.6%     -2.5%    -65.5%    24%
+none      262    +13.6%     -2.6%    -65.5%    24%
 <15%      193    +26.2%     +2.9%     +5.1%    16%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       24     +0.0%     -0.2%       -      17%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      254     +1.0%     -0.3%     -5.2%    24%
+none      254     +1.0%     -0.4%     -5.2%    24%
 <20%      206    +29.4%    -41.4%    -94.0%    16%
 20%+       22    +15.3%    -99.0%       -      23%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      474    +21.3%     -0.3%     -5.6%    20%
+<20%      474    +21.3%     -0.4%     -5.6%    20%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
 tokens analysed: 459 | helius credits today: 5512/25000
@@ -75,13 +75,13 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     12%   27    22%    -16.0%   -14.6%   -66.8%
   -10%     20%   27    26%    -19.3%   -16.2%   -85.4%
   -10%     30%   27    19%    -20.6%   -16.9%   -85.4%
-  -15%     12%   27    33%    -14.7%   -18.8%   -66.8%
-  -15%     20%   27    37%    -17.9%   -20.0%   -85.4%
-  -15%     30%   27    30%    -19.9%   -20.7%   -85.4%
-  -25%     12%   27    37%     -5.1%    -9.7%   -66.8%
-  -25%     20%   27    41%     -8.8%   -28.7%   -85.4%
-  -25%     30%   27    37%    -10.2%   -30.0%   -85.4%
-  best so far: stop -25%, trail from +12% -> avg -5.1% per trade over n=27
+  -15%     12%   27    33%    -13.9%   -18.8%   -66.8%
+  -15%     20%   27    37%    -17.2%   -20.0%   -85.4%
+  -15%     30%   27    30%    -19.1%   -20.7%   -85.4%
+  -25%     12%   27    37%     -4.3%    -9.7%   -66.8%
+  -25%     20%   27    41%     -8.0%   -28.7%   -85.4%
+  -25%     30%   27    37%     -9.4%   -30.0%   -85.4%
+  best so far: stop -25%, trail from +12% -> avg -4.3% per trade over n=27
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -90,14 +90,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $423.93       $454.70       $425.85
-return                        -15.2%         -9.1%        -14.8%
-closed trades                     21            20            27
-win rate                         19%           20%           22%
-avg net / trade               -15.5%         -9.4%        -11.5%
-expectancy $/trade            $-3.62        $-2.27        $-2.72
-max drawdown                  -15.9%         -9.4%        -14.8%
-open now                           0             0             1
+equity                       $423.93       $454.70       $425.75
+return                        -15.2%         -9.1%        -14.9%
+closed trades                     21            20            28
+win rate                         19%           20%           21%
+avg net / trade               -15.5%         -9.4%        -11.2%
+expectancy $/trade            $-3.62        $-2.27        $-2.65
+max drawdown                  -15.9%         -9.4%        -14.9%
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -118,7 +118,7 @@ last trades:
   BITCAT       $21.25 -> $25.99 (+22.3%)  trail  0.3h
   LDR          $21.49 -> $19.00 (-11.6%)  stop  0.2h
   TWO          $21.37 -> $17.97 (-15.9%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 117, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 1
+signals skipped by the sizer/risk rules: already_traded_token 118, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 1
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -144,15 +144,12 @@ signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 52, setup
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $425.85 (-14.8%) | cash $405.17 | open 1 | max drawdown -14.8%
+equity $425.75 (-14.9%) | cash $425.75 | open 0 | max drawdown -14.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 27 | win 6/27 (22%) | avg net -11.5% | realized $-73.50 | expectancy $-2.72/trade
-exits: mirror_sell 27
-  (n=27 < 100: noise, not evidence)
-open:
-  BitKing      cost $21.33  now $20.68 (-3.0%)  held 1.0h
+closed 28 | win 6/28 (21%) | avg net -11.2% | realized $-74.25 | expectancy $-2.65/trade
+exits: mirror_sell 28
+  (n=28 < 100: noise, not evidence)
 last trades:
-  BONSAI       $22.81 -> $17.59 (-22.9%)  mirror_sell  1.3h
   z0           $22.54 -> $19.45 (-13.7%)  mirror_sell  0.2h
   Tamtry       $22.39 -> $28.20 (+26.0%)  mirror_sell  0.0h
   FREEBTC      $22.68 -> $12.94 (-43.0%)  mirror_sell  0.0h
@@ -160,12 +157,13 @@ last trades:
   CLAV         $21.93 -> $20.38 (-7.1%)  mirror_sell  1.0h
   FOG          $21.86 -> $15.74 (-28.0%)  mirror_sell  0.0h
   CIG          $21.55 -> $17.05 (-20.9%)  mirror_sell  0.0h
+  BitKing      $21.33 -> $20.58 (-3.5%)  mirror_sell  1.2h
 signals skipped by the sizer/risk rules: copy:no_price_at_delay 4, copy:no_pool 1, copy:liquidity_too_low 1
 
-BOOK C per wallet  (watching 3 wallets, 112 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 113 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             3     0   33%    -7.7%    -6.15
-HSq83t…YPbW   v2-near-hold4      24     1   21%   -12.0%   -67.35
+HSq83t…YPbW   v2-near-hold4      25     0   20%   -11.7%   -68.11
 Drop wallets with negative expectancy after ~20 copied trades each.
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
