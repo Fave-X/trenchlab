@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 05:42 UTC
+Updated: 2026-12-09 05:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           27300
+pools seen           27363
 passed SCOUT         60
   killed by SCORE    4
   killed by AUDIT    31
 FINAL PASS           25
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    26690
-  few_unique_buyers            25684
-  liquidity_low                25490
-  volume_below_liquidity       19290
-  sells_dominate                8007
-  wash_churn                    6461
-  overheated                    2575
+  too_young                    26753
+  few_unique_buyers            25744
+  liquidity_low                25550
+  volume_below_liquidity       19340
+  sells_dominate                8017
+  wash_churn                    6483
+  overheated                    2587
   missing                        576
   too_old                        461
   copy_trade                      26
 
-OUTCOMES (median price change from first sighting / first pass; 1557 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1558 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   25    +1.6%    -9.2%   -22.3%   -99.4%    64%
 SCOUT PASS, killed later     35   +13.9%   +31.5%    +5.7%   -99.9%    26%
-KILLED (tracked)           3207    +3.1%    -0.2%   -22.8%    +7.6%    23%
+KILLED (tracked)           3212    +3.1%    -0.2%   -22.9%    +7.6%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -90,13 +90,13 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $429.82       $460.08       $426.50
-return                        -14.0%         -8.0%        -14.7%
+equity                       $429.82       $458.23       $426.50
+return                        -14.0%         -8.4%        -14.7%
 closed trades                     19            19            27
 win rate                         21%           21%           22%
 avg net / trade               -15.7%         -8.7%        -11.5%
 expectancy $/trade            $-3.69        $-2.10        $-2.72
-max drawdown                  -15.7%         -8.4%        -14.7%
+max drawdown                  -15.7%         -8.7%        -14.7%
 open now                           0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
@@ -118,19 +118,19 @@ last trades:
   AMEP         $21.43 -> $25.26 (+17.9%)  trail  0.7h
   RUMORS       $21.27 -> $17.78 (-16.4%)  stop  1.8h
   BITCAT       $21.25 -> $25.99 (+22.3%)  trail  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 100, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 1
+signals skipped by the sizer/risk rules: already_traded_token 101, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 1
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $460.08 (-8.0%) | cash $437.08 | open 1 | max drawdown -8.4%
+equity $458.23 (-8.4%) | cash $437.08 | open 1 | max drawdown -8.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 19 | win 4/19 (21%) | avg net -8.7% | realized $-39.92 | expectancy $-2.10/trade
 exits: stop 15, trail 4
   (n=19 < 100: noise, not evidence)
 open:
-  BITCAT       cost $23.00  now $23.00 (+0.0%)  held 0.0h
+  BITCAT       cost $23.00  now $21.15 (-8.0%)  held 0.2h
 last trades:
   SANTAHAT     $24.23 -> $18.10 (-25.3%)  stop  0.3h
   BTC          $23.93 -> $19.75 (-17.5%)  stop  0.2h
@@ -140,7 +140,7 @@ last trades:
   GRINDOOR     $23.34 -> $25.86 (+10.8%)  trail  1.7h
   Flokimas     $23.30 -> $20.45 (-12.2%)  stop  0.3h
   URANUS       $23.16 -> $20.04 (-13.5%)  stop  0.8h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 23, setup_rejected:top10_concentrated 15, setup_rejected:dumping_now 14, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 7, setup_rejected:volume_dried_up 6, setup_rejected:lp_not_locked 5, setup_rejected:b_bundled 2, max_open_positions 2
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 24, setup_rejected:top10_concentrated 15, setup_rejected:dumping_now 14, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 7, setup_rejected:volume_dried_up 6, setup_rejected:lp_not_locked 6, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
