@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 04:12 UTC
+Updated: 2026-12-09 04:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           26822
+pools seen           26880
 passed SCOUT         59
   killed by SCORE    4
   killed by AUDIT    30
 FINAL PASS           25
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    26213
-  few_unique_buyers            25238
-  liquidity_low                25033
-  volume_below_liquidity       18981
-  sells_dominate                7877
-  wash_churn                    6301
-  overheated                    2526
+  too_young                    26270
+  few_unique_buyers            25292
+  liquidity_low                25088
+  volume_below_liquidity       19017
+  sells_dominate                7898
+  wash_churn                    6313
+  overheated                    2531
   missing                        576
-  too_old                        460
+  too_old                        461
   copy_trade                      26
 
-OUTCOMES (median price change from first sighting / first pass; 1536 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1538 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   25    +1.6%    -9.2%   -26.0%   -96.7%    60%
+FINAL PASS                   25    +1.6%    -9.2%   -26.0%   -99.4%    60%
 SCOUT PASS, killed later     34   +13.1%   +32.5%    +5.7%   -99.9%    21%
-KILLED (tracked)           3146    +3.0%    -0.2%   -22.8%    +7.6%    24%
+KILLED (tracked)           3156    +2.9%    -0.2%   -22.9%    +7.6%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -47,22 +47,22 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        24     +4.0%    -83.5%    21%
 70-79      23     -3.1%    -96.7%    35%
-60-69       9    -29.7%    -99.6%    78%
+60-69       9    -29.7%    -99.8%    78%
 <60         3    +38.4%    -99.9%    67%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      237    +10.7%     -2.6%    -60.0%    23%
-<15%      161    +26.3%     +1.5%     +5.1%    17%
+none      237    +10.7%     -2.6%    -62.8%    23%
+<15%      161    +26.5%     +1.5%     +5.1%    17%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       20     +0.0%     -0.4%       -      15%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      232     +0.7%     -0.7%     +1.1%    22%
-<20%      172    +29.5%    -71.1%    -94.0%    18%
+none      232     +0.7%     -0.7%     +0.7%    22%
+<20%      172    +29.7%    -71.1%    -94.0%    18%
 20%+       17    +13.1%    -98.9%       -      24%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      414    +20.0%     -1.0%     +0.7%    20%
+<20%      414    +20.4%     -1.0%     -2.0%    20%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        2    +39.6%       -         -       0%
 tokens analysed: 398 | helius credits today: 1728/25000
@@ -97,18 +97,20 @@ win rate                         17%           21%           22%
 avg net / trade               -17.8%         -8.7%        -11.5%
 expectancy $/trade            $-4.16        $-2.10        $-2.72
 max drawdown                  -15.7%         -8.4%        -14.7%
-open now                           0             0             0
+open now                           1             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $425.08 (-15.0%) | cash $425.08 | open 0 | max drawdown -15.7%
+equity $425.08 (-15.0%) | cash $403.83 | open 1 | max drawdown -15.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 18 | win 3/18 (17%) | avg net -17.8% | realized $-74.92 | expectancy $-4.16/trade
 exits: stop 15, trail 3
   (n=18 < 100: noise, not evidence)
+open:
+  BITCAT       cost $21.25  now $21.25 (+0.0%)  held 0.0h
 last trades:
   Squirrel     $22.41 -> $14.28 (-36.3%)  stop  0.8h
   Poppy        $22.34 -> $20.01 (-10.4%)  stop  2.5h
