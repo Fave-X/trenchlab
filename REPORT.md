@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 11:12 UTC
+Updated: 2026-12-09 11:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           28925
+pools seen           28975
 passed SCOUT         64
   killed by SCORE    4
   killed by AUDIT    34
 FINAL PASS           26
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    28302
-  few_unique_buyers            27219
-  liquidity_low                27007
-  volume_below_liquidity       20469
-  sells_dominate                8459
-  wash_churn                    6912
-  overheated                    2751
+  too_young                    28352
+  few_unique_buyers            27268
+  liquidity_low                27055
+  volume_below_liquidity       20504
+  sells_dominate                8472
+  wash_churn                    6934
+  overheated                    2756
   missing                        616
   too_old                        466
   copy_trade                      26
 
-OUTCOMES (median price change from first sighting / first pass; 1653 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1657 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   26    +0.9%    -9.2%   -22.5%   -99.4%    62%
 SCOUT PASS, killed later     38   +13.1%   +33.5%    +5.7%   -99.9%    24%
-KILLED (tracked)           3374    +3.9%    -0.2%   -26.7%    +7.4%    23%
+KILLED (tracked)           3376    +3.9%    -0.2%   -26.7%    +7.4%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -72,16 +72,16 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
    -6%     12%   26    19%    -12.1%   -11.8%   -66.8%
    -6%     20%   26    19%    -15.3%   -12.0%   -85.4%
    -6%     30%   26    19%    -15.1%   -12.0%   -85.4%
-  -10%     12%   26    23%    -15.6%   -14.5%   -66.8%
-  -10%     20%   26    27%    -19.0%   -15.3%   -85.4%
-  -10%     30%   26    19%    -20.4%   -16.0%   -85.4%
-  -15%     12%   26    31%    -15.2%   -14.3%   -66.8%
-  -15%     20%   26    35%    -18.6%   -20.2%   -85.4%
-  -15%     30%   26    27%    -20.6%   -21.5%   -85.4%
-  -25%     12%   26    35%     -4.9%    -8.4%   -66.8%
-  -25%     20%   26    38%     -8.8%   -29.0%   -85.4%
-  -25%     30%   26    35%    -10.2%   -30.1%   -85.4%
-  best so far: stop -25%, trail from +12% -> avg -4.9% per trade over n=26
+  -10%     12%   26    23%    -16.0%   -14.6%   -66.8%
+  -10%     20%   26    27%    -19.4%   -16.0%   -85.4%
+  -10%     30%   26    19%    -20.8%   -16.8%   -85.4%
+  -15%     12%   26    31%    -15.6%   -18.2%   -66.8%
+  -15%     20%   26    35%    -19.0%   -20.2%   -85.4%
+  -15%     30%   26    27%    -21.0%   -21.5%   -85.4%
+  -25%     12%   26    35%     -5.3%   -13.6%   -66.8%
+  -25%     20%   26    38%     -9.2%   -29.0%   -85.4%
+  -25%     30%   26    35%    -10.6%   -30.1%   -85.4%
+  best so far: stop -25%, trail from +12% -> avg -5.3% per trade over n=26
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -118,7 +118,7 @@ last trades:
   RUMORS       $21.27 -> $17.78 (-16.4%)  stop  1.8h
   BITCAT       $21.25 -> $25.99 (+22.3%)  trail  0.3h
   LDR          $21.49 -> $19.00 (-11.6%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 113, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 1
+signals skipped by the sizer/risk rules: already_traded_token 114, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 1
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
