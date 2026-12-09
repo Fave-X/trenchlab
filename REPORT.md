@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 23:02 UTC
+Updated: 2026-12-09 23:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           32368
+pools seen           32405
 passed SCOUT         74
   killed by SCORE    5
   killed by AUDIT    39
 FINAL PASS           30
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    31642
-  few_unique_buyers            30491
-  liquidity_low                29970
-  volume_below_liquidity       22646
-  sells_dominate                9504
-  wash_churn                    7746
-  overheated                    3058
+  too_young                    31677
+  few_unique_buyers            30524
+  liquidity_low                30006
+  volume_below_liquidity       22666
+  sells_dominate                9518
+  wash_churn                    7754
+  overheated                    3062
   missing                        976
-  too_old                        500
+  too_old                        501
   copy_trade                      28
 
-OUTCOMES (median price change from first sighting / first pass; 1896 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1897 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   30    +0.9%    -8.5%   -22.5%   -99.4%    60%
+FINAL PASS                   30    -0.2%    -8.5%   -22.5%   -99.4%    60%
 SCOUT PASS, killed later     44   +12.6%   +29.3%    +7.4%   -94.4%    30%
-KILLED (tracked)           3736    +3.6%    -0.2%   -42.6%    +7.4%    25%
+KILLED (tracked)           3741    +3.6%    -0.2%   -42.9%    +7.4%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -36,8 +36,8 @@ rule                            n   +4h med  +24h med   rug%
 too_young                     128    -99.5%       -      22%
 wash_churn                     41    -39.6%       -      20%
 copy_trade                     28    -38.2%    -45.9%     0%
+liquidity_low                  13    -47.6%       -      54%
 too_old                        12     -2.3%     +4.8%     8%
-liquidity_low                  12    -47.6%       -      58%
 overheated                      6     +0.0%       -      17%
 volume_below_liquidity          5    +12.5%       -      80%
 sells_dominate                  1    +37.6%       -     100%
@@ -69,19 +69,19 @@ tokens analysed: 484 | helius credits today: 7251/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%   30    20%    -11.2%   -11.8%   -66.8%
-   -6%     20%   30    20%    -13.9%   -12.0%   -85.4%
-   -6%     30%   30    20%    -13.7%   -12.0%   -85.4%
-  -10%     12%   30    23%    -14.5%   -14.6%   -66.8%
-  -10%     20%   30    27%    -17.5%   -16.0%   -85.4%
-  -10%     30%   30    20%    -18.7%   -16.5%   -85.4%
-  -15%     12%   30    33%    -13.3%   -14.3%   -66.8%
-  -15%     20%   30    37%    -16.3%   -19.8%   -85.4%
-  -15%     30%   30    30%    -18.0%   -20.5%   -85.4%
-  -25%     12%   30    37%     -4.7%    -8.4%   -66.8%
-  -25%     20%   30    40%     -8.0%   -28.4%   -85.4%
-  -25%     30%   30    37%     -9.3%   -29.6%   -85.4%
-  best so far: stop -25%, trail from +12% -> avg -4.7% per trade over n=30
+   -6%     12%   30    20%    -12.2%   -12.0%   -66.8%
+   -6%     20%   30    20%    -15.0%   -12.0%   -85.4%
+   -6%     30%   30    20%    -14.8%   -12.0%   -85.4%
+  -10%     12%   30    23%    -15.6%   -15.1%   -66.8%
+  -10%     20%   30    27%    -18.6%   -16.0%   -85.4%
+  -10%     30%   30    20%    -19.8%   -16.5%   -85.4%
+  -15%     12%   30    33%    -14.4%   -17.2%   -66.8%
+  -15%     20%   30    37%    -17.3%   -19.8%   -85.4%
+  -15%     30%   30    30%    -19.1%   -20.5%   -85.4%
+  -25%     12%   30    37%     -5.7%   -12.6%   -66.8%
+  -25%     20%   30    40%     -9.1%   -28.4%   -85.4%
+  -25%     30%   30    37%    -10.4%   -29.6%   -85.4%
+  best so far: stop -25%, trail from +12% -> avg -5.7% per trade over n=30
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -90,29 +90,26 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $425.21       $452.27       $415.96
-return                        -15.0%         -9.5%        -16.8%
-closed trades                     22            21            30
-win rate                         18%           19%           20%
-avg net / trade               -16.2%         -9.5%        -12.0%
-expectancy $/trade            $-3.75        $-2.27        $-2.80
-max drawdown                  -15.9%         -9.9%        -16.8%
-open now                           1             0             0
+equity                       $420.09       $452.27       $415.96
+return                        -16.0%         -9.5%        -16.8%
+closed trades                     23            21            30
+win rate                         22%           19%           20%
+avg net / trade               -14.9%         -9.5%        -12.0%
+expectancy $/trade            $-3.47        $-2.27        $-2.80
+max drawdown                  -16.6%         -9.9%        -16.8%
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $425.21 (-15.0%) | cash $396.37 | open 1 | max drawdown -15.9%
+equity $420.09 (-16.0%) | cash $420.09 | open 0 | max drawdown -16.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 22 | win 4/22 (18%) | avg net -16.2% | realized $-82.43 | expectancy $-3.75/trade
-exits: stop 18, trail 4
-  (n=22 < 100: noise, not evidence)
-open:
-  REVBTC       cost $21.20  now $28.84 (+36.1%)  held 0.7h
+closed 23 | win 5/23 (22%) | avg net -14.9% | realized $-79.91 | expectancy $-3.47/trade
+exits: stop 18, trail 5
+  (n=23 < 100: noise, not evidence)
 last trades:
-  UEI          $21.50 -> $18.32 (-14.8%)  stop  0.5h
   bullieve     $21.50 -> $19.32 (-10.1%)  stop  1.7h
   AMEP         $21.43 -> $25.26 (+17.9%)  trail  0.7h
   RUMORS       $21.27 -> $17.78 (-16.4%)  stop  1.8h
@@ -120,7 +117,8 @@ last trades:
   LDR          $21.49 -> $19.00 (-11.6%)  stop  0.2h
   TWO          $21.37 -> $17.97 (-15.9%)  stop  0.2h
   Cupsey       $21.40 -> $15.03 (-29.8%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 129, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 2
+  REVBTC       $21.20 -> $23.73 (+11.9%)  trail  0.8h
+signals skipped by the sizer/risk rules: already_traded_token 130, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
