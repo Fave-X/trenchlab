@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 00:02 UTC
+Updated: 2026-12-09 00:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           25534
+pools seen           25590
 passed SCOUT         50
   killed by SCORE    4
   killed by AUDIT    26
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    24947
-  few_unique_buyers            24042
-  liquidity_low                23827
-  volume_below_liquidity       18080
-  sells_dominate                7504
-  wash_churn                    5963
-  overheated                    2384
-  missing                        559
-  too_old                        448
+  too_young                    25002
+  few_unique_buyers            24097
+  liquidity_low                23878
+  volume_below_liquidity       18123
+  sells_dominate                7524
+  wash_churn                    5972
+  overheated                    2390
+  missing                        562
+  too_old                        449
   copy_trade                      24
 
-OUTCOMES (median price change from first sighting / first pass; 1475 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1478 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    -1.6%   -21.0%   -26.0%   -94.0%    75%
 SCOUT PASS, killed later     30   +13.1%   +31.5%    +4.0%   -99.9%    23%
-KILLED (tracked)           2991    +2.8%    -0.2%   -16.5%    +7.7%    24%
+KILLED (tracked)           2993    +2.8%    -0.2%   -16.5%    +7.7%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -138,7 +138,7 @@ last trades:
   GRINDOOR     $23.34 -> $25.86 (+10.8%)  trail  1.7h
   Flokimas     $23.30 -> $20.45 (-12.2%)  stop  0.3h
   URANUS       $23.16 -> $20.04 (-13.5%)  stop  0.8h
-signals skipped by the sizer/risk rules: setup_rejected:dumping_now 14, setup_rejected:few_buyers_now 13, setup_rejected:top10_concentrated 12, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 6, setup_rejected:volume_dried_up 2, setup_rejected:lp_not_locked 2, setup_rejected:b_bundled 2, max_open_positions 2
+signals skipped by the sizer/risk rules: setup_rejected:dumping_now 14, setup_rejected:top10_concentrated 13, setup_rejected:few_buyers_now 13, cooldown_after_loss 9, setup_rejected:sellers_dominate_now 6, setup_rejected:volume_dried_up 2, setup_rejected:lp_not_locked 2, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -158,9 +158,9 @@ last trades:
   FREEBTC      $22.68 -> $12.94 (-43.0%)  mirror_sell  0.0h
   TWO          $22.19 -> $16.98 (-23.5%)  mirror_sell  0.0h
   CLAV         $21.93 -> $20.38 (-7.1%)  mirror_sell  1.0h
-signals skipped by the sizer/risk rules: copy:no_price_at_delay 3, copy:no_pool 1
+signals skipped by the sizer/risk rules: copy:no_price_at_delay 3, copy:no_pool 1, copy:liquidity_too_low 1
 
-BOOK C per wallet  (watching 3 wallets, 102 wallet trades seen)
+BOOK C per wallet  (watching 3 wallets, 104 wallet trades seen)
 wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             3     0   33%    -7.7%    -6.15
 HSq83t…YPbW   v2-near-hold4      22     0   23%   -10.9%   -56.73
