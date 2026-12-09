@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 14:51 UTC
+Updated: 2026-12-09 15:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           30094
+pools seen           30141
 passed SCOUT         65
   killed by SCORE    4
   killed by AUDIT    34
 FINAL PASS           27
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    29465
-  few_unique_buyers            28333
-  liquidity_low                28096
-  volume_below_liquidity       21274
-  sells_dominate                8801
-  wash_churn                    7227
-  overheated                    2863
+  too_young                    29510
+  few_unique_buyers            28379
+  liquidity_low                28141
+  volume_below_liquidity       21306
+  sells_dominate                8815
+  wash_churn                    7243
+  overheated                    2868
   missing                        639
-  too_old                        469
+  too_old                        471
   copy_trade                      27
 
-OUTCOMES (median price change from first sighting / first pass; 1744 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1745 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   27    +0.9%    -8.9%   -22.5%   -99.4%    63%
+FINAL PASS                   27    +0.1%    -8.9%   -22.5%   -99.4%    67%
 SCOUT PASS, killed later     38   +13.1%   +32.5%    +4.0%   -99.9%    24%
-KILLED (tracked)           3520    +4.2%    -0.2%   -28.2%    +7.4%    23%
+KILLED (tracked)           3523    +4.1%    -0.2%   -28.2%    +7.4%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -46,7 +46,7 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        26     +3.6%    -83.5%    23%
-70-79      25    -12.8%    -99.4%    44%
+70-79      25    -12.8%    -99.4%    48%
 60-69      11    -29.7%    -99.7%    64%
 <60         3    +38.4%    -99.9%    67%
 
@@ -75,13 +75,13 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     12%   27    22%    -16.0%   -14.6%   -66.8%
   -10%     20%   27    26%    -19.3%   -16.2%   -85.4%
   -10%     30%   27    19%    -20.6%   -16.9%   -85.4%
-  -15%     12%   27    30%    -15.7%   -18.8%   -66.8%
-  -15%     20%   27    33%    -19.0%   -20.0%   -85.4%
-  -15%     30%   27    26%    -20.9%   -20.7%   -85.4%
-  -25%     12%   27    33%     -6.1%   -16.9%   -66.8%
-  -25%     20%   27    37%     -9.8%   -28.7%   -85.4%
-  -25%     30%   27    33%    -11.3%   -30.0%   -85.4%
-  best so far: stop -25%, trail from +12% -> avg -6.1% per trade over n=27
+  -15%     12%   27    30%    -15.2%   -18.8%   -66.8%
+  -15%     20%   27    33%    -18.5%   -20.0%   -85.4%
+  -15%     30%   27    26%    -20.5%   -20.7%   -85.4%
+  -25%     12%   27    33%     -5.7%    -9.7%   -66.8%
+  -25%     20%   27    37%     -9.4%   -28.7%   -85.4%
+  -25%     30%   27    33%    -10.8%   -30.0%   -85.4%
+  best so far: stop -25%, trail from +12% -> avg -5.7% per trade over n=27
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -150,7 +150,7 @@ closed 27 | win 6/27 (22%) | avg net -11.5% | realized $-73.50 | expectancy $-2.
 exits: mirror_sell 27
   (n=27 < 100: noise, not evidence)
 open:
-  BitKing      cost $21.33  now $20.68 (-3.1%)  held 0.7h
+  BitKing      cost $21.33  now $20.68 (-3.0%)  held 0.9h
 last trades:
   BONSAI       $22.81 -> $17.59 (-22.9%)  mirror_sell  1.3h
   z0           $22.54 -> $19.45 (-13.7%)  mirror_sell  0.2h
