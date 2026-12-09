@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 10:12 UTC
+Updated: 2026-12-09 10:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           28646
+pools seen           28693
 passed SCOUT         62
   killed by SCORE    4
   killed by AUDIT    33
 FINAL PASS           25
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    28024
-  few_unique_buyers            26955
-  liquidity_low                26745
-  volume_below_liquidity       20247
-  sells_dominate                8363
-  wash_churn                    6835
-  overheated                    2717
+  too_young                    28071
+  few_unique_buyers            26999
+  liquidity_low                26790
+  volume_below_liquidity       20285
+  sells_dominate                8378
+  wash_churn                    6852
+  overheated                    2724
   missing                        612
   too_old                        465
   copy_trade                      26
 
-OUTCOMES (median price change from first sighting / first pass; 1636 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1640 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   25    +1.6%    -9.2%   -22.5%   -99.4%    64%
 SCOUT PASS, killed later     37   +13.9%   +33.5%    +5.7%   -99.9%    24%
-KILLED (tracked)           3346    +3.9%    -0.2%   -24.3%    +7.4%    23%
+KILLED (tracked)           3353    +3.9%    -0.2%   -24.3%    +7.4%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -54,12 +54,12 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      252    +13.7%     -2.5%    -65.5%    24%
-<15%      180    +26.3%     +2.7%     +5.1%    16%
+<15%      180    +26.2%     +2.7%     +5.1%    16%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       22     +0.0%     -0.2%       -      14%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      245     +1.0%     -0.4%     -5.2%    23%
-<20%      193    +29.5%    -54.4%    -94.0%    17%
+<20%      193    +29.4%    -54.4%    -94.0%    17%
 20%+       19    +21.2%    -99.0%       -      21%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      449    +21.5%     -0.4%     -5.6%    20%
@@ -118,7 +118,7 @@ last trades:
   AMEP         $21.43 -> $25.26 (+17.9%)  trail  0.7h
   RUMORS       $21.27 -> $17.78 (-16.4%)  stop  1.8h
   BITCAT       $21.25 -> $25.99 (+22.3%)  trail  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 110, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 1
+signals skipped by the sizer/risk rules: already_traded_token 111, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 1
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
