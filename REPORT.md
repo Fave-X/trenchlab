@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 12:02 UTC
+Updated: 2026-12-09 12:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           29180
+pools seen           29224
 passed SCOUT         64
   killed by SCORE    4
   killed by AUDIT    34
 FINAL PASS           26
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    28555
-  few_unique_buyers            27462
-  liquidity_low                27250
-  volume_below_liquidity       20639
-  sells_dominate                8532
-  wash_churn                    7006
-  overheated                    2778
-  missing                        616
+  too_young                    28599
+  few_unique_buyers            27505
+  liquidity_low                27289
+  volume_below_liquidity       20671
+  sells_dominate                8544
+  wash_churn                    7019
+  overheated                    2782
+  missing                        617
   too_old                        467
   copy_trade                      26
 
-OUTCOMES (median price change from first sighting / first pass; 1665 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1667 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   26    +0.9%    -8.9%   -22.5%   -99.4%    62%
 SCOUT PASS, killed later     38   +13.1%   +32.5%    +5.7%   -99.9%    24%
-KILLED (tracked)           3400    +3.9%    -0.2%   -28.0%    +7.4%    23%
+KILLED (tracked)           3407    +4.0%    -0.2%   -28.0%    +7.4%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      256    +12.8%     -2.6%    -65.5%    24%
-<15%      185    +26.3%     +2.4%     +5.1%    16%
+none      258    +12.1%     -2.6%    -65.5%    24%
+<15%      185    +26.5%     +2.4%     +5.1%    16%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       23     +0.0%     -0.2%       -      13%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      249     +1.0%     -0.4%     -5.2%    23%
-<20%      197    +29.4%    -67.5%    -94.0%    16%
+none      251     +1.0%     -0.4%     -5.2%    23%
+<20%      197    +29.5%    -67.5%    -94.0%    16%
 20%+       21    +21.2%    -99.0%       -      19%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      459    +21.4%     -0.5%     -5.6%    20%
+<20%      461    +21.4%     -0.5%     -5.6%    20%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
-tokens analysed: 444 | helius credits today: 4601/25000
+tokens analysed: 446 | helius credits today: 4723/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -78,10 +78,10 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     12%   26    31%    -15.7%   -19.2%   -66.8%
   -15%     20%   26    35%    -19.1%   -20.2%   -85.4%
   -15%     30%   26    27%    -21.1%   -21.5%   -85.4%
-  -25%     12%   26    35%     -5.1%   -10.9%   -66.8%
-  -25%     20%   26    38%     -9.0%   -29.0%   -85.4%
+  -25%     12%   26    35%     -5.0%   -10.1%   -66.8%
+  -25%     20%   26    38%     -8.9%   -29.0%   -85.4%
   -25%     30%   26    35%    -10.4%   -30.1%   -85.4%
-  best so far: stop -25%, trail from +12% -> avg -5.1% per trade over n=26
+  best so far: stop -25%, trail from +12% -> avg -5.0% per trade over n=26
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
