@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-09 23:22 UTC
+Updated: 2026-12-09 23:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           32453
+pools seen           32499
 passed SCOUT         74
   killed by SCORE    5
   killed by AUDIT    39
 FINAL PASS           30
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    31723
-  few_unique_buyers            30568
-  liquidity_low                30053
-  volume_below_liquidity       22702
-  sells_dominate                9528
-  wash_churn                    7759
-  overheated                    3068
+  too_young                    31768
+  few_unique_buyers            30613
+  liquidity_low                30099
+  volume_below_liquidity       22736
+  sells_dominate                9544
+  wash_churn                    7766
+  overheated                    3073
   missing                        976
-  too_old                        503
+  too_old                        504
   copy_trade                      28
 
-OUTCOMES (median price change from first sighting / first pass; 1905 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1914 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   30    -0.2%    -8.5%   -22.5%   -99.4%    60%
-SCOUT PASS, killed later     44   +12.6%   +29.3%    +5.7%   -94.4%    30%
-KILLED (tracked)           3744    +3.6%    -0.2%   -42.6%    +7.4%    25%
+FINAL PASS                   30    -0.2%    -8.2%   -22.5%   -99.4%    60%
+SCOUT PASS, killed later     44   +12.6%   +28.7%    +5.7%   -94.4%    30%
+KILLED (tracked)           3747    +3.6%    -0.2%   -42.6%    +7.4%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -75,11 +75,11 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     12%   30    23%    -15.6%   -15.1%   -66.8%
   -10%     20%   30    27%    -18.6%   -16.0%   -85.4%
   -10%     30%   30    20%    -19.8%   -16.5%   -85.4%
-  -15%     12%   30    33%    -14.4%   -17.8%   -66.8%
+  -15%     12%   30    33%    -14.4%   -18.1%   -66.8%
   -15%     20%   30    37%    -17.4%   -19.8%   -85.4%
   -15%     30%   30    30%    -19.1%   -20.5%   -85.4%
-  -25%     12%   30    37%     -5.8%   -13.2%   -66.8%
-  -25%     20%   30    40%     -9.1%   -28.4%   -85.4%
+  -25%     12%   30    37%     -5.8%   -13.5%   -66.8%
+  -25%     20%   30    40%     -9.2%   -28.4%   -85.4%
   -25%     30%   30    37%    -10.4%   -29.6%   -85.4%
   best so far: stop -25%, trail from +12% -> avg -5.8% per trade over n=30
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
@@ -118,7 +118,7 @@ last trades:
   TWO          $21.37 -> $17.97 (-15.9%)  stop  0.2h
   Cupsey       $21.40 -> $15.03 (-29.8%)  stop  0.2h
   REVBTC       $21.20 -> $23.73 (+11.9%)  trail  0.8h
-signals skipped by the sizer/risk rules: already_traded_token 131, daily_loss_limit 39, cooldown_after_loss 4, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 131, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
