@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-10 22:22 UTC
+Updated: 2026-12-10 22:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           39326
+pools seen           39391
 passed SCOUT         89
   killed by SCORE    6
   killed by AUDIT    46
 FINAL PASS           37
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    38509
-  few_unique_buyers            37085
-  liquidity_low                36456
-  volume_below_liquidity       27531
-  sells_dominate               11483
-  wash_churn                    9386
-  overheated                    3743
+  too_young                    38573
+  few_unique_buyers            37145
+  liquidity_low                36518
+  volume_below_liquidity       27576
+  sells_dominate               11503
+  wash_churn                    9405
+  overheated                    3756
   missing                       1217
   too_old                        562
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2280 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2281 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   37    -0.5%    -7.5%   -12.7%   -99.3%    62%
+FINAL PASS                   37    -0.5%    -7.5%    -7.9%   -99.3%    62%
 SCOUT PASS, killed later     52   +13.0%   +29.3%    +5.7%   -94.4%    29%
-KILLED (tracked)           4420    +4.2%    -0.2%   -56.3%    +6.9%    27%
+KILLED (tracked)           4430    +4.2%    -0.2%   -56.3%    +6.9%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                     162    -99.0%       -      20%
-wash_churn                     45    -80.3%       -      20%
+wash_churn                     46    -80.3%       -      20%
 copy_trade                     30    -20.2%    -57.6%     0%
 too_old                        13     -2.1%     +4.8%    15%
 liquidity_low                  13    -52.6%       -      62%
@@ -45,7 +45,7 @@ sells_dominate                  1    +37.6%       -     100%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+        34    +28.8%    -92.0%    24%
+80+        34    +38.3%    -92.0%    24%
 70-79      38     -3.1%    -99.3%    53%
 60-69      13    -26.4%    -99.6%    54%
 <60         4    +12.0%    -94.4%    75%
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      322    +14.4%     -1.0%    -66.2%    25%
-<15%      268    +27.0%     +1.1%     +7.2%    18%
+none      323    +14.4%     -1.1%    -66.2%    24%
+<15%      268    +27.0%     +2.0%     +7.2%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       25     +0.2%     -0.4%       -      16%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      313     +3.1%     -0.2%    -11.2%    24%
-<20%      282    +29.4%    -11.2%    -94.0%    18%
+none      314     +3.1%     -0.2%    -11.2%    24%
+<20%      282    +29.4%     -3.7%    -94.0%    18%
 20%+       23    +22.3%    -99.0%       -      22%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      610    +21.9%     -0.2%    -16.7%    21%
+<20%      611    +21.9%     -0.2%    -16.7%    21%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
-tokens analysed: 585 | helius credits today: 6573/25000
+tokens analysed: 586 | helius credits today: 6597/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
