@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-10 09:22 UTC
+Updated: 2026-12-10 09:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           35363
+pools seen           35414
 passed SCOUT         78
   killed by SCORE    5
   killed by AUDIT    41
 FINAL PASS           32
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    34584
-  few_unique_buyers            33320
-  liquidity_low                32723
-  volume_below_liquidity       24704
-  sells_dominate               10330
-  wash_churn                    8488
-  overheated                    3361
+  too_young                    34635
+  few_unique_buyers            33367
+  liquidity_low                32770
+  volume_below_liquidity       24743
+  sells_dominate               10344
+  wash_churn                    8506
+  overheated                    3366
   missing                       1107
   too_old                        533
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2085 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2087 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   32    -0.2%    -8.2%   -17.5%   -99.4%    66%
 SCOUT PASS, killed later     46   +12.8%   +28.7%    +4.0%   -94.4%    30%
-KILLED (tracked)           4050    +3.9%    -0.2%   -47.4%    +7.3%    26%
+KILLED (tracked)           4056    +3.9%    -0.2%   -48.2%    +7.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     144    -99.0%       -      20%
+too_young                     145    -99.0%       -      20%
 wash_churn                     42    -39.6%       -      19%
 copy_trade                     30    -20.2%    -57.6%     0%
 too_old                        13     -2.3%     +4.8%     8%
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      295    +13.6%     -1.5%    -70.0%    24%
-<15%      224    +26.3%     +3.1%     +5.1%    17%
+none      296    +13.6%     -1.5%    -70.0%    24%
+<15%      227    +26.4%     +3.0%     +5.1%    17%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       24     +0.0%     -0.2%       -      17%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      282     +1.5%     +0.0%    -29.8%    24%
-<20%      240    +28.3%     -8.1%    -94.0%    18%
-20%+       24    +21.2%    -99.0%       -      21%
+none      283     +1.5%     +0.0%    -29.8%    24%
+<20%      243    +28.3%    -11.2%    -94.0%    18%
+20%+       24    +21.7%    -99.0%       -      21%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      538    +21.4%     +0.0%    -36.6%    21%
+<20%      542    +21.5%     +0.0%    -36.6%    21%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
-tokens analysed: 522 | helius credits today: 2541/25000
+tokens analysed: 525 | helius credits today: 2704/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -118,7 +118,7 @@ last trades:
   CLAWDE       $21.00 -> $18.70 (-11.0%)  stop  0.2h
   QEPE         $20.89 -> $17.31 (-17.2%)  stop  0.2h
   SHRINCS      $20.71 -> $18.10 (-12.6%)  stop  0.8h
-signals skipped by the sizer/risk rules: already_traded_token 179, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 180, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
