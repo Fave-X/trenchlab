@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 04:12 UTC
+Updated: 2026-12-10 04:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           33787
+pools seen           33833
 passed SCOUT         77
   killed by SCORE    5
   killed by AUDIT    41
 FINAL PASS           31
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    33028
-  few_unique_buyers            31829
-  liquidity_low                31255
-  volume_below_liquidity       23584
-  sells_dominate                9890
-  wash_churn                    8074
-  overheated                    3189
-  missing                       1061
-  too_old                        518
+  too_young                    33073
+  few_unique_buyers            31871
+  liquidity_low                31292
+  volume_below_liquidity       23613
+  sells_dominate                9905
+  wash_churn                    8082
+  overheated                    3196
+  missing                       1066
+  too_old                        519
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 1996 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1998 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   31    -0.5%    -8.5%   -22.4%   -99.4%    65%
 SCOUT PASS, killed later     46   +12.8%   +28.7%    +5.7%   -94.4%    30%
-KILLED (tracked)           3856    +3.6%    -0.2%   -44.3%    +7.3%    25%
+KILLED (tracked)           3862    +3.6%    -0.2%   -44.3%    +7.3%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -118,7 +118,7 @@ last trades:
   REVBTC       $21.20 -> $23.73 (+11.9%)  trail  0.8h
   CLAWDE       $21.00 -> $18.70 (-11.0%)  stop  0.2h
   QEPE         $20.89 -> $17.31 (-17.2%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 153, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 154, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
