@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 02:12 UTC
+Updated: 2026-12-10 02:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           33269
-passed SCOUT         76
+pools seen           33315
+passed SCOUT         77
   killed by SCORE    5
   killed by AUDIT    41
-FINAL PASS           30
+FINAL PASS           31
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    32527
-  few_unique_buyers            31341
-  liquidity_low                30786
-  volume_below_liquidity       23222
-  sells_dominate                9748
-  wash_churn                    7944
-  overheated                    3134
-  missing                       1032
+  too_young                    32572
+  few_unique_buyers            31386
+  liquidity_low                30827
+  volume_below_liquidity       23255
+  sells_dominate                9763
+  wash_churn                    7957
+  overheated                    3138
+  missing                       1037
   too_old                        507
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 1965 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1969 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   30    -0.2%    -8.9%   -22.5%   -99.4%    63%
+FINAL PASS                   31    -0.2%    -8.9%   -22.5%   -99.4%    61%
 SCOUT PASS, killed later     46   +12.8%   +28.7%    +5.7%   -94.4%    30%
-KILLED (tracked)           3809    +3.6%    -0.2%   -43.2%    +7.4%    25%
+KILLED (tracked)           3810    +3.6%    -0.2%   -43.2%    +7.4%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -47,18 +47,18 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        28    +11.6%    -92.0%    29%
 70-79      31    -22.5%    -99.3%    48%
-60-69      13    -23.1%    -99.7%    54%
+60-69      14    -23.1%    -99.7%    50%
 <60         4    +38.4%    -94.4%    75%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      284    +13.7%     -2.4%    -70.0%    25%
+none      284    +13.6%     -2.4%    -70.0%    25%
 <15%      208    +25.8%     +3.0%     +5.1%    17%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       24     +0.0%     -0.2%       -      17%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      274     +1.3%     -0.2%    -29.8%    24%
+none      274     +1.2%     -0.2%    -29.8%    24%
 <20%      224    +28.7%     -8.1%    -94.0%    17%
 20%+       21    +21.2%    -99.0%       -      24%
 fresh       n   +1h med   +4h med  +24h med   rug%
@@ -97,18 +97,20 @@ win rate                         21%           19%           18%
 avg net / trade               -14.8%         -9.5%        -12.9%
 expectancy $/trade            $-3.43        $-2.27        $-2.95
 max drawdown                  -17.1%         -9.9%        -19.5%
-open now                           0             0             0
+open now                           1             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $417.79 (-16.4%) | cash $417.79 | open 0 | max drawdown -17.1%
+equity $417.79 (-16.4%) | cash $396.90 | open 1 | max drawdown -17.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 24 | win 5/24 (21%) | avg net -14.8% | realized $-82.21 | expectancy $-3.43/trade
 exits: stop 19, trail 5
   (n=24 < 100: noise, not evidence)
+open:
+  QEPE         cost $20.89  now $20.89 (+0.0%)  held 0.0h
 last trades:
   AMEP         $21.43 -> $25.26 (+17.9%)  trail  0.7h
   RUMORS       $21.27 -> $17.78 (-16.4%)  stop  1.8h
