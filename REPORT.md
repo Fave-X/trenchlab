@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 07:42 UTC
+Updated: 2026-12-10 07:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           34863
+pools seen           34925
 passed SCOUT         78
   killed by SCORE    5
   killed by AUDIT    41
 FINAL PASS           32
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    34089
-  few_unique_buyers            32847
-  liquidity_low                32250
-  volume_below_liquidity       24362
-  sells_dominate               10197
-  wash_churn                    8343
-  overheated                    3315
-  missing                       1097
+  too_young                    34151
+  few_unique_buyers            32907
+  liquidity_low                32309
+  volume_below_liquidity       24405
+  sells_dominate               10217
+  wash_churn                    8358
+  overheated                    3321
+  missing                       1098
   too_old                        528
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2059 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2060 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   32    -0.2%    -8.2%   -22.3%   -99.4%    66%
 SCOUT PASS, killed later     46   +12.8%   +28.7%    +4.0%   -94.4%    30%
-KILLED (tracked)           3990    +3.6%    -0.2%   -47.4%    +7.3%    26%
+KILLED (tracked)           3997    +3.6%    -0.2%   -47.4%    +7.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -65,7 +65,7 @@ fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      534    +21.4%     +0.0%    -36.6%    20%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
-tokens analysed: 518 | helius credits today: 2245/25000
+tokens analysed: 518 | helius credits today: 2320/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -90,14 +90,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $411.60       $466.04       $402.50
-return                        -17.7%         -6.8%        -19.5%
-closed trades                     26            22            33
-win rate                         19%           18%           18%
-avg net / trade               -14.8%         -9.9%        -12.9%
-expectancy $/trade            $-3.40        $-2.36        $-2.95
+equity                       $411.60       $459.55       $402.50
+return                        -17.7%         -8.1%        -19.5%
+closed trades                     26            23            33
+win rate                         19%           22%           18%
+avg net / trade               -14.8%         -7.2%        -12.9%
+expectancy $/trade            $-3.40        $-1.76        $-2.95
 max drawdown                  -18.3%        -11.0%        -19.5%
-open now                           0             1             0
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -118,21 +118,18 @@ last trades:
   CLAWDE       $21.00 -> $18.70 (-11.0%)  stop  0.2h
   QEPE         $20.89 -> $17.31 (-17.2%)  stop  0.2h
   SHRINCS      $20.71 -> $18.10 (-12.6%)  stop  0.8h
-signals skipped by the sizer/risk rules: already_traded_token 175, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 176, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $466.04 (-6.8%) | cash $425.70 | open 1 | max drawdown -11.0%
+equity $459.55 (-8.1%) | cash $459.55 | open 0 | max drawdown -11.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 22 | win 4/22 (18%) | avg net -9.9% | realized $-51.89 | expectancy $-2.36/trade
-exits: stop 18, trail 4
-  (n=22 < 100: noise, not evidence)
-open:
-  SHRINCS      cost $22.41  now $40.34 (+80.0%)  held 1.4h
+closed 23 | win 5/23 (22%) | avg net -7.2% | realized $-40.45 | expectancy $-1.76/trade
+exits: stop 18, trail 5
+  (n=23 < 100: noise, not evidence)
 last trades:
-  BitJesus     $23.57 -> $18.99 (-19.4%)  stop  0.2h
   MIM          $23.24 -> $19.94 (-14.2%)  stop  0.2h
   GRINDOOR     $23.34 -> $25.86 (+10.8%)  trail  1.7h
   Flokimas     $23.30 -> $20.45 (-12.2%)  stop  0.3h
@@ -140,6 +137,7 @@ last trades:
   BITCAT       $23.00 -> $17.62 (-23.4%)  stop  0.7h
   UEI          $22.73 -> $20.30 (-10.7%)  stop  0.3h
   QEPE         $22.61 -> $18.45 (-18.4%)  stop  0.2h
+  SHRINCS      $22.41 -> $33.85 (+51.0%)  trail  1.5h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 66, setup_rejected:top10_concentrated 17, setup_rejected:dumping_now 16, setup_rejected:volume_dried_up 10, setup_rejected:sellers_dominate_now 9, cooldown_after_loss 9, setup_rejected:lp_not_locked 8, setup_rejected:rc_danger:Low Liquidity 3, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
