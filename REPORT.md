@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 21:32 UTC
+Updated: 2026-12-10 21:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           39027
+pools seen           39087
 passed SCOUT         89
   killed by SCORE    6
   killed by AUDIT    46
 FINAL PASS           37
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    38229
-  few_unique_buyers            36799
-  liquidity_low                36175
-  volume_below_liquidity       27313
-  sells_dominate               11386
-  wash_churn                    9331
-  overheated                    3718
+  too_young                    38289
+  few_unique_buyers            36857
+  liquidity_low                36235
+  volume_below_liquidity       27356
+  sells_dominate               11403
+  wash_churn                    9342
+  overheated                    3722
   missing                       1212
   too_old                        544
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2266 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2268 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   37    -0.5%    -7.5%   -12.7%   -99.3%    62%
 SCOUT PASS, killed later     52   +13.0%   +29.3%    +5.7%   -94.4%    29%
-KILLED (tracked)           4384    +4.3%    -0.2%   -56.2%    +7.1%    27%
+KILLED (tracked)           4388    +4.3%    -0.2%   -56.3%    +7.1%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      318    +13.7%     -1.0%    -66.2%    25%
-<15%      267    +26.5%     +2.0%     +7.2%    18%
+none      319    +13.7%     -1.0%    -66.2%    25%
+<15%      268    +27.0%     +1.5%     +7.2%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       25     +0.2%     -0.2%       -      16%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      309     +1.6%     -0.0%    -11.2%    24%
-<20%      281    +29.4%     -3.7%    -94.0%    19%
+none      311     +2.4%     -0.0%    -11.2%    24%
+<20%      281    +29.4%     -8.1%    -94.0%    19%
 20%+       23    +22.3%    -99.0%       -      22%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      605    +21.8%     +0.0%    -16.7%    21%
+<20%      607    +21.8%     -0.0%    -16.7%    21%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
-tokens analysed: 582 | helius credits today: 6315/25000
+tokens analysed: 584 | helius credits today: 6445/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -90,14 +90,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $445.23       $454.12       $402.50
-return                        -11.0%         -9.2%        -19.5%
-closed trades                     30            25            33
-win rate                         27%           24%           18%
-avg net / trade                -7.4%         -7.2%        -12.9%
-expectancy $/trade            $-1.83        $-1.74        $-2.95
+equity                       $445.23       $453.17       $402.50
+return                        -11.0%         -9.4%        -19.5%
+closed trades                     30            26            33
+win rate                         27%           23%           18%
+avg net / trade                -7.4%         -7.5%        -12.9%
+expectancy $/trade            $-1.83        $-1.80        $-2.95
 max drawdown                  -18.9%        -11.0%        -19.5%
-open now                           0             1             0
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -124,15 +124,12 @@ signals skipped by the sizer/risk rules: already_traded_token 204, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $454.12 (-9.2%) | cash $433.56 | open 1 | max drawdown -11.0%
+equity $453.17 (-9.4%) | cash $453.17 | open 0 | max drawdown -11.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 25 | win 6/25 (24%) | avg net -7.2% | realized $-43.62 | expectancy $-1.74/trade
-exits: stop 19, trail 6
-  (n=25 < 100: noise, not evidence)
-open:
-  BITPE        cost $22.82  now $20.56 (-9.9%)  held 0.7h
+closed 26 | win 6/26 (23%) | avg net -7.5% | realized $-46.83 | expectancy $-1.80/trade
+exits: stop 20, trail 6
+  (n=26 < 100: noise, not evidence)
 last trades:
-  Flokimas     $23.30 -> $20.45 (-12.2%)  stop  0.3h
   URANUS       $23.16 -> $20.04 (-13.5%)  stop  0.8h
   BITCAT       $23.00 -> $17.62 (-23.4%)  stop  0.7h
   UEI          $22.73 -> $20.30 (-10.7%)  stop  0.3h
@@ -140,6 +137,7 @@ last trades:
   SHRINCS      $22.41 -> $33.85 (+51.0%)  trail  1.5h
   bob          $22.98 -> $25.83 (+12.4%)  trail  1.2h
   PQC          $23.12 -> $17.10 (-26.0%)  stop  0.2h
+  BITPE        $22.82 -> $19.61 (-14.0%)  stop  0.8h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 70, setup_rejected:top10_concentrated 17, setup_rejected:dumping_now 17, setup_rejected:volume_dried_up 16, setup_rejected:lp_not_locked 11, setup_rejected:sellers_dominate_now 9, cooldown_after_loss 9, setup_rejected:rc_danger:Low Liquidity 3, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
