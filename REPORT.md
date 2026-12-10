@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 14:12 UTC
+Updated: 2026-12-10 14:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           36743
+pools seen           36785
 passed SCOUT         81
   killed by SCORE    6
   killed by AUDIT    42
 FINAL PASS           33
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    35957
-  few_unique_buyers            34618
-  liquidity_low                34037
-  volume_below_liquidity       25676
-  sells_dominate               10710
-  wash_churn                    8807
-  overheated                    3499
+  too_young                    35999
+  few_unique_buyers            34660
+  liquidity_low                34079
+  volume_below_liquidity       25712
+  sells_dominate               10726
+  wash_churn                    8814
+  overheated                    3501
   missing                       1130
   too_old                        538
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2164 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2166 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   33    -0.5%    -7.9%   -17.5%   -99.4%    64%
 SCOUT PASS, killed later     48   +12.9%   +29.3%    +4.0%   -94.4%    29%
-KILLED (tracked)           4190    +4.2%    -0.2%   -53.8%    +7.3%    26%
+KILLED (tracked)           4192    +4.1%    -0.2%   -54.0%    +7.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,8 +53,8 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      304    +15.2%     -1.6%    -66.9%    24%
-<15%      238    +27.6%     +3.0%     +5.1%    19%
+none      304    +15.2%     -1.4%    -66.9%    24%
+<15%      238    +27.7%     +3.0%     +5.1%    19%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       24     +0.0%     -0.2%       -      17%
 bundled     n   +1h med   +4h med  +24h med   rug%
@@ -62,7 +62,7 @@ none      289     +3.1%     +0.0%    -36.6%    24%
 <20%      257    +29.4%    -11.2%    -94.0%    19%
 20%+       23    +22.3%    -99.0%       -      22%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      561    +22.2%     -0.0%    -43.5%    21%
+<20%      561    +22.2%     +0.0%    -43.5%    21%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
 tokens analysed: 544 | helius credits today: 4010/25000
@@ -118,7 +118,7 @@ last trades:
   QEPE         $20.89 -> $17.31 (-17.2%)  stop  0.2h
   SHRINCS      $20.71 -> $18.10 (-12.6%)  stop  0.8h
   SC           $20.58 -> $17.49 (-15.0%)  stop  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 187, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 188, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
