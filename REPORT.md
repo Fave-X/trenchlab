@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 00:02 UTC
+Updated: 2026-12-10 00:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           32636
+pools seen           32671
 passed SCOUT         74
   killed by SCORE    5
   killed by AUDIT    39
 FINAL PASS           30
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    31899
-  few_unique_buyers            30741
-  liquidity_low                30226
-  volume_below_liquidity       22822
-  sells_dominate                9582
-  wash_churn                    7794
-  overheated                    3081
-  missing                        983
-  too_old                        505
+  too_young                    31933
+  few_unique_buyers            30776
+  liquidity_low                30258
+  volume_below_liquidity       22850
+  sells_dominate                9592
+  wash_churn                    7800
+  overheated                    3082
+  missing                        985
+  too_old                        506
   copy_trade                      29
 
-OUTCOMES (median price change from first sighting / first pass; 1923 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1925 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   30    -0.2%    -8.9%   -22.5%   -99.4%    60%
 SCOUT PASS, killed later     44   +12.6%   +28.1%    +5.7%   -94.4%    30%
-KILLED (tracked)           3759    +3.6%    -0.2%   -43.7%    +7.4%    25%
+KILLED (tracked)           3761    +3.6%    -0.2%   -46.1%    +7.4%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -65,7 +65,7 @@ fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      499    +21.1%     -0.2%     -5.6%    21%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
-tokens analysed: 484 | helius credits today: 0/25000
+tokens analysed: 484 | helius credits today: 22/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -78,8 +78,8 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     12%   30    33%    -14.7%   -19.2%   -66.8%
   -15%     20%   30    37%    -17.6%   -20.2%   -85.4%
   -15%     30%   30    30%    -19.4%   -21.5%   -85.4%
-  -25%     12%   30    37%     -6.1%   -17.5%   -66.8%
-  -25%     20%   30    40%     -9.4%   -28.4%   -85.4%
+  -25%     12%   30    37%     -6.1%   -17.9%   -66.8%
+  -25%     20%   30    40%     -9.5%   -28.4%   -85.4%
   -25%     30%   30    37%    -10.7%   -29.6%   -85.4%
   best so far: stop -25%, trail from +12% -> avg -6.1% per trade over n=30
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
@@ -118,7 +118,7 @@ last trades:
   Cupsey       $21.40 -> $15.03 (-29.8%)  stop  0.2h
   REVBTC       $21.20 -> $23.73 (+11.9%)  trail  0.8h
   CLAWDE       $21.00 -> $18.70 (-11.0%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 135, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 137, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -150,7 +150,7 @@ closed 30 | win 6/30 (20%) | avg net -12.0% | realized $-84.04 | expectancy $-2.
 exits: mirror_sell 30
   (n=30 < 100: noise, not evidence)
 open:
-  BITTY        cost $20.80  now $20.86 (+0.3%)  held 0.2h
+  BITTY        cost $20.80  now $20.86 (+0.3%)  held 0.4h
 last trades:
   FREEBTC      $22.68 -> $12.94 (-43.0%)  mirror_sell  0.0h
   TWO          $22.19 -> $16.98 (-23.5%)  mirror_sell  0.0h
