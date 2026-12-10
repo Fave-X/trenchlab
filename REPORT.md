@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 00:42 UTC
+Updated: 2026-12-10 00:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           32810
+pools seen           32844
 passed SCOUT         75
   killed by SCORE    5
   killed by AUDIT    40
 FINAL PASS           30
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    32070
-  few_unique_buyers            30906
-  liquidity_low                30387
-  volume_below_liquidity       22945
-  sells_dominate                9629
-  wash_churn                    7838
-  overheated                    3098
-  missing                        990
-  too_old                        506
+  too_young                    32103
+  few_unique_buyers            30937
+  liquidity_low                30419
+  volume_below_liquidity       22965
+  sells_dominate                9639
+  wash_churn                    7847
+  overheated                    3101
+  missing                        992
+  too_old                        507
   copy_trade                      29
 
-OUTCOMES (median price change from first sighting / first pass; 1929 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1930 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   30    -0.2%    -8.9%   -22.5%   -99.4%    63%
 SCOUT PASS, killed later     45   +12.6%   +28.1%    +5.7%   -94.4%    31%
-KILLED (tracked)           3773    +3.6%    -0.2%   -46.1%    +7.4%    25%
+KILLED (tracked)           3775    +3.6%    -0.2%   -46.1%    +7.4%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -78,10 +78,10 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     12%   30    33%    -14.7%   -19.2%   -66.8%
   -15%     20%   30    37%    -17.6%   -20.2%   -85.4%
   -15%     30%   30    30%    -19.4%   -21.5%   -85.4%
-  -25%     12%   30    37%     -5.9%   -15.4%   -66.8%
-  -25%     20%   30    40%     -9.3%   -28.4%   -85.4%
-  -25%     30%   30    37%    -10.6%   -29.6%   -85.4%
-  best so far: stop -25%, trail from +12% -> avg -5.9% per trade over n=30
+  -25%     12%   30    37%     -5.8%   -14.0%   -66.8%
+  -25%     20%   30    40%     -9.2%   -28.4%   -85.4%
+  -25%     30%   30    37%    -10.5%   -29.6%   -85.4%
+  best so far: stop -25%, trail from +12% -> avg -5.8% per trade over n=30
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -118,7 +118,7 @@ last trades:
   Cupsey       $21.40 -> $15.03 (-29.8%)  stop  0.2h
   REVBTC       $21.20 -> $23.73 (+11.9%)  trail  0.8h
   CLAWDE       $21.00 -> $18.70 (-11.0%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 140, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 141, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -150,7 +150,7 @@ closed 31 | win 6/31 (19%) | avg net -11.9% | realized $-85.84 | expectancy $-2.
 exits: mirror_sell 31
   (n=31 < 100: noise, not evidence)
 open:
-  BITTY        cost $20.80  now $19.50 (-6.3%)  held 0.9h
+  BITTY        cost $20.80  now $19.50 (-6.3%)  held 1.0h
 last trades:
   TWO          $22.19 -> $16.98 (-23.5%)  mirror_sell  0.0h
   CLAV         $21.93 -> $20.38 (-7.1%)  mirror_sell  1.0h
