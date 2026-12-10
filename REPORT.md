@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-10 03:32 UTC
+Updated: 2026-12-10 03:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           33617
+pools seen           33659
 passed SCOUT         77
   killed by SCORE    5
   killed by AUDIT    41
 FINAL PASS           31
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    32868
-  few_unique_buyers            31673
-  liquidity_low                31096
-  volume_below_liquidity       23461
-  sells_dominate                9857
-  wash_churn                    8034
-  overheated                    3165
+  too_young                    32910
+  few_unique_buyers            31712
+  liquidity_low                31137
+  volume_below_liquidity       23493
+  sells_dominate                9863
+  wash_churn                    8041
+  overheated                    3170
   missing                       1061
   too_old                        511
   copy_trade                      30
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 1985 pools had z
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   31    -0.5%    -8.5%   -22.4%   -99.4%    65%
 SCOUT PASS, killed later     46   +12.8%   +28.7%    +5.7%   -94.4%    30%
-KILLED (tracked)           3832    +3.6%    -0.2%   -44.9%    +7.3%    25%
+KILLED (tracked)           3837    +3.6%    -0.2%   -44.9%    +7.3%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -75,12 +75,12 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     12%   31    23%    -15.7%   -15.5%   -66.8%
   -10%     20%   31    26%    -18.5%   -16.2%   -85.4%
   -10%     30%   31    19%    -19.7%   -16.9%   -85.4%
-  -15%     12%   31    35%     -8.9%   -18.8%   -66.8%
-  -15%     20%   31    39%    -11.8%   -20.0%   -85.4%
-  -15%     30%   31    32%    -13.5%   -20.7%   -85.4%
-  -25%     12%   31    42%     +0.5%    -6.4%   -66.8%
-  -25%     20%   31    45%     -2.8%   -28.0%   -85.4%
-  -25%     30%   31    42%     -4.0%   -29.3%   -85.4%
+  -15%     12%   31    35%     -8.4%   -18.8%   -66.8%
+  -15%     20%   31    39%    -11.2%   -20.0%   -85.4%
+  -15%     30%   31    32%    -12.9%   -20.7%   -85.4%
+  -25%     12%   31    39%     +0.5%    -9.3%   -66.8%
+  -25%     20%   31    42%     -2.8%   -28.0%   -85.4%
+  -25%     30%   31    39%     -4.0%   -29.3%   -85.4%
   best so far: stop -25%, trail from +12% -> avg +0.5% per trade over n=31
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -118,7 +118,7 @@ last trades:
   REVBTC       $21.20 -> $23.73 (+11.9%)  trail  0.8h
   CLAWDE       $21.00 -> $18.70 (-11.0%)  stop  0.2h
   QEPE         $20.89 -> $17.31 (-17.2%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 152, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 153, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
