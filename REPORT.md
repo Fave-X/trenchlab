@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 01:43 UTC
+Updated: 2026-12-10 01:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           33100
+pools seen           33148
 passed SCOUT         76
   killed by SCORE    5
   killed by AUDIT    41
 FINAL PASS           30
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    32358
-  few_unique_buyers            31180
-  liquidity_low                30659
-  volume_below_liquidity       23144
-  sells_dominate                9711
-  wash_churn                    7902
-  overheated                    3120
-  missing                        996
+  too_young                    32406
+  few_unique_buyers            31227
+  liquidity_low                30685
+  volume_below_liquidity       23157
+  sells_dominate                9723
+  wash_churn                    7915
+  overheated                    3123
+  missing                       1016
   too_old                        507
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 1948 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1958 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   30    -0.2%    -8.9%   -22.5%   -99.4%    63%
 SCOUT PASS, killed later     46   +12.8%   +28.7%    +5.7%   -94.4%    30%
-KILLED (tracked)           3797    +3.6%    -0.2%   -43.7%    +7.4%    25%
+KILLED (tracked)           3801    +3.6%    -0.2%   -42.9%    +7.4%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,7 +45,7 @@ sells_dominate                  1    +37.6%       -     100%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+        28    +11.6%    -83.5%    29%
+80+        28    +11.6%    -90.1%    29%
 70-79      31    -22.5%    -99.3%    48%
 60-69      13    -23.1%    -99.7%    54%
 <60         4    +38.4%    -94.4%    75%
@@ -53,16 +53,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      284    +13.6%     -2.4%    -66.9%    25%
-<15%      206    +25.8%     +3.0%     +6.1%    17%
+none      284    +13.7%     -2.4%    -66.9%    25%
+<15%      206    +25.8%     +3.0%     +5.1%    17%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       24     +0.0%     -0.2%       -      17%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      274     +1.3%     -0.2%    -16.7%    24%
-<20%      222    +29.1%     -8.1%    -94.0%    18%
+none      274     +1.3%     -0.2%    -23.2%    24%
+<20%      222    +28.7%     -8.1%    -94.0%    18%
 20%+       21    +21.2%    -99.0%       -      24%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      509    +21.2%     -0.2%    -23.2%    21%
+<20%      509    +21.2%     -0.2%    -29.8%    21%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
 tokens analysed: 494 | helius credits today: 652/25000
@@ -118,7 +118,7 @@ last trades:
   Cupsey       $21.40 -> $15.03 (-29.8%)  stop  0.2h
   REVBTC       $21.20 -> $23.73 (+11.9%)  trail  0.8h
   CLAWDE       $21.00 -> $18.70 (-11.0%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 145, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 146, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
