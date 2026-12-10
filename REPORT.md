@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 20:05 UTC
+Updated: 2026-12-10 20:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           38575
+pools seen           38632
 passed SCOUT         89
   killed by SCORE    6
   killed by AUDIT    46
 FINAL PASS           37
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    37780
-  few_unique_buyers            36367
-  liquidity_low                35742
-  volume_below_liquidity       26993
-  sells_dominate               11250
-  wash_churn                    9235
-  overheated                    3662
+  too_young                    37837
+  few_unique_buyers            36422
+  liquidity_low                35799
+  volume_below_liquidity       27036
+  sells_dominate               11265
+  wash_churn                    9247
+  overheated                    3668
   missing                       1204
   too_old                        543
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2247 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2250 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   37    -0.5%    -7.5%   -12.7%   -99.3%    59%
 SCOUT PASS, killed later     52   +13.0%   +29.3%    +5.7%   -94.4%    29%
-KILLED (tracked)           4337    +4.4%    -0.2%   -55.4%    +7.1%    26%
+KILLED (tracked)           4340    +4.3%    -0.2%   -55.4%    +7.1%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      316    +15.2%     -1.0%    -66.2%    24%
-<15%      264    +27.6%     +1.5%     +7.2%    18%
+none      317    +14.4%     -1.0%    -66.2%    24%
+<15%      264    +27.5%     +1.5%     +7.2%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       25     +0.2%     -0.2%       -      16%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      307     +2.4%     -0.0%    -11.2%    24%
-<20%      278    +29.7%     -8.1%    -94.0%    19%
+none      308     +2.4%     -0.0%    -11.2%    24%
+<20%      278    +29.5%     -8.1%    -94.0%    19%
 20%+       23    +22.3%    -99.0%       -      22%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      600    +22.0%     -0.0%    -16.7%    21%
+<20%      601    +21.9%     -0.0%    -16.7%    21%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
-tokens analysed: 577 | helius credits today: 6090/25000
+tokens analysed: 578 | helius credits today: 6124/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -97,7 +97,7 @@ win rate                         27%           25%           18%
 avg net / trade                -7.4%         -6.4%        -12.9%
 expectancy $/trade            $-1.83        $-1.57        $-2.95
 max drawdown                  -18.9%        -11.0%        -19.5%
-open now                           0             0             0
+open now                           0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -118,17 +118,19 @@ last trades:
   BITPE        $20.64 -> $29.13 (+41.2%)  trail  0.5h
   QLAUDIA      $20.43 -> $44.75 (+119.0%)  trail  1.0h
   bob          $22.36 -> $26.27 (+17.5%)  trail  0.4h
-signals skipped by the sizer/risk rules: already_traded_token 198, daily_loss_limit 39, max_open_positions 6, cooldown_after_loss 5
+signals skipped by the sizer/risk rules: already_traded_token 199, daily_loss_limit 39, max_open_positions 6, cooldown_after_loss 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $462.40 (-7.5%) | cash $462.40 | open 0 | max drawdown -11.0%
+equity $462.40 (-7.5%) | cash $439.28 | open 1 | max drawdown -11.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 24 | win 6/24 (25%) | avg net -6.4% | realized $-37.60 | expectancy $-1.57/trade
 exits: stop 18, trail 6
   (n=24 < 100: noise, not evidence)
+open:
+  PQC          cost $23.12  now $23.12 (+0.0%)  held 0.0h
 last trades:
   GRINDOOR     $23.34 -> $25.86 (+10.8%)  trail  1.7h
   Flokimas     $23.30 -> $20.45 (-12.2%)  stop  0.3h
@@ -138,7 +140,7 @@ last trades:
   QEPE         $22.61 -> $18.45 (-18.4%)  stop  0.2h
   SHRINCS      $22.41 -> $33.85 (+51.0%)  trail  1.5h
   bob          $22.98 -> $25.83 (+12.4%)  trail  1.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 68, setup_rejected:top10_concentrated 17, setup_rejected:dumping_now 17, setup_rejected:volume_dried_up 16, setup_rejected:sellers_dominate_now 9, setup_rejected:lp_not_locked 9, cooldown_after_loss 9, setup_rejected:rc_danger:Low Liquidity 3, setup_rejected:b_bundled 2, max_open_positions 2
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 68, setup_rejected:top10_concentrated 17, setup_rejected:dumping_now 17, setup_rejected:volume_dried_up 16, setup_rejected:lp_not_locked 10, setup_rejected:sellers_dominate_now 9, cooldown_after_loss 9, setup_rejected:rc_danger:Low Liquidity 3, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
