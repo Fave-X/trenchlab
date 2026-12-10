@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 06:52 UTC
+Updated: 2026-12-10 07:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           34597
+pools seen           34647
 passed SCOUT         78
   killed by SCORE    5
   killed by AUDIT    41
 FINAL PASS           32
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    33832
-  few_unique_buyers            32592
-  liquidity_low                32001
-  volume_below_liquidity       24168
-  sells_dominate               10127
-  wash_churn                    8266
-  overheated                    3284
+  too_young                    33882
+  few_unique_buyers            32640
+  liquidity_low                32048
+  volume_below_liquidity       24205
+  sells_dominate               10143
+  wash_churn                    8280
+  overheated                    3291
   missing                       1092
   too_old                        522
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2037 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2039 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   32    -0.2%    -8.2%   -22.3%   -99.4%    66%
 SCOUT PASS, killed later     46   +12.8%   +28.7%    +4.0%   -94.4%    30%
-KILLED (tracked)           3954    +3.6%    -0.2%   -45.4%    +7.3%    25%
+KILLED (tracked)           3961    +3.6%    -0.2%   -45.4%    +7.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $411.60       $452.74       $402.50
-return                        -17.7%         -9.5%        -19.5%
+equity                       $411.60       $458.94       $402.50
+return                        -17.7%         -8.2%        -19.5%
 closed trades                     26            22            33
 win rate                         19%           18%           18%
 avg net / trade               -14.8%         -9.9%        -12.9%
@@ -118,19 +118,19 @@ last trades:
   CLAWDE       $21.00 -> $18.70 (-11.0%)  stop  0.2h
   QEPE         $20.89 -> $17.31 (-17.2%)  stop  0.2h
   SHRINCS      $20.71 -> $18.10 (-12.6%)  stop  0.8h
-signals skipped by the sizer/risk rules: already_traded_token 172, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 173, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $452.74 (-9.5%) | cash $425.70 | open 1 | max drawdown -11.0%
+equity $458.94 (-8.2%) | cash $425.70 | open 1 | max drawdown -11.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 22 | win 4/22 (18%) | avg net -9.9% | realized $-51.89 | expectancy $-2.36/trade
 exits: stop 18, trail 4
   (n=22 < 100: noise, not evidence)
 open:
-  SHRINCS      cost $22.41  now $27.04 (+20.6%)  held 0.5h
+  SHRINCS      cost $22.41  now $33.23 (+48.3%)  held 0.7h
 last trades:
   BitJesus     $23.57 -> $18.99 (-19.4%)  stop  0.2h
   MIM          $23.24 -> $19.94 (-14.2%)  stop  0.2h
