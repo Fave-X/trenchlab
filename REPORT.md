@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 04:32 UTC
+Updated: 2026-12-10 04:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           33875
+pools seen           33983
 passed SCOUT         77
   killed by SCORE    5
   killed by AUDIT    41
 FINAL PASS           31
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    33115
-  few_unique_buyers            31911
-  liquidity_low                31328
-  volume_below_liquidity       23644
-  sells_dominate                9913
-  wash_churn                    8085
-  overheated                    3199
-  missing                       1071
+  too_young                    33223
+  few_unique_buyers            32015
+  liquidity_low                31430
+  volume_below_liquidity       23717
+  sells_dominate                9944
+  wash_churn                    8107
+  overheated                    3212
+  missing                       1073
   too_old                        519
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 1999 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2003 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   31    -0.5%    -8.5%   -22.4%   -99.4%    65%
-SCOUT PASS, killed later     46   +12.8%   +28.7%    +5.7%   -94.4%    30%
-KILLED (tracked)           3864    +3.6%    -0.2%   -44.9%    +7.3%    25%
+SCOUT PASS, killed later     46   +12.8%   +28.7%    +4.0%   -94.4%    30%
+KILLED (tracked)           3877    +3.6%    -0.2%   -45.4%    +7.3%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -46,7 +46,7 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        29    +11.6%    -92.0%    28%
-70-79      32     -3.1%    -99.3%    50%
+70-79      32    -12.8%    -99.3%    50%
 60-69      12    -23.1%    -99.7%    58%
 <60         4    +12.0%    -94.4%    75%
 
@@ -65,7 +65,7 @@ fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      520    +21.4%     -0.1%    -36.6%    21%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
-tokens analysed: 505 | helius credits today: 1369/25000
+tokens analysed: 505 | helius credits today: 1459/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -80,7 +80,7 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     30%   31    32%    -14.6%   -20.7%   -85.4%
   -25%     12%   31    39%     -1.2%    -9.3%   -66.8%
   -25%     20%   31    42%     -4.4%   -28.0%   -85.4%
-  -25%     30%   31    39%     -5.6%   -29.3%   -85.4%
+  -25%     30%   31    42%     -5.3%   -29.3%   -85.4%
   best so far: stop -25%, trail from +12% -> avg -1.2% per trade over n=31
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -97,7 +97,7 @@ win rate                         20%           19%           18%
 avg net / trade               -14.9%         -9.5%        -12.9%
 expectancy $/trade            $-3.43        $-2.27        $-2.95
 max drawdown                  -17.8%         -9.9%        -19.5%
-open now                           0             0             0
+open now                           0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -118,17 +118,19 @@ last trades:
   REVBTC       $21.20 -> $23.73 (+11.9%)  trail  0.8h
   CLAWDE       $21.00 -> $18.70 (-11.0%)  stop  0.2h
   QEPE         $20.89 -> $17.31 (-17.2%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 154, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 155, daily_loss_limit 39, cooldown_after_loss 5, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $452.27 (-9.5%) | cash $452.27 | open 0 | max drawdown -9.9%
+equity $452.27 (-9.5%) | cash $429.66 | open 1 | max drawdown -9.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 21 | win 4/21 (19%) | avg net -9.5% | realized $-47.73 | expectancy $-2.27/trade
 exits: stop 17, trail 4
   (n=21 < 100: noise, not evidence)
+open:
+  QEPE         cost $22.61  now $22.61 (+0.0%)  held 0.0h
 last trades:
   SOLCAT       $23.72 -> $20.78 (-12.4%)  stop  0.8h
   BitJesus     $23.57 -> $18.99 (-19.4%)  stop  0.2h
