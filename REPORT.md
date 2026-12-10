@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 21:22 UTC
+Updated: 2026-12-10 21:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           38984
+pools seen           39027
 passed SCOUT         89
   killed by SCORE    6
   killed by AUDIT    46
 FINAL PASS           37
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    38187
-  few_unique_buyers            36756
-  liquidity_low                36133
-  volume_below_liquidity       27279
-  sells_dominate               11376
-  wash_churn                    9322
-  overheated                    3712
+  too_young                    38229
+  few_unique_buyers            36799
+  liquidity_low                36175
+  volume_below_liquidity       27313
+  sells_dominate               11386
+  wash_churn                    9331
+  overheated                    3718
   missing                       1212
-  too_old                        543
+  too_old                        544
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2262 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2266 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   37    -0.5%    -7.5%   -12.7%   -99.3%    62%
 SCOUT PASS, killed later     52   +13.0%   +29.3%    +5.7%   -94.4%    29%
-KILLED (tracked)           4381    +4.4%    -0.2%   -56.1%    +7.1%    27%
+KILLED (tracked)           4384    +4.3%    -0.2%   -56.2%    +7.1%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -54,12 +54,12 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      318    +13.7%     -1.0%    -66.2%    25%
-<15%      267    +27.0%     +2.0%     +7.2%    18%
+<15%      267    +26.5%     +2.0%     +7.2%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       25     +0.2%     -0.2%       -      16%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      309     +1.6%     -0.0%    -11.2%    24%
-<20%      281    +29.5%     -3.7%    -94.0%    19%
+<20%      281    +29.4%     -3.7%    -94.0%    19%
 20%+       23    +22.3%    -99.0%       -      22%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      605    +21.8%     +0.0%    -16.7%    21%
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $445.23       $457.14       $402.50
-return                        -11.0%         -8.6%        -19.5%
+equity                       $445.23       $454.12       $402.50
+return                        -11.0%         -9.2%        -19.5%
 closed trades                     30            25            33
 win rate                         27%           24%           18%
 avg net / trade                -7.4%         -7.2%        -12.9%
@@ -124,13 +124,13 @@ signals skipped by the sizer/risk rules: already_traded_token 204, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $457.14 (-8.6%) | cash $433.56 | open 1 | max drawdown -11.0%
+equity $454.12 (-9.2%) | cash $433.56 | open 1 | max drawdown -11.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 25 | win 6/25 (24%) | avg net -7.2% | realized $-43.62 | expectancy $-1.74/trade
 exits: stop 19, trail 6
   (n=25 < 100: noise, not evidence)
 open:
-  BITPE        cost $22.82  now $23.58 (+3.3%)  held 0.5h
+  BITPE        cost $22.82  now $20.56 (-9.9%)  held 0.7h
 last trades:
   Flokimas     $23.30 -> $20.45 (-12.2%)  stop  0.3h
   URANUS       $23.16 -> $20.04 (-13.5%)  stop  0.8h
