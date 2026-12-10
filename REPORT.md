@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 21:42 UTC
+Updated: 2026-12-10 21:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           39087
+pools seen           39138
 passed SCOUT         89
   killed by SCORE    6
   killed by AUDIT    46
 FINAL PASS           37
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    38289
-  few_unique_buyers            36857
-  liquidity_low                36235
-  volume_below_liquidity       27356
-  sells_dominate               11403
-  wash_churn                    9342
-  overheated                    3722
-  missing                       1212
+  too_young                    38340
+  few_unique_buyers            36907
+  liquidity_low                36284
+  volume_below_liquidity       27384
+  sells_dominate               11419
+  wash_churn                    9350
+  overheated                    3729
+  missing                       1214
   too_old                        544
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2268 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2273 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   37    -0.5%    -7.5%   -12.7%   -99.3%    62%
 SCOUT PASS, killed later     52   +13.0%   +29.3%    +5.7%   -94.4%    29%
-KILLED (tracked)           4388    +4.3%    -0.2%   -56.3%    +7.1%    27%
+KILLED (tracked)           4391    +4.3%    -0.2%   -56.5%    +7.1%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -118,7 +118,7 @@ last trades:
   BITPE        $20.64 -> $29.13 (+41.2%)  trail  0.5h
   QLAUDIA      $20.43 -> $44.75 (+119.0%)  trail  1.0h
   bob          $22.36 -> $26.27 (+17.5%)  trail  0.4h
-signals skipped by the sizer/risk rules: already_traded_token 204, daily_loss_limit 39, max_open_positions 6, cooldown_after_loss 5
+signals skipped by the sizer/risk rules: already_traded_token 205, daily_loss_limit 39, max_open_positions 6, cooldown_after_loss 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
