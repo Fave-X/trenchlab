@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-10 07:22 UTC
+Updated: 2026-12-10 07:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           34776
+pools seen           34818
 passed SCOUT         78
   killed by SCORE    5
   killed by AUDIT    41
 FINAL PASS           32
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    34002
-  few_unique_buyers            32763
-  liquidity_low                32170
-  volume_below_liquidity       24297
-  sells_dominate               10177
-  wash_churn                    8316
-  overheated                    3309
-  missing                       1096
+  too_young                    34044
+  few_unique_buyers            32803
+  liquidity_low                32206
+  volume_below_liquidity       24328
+  sells_dominate               10188
+  wash_churn                    8335
+  overheated                    3313
+  missing                       1097
   too_old                        528
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2054 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2056 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   32    -0.2%    -8.2%   -22.3%   -99.4%    66%
 SCOUT PASS, killed later     46   +12.8%   +28.7%    +4.0%   -94.4%    30%
-KILLED (tracked)           3978    +3.6%    -0.2%   -46.1%    +7.3%    26%
+KILLED (tracked)           3987    +3.6%    -0.2%   -46.1%    +7.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -54,15 +54,15 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      294    +13.7%     -2.2%    -70.0%    24%
-<15%      220    +26.3%     +3.6%     +5.1%    16%
+<15%      220    +26.2%     +3.6%     +5.1%    16%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       24     +0.0%     -0.2%       -      17%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      281     +1.6%     +0.0%    -29.8%    24%
 <20%      237    +28.4%     -8.1%    -94.0%    17%
-20%+       23    +21.7%    -99.0%       -      22%
+20%+       23    +21.2%    -99.0%       -      22%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      533    +21.5%     +0.0%    -36.6%    20%
+<20%      533    +21.4%     +0.0%    -36.6%    20%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
 tokens analysed: 517 | helius credits today: 2190/25000
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $411.60       $468.96       $402.50
-return                        -17.7%         -6.2%        -19.5%
+equity                       $411.60       $467.33       $402.50
+return                        -17.7%         -6.5%        -19.5%
 closed trades                     26            22            33
 win rate                         19%           18%           18%
 avg net / trade               -14.8%         -9.9%        -12.9%
@@ -124,13 +124,13 @@ signals skipped by the sizer/risk rules: already_traded_token 174, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $468.96 (-6.2%) | cash $425.70 | open 1 | max drawdown -11.0%
+equity $467.33 (-6.5%) | cash $425.70 | open 1 | max drawdown -11.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 22 | win 4/22 (18%) | avg net -9.9% | realized $-51.89 | expectancy $-2.36/trade
 exits: stop 18, trail 4
   (n=22 < 100: noise, not evidence)
 open:
-  SHRINCS      cost $22.41  now $43.25 (+93.0%)  held 1.0h
+  SHRINCS      cost $22.41  now $41.63 (+85.8%)  held 1.2h
 last trades:
   BitJesus     $23.57 -> $18.99 (-19.4%)  stop  0.2h
   MIM          $23.24 -> $19.94 (-14.2%)  stop  0.2h
