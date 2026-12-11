@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-11 14:52 UTC
+Updated: 2026-12-11 15:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           44352
+pools seen           44391
 passed SCOUT         97
   killed by SCORE    6
   killed by AUDIT    50
 FINAL PASS           41
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    43493
-  few_unique_buyers            41861
-  liquidity_low                41247
-  volume_below_liquidity       31134
-  sells_dominate               12859
-  wash_churn                   10751
-  overheated                    4238
-  missing                       1302
+  too_young                    43532
+  few_unique_buyers            41899
+  liquidity_low                41285
+  volume_below_liquidity       31166
+  sells_dominate               12871
+  wash_churn                   10765
+  overheated                    4242
+  missing                       1303
   too_old                        584
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2501 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2504 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   41    -0.5%    -6.3%    -7.9%   -99.3%    59%
 SCOUT PASS, killed later     56   +14.6%   +29.3%    +4.0%   -89.0%    30%
-KILLED (tracked)           4880    +4.3%    -0.3%   -58.9%    +5.1%    28%
+KILLED (tracked)           4881    +4.3%    -0.3%   -59.0%    +5.1%    28%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -54,16 +54,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      356    +15.2%     -1.9%    -68.5%    26%
+none      356    +15.1%     -1.9%    -68.5%    26%
 <15%      309    +26.6%     +2.0%     +4.4%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       25     +0.2%     -0.4%       -      16%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      349     +2.4%     -0.4%    -16.7%    25%
+none      349     +3.1%     -0.4%    -16.7%    25%
 <20%      320    +29.4%     +0.7%    -79.8%    19%
 20%+       24    +22.8%    -99.1%       -      25%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      685    +21.9%     -0.4%    -29.8%    22%
+<20%      685    +21.8%     -0.4%    -29.8%    22%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
 tokens analysed: 655 | helius credits today: 4793/25000
@@ -91,8 +91,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-05 12:40   12-05 12:40   12-05 12:40   12-11 11:40   12-11 11:40
-equity                       $440.10       $448.74       $402.50       $496.01       $500.00
-return                        -12.0%        -10.3%        -19.5%         -0.8%         +0.0%
+equity                       $440.10       $449.46       $402.50       $496.01       $500.00
+return                        -12.0%        -10.1%        -19.5%         -0.8%         +0.0%
 closed trades                     34            30            33             1             0
 win rate                         26%           23%           18%            0%             -
 avg net / trade                -7.2%         -7.3%        -12.9%        -15.9%             -
@@ -125,13 +125,13 @@ signals skipped by the sizer/risk rules: already_traded_token 237, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $448.74 (-10.3%) | cash $425.49 | open 1 | max drawdown -11.1%
+equity $449.46 (-10.1%) | cash $425.49 | open 1 | max drawdown -11.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 30 | win 7/30 (23%) | avg net -7.3% | realized $-52.12 | expectancy $-1.74/trade
 exits: stop 23, trail 7
   (n=30 < 100: noise, not evidence)
 open:
-  QLAUDIA      cost $22.39  now $23.25 (+3.9%)  held 0.4h
+  QLAUDIA      cost $22.39  now $23.97 (+7.0%)  held 0.5h
 last trades:
   SHRINCS      $22.41 -> $33.85 (+51.0%)  trail  1.5h
   bob          $22.98 -> $25.83 (+12.4%)  trail  1.2h
@@ -190,17 +190,17 @@ equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 3, cs_e:bundler_high 1
 
-CORESIGHT ARCHIVE (760 calls archived, 760 measured)
+CORESIGHT ARCHIVE (761 calls archived, 760 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             760   760     1.50x    34%     7%
-tier 1                   117   117     1.75x    42%     7%
+all archived             761   760     1.50x    34%     7%
+tier 1                   118   117     1.75x    42%     7%
 tier 2                   411   411     1.48x    32%     6%
 tier 3                   187   187     1.42x    34%    10%
 tier 5                    45    45     1.67x    38%    11%
-bundler 0%               127   127     1.65x    40%     6%
+bundler 0%               128   127     1.65x    40%     6%
 bundler >0-20%           157   157     1.43x    31%     6%
 bundler >20%             476   476     1.51x    33%     8%
-smart money 0            143   143     1.58x    39%     7%
+smart money 0            144   143     1.58x    39%     7%
 smart money 1-4          242   242     1.44x    30%     6%
 smart money 5+           375   375     1.57x    35%     8%
 
