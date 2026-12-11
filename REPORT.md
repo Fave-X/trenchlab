@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-11 08:12 UTC
+Updated: 2026-12-11 08:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           42218
+pools seen           42273
 passed SCOUT         95
   killed by SCORE    6
   killed by AUDIT    49
 FINAL PASS           40
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    41376
-  few_unique_buyers            39830
-  liquidity_low                39210
-  volume_below_liquidity       29578
-  sells_dominate               12313
-  wash_churn                   10112
-  overheated                    4030
-  missing                       1265
-  too_old                        575
+  too_young                    41430
+  few_unique_buyers            39882
+  liquidity_low                39257
+  volume_below_liquidity       29610
+  sells_dominate               12327
+  wash_churn                   10132
+  overheated                    4034
+  missing                       1272
+  too_old                        576
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2397 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2403 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   40    -0.2%    -6.0%    -3.1%   -99.4%    57%
 SCOUT PASS, killed later     55   +13.9%   +28.7%    +4.0%   -89.0%    31%
-KILLED (tracked)           4680    +4.4%    -0.2%   -59.0%    +6.0%    27%
+KILLED (tracked)           4686    +4.4%    -0.2%   -58.9%    +6.0%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      344    +15.2%     -1.8%    -70.0%    26%
-<15%      293    +26.5%     +1.5%     +5.1%    18%
+none      344    +15.2%     -1.9%    -70.0%    26%
+<15%      295    +26.5%     +2.0%     +5.1%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       25     +0.2%     -0.4%       -      16%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      335     +1.3%     -0.4%    -23.2%    24%
+none      337     +1.3%     -0.4%    -23.2%    24%
 <20%      304    +29.4%     +2.6%    -94.0%    19%
 20%+       26    +21.7%    -99.1%       -      23%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      657    +21.6%     -0.3%    -33.2%    21%
+<20%      659    +21.6%     -0.3%    -33.2%    21%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
-tokens analysed: 630 | helius credits today: 2926/25000
+tokens analysed: 631 | helius credits today: 3111/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -118,7 +118,7 @@ last trades:
   MOONCAT      $22.26 -> $19.03 (-14.5%)  stop  0.2h
   Minechy      $22.76 -> $16.02 (-29.6%)  stop  0.2h
   QWOJAK       $22.26 -> $29.59 (+32.9%)  trail  3.0h
-signals skipped by the sizer/risk rules: already_traded_token 234, daily_loss_limit 39, max_open_positions 6, cooldown_after_loss 5
+signals skipped by the sizer/risk rules: already_traded_token 235, daily_loss_limit 39, max_open_positions 6, cooldown_after_loss 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
