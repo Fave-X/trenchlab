@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-11 14:33 UTC
+Updated: 2026-12-11 14:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           44259
+pools seen           44306
 passed SCOUT         97
   killed by SCORE    6
   killed by AUDIT    50
 FINAL PASS           41
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    43400
-  few_unique_buyers            41769
-  liquidity_low                41156
-  volume_below_liquidity       31065
-  sells_dominate               12830
-  wash_churn                   10725
-  overheated                    4229
+  too_young                    43447
+  few_unique_buyers            41816
+  liquidity_low                41203
+  volume_below_liquidity       31103
+  sells_dominate               12844
+  wash_churn                   10740
+  overheated                    4234
   missing                       1302
   too_old                        584
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2498 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2499 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   41    -0.5%    -6.3%    -7.9%   -99.3%    59%
-SCOUT PASS, killed later     56   +14.6%   +28.7%    +4.0%   -89.0%    30%
-KILLED (tracked)           4871    +4.4%    -0.3%   -58.7%    +5.1%    28%
+SCOUT PASS, killed later     56   +14.6%   +29.3%    +4.0%   -89.0%    30%
+KILLED (tracked)           4874    +4.4%    -0.3%   -58.9%    +5.1%    28%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -63,7 +63,7 @@ none      348     +3.1%     -0.4%    -16.7%    25%
 <20%      320    +29.4%     +0.7%    -79.8%    19%
 20%+       24    +22.8%    -99.1%       -      25%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      684    +21.8%     -0.4%    -29.8%    22%
+<20%      684    +21.9%     -0.4%    -29.8%    22%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
 tokens analysed: 654 | helius credits today: 4745/25000
@@ -91,8 +91,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-05 12:40   12-05 12:40   12-05 12:40   12-11 11:40   12-11 11:40
-equity                       $440.10       $447.88       $402.50       $496.01       $500.00
-return                        -12.0%        -10.4%        -19.5%         -0.8%         +0.0%
+equity                       $440.10       $447.17       $402.50       $496.01       $500.00
+return                        -12.0%        -10.6%        -19.5%         -0.8%         +0.0%
 closed trades                     34            30            33             1             0
 win rate                         26%           23%           18%            0%             -
 avg net / trade                -7.2%         -7.3%        -12.9%        -15.9%             -
@@ -125,13 +125,13 @@ signals skipped by the sizer/risk rules: already_traded_token 237, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $447.88 (-10.4%) | cash $425.49 | open 1 | max drawdown -11.1%
+equity $447.17 (-10.6%) | cash $425.49 | open 1 | max drawdown -11.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 30 | win 7/30 (23%) | avg net -7.3% | realized $-52.12 | expectancy $-1.74/trade
 exits: stop 23, trail 7
   (n=30 < 100: noise, not evidence)
 open:
-  QLAUDIA      cost $22.39  now $22.39 (+0.0%)  held 0.0h
+  QLAUDIA      cost $22.39  now $21.68 (-3.2%)  held 0.2h
 last trades:
   SHRINCS      $22.41 -> $33.85 (+51.0%)  trail  1.5h
   bob          $22.98 -> $25.83 (+12.4%)  trail  1.2h
