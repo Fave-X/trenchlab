@@ -1,43 +1,44 @@
 # TrenchLab report
 
-Updated: 2026-12-11 18:11 UTC
+Updated: 2026-12-11 18:21 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           292
+pools seen           334
 passed SCOUT         3
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           1
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers              254
-  too_young                      246
-  liquidity_low                  246
-  volume_below_liquidity         226
-  sells_dominate                  97
-  wash_churn                      75
-  too_old                         34
-  overheated                      23
+  few_unique_buyers              291
+  too_young                      283
+  liquidity_low                  281
+  volume_below_liquidity         260
+  sells_dominate                 109
+  wash_churn                      83
+  too_old                         36
+  overheated                      26
   missing                          6
-  lp_not_locked                    1
+  coresight_call                   2
 
-OUTCOMES (median price change from first sighting / first pass; 9 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 12 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    1   -36.4%      -        -        -       0%
 SCOUT PASS, killed later      2    -1.9%      -        -        -       0%
-KILLED (tracked)             62    +0.2%      -        -        -       5%
+KILLED (tracked)             72    +0.2%      -        -        -       7%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
+wash_churn                      3       -         -       0%
 too_old                         2       -         -       0%
+coresight_call                  2       -         -       0%
 liquidity_low                   1       -         -       0%
 volume_below_liquidity          1       -         -       0%
-coresight_call                  1       -         -       0%
-wash_churn                      1       -         -       0%
+too_young                       1       -         -       0%
 
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
@@ -49,14 +50,14 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none        6       -         -         -       0%
-<15%        4       -         -         -       0%
-bundled     n   +1h med   +4h med  +24h med   rug%
 none        7       -         -         -       0%
-<20%        3       -         -         -       0%
+<15%        6       -         -         -       0%
+bundled     n   +1h med   +4h med  +24h med   rug%
+none        8       -         -         -       0%
+<20%        5       -         -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       10       -         -         -       0%
-tokens analysed: 8 | helius credits today: 525/25000
+<20%       13       -         -         -       0%
+tokens analysed: 11 | helius credits today: 656/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -126,7 +127,7 @@ PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
 ================================================================
 equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 1
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 2
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -134,20 +135,20 @@ PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
 ================================================================
 equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 2
 
-CORESIGHT ARCHIVE (759 calls archived, 759 measured)
+CORESIGHT ARCHIVE (760 calls archived, 759 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             759   759     1.50x    34%     7%
+all archived             760   759     1.50x    34%     7%
 tier 1                   118   118     1.72x    42%     7%
-tier 2                   411   411     1.48x    32%     6%
+tier 2                   412   411     1.48x    32%     6%
 tier 3                   185   185     1.42x    34%     9%
 tier 5                    45    45     1.79x    40%    11%
 bundler 0%               128   128     1.62x    40%     6%
 bundler >0-20%           156   156     1.42x    31%     5%
-bundler >20%             475   475     1.51x    34%     8%
+bundler >20%             476   475     1.51x    34%     8%
 smart money 0            146   146     1.57x    38%     7%
-smart money 1-4          241   241     1.44x    30%     6%
+smart money 1-4          242   241     1.44x    30%     6%
 smart money 5+           372   372     1.57x    35%     8%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
