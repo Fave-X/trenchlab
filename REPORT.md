@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-11 12:52 UTC
+Updated: 2026-12-11 13:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           43724
+pools seen           43765
 passed SCOUT         96
   killed by SCORE    6
   killed by AUDIT    49
 FINAL PASS           41
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    42867
-  few_unique_buyers            41262
-  liquidity_low                40640
-  volume_below_liquidity       30656
-  sells_dominate               12668
-  wash_churn                   10542
-  overheated                    4164
+  too_young                    42908
+  few_unique_buyers            41302
+  liquidity_low                40681
+  volume_below_liquidity       30685
+  sells_dominate               12683
+  wash_churn                   10554
+  overheated                    4167
   missing                       1297
   too_old                        584
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2475 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2477 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   41    -0.5%    -6.3%    -7.9%   -99.3%    59%
 SCOUT PASS, killed later     55   +13.9%   +28.7%    +4.0%   -89.0%    31%
-KILLED (tracked)           4821    +4.5%    -0.3%   -59.6%    +5.1%    27%
+KILLED (tracked)           4824    +4.5%    -0.3%   -59.9%    +5.1%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -97,7 +97,7 @@ win rate                         26%           23%           18%             -  
 avg net / trade                -7.2%         -7.3%        -12.9%             -             -
 expectancy $/trade            $-1.76        $-1.74        $-2.95             -             -
 max drawdown                  -18.9%        -11.1%        -19.5%          0.0%          0.0%
-open now                           0             0             0             0             0
+open now                           0             0             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -168,10 +168,12 @@ Drop wallets with negative expectancy after ~20 copied trades each.
 
 ================================================================
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
-  pricing: - | start $500.00 on 2026-12-11 11:40 UTC
+  pricing: model | start $500.00 on 2026-12-11 11:40 UTC
 ================================================================
-equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
+equity $500.00 (+0.0%) | cash $475.00 | open 1 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
+open:
+  Koji         cost $25.00  now $25.00 (+0.0%)  held 0.0h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 2
 
 ================================================================
@@ -180,19 +182,19 @@ PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
 ================================================================
 equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 2
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 2, cs_e:bundler_high 1
 
-CORESIGHT ARCHIVE (758 calls archived, 758 measured)
+CORESIGHT ARCHIVE (759 calls archived, 758 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             758   758     1.50x    34%     7%
+all archived             759   758     1.50x    34%     7%
 tier 1                   117   117     1.75x    42%     7%
 tier 2                   410   410     1.48x    32%     6%
 tier 3                   187   187     1.42x    34%    10%
-tier 5                    44    44     1.73x    39%    11%
+tier 5                    45    44     1.73x    39%    11%
 bundler 0%               127   127     1.65x    40%     6%
 bundler >0-20%           156   156     1.44x    31%     6%
-bundler >20%             475   475     1.51x    33%     8%
-smart money 0            142   142     1.58x    39%     7%
+bundler >20%             476   475     1.51x    33%     8%
+smart money 0            143   142     1.58x    39%     7%
 smart money 1-4          241   241     1.44x    30%     6%
 smart money 5+           375   375     1.57x    35%     8%
 
