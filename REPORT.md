@@ -1,30 +1,30 @@
 # TrenchLab report
 
-Updated: 2026-12-11 10:32 UTC
+Updated: 2026-12-11 10:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           43002
+pools seen           43052
 passed SCOUT         95
   killed by SCORE    6
   killed by AUDIT    49
 FINAL PASS           40
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    42149
-  few_unique_buyers            40572
-  liquidity_low                39949
-  volume_below_liquidity       30135
-  sells_dominate               12507
-  wash_churn                   10328
-  overheated                    4102
-  missing                       1289
+  too_young                    42199
+  few_unique_buyers            40622
+  liquidity_low                39996
+  volume_below_liquidity       30170
+  sells_dominate               12520
+  wash_churn                   10343
+  overheated                    4106
+  missing                       1292
   too_old                        583
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2436 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2437 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   40    -0.2%    -6.0%    -7.9%   -99.4%    57%
 SCOUT PASS, killed later     55   +13.9%   +28.7%    +4.0%   -89.0%    31%
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      350    +16.0%     -1.8%    -68.5%    26%
-<15%      297    +26.6%     +2.4%     +4.9%    18%
+none      351    +15.6%     -1.9%    -68.5%    26%
+<15%      297    +26.5%     +2.4%     +4.9%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       25     +0.2%     -0.4%       -      16%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      341     +3.1%     -0.4%    -23.2%    25%
+none      342     +3.1%     -0.5%    -23.2%    25%
 <20%      308    +29.4%     +2.6%    -94.0%    19%
 20%+       26    +21.7%    -98.8%       -      23%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      667    +21.8%     -0.3%    -33.2%    22%
+<20%      668    +21.8%     -0.3%    -33.2%    22%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
-tokens analysed: 637 | helius credits today: 3582/25000
+tokens analysed: 638 | helius credits today: 3648/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -97,7 +97,7 @@ win rate                         27%           24%           18%
 avg net / trade                -7.1%         -7.1%        -12.9%
 expectancy $/trade            $-1.74        $-1.72        $-2.95
 max drawdown                  -18.9%        -11.1%        -19.5%
-open now                           0             0             0
+open now                           0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -124,11 +124,13 @@ signals skipped by the sizer/risk rules: already_traded_token 236, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $450.22 (-10.0%) | cash $450.22 | open 0 | max drawdown -11.1%
+equity $450.22 (-10.0%) | cash $427.71 | open 1 | max drawdown -11.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 29 | win 7/29 (24%) | avg net -7.1% | realized $-49.78 | expectancy $-1.72/trade
 exits: stop 22, trail 7
   (n=29 < 100: noise, not evidence)
+open:
+  パンチ          cost $22.51  now $22.51 (+0.0%)  held 0.0h
 last trades:
   QEPE         $22.61 -> $18.45 (-18.4%)  stop  0.2h
   SHRINCS      $22.41 -> $33.85 (+51.0%)  trail  1.5h
