@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-11 11:32 UTC
+Updated: 2026-12-11 11:43 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           43294
+pools seen           43354
 passed SCOUT         96
   killed by SCORE    6
   killed by AUDIT    49
 FINAL PASS           41
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    42439
-  few_unique_buyers            40854
-  liquidity_low                40225
-  volume_below_liquidity       30358
-  sells_dominate               12571
-  wash_churn                   10411
-  overheated                    4126
+  too_young                    42499
+  few_unique_buyers            40911
+  liquidity_low                40283
+  volume_below_liquidity       30401
+  sells_dominate               12588
+  wash_churn                   10432
+  overheated                    4133
   missing                       1296
   too_old                        584
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2446 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2452 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   41    -0.5%    -6.0%    -7.9%   -99.4%    56%
 SCOUT PASS, killed later     55   +13.9%   +28.7%    +4.0%   -89.0%    31%
-KILLED (tracked)           4786    +4.4%    -0.3%   -59.6%    +6.0%    28%
+KILLED (tracked)           4790    +4.4%    -0.3%   -59.6%    +6.0%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -72,32 +72,32 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
    -6%     12%   41    22%     -7.6%   -12.1%   -66.8%
    -6%     20%   41    22%     -9.6%   -12.4%   -85.4%
    -6%     30%   41    22%     -9.5%   -12.4%   -85.4%
-  -10%     12%   41    27%    -10.0%   -14.6%   -66.8%
-  -10%     20%   41    29%    -12.1%   -15.7%   -85.4%
-  -10%     30%   41    24%    -13.0%   -15.9%   -85.4%
-  -15%     12%   41    41%     -2.4%    -9.7%   -66.8%
-  -15%     20%   41    44%     -4.6%   -13.7%   -85.4%
-  -15%     30%   41    39%     -5.8%   -19.6%   -85.4%
-  -25%     12%   41    44%     +3.7%    -6.4%   -66.8%
-  -25%     20%   41    46%     +1.3%    -9.3%   -85.4%
-  -25%     30%   41    46%     +2.4%   -13.7%   -85.4%
-  best so far: stop -25%, trail from +12% -> avg +3.7% per trade over n=41
+  -10%     12%   41    27%    -10.9%   -15.5%   -66.8%
+  -10%     20%   41    29%    -13.1%   -15.9%   -85.4%
+  -10%     30%   41    24%    -14.0%   -16.0%   -85.4%
+  -15%     12%   41    41%     -3.3%    -9.7%   -66.8%
+  -15%     20%   41    44%     -5.5%   -18.8%   -85.4%
+  -15%     30%   41    39%     -6.8%   -20.0%   -85.4%
+  -25%     12%   41    44%     +2.8%    -6.4%   -66.8%
+  -25%     20%   41    46%     +0.4%    -9.3%   -85.4%
+  -25%     30%   41    46%     +1.4%   -28.0%   -85.4%
+  best so far: stop -25%, trail from +12% -> avg +2.8% per trade over n=41
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
 PAPER BOOKS COMPARED (A and B: same sizing/exits, only the entry differs;
 C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
-                                   A             B             C
-started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $440.10       $447.88       $402.50
-return                        -12.0%        -10.4%        -19.5%
-closed trades                     34            30            33
-win rate                         26%           23%           18%
-avg net / trade                -7.2%         -7.3%        -12.9%
-expectancy $/trade            $-1.76        $-1.74        $-2.95
-max drawdown                  -18.9%        -11.1%        -19.5%
-open now                           0             0             0
+                                   A             B             C             D             E
+started                  12-05 12:40   12-05 12:40   12-05 12:40   12-11 11:40   12-11 11:40
+equity                       $440.10       $447.88       $402.50       $500.00       $500.00
+return                        -12.0%        -10.4%        -19.5%         +0.0%         +0.0%
+closed trades                     34            30            33             0             0
+win rate                         26%           23%           18%             -             -
+avg net / trade                -7.2%         -7.3%        -12.9%             -             -
+expectancy $/trade            $-1.76        $-1.74        $-2.95             -             -
+max drawdown                  -18.9%        -11.1%        -19.5%          0.0%          0.0%
+open now                           0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -165,6 +165,36 @@ wallet        label          closed  open  win%  avg net    P&L $
 CdF2qk…TyLu   v2-pass             3     0   33%    -7.7%    -6.15
 HSq83t…YPbW   v2-near-hold4      30     0   17%   -13.4%   -91.36
 Drop wallets with negative expectancy after ~20 copied trades each.
+
+================================================================
+PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
+  pricing: - | start $500.00 on 2026-12-11 11:40 UTC
+================================================================
+equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
+ledger reconciles: YES (cash + open cost = start + realized P&L)
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 2
+
+================================================================
+PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
+  pricing: - | start $500.00 on 2026-12-11 11:40 UTC
+================================================================
+equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
+ledger reconciles: YES (cash + open cost = start + realized P&L)
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 2
+
+CORESIGHT ARCHIVE (758 calls archived, 756 measured)
+group                      n  meas  med peak  >=2x%  >=5x%
+all archived             758   756     1.50x    34%     7%
+tier 1                   117   116     1.72x    41%     7%
+tier 2                   410   409     1.48x    32%     6%
+tier 3                   187   187     1.42x    34%    10%
+tier 5                    44    44     1.73x    39%    11%
+bundler 0%               127   126     1.62x    40%     6%
+bundler >0-20%           156   156     1.44x    31%     6%
+bundler >20%             475   474     1.51x    34%     8%
+smart money 0            142   140     1.58x    39%     7%
+smart money 1-4          241   241     1.44x    30%     6%
+smart money 5+           375   375     1.57x    35%     8%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
 Not financial advice. Paper results overstate live results.
