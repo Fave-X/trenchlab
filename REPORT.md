@@ -1,42 +1,42 @@
 # TrenchLab report
 
-Updated: 2026-12-11 19:21 UTC
+Updated: 2026-12-11 19:31 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           645
+pools seen           709
 passed SCOUT         3
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           1
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                      584
-  few_unique_buyers              583
-  liquidity_low                  575
-  volume_below_liquidity         502
-  sells_dominate                 227
-  wash_churn                     166
-  overheated                      57
+  too_young                      646
+  few_unique_buyers              642
+  liquidity_low                  637
+  volume_below_liquidity         550
+  sells_dominate                 254
+  wash_churn                     183
+  overheated                      64
   too_old                         44
   missing                          8
-  coresight_call                   2
+  coresight_call                   4
 
-OUTCOMES (median price change from first sighting / first pass; 23 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 26 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    1   -36.4%   -52.8%      -        -       0%
 SCOUT PASS, killed later      2    -1.9%   -32.7%      -        -      50%
-KILLED (tracked)            107    +0.1%    -0.0%      -        -      10%
+KILLED (tracked)            113    +0.0%    -0.0%      -        -      10%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
+coresight_call                  4       -         -       0%
 wash_churn                      4       -         -       0%
 too_old                         3       -         -       0%
 liquidity_low                   2       -         -       0%
-coresight_call                  2       -         -       0%
 too_young                       2       -         -       0%
 volume_below_liquidity          1       -         -       0%
 
@@ -89,7 +89,7 @@ win rate                          0%             -             -             -  
 avg net / trade               -38.2%             -             -             -             -
 expectancy $/trade            $-9.54             -             -             -             -
 max drawdown                   -2.2%          0.0%          0.0%          0.0%          0.0%
-open now                           0             0             0             0             0
+open now                           0             0             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -123,11 +123,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 
 ================================================================
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
-  pricing: - | start $500.00 on 2026-12-11 17:30 UTC
+  pricing: model | start $500.00 on 2026-12-11 17:30 UTC
 ================================================================
-equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
+equity $500.00 (+0.0%) | cash $475.00 | open 1 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 2
+open:
+  XBOBOYCOTT   cost $25.00  now $25.00 (+0.0%)  held 0.0h
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 3
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -135,19 +137,19 @@ PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
 ================================================================
 equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 2
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 3, cs_e:bundler_high 1
 
-CORESIGHT ARCHIVE (760 calls archived, 760 measured)
+CORESIGHT ARCHIVE (762 calls archived, 762 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             760   760     1.50x    34%     7%
+all archived             762   762     1.50x    34%     7%
 tier 1                   118   118     1.75x    42%     8%
-tier 2                   412   412     1.48x    32%     6%
+tier 2                   414   414     1.48x    32%     6%
 tier 3                   185   185     1.42x    34%     9%
 tier 5                    45    45     1.79x    40%    11%
 bundler 0%               128   128     1.66x    41%     7%
 bundler >0-20%           156   156     1.42x    31%     5%
-bundler >20%             476   476     1.51x    34%     8%
-smart money 0            146   146     1.58x    39%     8%
+bundler >20%             478   478     1.51x    34%     8%
+smart money 0            148   148     1.58x    39%     7%
 smart money 1-4          242   242     1.44x    30%     6%
 smart money 5+           372   372     1.57x    35%     8%
 
