@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-11 16:02 UTC
+Updated: 2026-12-11 16:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           44711
+pools seen           44754
 passed SCOUT         100
-  killed by SCORE    7
+  killed by SCORE    6
   killed by AUDIT    51
-FINAL PASS           42
+FINAL PASS           43
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    43847
-  few_unique_buyers            42205
-  liquidity_low                41584
-  volume_below_liquidity       31393
-  sells_dominate               12973
-  wash_churn                   10854
-  overheated                    4280
+  too_young                    43890
+  few_unique_buyers            42248
+  liquidity_low                41626
+  volume_below_liquidity       31433
+  sells_dominate               12989
+  wash_churn                   10862
+  overheated                    4284
   missing                       1311
   too_old                        588
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2512 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2515 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   42    -0.5%    -6.3%   -12.7%   -99.3%    57%
-SCOUT PASS, killed later     58   +14.6%   +28.7%    +3.6%   -89.0%    31%
-KILLED (tracked)           4912    +4.3%    -0.4%   -60.2%    +5.1%    28%
+FINAL PASS                   43    -1.0%    -6.3%   -12.7%   -99.3%    56%
+SCOUT PASS, killed later     57   +14.7%   +29.3%    +4.0%   -89.0%    32%
+KILLED (tracked)           4917    +4.2%    -0.4%   -60.2%    +5.1%    28%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     187    -99.0%       -      21%
+too_young                     187    -99.0%       -      22%
 wash_churn                     51     +2.7%       -      20%
 copy_trade                     30    -20.2%    -54.5%     0%
 liquidity_low                  14    -47.6%       -      57%
@@ -48,25 +48,25 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        36    +44.6%    -81.6%    25%
 70-79      44    -31.1%    -99.4%    50%
-60-69      15    -26.4%    -99.6%    53%
-<60         5    -14.4%    -89.0%    60%
+60-69      16    -26.4%    -99.6%    50%
+<60         4    +12.0%    -89.0%    75%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      358    +15.2%     -2.0%    -68.5%    26%
-<15%      313    +26.5%     +1.3%     +4.4%    19%
+<15%      313    +26.5%     +1.5%     +4.4%    19%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       25     +0.2%     -0.4%       -      16%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      352     +3.1%     -0.5%    -16.7%    25%
+none      352     +3.1%     -0.4%    -16.7%    25%
 <20%      323    +29.2%     -3.7%    -79.8%    20%
 20%+       24    +22.8%    -99.1%       -      25%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      691    +21.8%     -0.5%    -29.8%    22%
+<20%      691    +21.8%     -0.4%    -29.8%    22%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
-tokens analysed: 661 | helius credits today: 5225/25000
+tokens analysed: 661 | helius credits today: 5291/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -76,13 +76,13 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     12%   42    26%    -11.1%   -15.6%   -66.8%
   -10%     20%   42    29%    -13.2%   -16.0%   -85.4%
   -10%     30%   42    24%    -14.0%   -16.1%   -85.4%
-  -15%     12%   42    40%     -3.7%   -11.7%   -66.8%
-  -15%     20%   42    43%     -5.8%   -18.0%   -85.4%
-  -15%     30%   42    38%     -7.0%   -19.8%   -85.4%
-  -25%     12%   42    43%     +2.3%    -7.9%   -66.8%
-  -25%     20%   42    45%     -0.1%   -11.5%   -85.4%
-  -25%     30%   42    45%     +1.0%   -22.6%   -85.4%
-  best so far: stop -25%, trail from +12% -> avg +2.3% per trade over n=42
+  -15%     12%   42    40%     -4.0%   -11.7%   -66.8%
+  -15%     20%   42    43%     -6.1%   -19.2%   -85.4%
+  -15%     30%   42    38%     -7.4%   -20.2%   -85.4%
+  -25%     12%   42    43%     +2.0%    -7.9%   -66.8%
+  -25%     20%   42    45%     -0.4%   -11.5%   -85.4%
+  -25%     30%   42    45%     +0.6%   -28.4%   -85.4%
+  best so far: stop -25%, trail from +12% -> avg +2.0% per trade over n=42
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -91,7 +91,7 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-05 12:40   12-05 12:40   12-05 12:40   12-11 11:40   12-11 11:40
-equity                       $436.56       $448.12       $402.50       $490.10       $500.00
+equity                       $436.56       $448.22       $402.50       $490.10       $500.00
 return                        -12.7%        -10.4%        -19.5%         -2.0%         +0.0%
 closed trades                     35            30            33             2             0
 win rate                         26%           23%           18%            0%             -
@@ -119,19 +119,19 @@ last trades:
   QWOJAK       $22.26 -> $29.59 (+32.9%)  trail  3.0h
   パンチ          $22.13 -> $19.64 (-11.3%)  stop  0.3h
   Punch        $22.01 -> $18.47 (-16.1%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 241, daily_loss_limit 39, max_open_positions 6, cooldown_after_loss 5
+signals skipped by the sizer/risk rules: already_traded_token 242, daily_loss_limit 39, max_open_positions 6, cooldown_after_loss 6
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $448.12 (-10.4%) | cash $425.49 | open 1 | max drawdown -11.1%
+equity $448.22 (-10.4%) | cash $425.49 | open 1 | max drawdown -11.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 30 | win 7/30 (23%) | avg net -7.3% | realized $-52.12 | expectancy $-1.74/trade
 exits: stop 23, trail 7
   (n=30 < 100: noise, not evidence)
 open:
-  QLAUDIA      cost $22.39  now $22.63 (+1.1%)  held 1.5h
+  QLAUDIA      cost $22.39  now $22.73 (+1.5%)  held 1.7h
 last trades:
   SHRINCS      $22.41 -> $33.85 (+51.0%)  trail  1.5h
   bob          $22.98 -> $25.83 (+12.4%)  trail  1.2h
