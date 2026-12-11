@@ -1,0 +1,39 @@
+name: coresight-probe
+
+# Manual one-off: Actions -> coresight-probe -> Run workflow.
+# Makes 4 read-only requests to verify CORESIGHT_API_KEY, tier delay, and response shapes.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trench-coresight-probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      CORESIGHT_API_KEY: ${{ secrets.CORESIGHT_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Probe CoreSight API (4 requests)
+        run: python -m trenchlab coresight-probe
+
+      - name: Commit probe samples
+        if: always()
+        run: |
+          git config user.name "trenchlab-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add probe/coresight_*.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "probe: coresight $(date -u '+%Y-%m-%d %H:%M')"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break || sleep 5; done
+          fi

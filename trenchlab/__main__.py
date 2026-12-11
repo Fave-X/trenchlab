@@ -67,7 +67,7 @@ def print_table(rows, show_all=False, now=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="trenchlab")
-    ap.add_argument("cmd", choices=["scan", "run", "report", "probe", "wallets", "wallets2", "alive", "compact"])
+    ap.add_argument("cmd", choices=["scan", "run", "report", "probe", "coresight-probe", "wallets", "wallets2", "alive", "compact"])
     ap.add_argument("mint", nargs="?")
     ap.add_argument("--config", default="config.json")
     ap.add_argument("--db", default="trenchlab.db")
@@ -104,6 +104,15 @@ def main(argv=None):
                 print(f"saved probe/{name}_{args.mint[:8]}.json")
         print("Send the probe/ folder to Claude to verify the field mappings.")
         return 0
+
+    if args.cmd == "coresight-probe":
+        from . import coresight
+        key = os.environ.get("CORESIGHT_API_KEY", "").strip()
+        if not key:
+            print("[coresight] CORESIGHT_API_KEY is not set")
+            return 1
+        res = coresight.probe(key, out_dir="probe")
+        return 0 if res.get("calls", {}).get("status") == 200 else 1
 
     db = DB(args.db)
     if args.cmd == "alive":
