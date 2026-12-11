@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-11 01:32 UTC
+Updated: 2026-12-11 01:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           40309
+pools seen           40350
 passed SCOUT         90
   killed by SCORE    6
   killed by AUDIT    47
 FINAL PASS           37
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    39486
-  few_unique_buyers            38025
-  liquidity_low                37402
-  volume_below_liquidity       28229
-  sells_dominate               11780
-  wash_churn                    9603
-  overheated                    3846
-  missing                       1230
+  too_young                    39527
+  few_unique_buyers            38063
+  liquidity_low                37438
+  volume_below_liquidity       28262
+  sells_dominate               11795
+  wash_churn                    9611
+  overheated                    3848
+  missing                       1233
   too_old                        566
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2317 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2321 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   37    -0.5%    -7.5%   -12.7%   -99.4%    62%
 SCOUT PASS, killed later     53   +13.1%   +28.7%    +5.7%   -94.4%    30%
-KILLED (tracked)           4505    +4.1%    -0.2%   -57.4%    +6.0%    27%
+KILLED (tracked)           4507    +4.1%    -0.2%   -57.7%    +6.0%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     165    -99.0%       -      21%
+too_young                     166    -99.0%       -      21%
 wash_churn                     46    -39.6%       -      22%
 copy_trade                     30    -20.2%    -54.5%     0%
 too_old                        13     -2.1%     +4.8%    15%
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      328    +14.4%     -1.0%    -73.1%    25%
+none      329    +13.7%     -1.0%    -73.1%    25%
 <15%      271    +26.5%     +2.0%     +7.2%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       25     +0.2%     -0.4%       -      16%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      317     +1.6%     -0.2%    -23.2%    24%
+none      318     +1.5%     -0.2%    -23.2%    25%
 <20%      286    +29.4%     +2.6%    -97.0%    19%
 20%+       24    +22.8%    -99.0%       -      21%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      619    +21.6%     -0.0%    -36.6%    21%
+<20%      620    +21.5%     -0.0%    -36.6%    21%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
-tokens analysed: 594 | helius credits today: 719/25000
+tokens analysed: 595 | helius credits today: 774/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -90,14 +90,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $445.23       $451.19       $402.50
-return                        -11.0%         -9.8%        -19.5%
-closed trades                     30            26            33
-win rate                         27%           23%           18%
-avg net / trade                -7.4%         -7.5%        -12.9%
-expectancy $/trade            $-1.83        $-1.80        $-2.95
+equity                       $445.23       $449.78       $402.50
+return                        -11.0%        -10.0%        -19.5%
+closed trades                     30            27            33
+win rate                         27%           22%           18%
+avg net / trade                -7.4%         -7.7%        -12.9%
+expectancy $/trade            $-1.83        $-1.86        $-2.95
 max drawdown                  -18.9%        -11.0%        -19.5%
-open now                           0             1             0
+open now                           0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -124,15 +124,12 @@ signals skipped by the sizer/risk rules: already_traded_token 206, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $451.19 (-9.8%) | cash $430.51 | open 1 | max drawdown -11.0%
+equity $449.78 (-10.0%) | cash $449.78 | open 0 | max drawdown -11.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 26 | win 6/26 (23%) | avg net -7.5% | realized $-46.83 | expectancy $-1.80/trade
-exits: stop 20, trail 6
-  (n=26 < 100: noise, not evidence)
-open:
-  PUMPCHAN     cost $22.66  now $20.67 (-8.8%)  held 0.9h
+closed 27 | win 6/27 (22%) | avg net -7.7% | realized $-50.22 | expectancy $-1.86/trade
+exits: stop 21, trail 6
+  (n=27 < 100: noise, not evidence)
 last trades:
-  URANUS       $23.16 -> $20.04 (-13.5%)  stop  0.8h
   BITCAT       $23.00 -> $17.62 (-23.4%)  stop  0.7h
   UEI          $22.73 -> $20.30 (-10.7%)  stop  0.3h
   QEPE         $22.61 -> $18.45 (-18.4%)  stop  0.2h
@@ -140,6 +137,7 @@ last trades:
   bob          $22.98 -> $25.83 (+12.4%)  trail  1.2h
   PQC          $23.12 -> $17.10 (-26.0%)  stop  0.2h
   BITPE        $22.82 -> $19.61 (-14.0%)  stop  0.8h
+  PUMPCHAN     $22.66 -> $19.27 (-15.0%)  stop  1.0h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 70, setup_rejected:dumping_now 18, setup_rejected:top10_concentrated 17, setup_rejected:volume_dried_up 16, setup_rejected:lp_not_locked 12, setup_rejected:sellers_dominate_now 9, cooldown_after_loss 9, setup_rejected:rc_danger:Low Liquidity 3, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
