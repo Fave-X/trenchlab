@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-11 10:52 UTC
+Updated: 2026-12-11 11:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           43113
+pools seen           43160
 passed SCOUT         95
   killed by SCORE    6
   killed by AUDIT    49
 FINAL PASS           40
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    42259
-  few_unique_buyers            40681
-  liquidity_low                40052
-  volume_below_liquidity       30218
-  sells_dominate               12527
-  wash_churn                   10355
-  overheated                    4116
+  too_young                    42306
+  few_unique_buyers            40724
+  liquidity_low                40099
+  volume_below_liquidity       30257
+  sells_dominate               12537
+  wash_churn                   10365
+  overheated                    4119
   missing                       1295
   too_old                        583
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2439 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2441 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   40    -0.2%    -6.0%    -7.9%   -99.4%    57%
 SCOUT PASS, killed later     55   +13.9%   +28.7%    +4.0%   -89.0%    31%
-KILLED (tracked)           4768    +4.5%    -0.2%   -59.6%    +6.0%    27%
+KILLED (tracked)           4774    +4.5%    -0.2%   -59.3%    +6.0%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $442.60       $448.02       $402.50
-return                        -11.5%        -10.4%        -19.5%
+equity                       $442.60       $448.84       $402.50
+return                        -11.5%        -10.2%        -19.5%
 closed trades                     33            29            33
 win rate                         27%           24%           18%
 avg net / trade                -7.1%         -7.1%        -12.9%
@@ -124,13 +124,13 @@ signals skipped by the sizer/risk rules: already_traded_token 236, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $448.02 (-10.4%) | cash $427.71 | open 1 | max drawdown -11.1%
+equity $448.84 (-10.2%) | cash $427.71 | open 1 | max drawdown -11.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 29 | win 7/29 (24%) | avg net -7.1% | realized $-49.78 | expectancy $-1.72/trade
 exits: stop 22, trail 7
   (n=29 < 100: noise, not evidence)
 open:
-  パンチ          cost $22.51  now $20.32 (-9.7%)  held 0.2h
+  パンチ          cost $22.51  now $21.14 (-6.1%)  held 0.4h
 last trades:
   QEPE         $22.61 -> $18.45 (-18.4%)  stop  0.2h
   SHRINCS      $22.41 -> $33.85 (+51.0%)  trail  1.5h
