@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-11 11:02 UTC
+Updated: 2026-12-11 11:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           43160
-passed SCOUT         95
+pools seen           43195
+passed SCOUT         96
   killed by SCORE    6
   killed by AUDIT    49
-FINAL PASS           40
+FINAL PASS           41
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    42306
-  few_unique_buyers            40724
-  liquidity_low                40099
-  volume_below_liquidity       30257
-  sells_dominate               12537
-  wash_churn                   10365
+  too_young                    42341
+  few_unique_buyers            40758
+  liquidity_low                40131
+  volume_below_liquidity       30285
+  sells_dominate               12544
+  wash_churn                   10373
   overheated                    4119
   missing                       1295
   too_old                        583
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2441 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2442 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   40    -0.2%    -6.0%    -7.9%   -99.4%    57%
+FINAL PASS                   41    -0.2%    -6.0%    -7.9%   -99.4%    56%
 SCOUT PASS, killed later     55   +13.9%   +28.7%    +4.0%   -89.0%    31%
-KILLED (tracked)           4774    +4.5%    -0.2%   -59.3%    +6.0%    27%
+KILLED (tracked)           4777    +4.5%    -0.2%   -59.0%    +6.0%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -47,13 +47,13 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        36    +44.6%    -81.6%    22%
 70-79      41    -22.5%    -99.4%    51%
-60-69      14    -26.4%    -99.6%    57%
+60-69      15    -26.4%    -99.6%    53%
 <60         4    +12.0%    -89.0%    75%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      351    +15.6%     -1.9%    -68.5%    26%
+none      351    +15.2%     -1.9%    -68.5%    26%
 <15%      298    +26.5%     +2.4%     +4.9%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       25     +0.2%     -0.4%       -      16%
@@ -90,25 +90,27 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $442.60       $448.84       $402.50
-return                        -11.5%        -10.2%        -19.5%
-closed trades                     33            29            33
-win rate                         27%           24%           18%
-avg net / trade                -7.1%         -7.1%        -12.9%
-expectancy $/trade            $-1.74        $-1.72        $-2.95
+equity                       $442.60       $447.88       $402.50
+return                        -11.5%        -10.4%        -19.5%
+closed trades                     33            30            33
+win rate                         27%           23%           18%
+avg net / trade                -7.1%         -7.3%        -12.9%
+expectancy $/trade            $-1.74        $-1.74        $-2.95
 max drawdown                  -18.9%        -11.1%        -19.5%
-open now                           0             1             0
+open now                           1             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $442.60 (-11.5%) | cash $442.60 | open 0 | max drawdown -18.9%
+equity $442.60 (-11.5%) | cash $420.47 | open 1 | max drawdown -18.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 33 | win 9/33 (27%) | avg net -7.1% | realized $-57.40 | expectancy $-1.74/trade
 exits: stop 24, trail 9
   (n=33 < 100: noise, not evidence)
+open:
+  パンチ          cost $22.13  now $22.13 (+0.0%)  held 0.0h
 last trades:
   SHRINCS      $20.71 -> $18.10 (-12.6%)  stop  0.8h
   SC           $20.58 -> $17.49 (-15.0%)  stop  0.3h
@@ -124,15 +126,12 @@ signals skipped by the sizer/risk rules: already_traded_token 236, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $448.84 (-10.2%) | cash $427.71 | open 1 | max drawdown -11.1%
+equity $447.88 (-10.4%) | cash $447.88 | open 0 | max drawdown -11.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 29 | win 7/29 (24%) | avg net -7.1% | realized $-49.78 | expectancy $-1.72/trade
-exits: stop 22, trail 7
-  (n=29 < 100: noise, not evidence)
-open:
-  パンチ          cost $22.51  now $21.14 (-6.1%)  held 0.4h
+closed 30 | win 7/30 (23%) | avg net -7.3% | realized $-52.12 | expectancy $-1.74/trade
+exits: stop 23, trail 7
+  (n=30 < 100: noise, not evidence)
 last trades:
-  QEPE         $22.61 -> $18.45 (-18.4%)  stop  0.2h
   SHRINCS      $22.41 -> $33.85 (+51.0%)  trail  1.5h
   bob          $22.98 -> $25.83 (+12.4%)  trail  1.2h
   PQC          $23.12 -> $17.10 (-26.0%)  stop  0.2h
@@ -140,6 +139,7 @@ last trades:
   PUMPCHAN     $22.66 -> $19.27 (-15.0%)  stop  1.0h
   MOONCAT      $22.49 -> $18.82 (-16.3%)  stop  0.2h
   Minechy      $22.31 -> $26.42 (+18.4%)  trail  1.3h
+  パンチ          $22.51 -> $20.17 (-10.4%)  stop  0.5h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 70, setup_rejected:lp_not_locked 25, setup_rejected:dumping_now 20, setup_rejected:top10_concentrated 17, setup_rejected:volume_dried_up 16, setup_rejected:sellers_dominate_now 9, cooldown_after_loss 9, setup_rejected:rc_danger:Low Liquidity 3, setup_rejected:b_bundled 2, max_open_positions 2
 
 ================================================================
