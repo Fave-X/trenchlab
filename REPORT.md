@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-11 00:52 UTC
+Updated: 2026-12-11 01:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           40110
+pools seen           40152
 passed SCOUT         90
   killed by SCORE    6
   killed by AUDIT    47
 FINAL PASS           37
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    39289
-  few_unique_buyers            37833
-  liquidity_low                37210
-  volume_below_liquidity       28079
-  sells_dominate               11722
-  wash_churn                    9560
-  overheated                    3825
+  too_young                    39331
+  few_unique_buyers            37875
+  liquidity_low                37250
+  volume_below_liquidity       28116
+  sells_dominate               11734
+  wash_churn                    9567
+  overheated                    3827
   missing                       1230
   too_old                        565
   copy_trade                      30
 
-OUTCOMES (median price change from first sighting / first pass; 2307 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2309 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   37    -0.5%    -7.5%   -12.7%   -99.4%    62%
 SCOUT PASS, killed later     53   +13.1%   +28.7%    +5.7%   -94.4%    30%
-KILLED (tracked)           4489    +4.2%    -0.2%   -57.7%    +6.0%    27%
+KILLED (tracked)           4492    +4.2%    -0.3%   -57.5%    +6.0%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,16 +53,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      327    +13.7%     -1.1%    -73.1%    25%
+none      327    +13.7%     -1.0%    -73.1%    25%
 <15%      272    +26.5%     +2.4%     +7.2%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       25     +0.2%     -0.4%       -      16%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      317     +1.6%     -0.3%    -23.2%    24%
+none      317     +1.6%     -0.2%    -23.2%    24%
 <20%      286    +29.4%     +2.6%    -97.0%    19%
 20%+       24    +22.8%    -99.0%       -      21%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      619    +21.6%     -0.1%    -36.6%    21%
+<20%      619    +21.6%     -0.0%    -36.6%    21%
 20-40%      5    -99.6%    -99.6%       -      80%
 40%+        3    +39.6%       -         -       0%
 tokens analysed: 594 | helius credits today: 563/25000
@@ -90,7 +90,7 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $445.23       $452.70       $402.50
+equity                       $445.23       $452.40       $402.50
 return                        -11.0%         -9.5%        -19.5%
 closed trades                     30            26            33
 win rate                         27%           23%           18%
@@ -124,13 +124,13 @@ signals skipped by the sizer/risk rules: already_traded_token 206, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $452.70 (-9.5%) | cash $430.51 | open 1 | max drawdown -11.0%
+equity $452.40 (-9.5%) | cash $430.51 | open 1 | max drawdown -11.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 26 | win 6/26 (23%) | avg net -7.5% | realized $-46.83 | expectancy $-1.80/trade
 exits: stop 20, trail 6
   (n=26 < 100: noise, not evidence)
 open:
-  PUMPCHAN     cost $22.66  now $22.19 (-2.1%)  held 0.2h
+  PUMPCHAN     cost $22.66  now $21.89 (-3.4%)  held 0.4h
 last trades:
   URANUS       $23.16 -> $20.04 (-13.5%)  stop  0.8h
   BITCAT       $23.00 -> $17.62 (-23.4%)  stop  0.7h
