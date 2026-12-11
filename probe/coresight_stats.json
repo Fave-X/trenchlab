@@ -1,0 +1,14 @@
+{
+  "endpoint": "/stats",
+  "status": 200,
+  "body": {
+    "window": "30d",
+    "calls": 759,
+    "measured": 757,
+    "win_rate": 0.4993,
+    "avg_peak_multiple": 2.588,
+    "median_peak_multiple": 1.4997,
+    "best_multiple": 70.2931,
+    "measured_at": "2026-12-11T11:28:49.236Z"
+  }
+}

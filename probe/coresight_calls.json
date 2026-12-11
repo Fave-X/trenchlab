@@ -1,0 +1,141 @@
+{
+  "endpoint": "/calls?limit=5",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "mint": "AFgxHXz2GbfjEpjPkGaGzQsKytUB8sDFHFBwjCRpump",
+        "symbol": "CMYKRGB",
+        "name": "CMYK & RGB Cats",
+        "called_at": "2026-12-11T11:09:45.678Z",
+        "visible_at": "2026-12-11T11:24:45.678Z",
+        "tier": 2,
+        "market_cap_at_call": 1100,
+        "liquidity_at_call": 9093.6896375036,
+        "holders_at_call": 313,
+        "alpha_score": 45,
+        "rug_ratio": 0,
+        "bundler_rate": 59.51294945237719,
+        "top10_rate": 14.02,
+        "smart_money_count": 0,
+        "outcome": {
+          "status": "measuring",
+          "peak_multiple": null,
+          "peak_market_cap": null,
+          "peak_at": null,
+          "current_multiple": null,
+          "measured_at": null
+        },
+        "updated_at": null
+      },
+      {
+        "mint": "GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump",
+        "symbol": "Jack",
+        "name": "Little Jack",
+        "called_at": "2026-12-11T10:57:59.683Z",
+        "visible_at": "2026-12-11T11:12:59.683Z",
+        "tier": 1,
+        "market_cap_at_call": 132798,
+        "liquidity_at_call": 5833.39939578884,
+        "holders_at_call": 70,
+        "alpha_score": 45,
+        "rug_ratio": 0,
+        "bundler_rate": 0,
+        "top10_rate": 8.110000000000001,
+        "smart_money_count": 0,
+        "outcome": {
+          "status": "measuring",
+          "peak_multiple": null,
+          "peak_market_cap": null,
+          "peak_at": null,
+          "current_multiple": null,
+          "measured_at": null
+        },
+        "updated_at": null
+      },
+      {
+        "mint": "7PxZNS5USPWgx9Q5wET8REwyH1GqYUyJkddXFvnkpump",
+        "symbol": "\u30d1\u30f3\u30c1",
+        "name": "Justice for punch",
+        "called_at": "2026-12-11T09:49:24.383Z",
+        "visible_at": "2026-12-11T10:04:24.383Z",
+        "tier": 1,
+        "market_cap_at_call": 37271,
+        "liquidity_at_call": 9867.58786102986,
+        "holders_at_call": 145,
+        "alpha_score": 45,
+        "rug_ratio": 0,
+        "bundler_rate": 0,
+        "top10_rate": 23.86,
+        "smart_money_count": 0,
+        "outcome": {
+          "status": "measured",
+          "peak_multiple": 4.0102269987988866,
+          "peak_market_cap": 20573.756999999998,
+          "peak_at": "2026-12-11T10:46:48.981Z",
+          "current_multiple": null,
+          "measured_at": "2026-12-11T10:46:48.981Z"
+        },
+        "updated_at": "2026-12-11T10:46:48.981Z"
+      },
+      {
+        "mint": "9hnUq78ac9onT1zJ7HroMnMQEKZ6BFYWBi1jHLjdiggy",
+        "symbol": "DIGGY",
+        "name": "Diggy",
+        "called_at": "2026-12-11T09:04:48.685Z",
+        "visible_at": "2026-12-11T09:19:48.685Z",
+        "tier": 2,
+        "market_cap_at_call": 10957.332078781152,
+        "liquidity_at_call": 5925.93780566278,
+        "holders_at_call": 70,
+        "alpha_score": 45,
+        "rug_ratio": 0,
+        "bundler_rate": 16.43,
+        "top10_rate": 11.34,
+        "smart_money_count": 1,
+        "outcome": {
+          "status": "measured",
+          "peak_multiple": 1.0061972210503274,
+          "peak_market_cap": 13394.109223963513,
+          "peak_at": "2026-12-11T10:47:09.582Z",
+          "current_multiple": null,
+          "measured_at": "2026-12-11T10:47:09.582Z"
+        },
+        "updated_at": "2026-12-11T10:47:09.582Z"
+      },
+      {
+        "mint": "EK5V53zfai2FY6Y9n2hUQzEFKHHBPzUnxTCgHoovBAGS",
+        "symbol": "GIVE",
+        "name": "Give",
+        "called_at": "2026-12-11T09:00:15.677Z",
+        "visible_at": "2026-12-11T09:15:15.677Z",
+        "tier": 2,
+        "market_cap_at_call": 26820,
+        "liquidity_at_call": 10008.4516761528,
+        "holders_at_call": 270,
+        "alpha_score": 50,
+        "rug_ratio": 0,
+        "bundler_rate": 9.92,
+        "top10_rate": 24.84,
+        "smart_money_count": 45,
+        "outcome": {
+          "status": "measured",
+          "peak_multiple": 1.0930967377123169,
+          "peak_market_cap": 29077.89699999997,
+          "peak_at": "2026-12-11T10:47:19.283Z",
+          "current_multiple": null,
+          "measured_at": "2026-12-11T10:47:19.283Z"
+        },
+        "updated_at": "2026-12-11T10:47:19.283Z"
+      }
+    ],
+    "meta": {
+      "limit": 5,
+      "cursor": "MTc5Njk3OTYxNTY3N19FSzVWNTN6ZmFpMkZZNlk5bjJoVVF6RUZLSEhCUHpVbnhUQ2dIb292QkFHUw",
+      "has_more": true,
+      "delay_minutes": 15,
+      "generated_at": "2026-12-11T11:28:46.597Z",
+      "api_version": "2026-11-01"
+    }
+  }
+}

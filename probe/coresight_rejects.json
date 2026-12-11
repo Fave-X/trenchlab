@@ -1,0 +1,11 @@
+{
+  "endpoint": "/rejects?limit=5",
+  "status": 403,
+  "body": {
+    "error": {
+      "code": "plan_required",
+      "message": "This endpoint is available on Pro only.",
+      "docs_url": "https://coresightbot.app/api/docs#pricing"
+    }
+  }
+}
