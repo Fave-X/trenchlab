@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-11 15:02 UTC
+Updated: 2026-12-11 15:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           44391
+pools seen           44434
 passed SCOUT         97
   killed by SCORE    6
   killed by AUDIT    50
 FINAL PASS           41
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    43532
-  few_unique_buyers            41899
-  liquidity_low                41285
-  volume_below_liquidity       31166
-  sells_dominate               12871
-  wash_churn                   10765
-  overheated                    4242
-  missing                       1303
-  too_old                        584
+  too_young                    43572
+  few_unique_buyers            41941
+  liquidity_low                41320
+  volume_below_liquidity       31200
+  sells_dominate               12885
+  wash_churn                   10776
+  overheated                    4246
+  missing                       1307
+  too_old                        587
   copy_trade                      30
 
 OUTCOMES (median price change from first sighting / first pass; 2504 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   41    -0.5%    -6.3%    -7.9%   -99.3%    59%
+FINAL PASS                   41    -0.5%    -6.3%   -12.7%   -99.3%    59%
 SCOUT PASS, killed later     56   +14.6%   +29.3%    +4.0%   -89.0%    30%
-KILLED (tracked)           4881    +4.3%    -0.3%   -59.0%    +5.1%    28%
+KILLED (tracked)           4888    +4.2%    -0.3%   -59.3%    +5.1%    28%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -48,13 +48,13 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        36    +44.6%    -81.6%    25%
 70-79      42    -22.5%    -99.4%    50%
-60-69      15    -26.4%    -99.6%    53%
+60-69      15    -29.7%    -99.6%    53%
 <60         4    +12.0%    -89.0%    75%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      356    +15.1%     -1.9%    -68.5%    26%
+none      356    +15.1%     -2.0%    -68.5%    26%
 <15%      309    +26.6%     +2.0%     +4.4%    18%
 15-30%      3     -0.2%     -0.0%     +1.5%    33%
 30%+       25     +0.2%     -0.4%       -      16%
@@ -91,8 +91,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-05 12:40   12-05 12:40   12-05 12:40   12-11 11:40   12-11 11:40
-equity                       $440.10       $449.46       $402.50       $496.01       $500.00
-return                        -12.0%        -10.1%        -19.5%         -0.8%         +0.0%
+equity                       $440.10       $448.90       $402.50       $496.01       $500.00
+return                        -12.0%        -10.2%        -19.5%         -0.8%         +0.0%
 closed trades                     34            30            33             1             0
 win rate                         26%           23%           18%            0%             -
 avg net / trade                -7.2%         -7.3%        -12.9%        -15.9%             -
@@ -125,13 +125,13 @@ signals skipped by the sizer/risk rules: already_traded_token 237, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $449.46 (-10.1%) | cash $425.49 | open 1 | max drawdown -11.1%
+equity $448.90 (-10.2%) | cash $425.49 | open 1 | max drawdown -11.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 30 | win 7/30 (23%) | avg net -7.3% | realized $-52.12 | expectancy $-1.74/trade
 exits: stop 23, trail 7
   (n=30 < 100: noise, not evidence)
 open:
-  QLAUDIA      cost $22.39  now $23.97 (+7.0%)  held 0.5h
+  QLAUDIA      cost $22.39  now $23.41 (+4.5%)  held 0.7h
 last trades:
   SHRINCS      $22.41 -> $33.85 (+51.0%)  trail  1.5h
   bob          $22.98 -> $25.83 (+12.4%)  trail  1.2h
