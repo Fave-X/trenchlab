@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-11 19:41 UTC
+Updated: 2026-12-11 19:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           771
+pools seen           818
 passed SCOUT         3
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           1
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                      708
-  few_unique_buyers              702
-  liquidity_low                  696
-  volume_below_liquidity         603
-  sells_dominate                 272
-  wash_churn                     200
-  overheated                      68
-  too_old                         44
-  missing                          8
+  too_young                      754
+  few_unique_buyers              749
+  liquidity_low                  721
+  volume_below_liquidity         626
+  sells_dominate                 287
+  wash_churn                     209
+  overheated                      72
+  too_old                         45
+  missing                         29
   coresight_call                   4
 
 OUTCOMES (median price change from first sighting / first pass; 29 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    1   -36.4%   -52.8%      -        -       0%
 SCOUT PASS, killed later      2    -1.9%   -32.7%      -        -      50%
-KILLED (tracked)            117    +0.0%    -0.0%      -        -      10%
+KILLED (tracked)            118    +0.0%    -0.1%      -        -      11%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-coresight_call                  4       -         -       0%
+coresight_call                  4       -         -      25%
 wash_churn                      4       -         -       0%
 too_old                         3       -         -       0%
 liquidity_low                   2       -         -       0%
@@ -82,14 +82,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-11 17:30   12-11 17:30   12-11 17:30   12-11 17:30   12-11 17:30
-equity                       $490.46       $500.00       $500.00       $514.66       $500.00
-return                         -1.9%         +0.0%         +0.0%         +2.9%         +0.0%
-closed trades                      1             0             0             0             0
-win rate                          0%             -             -             -             -
-avg net / trade               -38.2%             -             -             -             -
-expectancy $/trade            $-9.54             -             -             -             -
-max drawdown                   -2.2%          0.0%          0.0%          0.0%          0.0%
-open now                           0             0             0             1             0
+equity                       $490.46       $500.00       $500.00       $475.19       $500.00
+return                         -1.9%         +0.0%         +0.0%         -5.0%         +0.0%
+closed trades                      1             0             0             1             0
+win rate                          0%             -             -            0%             -
+avg net / trade               -38.2%             -             -        -99.2%             -
+expectancy $/trade            $-9.54             -             -       $-24.81             -
+max drawdown                   -2.2%          0.0%          0.0%         -7.7%          0.0%
+open now                           0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -125,10 +125,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-11 17:30 UTC
 ================================================================
-equity $514.66 (+2.9%) | cash $475.00 | open 1 | max drawdown 0.0%
+equity $475.19 (-5.0%) | cash $475.19 | open 0 | max drawdown -7.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-open:
-  XBOBOYCOTT   cost $25.00  now $39.66 (+58.6%)  held 0.2h
+closed 1 | win 0/1 (0%) | avg net -99.2% | realized $-24.81 | expectancy $-24.81/trade
+exits: stop 1
+  (n=1 < 100: noise, not evidence)
+last trades:
+  XBOBOYCOTT   $25.00 -> $0.19 (-99.2%)  stop  0.3h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 3
 
 ================================================================
