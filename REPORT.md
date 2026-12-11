@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-11 01:22 UTC
+Updated: 2026-12-11 01:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           40252
+pools seen           40309
 passed SCOUT         90
   killed by SCORE    6
   killed by AUDIT    47
 FINAL PASS           37
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    39429
-  few_unique_buyers            37972
-  liquidity_low                37347
-  volume_below_liquidity       28190
-  sells_dominate               11761
-  wash_churn                    9587
-  overheated                    3839
+  too_young                    39486
+  few_unique_buyers            38025
+  liquidity_low                37402
+  volume_below_liquidity       28229
+  sells_dominate               11780
+  wash_churn                    9603
+  overheated                    3846
   missing                       1230
   too_old                        566
   copy_trade                      30
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 2317 pools had z
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   37    -0.5%    -7.5%   -12.7%   -99.4%    62%
 SCOUT PASS, killed later     53   +13.1%   +28.7%    +5.7%   -94.4%    30%
-KILLED (tracked)           4498    +4.1%    -0.2%   -57.4%    +6.0%    27%
+KILLED (tracked)           4505    +4.1%    -0.2%   -57.4%    +6.0%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C
 started                  12-05 12:40   12-05 12:40   12-05 12:40
-equity                       $445.23       $456.81       $402.50
-return                        -11.0%         -8.6%        -19.5%
+equity                       $445.23       $451.19       $402.50
+return                        -11.0%         -9.8%        -19.5%
 closed trades                     30            26            33
 win rate                         27%           23%           18%
 avg net / trade                -7.4%         -7.5%        -12.9%
@@ -124,13 +124,13 @@ signals skipped by the sizer/risk rules: already_traded_token 206, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-05 12:40 UTC
 ================================================================
-equity $456.81 (-8.6%) | cash $430.51 | open 1 | max drawdown -11.0%
+equity $451.19 (-9.8%) | cash $430.51 | open 1 | max drawdown -11.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 26 | win 6/26 (23%) | avg net -7.5% | realized $-46.83 | expectancy $-1.80/trade
 exits: stop 20, trail 6
   (n=26 < 100: noise, not evidence)
 open:
-  PUMPCHAN     cost $22.66  now $26.29 (+16.0%)  held 0.7h
+  PUMPCHAN     cost $22.66  now $20.67 (-8.8%)  held 0.9h
 last trades:
   URANUS       $23.16 -> $20.04 (-13.5%)  stop  0.8h
   BITCAT       $23.00 -> $17.62 (-23.4%)  stop  0.7h
