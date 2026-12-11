@@ -410,6 +410,11 @@ def build_report(db, cfg, now):
             if book == "C":
                 from .copytrade import wallet_report
                 lines.extend(wallet_report(db).split("\n"))
+    if db.coresight_count() > 0:
+        from .coresight import coresight_report
+        cs_rep = coresight_report(db)
+        if cs_rep:
+            lines.extend(cs_rep.split("\n"))
     w("")
     w("Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.")
     w("Not financial advice. Paper results overstate live results.")

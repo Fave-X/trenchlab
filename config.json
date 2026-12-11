@@ -177,6 +177,41 @@
       "cooldown_after_loss_min": 0,
       "max_entry_impact_pct": 5,
       "daily_loss_limit_pct": 10
+    },
+    "D": {
+      "stop_pct": -15,
+      "trail_activate_pct": 25,
+      "trail_distance_pct": 10,
+      "max_hold_hours": 12,
+      "fixed_position_pct": 5,
+      "max_open_positions": 4,
+      "max_exposure_pct": 25,
+      "cooldown_after_loss_min": 0,
+      "max_entry_impact_pct": 5,
+      "daily_loss_limit_pct": 10
+    },
+    "E": {
+      "stop_pct": -15,
+      "trail_activate_pct": 25,
+      "trail_distance_pct": 10,
+      "max_hold_hours": 12,
+      "fixed_position_pct": 5,
+      "max_open_positions": 4,
+      "max_exposure_pct": 25,
+      "cooldown_after_loss_min": 0,
+      "max_entry_impact_pct": 5,
+      "daily_loss_limit_pct": 10
     }
+  },
+  "coresight": {
+    "enabled": true,
+    "page_limit": 50,
+    "backfill_max_pages": 25,
+    "max_signal_age_min": 35,
+    "min_liquidity_usd": 5000,
+    "filtered_min_liquidity_usd": 10000,
+    "max_bundler_rate": 20,
+    "max_rug_ratio": 10,
+    "max_top10_rate": 30
   }
 }

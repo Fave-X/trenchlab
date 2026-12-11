@@ -7,6 +7,7 @@ from .notify import telegram
 from . import dexscreener
 from . import pullback
 from . import copytrade
+from . import coresight
 
 
 def fetch_candidates(gecko, cfg, log=print):
@@ -28,7 +29,7 @@ def fetch_candidates(gecko, cfg, log=print):
 
 
 def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=None, dex_fetch=None,
-              trader=None, trader_b=None, trader_c=None):
+              trader=None, trader_b=None, trader_c=None, trader_d=None, trader_e=None):
     now = now if now is not None else time.time()
     if dex_fetch is None:
         from .http import get_json as dex_fetch
@@ -161,4 +162,18 @@ def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=No
         except Exception as e:  # book C must never break the main scan
             log(f"[C] copy-trading cycle failed: {e}")
         trader_c.manage(now)
+    if cfg.get("coresight", {}).get("enabled"):
+        try:
+            na, nd, ne = coresight.sync_and_trade(
+                db, cfg, now, trader_d=trader_d, trader_e=trader_e,
+                auditor=auditor, cabal=cabal, log=log,
+            )
+            if na or nd or ne:
+                log(f"[CS] archived {na} call(s); book D +{nd}, book E +{ne}")
+        except Exception as e:  # CoreSight must never break the main scan
+            log(f"[CS] sync failed: {e}")
+    if trader_d is not None:
+        trader_d.manage(now)
+    if trader_e is not None:
+        trader_e.manage(now)
     return [r for r in results if r[0] == "pool"], len(to_track)

@@ -139,6 +139,28 @@ CREATE TABLE IF NOT EXISTS pool_outcomes (
     max_price       REAL,
     summarized_ts   REAL
 );
+CREATE TABLE IF NOT EXISTS coresight_calls (
+    mint              TEXT PRIMARY KEY,
+    symbol            TEXT,
+    name              TEXT,
+    called_at         REAL,
+    visible_at        REAL,
+    tier              INTEGER,
+    mcap_at_call      REAL,
+    liq_at_call       REAL,
+    holders_at_call   INTEGER,
+    alpha_score       REAL,
+    rug_ratio         REAL,
+    bundler_rate      REAL,
+    top10_rate        REAL,
+    smart_money_count INTEGER,
+    outcome_status    TEXT,
+    peak_multiple     REAL,
+    peak_mcap         REAL,
+    peak_at           REAL,
+    first_ingested_ts REAL,
+    raw_json          TEXT
+);
 """
 
 
@@ -458,3 +480,25 @@ class DB:
 
     def mark_alerted(self, addr, ts):
         self.conn.execute("INSERT OR IGNORE INTO alerts VALUES (?,?)", (addr, ts))
+
+    # ---- CoreSight calls ----
+    def coresight_count(self):
+        return self.conn.execute("SELECT COUNT(*) FROM coresight_calls").fetchone()[0]
+
+    def has_coresight_call(self, mint):
+        return self.conn.execute("SELECT 1 FROM coresight_calls WHERE mint=?", (mint,)).fetchone() is not None
+
+    def upsert_coresight_call(self, r):
+        self.conn.execute(
+            """INSERT INTO coresight_calls VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+               ON CONFLICT(mint) DO UPDATE SET
+                 outcome_status=COALESCE(excluded.outcome_status, coresight_calls.outcome_status),
+                 peak_multiple=COALESCE(excluded.peak_multiple, coresight_calls.peak_multiple),
+                 peak_mcap=COALESCE(excluded.peak_mcap, coresight_calls.peak_mcap),
+                 peak_at=COALESCE(excluded.peak_at, coresight_calls.peak_at),
+                 raw_json=excluded.raw_json""",
+            r,
+        )
+
+    def all_coresight_calls(self):
+        return self.conn.execute("SELECT * FROM coresight_calls ORDER BY called_at DESC").fetchall()

@@ -253,8 +253,13 @@ class PaperTrader:
 
 
 # ---------------------------------------------------------------- report
-BOOK_LABELS = {"A": "A: momentum (thread filters)", "B": "B: pullback (safety-first, buy the dip)",
-               "C": "C: copy-trading watched wallets (30s delay, mirror exits)"}
+BOOK_LABELS = {
+    "A": "A: momentum (thread filters)",
+    "B": "B: pullback (safety-first, buy the dip)",
+    "C": "C: copy-trading watched wallets (30s delay, mirror exits)",
+    "D": "D: CoreSight alerts (raw, 15m Starter delay)",
+    "E": "E: CoreSight alerts + anti-rug/cabal filter",
+}
 
 
 def book_stats(db, book):
