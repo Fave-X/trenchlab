@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-12 21:12 UTC
+Updated: 2026-12-12 21:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8502
+pools seen           8531
 passed SCOUT         21
   killed by SCORE    0
   killed by AUDIT    9
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8253
-  liquidity_low                 7944
-  few_unique_buyers             7930
-  volume_below_liquidity        6266
-  sells_dominate                2496
-  wash_churn                    2135
-  overheated                     873
+  too_young                     8282
+  liquidity_low                 7971
+  few_unique_buyers             7958
+  volume_below_liquidity        6289
+  sells_dominate                2499
+  wash_churn                    2138
+  overheated                     874
   too_old                        173
-  missing                        168
+  missing                        169
   coresight_call                  23
 
-OUTCOMES (median price change from first sighting / first pass; 420 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 423 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    +2.4%   -20.1%   -47.8%      -      33%
 SCOUT PASS, killed later      9    +9.0%   +11.6%   -19.5%      -      78%
-KILLED (tracked)            946    +0.1%    -3.2%   -51.7%    +3.0%    29%
+KILLED (tracked)            948    +0.1%    -3.1%   -52.8%    +2.5%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -51,16 +51,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      107     +0.6%    -23.6%    -16.6%    30%
-<15%       67    +19.6%     +0.8%     +3.2%    13%
+none      108     +0.6%    -23.6%     -0.1%    30%
+<15%       68    +19.6%     +0.8%     +3.2%    13%
 15-30%      1     +0.4%     +1.9%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      106     +0.3%     -4.6%     +2.3%    28%
-<20%       63    +22.2%     +6.8%       -      14%
+none      107     +0.3%     -4.6%     +1.6%    28%
+<20%       64    +22.2%     +6.8%       -      14%
 20%+        6    -96.9%    -96.9%       -      33%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      175     +4.8%     -1.2%     +2.3%    23%
-tokens analysed: 154 | helius credits today: 7368/25000
+<20%      177     +4.8%     -1.2%     +1.6%    23%
+tokens analysed: 156 | helius credits today: 7445/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -105,7 +105,7 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 17.9h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 18.0h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
