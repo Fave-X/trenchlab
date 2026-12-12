@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-12 07:22 UTC
+Updated: 2026-12-12 07:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           4263
+pools seen           4313
 passed SCOUT         15
-  killed by SCORE    1
+  killed by SCORE    0
   killed by AUDIT    5
-FINAL PASS           9
+FINAL PASS           10
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     4105
-  few_unique_buyers             3976
-  liquidity_low                 3952
-  volume_below_liquidity        3105
-  sells_dominate                1312
-  wash_churn                    1114
-  overheated                     422
+  too_young                     4154
+  few_unique_buyers             4019
+  liquidity_low                 3999
+  volume_below_liquidity        3141
+  sells_dominate                1324
+  wash_churn                    1129
+  overheated                     430
   too_old                        114
   missing                         90
   coresight_call                  14
 
 OUTCOMES (median price change from first sighting / first pass; 175 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    9    +5.5%   -15.5%   -42.9%      -      44%
-SCOUT PASS, killed later      6    +5.6%    -3.0%   -59.1%      -      50%
-KILLED (tracked)            462    +0.2%    -0.7%   -11.4%      -      25%
+FINAL PASS                   10    +5.5%   -15.5%   -42.9%      -      40%
+SCOUT PASS, killed later      5    +8.8%   -15.0%   -59.1%      -      60%
+KILLED (tracked)            469    +0.2%    -0.7%   -11.4%      -      24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      22    -99.5%       -      14%
+too_young                      23    -99.5%       -      13%
 coresight_call                 13    -74.6%       -      23%
 wash_churn                      7    -77.3%       -      29%
 too_old                         4    -15.2%       -       0%
@@ -46,22 +46,21 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         3     -7.1%       -      33%
 70-79       8    -61.6%       -      50%
-60-69       3    -40.9%       -      67%
-<60         1       -         -       0%
+60-69       4    -40.9%       -      50%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       63     +0.2%    -12.1%       -      24%
-<15%       43    +20.6%     -0.1%       -       9%
+none       65     +0.2%    -12.1%       -      23%
+<15%       44    +21.4%     -0.1%       -       9%
 15-30%      2     +4.6%    +13.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       69     +0.2%     -0.4%       -      22%
+none       71     +0.2%     -0.4%       -      21%
 <20%       38    +24.9%    +10.8%       -      11%
-20%+        1     +8.7%    +24.3%       -       0%
+20%+        2     +8.7%    +24.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      108     +0.9%     -0.1%       -      18%
-tokens analysed: 92 | helius credits today: 3227/25000
+<20%      111     +0.9%     -0.1%       -      17%
+tokens analysed: 95 | helius credits today: 3392/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -72,11 +71,11 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     20%    9    33%    -28.4%   -21.0%   -99.8%
   -10%     30%    9    33%    -28.4%   -21.0%   -99.8%
   -15%     12%    9    33%    -24.7%   -17.0%   -99.8%
-  -15%     20%    9    33%    -28.3%   -21.0%   -99.8%
-  -15%     30%    9    33%    -28.3%   -21.0%   -99.8%
+  -15%     20%    9    33%    -28.2%   -21.0%   -99.8%
+  -15%     30%    9    33%    -28.2%   -21.0%   -99.8%
   -25%     12%    9    33%    -23.2%    -7.6%   -99.8%
-  -25%     20%    9    44%    -23.6%   -17.0%   -99.8%
-  -25%     30%    9    44%    -23.6%   -17.0%   -99.8%
+  -25%     20%    9    44%    -23.5%   -17.0%   -99.8%
+  -25%     30%    9    44%    -23.5%   -17.0%   -99.8%
   best so far: stop -25%, trail from +12% -> avg -23.2% per trade over n=9
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -106,14 +105,14 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 4.0h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 4.2h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
   TA           $24.28 -> $27.87 (+14.8%)  trail  0.5h
   Calypsius    $24.46 -> $16.14 (-34.0%)  stop  0.4h
   MoonPepe     $24.08 -> $4.33 (-82.0%)  stop  0.8h
-signals skipped by the sizer/risk rules: already_traded_token 29, daily_loss_limit 6, cooldown_after_loss 2, max_open_positions 1
+signals skipped by the sizer/risk rules: already_traded_token 29, daily_loss_limit 7, cooldown_after_loss 2, max_open_positions 1
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -128,7 +127,7 @@ last trades:
   TRUMP        $25.00 -> $20.98 (-16.1%)  stop  0.2h
   TA           $24.80 -> $25.59 (+3.2%)  trail  0.8h
   Calypsius    $24.84 -> $30.03 (+20.9%)  trail  1.0h
-signals skipped by the sizer/risk rules: setup_rejected:sellers_dominate_now 3, setup_rejected:lp_not_locked 3
+signals skipped by the sizer/risk rules: setup_rejected:sellers_dominate_now 4, setup_rejected:lp_not_locked 3
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
