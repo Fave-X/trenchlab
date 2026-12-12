@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-12 15:22 UTC
+Updated: 2026-12-12 15:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           6701
-passed SCOUT         18
+pools seen           6763
+passed SCOUT         19
   killed by SCORE    0
-  killed by AUDIT    7
+  killed by AUDIT    8
 FINAL PASS           11
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     6497
-  liquidity_low                 6247
-  few_unique_buyers             6235
-  volume_below_liquidity        4878
-  sells_dominate                2012
-  wash_churn                    1719
-  overheated                     689
-  too_old                        145
+  too_young                     6557
+  liquidity_low                 6306
+  few_unique_buyers             6293
+  volume_below_liquidity        4924
+  sells_dominate                2025
+  wash_churn                    1739
+  overheated                     694
+  too_old                        146
   missing                        117
-  coresight_call                  20
+  coresight_call                  21
 
-OUTCOMES (median price change from first sighting / first pass; 319 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 323 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   11    +2.4%   -15.5%   -42.9%      -      36%
-SCOUT PASS, killed later      7    +8.8%   +11.6%   -12.4%      -      57%
-KILLED (tracked)            757    +0.1%    -3.4%   -25.2%      -      27%
+SCOUT PASS, killed later      8    +9.0%   +11.6%   -12.4%      -      50%
+KILLED (tracked)            764    +0.1%    -3.4%   -27.5%      -      27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      37     +0.0%       -      14%
-coresight_call                 19    -65.7%       -      21%
+too_young                      36     +0.0%       -      14%
+coresight_call                 20    -65.7%       -      20%
 wash_churn                      8    -31.2%       -      38%
 too_old                         4    -15.2%       -       0%
 overheated                      3    -99.9%       -      67%
@@ -44,7 +44,7 @@ volume_below_liquidity          2    +41.4%       -       0%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+         3     -7.1%       -      67%
+80+         4     -7.1%       -      50%
 70-79      10    -14.5%       -      40%
 60-69       5    -40.9%       -      40%
 
@@ -92,7 +92,7 @@ win rate                         20%           57%             -           20%  
 avg net / trade               -31.9%         -0.6%             -        -28.7%        +57.7%
 expectancy $/trade            $-7.78        $-0.17             -        $-7.02       $+14.16
 max drawdown                   -7.9%         -2.6%          0.0%        -16.5%         -4.3%
-open now                           1             0             0             0             0
+open now                           1             0             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -105,7 +105,7 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 12.0h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 12.2h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
@@ -147,11 +147,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-11 17:30 UTC
 ================================================================
-equity $429.83 (-14.0%) | cash $429.83 | open 0 | max drawdown -16.5%
+equity $429.83 (-14.0%) | cash $408.34 | open 1 | max drawdown -16.5%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 10 | win 2/10 (20%) | avg net -28.7% | realized $-70.17 | expectancy $-7.02/trade
 exits: stop 8, trail 2
   (n=10 < 100: noise, not evidence)
+open:
+  MOPWHEEL     cost $21.49  now $21.49 (+0.0%)  held 0.0h
 last trades:
   KEYSTONE     $23.23 -> $10.99 (-52.7%)  stop  0.2h
   FIPUNCH      $23.23 -> $0.38 (-98.4%)  stop  1.3h
@@ -175,19 +177,19 @@ exits: trail 1, stop 1
 last trades:
   BEAT         $25.00 -> $61.07 (+144.3%)  trail  1.2h
   briefed      $26.80 -> $19.05 (-28.9%)  stop  0.2h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 19, cs_e:bundler_high 3, cs_e:top10_high 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 19, cs_e:bundler_high 4, cs_e:top10_high 1
 
-CORESIGHT ARCHIVE (786 calls archived, 786 measured)
+CORESIGHT ARCHIVE (787 calls archived, 787 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             786   786     1.50x    34%     8%
+all archived             787   787     1.50x    34%     7%
 tier 1                   124   124     1.70x    41%     9%
-tier 2                   428   428     1.48x    32%     6%
+tier 2                   429   429     1.47x    32%     6%
 tier 3                   187   187     1.41x    33%     9%
 tier 5                    47    47     1.79x    38%    11%
 bundler 0%               134   134     1.62x    40%     8%
 bundler >0-20%           160   160     1.43x    31%     5%
-bundler >20%             492   492     1.50x    34%     8%
-smart money 0            164   164     1.57x    38%     9%
+bundler >20%             493   493     1.50x    33%     8%
+smart money 0            165   165     1.55x    38%     9%
 smart money 1-4          249   249     1.43x    29%     6%
 smart money 5+           373   373     1.56x    35%     8%
 
