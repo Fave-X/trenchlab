@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-12 06:52 UTC
+Updated: 2026-12-12 07:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           4151
+pools seen           4198
 passed SCOUT         14
   killed by SCORE    0
   killed by AUDIT    5
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     3994
-  few_unique_buyers             3873
-  liquidity_low                 3846
-  volume_below_liquidity        3021
-  sells_dominate                1274
-  wash_churn                    1082
-  overheated                     410
+  too_young                     4041
+  few_unique_buyers             3916
+  liquidity_low                 3890
+  volume_below_liquidity        3053
+  sells_dominate                1287
+  wash_churn                    1091
+  overheated                     416
   too_old                        114
-  missing                         89
+  missing                         90
   coresight_call                  14
 
-OUTCOMES (median price change from first sighting / first pass; 170 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 171 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    9    +5.5%   -15.5%   -42.9%      -      44%
+FINAL PASS                    9    +5.5%   -15.5%   -62.3%      -      44%
 SCOUT PASS, killed later      5    +8.8%   -15.0%   -59.1%      -      60%
-KILLED (tracked)            453    +0.2%    -0.7%   -11.8%      -      24%
+KILLED (tracked)            457    +0.2%    -0.7%   -11.8%      -      24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      21    -99.5%       -      14%
+too_young                      22    -99.5%       -      14%
 coresight_call                 13    -74.6%       -      23%
 wash_churn                      7    -77.3%       -      29%
 too_old                         4    -15.2%       -       0%
@@ -46,38 +46,38 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         3     -7.1%       -      33%
-70-79       8    -61.6%       -      50%
+70-79       8    -99.6%       -      50%
 60-69       3    -40.9%       -      67%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       59     +0.3%    -12.1%       -      24%
-<15%       41    +18.5%     -0.1%       -      10%
+none       60     +0.2%    -19.5%       -      23%
+<15%       43    +18.5%     -0.1%       -       9%
 15-30%      2     +4.6%    +13.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       66     +0.2%     -0.4%       -      21%
-<20%       35    +22.7%    +10.8%       -      11%
+none       66     +0.2%     -0.5%       -      21%
+<20%       38    +22.7%    +10.8%       -      11%
 20%+        1     +8.7%    +24.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      102     +0.8%     -0.1%       -      18%
-tokens analysed: 86 | helius credits today: 2871/25000
+<20%      105     +0.7%     -0.2%       -      17%
+tokens analysed: 89 | helius credits today: 3039/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%    9    33%    -26.1%   -18.1%   -99.8%
-   -6%     20%    9    33%    -29.6%   -21.0%   -99.8%
-   -6%     30%    9    33%    -29.6%   -21.0%   -99.8%
-  -10%     12%    9    33%    -26.1%   -18.1%   -99.8%
-  -10%     20%    9    33%    -29.6%   -21.0%   -99.8%
-  -10%     30%    9    33%    -29.6%   -21.0%   -99.8%
-  -15%     12%    9    33%    -26.0%   -17.0%   -99.8%
-  -15%     20%    9    33%    -29.5%   -21.0%   -99.8%
-  -15%     30%    9    33%    -29.5%   -21.0%   -99.8%
-  -25%     12%    9    33%    -24.5%    -7.6%   -99.8%
-  -25%     20%    9    44%    -24.8%   -17.0%   -99.8%
-  -25%     30%    9    44%    -24.8%   -17.0%   -99.8%
-  best so far: stop -25%, trail from +12% -> avg -24.5% per trade over n=9
+   -6%     12%    9    33%    -25.8%   -18.1%   -99.8%
+   -6%     20%    9    33%    -29.3%   -21.0%   -99.8%
+   -6%     30%    9    33%    -29.3%   -21.0%   -99.8%
+  -10%     12%    9    33%    -25.8%   -18.1%   -99.8%
+  -10%     20%    9    33%    -29.3%   -21.0%   -99.8%
+  -10%     30%    9    33%    -29.3%   -21.0%   -99.8%
+  -15%     12%    9    33%    -25.7%   -17.0%   -99.8%
+  -15%     20%    9    33%    -29.2%   -21.0%   -99.8%
+  -15%     30%    9    33%    -29.2%   -21.0%   -99.8%
+  -25%     12%    9    33%    -24.2%    -7.6%   -99.8%
+  -25%     20%    9    44%    -24.5%   -17.0%   -99.8%
+  -25%     30%    9    44%    -24.5%   -17.0%   -99.8%
+  best so far: stop -25%, trail from +12% -> avg -24.2% per trade over n=9
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -106,7 +106,7 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 3.5h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 3.7h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
@@ -128,7 +128,7 @@ last trades:
   TRUMP        $25.00 -> $20.98 (-16.1%)  stop  0.2h
   TA           $24.80 -> $25.59 (+3.2%)  trail  0.8h
   Calypsius    $24.84 -> $30.03 (+20.9%)  trail  1.0h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 3, setup_rejected:sellers_dominate_now 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 3, setup_rejected:sellers_dominate_now 2
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
