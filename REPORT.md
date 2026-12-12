@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-12 21:42 UTC
+Updated: 2026-12-12 21:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8621
+pools seen           8681
 passed SCOUT         21
   killed by SCORE    0
   killed by AUDIT    9
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8371
-  liquidity_low                 8056
-  few_unique_buyers             8045
-  volume_below_liquidity        6358
-  sells_dominate                2528
-  wash_churn                    2159
-  overheated                     879
-  missing                        173
-  too_old                        173
+  too_young                     8430
+  liquidity_low                 8113
+  few_unique_buyers             8102
+  volume_below_liquidity        6399
+  sells_dominate                2551
+  wash_churn                    2175
+  overheated                     884
+  missing                        174
+  too_old                        174
   coresight_call                  24
 
 OUTCOMES (median price change from first sighting / first pass; 424 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    +2.4%   -20.1%   -47.8%      -      33%
 SCOUT PASS, killed later      9    +9.0%   +11.6%   -59.1%      -      78%
-KILLED (tracked)            954    +0.1%    -3.4%   -58.6%    +1.9%    29%
+KILLED (tracked)            959    +0.1%    -3.1%   -58.6%    +1.9%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -38,7 +38,7 @@ coresight_call                 23    -68.3%       -      26%
 wash_churn                      8    -31.2%       -      38%
 overheated                      6    -92.1%       -      83%
 too_old                         5    -15.2%    -36.3%     0%
-liquidity_low                   4     +0.0%       -       0%
+liquidity_low                   4    +10.6%       -       0%
 volume_below_liquidity          2    +41.4%       -       0%
 
 SCORE CHECK: scout passers by score (higher buckets should do better;
@@ -51,15 +51,15 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      108     +0.7%    -23.3%     +0.7%    30%
+none      108     +0.6%    -23.3%     +0.7%    30%
 <15%       68    +19.6%     +0.5%     +3.2%    13%
 15-30%      1     +0.4%     +1.9%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      107     +0.4%     -3.3%     +1.5%    28%
+none      107     +0.3%     -3.3%     +1.5%    28%
 <20%       64    +22.2%     +6.5%       -      14%
 20%+        6    -96.9%    -96.9%       -      33%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      177     +6.0%     -2.1%     +1.5%    23%
+<20%      177     +4.8%     -2.1%     +1.5%    23%
 tokens analysed: 156 | helius credits today: 7510/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
@@ -105,7 +105,7 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 18.4h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 18.5h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
@@ -154,7 +154,7 @@ closed 13 | win 3/13 (23%) | avg net -24.0% | realized $-75.86 | expectancy $-5.
 exits: stop 10, trail 3
   (n=13 < 100: noise, not evidence)
 open:
-  COUNCIL      cost $21.21  now $21.62 (+1.9%)  held 0.2h
+  COUNCIL      cost $21.21  now $21.62 (+1.9%)  held 0.4h
 last trades:
   BEAT         $21.51 -> $52.54 (+144.3%)  trail  1.2h
   MM           $23.06 -> $16.29 (-29.4%)  stop  0.2h
