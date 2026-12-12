@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-12 20:12 UTC
+Updated: 2026-12-12 20:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8179
+pools seen           8242
 passed SCOUT         21
   killed by SCORE    0
   killed by AUDIT    9
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     7937
-  liquidity_low                 7641
-  few_unique_buyers             7624
-  volume_below_liquidity        6018
-  sells_dominate                2403
-  wash_churn                    2053
-  overheated                     843
-  too_old                        169
-  missing                        155
+  too_young                     7998
+  liquidity_low                 7697
+  few_unique_buyers             7685
+  volume_below_liquidity        6067
+  sells_dominate                2419
+  wash_churn                    2068
+  overheated                     847
+  too_old                        170
+  missing                        162
   coresight_call                  23
 
-OUTCOMES (median price change from first sighting / first pass; 405 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 410 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    +2.4%   -15.5%   -47.8%      -      33%
 SCOUT PASS, killed later      9    +9.0%   +11.6%   -19.5%      -      78%
-KILLED (tracked)            918    +0.1%    -2.8%   -51.7%    +3.0%    29%
+KILLED (tracked)            919    +0.1%    -2.8%   -51.4%    +3.0%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -51,32 +51,32 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      106     +0.7%    -23.3%    -16.6%    28%
+none      106     +0.7%    -22.9%    -16.6%    28%
 <15%       66    +19.6%     +2.1%     +3.2%    14%
 15-30%      1     +0.4%     +1.9%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      104     +0.3%     -1.2%     +2.3%    27%
+none      104     +0.3%     -1.0%     +2.3%    27%
 <20%       63    +22.1%     +6.8%       -      14%
 20%+        6    -96.9%    -96.9%       -      33%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      173     +3.6%     -0.8%     +2.3%    23%
+<20%      173     +3.6%     -0.7%     +2.3%    23%
 tokens analysed: 153 | helius credits today: 7300/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%   11    36%     +0.9%   -18.1%   -99.8%
-   -6%     20%   11    36%     -2.0%   -18.7%   -99.8%
-   -6%     30%   11    36%     -2.0%   -18.7%   -99.8%
-  -10%     12%   11    36%     +0.9%   -18.1%   -99.8%
-  -10%     20%   11    36%     -2.0%   -18.7%   -99.8%
-  -10%     30%   11    36%     -2.0%   -18.7%   -99.8%
-  -15%     12%   11    36%     +1.0%   -17.0%   -99.8%
-  -15%     20%   11    36%     -1.9%   -18.7%   -99.8%
-  -15%     30%   11    36%     -1.9%   -18.7%   -99.8%
-  -25%     12%   11    36%     +0.7%    -7.6%   -99.8%
-  -25%     20%   11    45%     +0.4%   -17.0%   -99.8%
-  -25%     30%   11    45%     +0.4%   -17.0%   -99.8%
-  best so far: stop -15%, trail from +12% -> avg +1.0% per trade over n=11
+   -6%     12%   12    42%     +1.0%   -10.5%   -99.8%
+   -6%     20%   12    42%     -1.6%   -18.4%   -99.8%
+   -6%     30%   12    42%     -1.6%   -18.4%   -99.8%
+  -10%     12%   12    42%     +1.0%   -10.5%   -99.8%
+  -10%     20%   12    42%     -1.6%   -18.4%   -99.8%
+  -10%     30%   12    42%     -1.6%   -18.4%   -99.8%
+  -15%     12%   12    42%     +1.1%   -10.0%   -99.8%
+  -15%     20%   12    42%     -1.5%   -17.8%   -99.8%
+  -15%     30%   12    42%     -1.5%   -17.8%   -99.8%
+  -25%     12%   12    42%     +0.9%    -5.3%   -99.8%
+  -25%     20%   12    50%     +0.6%    -7.6%   -99.8%
+  -25%     30%   12    50%     +0.6%    -7.6%   -99.8%
+  best so far: stop -15%, trail from +12% -> avg +1.1% per trade over n=12
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -105,7 +105,7 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 16.9h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 17.0h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
