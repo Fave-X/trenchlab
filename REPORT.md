@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-12 20:31 UTC
+Updated: 2026-12-12 20:41 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8281
+pools seen           8340
 passed SCOUT         21
   killed by SCORE    0
   killed by AUDIT    9
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8036
-  liquidity_low                 7735
-  few_unique_buyers             7720
-  volume_below_liquidity        6094
-  sells_dominate                2430
-  wash_churn                    2076
-  overheated                     849
+  too_young                     8094
+  liquidity_low                 7794
+  few_unique_buyers             7776
+  volume_below_liquidity        6147
+  sells_dominate                2443
+  wash_churn                    2089
+  overheated                     855
   too_old                        170
   missing                        162
   coresight_call                  23
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 410 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    +2.4%   -15.5%   -47.8%      -      33%
 SCOUT PASS, killed later      9    +9.0%   +11.6%   -19.5%      -      78%
-KILLED (tracked)            922    +0.1%    -2.8%   -51.2%    +3.0%    29%
+KILLED (tracked)            926    +0.1%    -2.8%   -51.2%    +3.0%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -105,7 +105,7 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 17.2h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 17.4h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
