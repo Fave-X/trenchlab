@@ -1,41 +1,41 @@
 # TrenchLab report
 
-Updated: 2026-12-12 22:12 UTC
+Updated: 2026-12-12 22:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8789
+pools seen           8840
 passed SCOUT         21
   killed by SCORE    0
   killed by AUDIT    9
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8537
-  liquidity_low                 8218
-  few_unique_buyers             8205
-  volume_below_liquidity        6482
-  sells_dominate                2576
-  wash_churn                    2192
-  overheated                     898
-  missing                        174
+  too_young                     8587
+  liquidity_low                 8263
+  few_unique_buyers             8254
+  volume_below_liquidity        6524
+  sells_dominate                2590
+  wash_churn                    2201
+  overheated                     904
+  missing                        177
   too_old                        174
   coresight_call                  25
 
-OUTCOMES (median price change from first sighting / first pass; 427 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 435 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    +2.4%   -20.1%   -47.8%      -      33%
 SCOUT PASS, killed later      9    +9.0%   +11.6%   -59.1%      -      78%
-KILLED (tracked)            970    +0.1%    -3.3%   -59.0%    +1.7%    28%
+KILLED (tracked)            975    +0.1%    -3.2%   -60.8%    +1.9%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      40     +0.0%       -      15%
+too_young                      41     +0.0%       -      15%
 coresight_call                 24    -68.3%       -      25%
-wash_churn                      8    -31.2%       -      38%
+wash_churn                      9    -31.2%       -      33%
 overheated                      6    -92.1%       -      83%
 too_old                         5    -15.2%    -36.3%     0%
 liquidity_low                   4    +10.6%       -       0%
@@ -51,16 +51,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      109     +0.6%    -23.3%     +1.4%    29%
-<15%       69    +19.6%     +0.5%     +3.2%    13%
+none      111     +0.6%    -23.3%     +2.2%    29%
+<15%       69    +20.1%     +0.5%     +3.2%    13%
 15-30%      1     +0.4%     +1.9%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      107     +0.3%     -3.3%     +1.6%    28%
-<20%       65    +22.2%     +6.5%       -      14%
+none      109     +0.3%     -3.3%     +2.3%    28%
+<20%       65    +22.1%     +6.5%       -      14%
 20%+        7    -96.9%    -96.9%       -      29%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      179     +4.8%     -2.1%     +1.6%    23%
-tokens analysed: 158 | helius credits today: 7619/25000
+<20%      181     +6.0%     -2.1%     +2.3%    23%
+tokens analysed: 160 | helius credits today: 7664/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -105,7 +105,7 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 18.9h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 19.0h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
@@ -178,17 +178,17 @@ last trades:
   briefed      $26.80 -> $19.05 (-28.9%)  stop  0.2h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 23, cs_e:bundler_high 5, cs_e:top10_high 1
 
-CORESIGHT ARCHIVE (792 calls archived, 790 measured)
+CORESIGHT ARCHIVE (792 calls archived, 792 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             792   790     1.50x    34%     7%
-tier 1                   125   124     1.73x    42%     9%
-tier 2                   432   431     1.47x    32%     6%
+all archived             792   792     1.50x    34%     7%
+tier 1                   125   125     1.71x    42%     9%
+tier 2                   432   432     1.47x    31%     6%
 tier 3                   188   188     1.41x    33%     9%
 tier 5                    47    47     1.67x    38%    11%
-bundler 0%               135   134     1.66x    40%     8%
+bundler 0%               135   135     1.65x    40%     8%
 bundler >0-20%           161   161     1.42x    30%     5%
-bundler >20%             496   495     1.50x    33%     8%
-smart money 0            168   166     1.58x    39%     9%
+bundler >20%             496   496     1.50x    33%     8%
+smart money 0            168   168     1.57x    38%     9%
 smart money 1-4          251   251     1.43x    29%     6%
 smart money 5+           373   373     1.56x    35%     8%
 
