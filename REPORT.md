@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-12 17:02 UTC
+Updated: 2026-12-12 17:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           7137
+pools seen           7187
 passed SCOUT         19
   killed by SCORE    0
   killed by AUDIT    8
 FINAL PASS           11
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     6920
-  liquidity_low                 6658
-  few_unique_buyers             6641
-  volume_below_liquidity        5213
-  sells_dominate                2115
-  wash_churn                    1822
-  overheated                     728
-  too_old                        152
-  missing                        124
+  too_young                     6968
+  liquidity_low                 6703
+  few_unique_buyers             6686
+  volume_below_liquidity        5248
+  sells_dominate                2126
+  wash_churn                    1833
+  overheated                     734
+  too_old                        154
+  missing                        127
   coresight_call                  22
 
 OUTCOMES (median price change from first sighting / first pass; 348 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   11    +2.4%   -15.5%   -42.9%      -      36%
 SCOUT PASS, killed later      8    +9.0%   +11.8%   -12.4%      -      50%
-KILLED (tracked)            805    +0.1%    -3.2%   -44.9%      -      28%
+KILLED (tracked)            814    +0.1%    -3.2%   -47.8%      -      28%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -105,7 +105,7 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 13.7h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 13.9h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
