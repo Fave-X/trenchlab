@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-12 22:31 UTC
+Updated: 2026-12-12 22:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8904
+pools seen           8965
 passed SCOUT         21
   killed by SCORE    0
   killed by AUDIT    9
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8651
-  liquidity_low                 8326
-  few_unique_buyers             8314
-  volume_below_liquidity        6566
-  sells_dominate                2606
-  wash_churn                    2215
-  overheated                     911
-  missing                        177
+  too_young                     8712
+  liquidity_low                 8384
+  few_unique_buyers             8372
+  volume_below_liquidity        6611
+  sells_dominate                2627
+  wash_churn                    2232
+  overheated                     920
+  missing                        179
   too_old                        174
   coresight_call                  25
 
-OUTCOMES (median price change from first sighting / first pass; 435 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 440 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    +2.4%   -20.1%   -47.8%      -      33%
 SCOUT PASS, killed later      9    +9.0%   +11.6%   -59.1%      -      78%
-KILLED (tracked)            981    +0.1%    -3.2%   -60.1%    +1.7%    29%
+KILLED (tracked)            986    +0.1%    -3.4%   -60.1%    +1.7%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -60,7 +60,7 @@ none      109     +0.3%     -3.3%     +2.3%    28%
 20%+        7    -96.9%    -96.9%       -      29%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      181     +6.0%     -2.1%     +2.3%    23%
-tokens analysed: 160 | helius credits today: 7664/25000
+tokens analysed: 160 | helius credits today: 7730/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -85,8 +85,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-11 17:30   12-11 17:30   12-11 17:30   12-11 17:30   12-11 17:30
-equity                       $461.89       $493.35       $500.00       $419.43       $528.32
-return                         -7.6%         -1.3%         +0.0%        -16.1%         +5.7%
+equity                       $461.89       $493.35       $500.00       $422.51       $528.32
+return                         -7.6%         -1.3%         +0.0%        -15.5%         +5.7%
 closed trades                      5             8             0            14             2
 win rate                         20%           50%             -           21%           50%
 avg net / trade               -31.9%         -3.3%             -        -23.9%        +57.7%
@@ -105,7 +105,7 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 19.2h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 19.4h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
@@ -148,13 +148,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-11 17:30 UTC
 ================================================================
-equity $419.43 (-16.1%) | cash $398.46 | open 1 | max drawdown -18.5%
+equity $422.51 (-15.5%) | cash $398.46 | open 1 | max drawdown -18.5%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 14 | win 3/14 (21%) | avg net -23.9% | realized $-80.57 | expectancy $-5.75/trade
 exits: stop 11, trail 3
   (n=14 < 100: noise, not evidence)
 open:
-  CONCENTRIC   cost $20.97  now $20.97 (+0.0%)  held 0.0h
+  CONCENTRIC   cost $20.97  now $24.05 (+14.7%)  held 0.2h
 last trades:
   MM           $23.06 -> $16.29 (-29.4%)  stop  0.2h
   ignite       $22.72 -> $18.90 (-16.8%)  stop  0.7h
