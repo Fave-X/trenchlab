@@ -1,26 +1,26 @@
 # TrenchLab report
 
-Updated: 2026-12-12 18:42 UTC
+Updated: 2026-12-12 18:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           7684
+pools seen           7747
 passed SCOUT         20
   killed by SCORE    0
   killed by AUDIT    9
 FINAL PASS           11
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     7455
-  liquidity_low                 7170
-  few_unique_buyers             7154
-  volume_below_liquidity        5624
-  sells_dominate                2248
-  wash_churn                    1938
-  overheated                     791
-  too_old                        160
+  too_young                     7516
+  liquidity_low                 7232
+  few_unique_buyers             7213
+  volume_below_liquidity        5682
+  sells_dominate                2278
+  wash_churn                    1945
+  overheated                     800
+  too_old                        161
   missing                        145
   coresight_call                  23
 
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 364 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   11    +2.4%   -15.5%   -47.8%      -      36%
 SCOUT PASS, killed later      9    +9.0%   +11.6%   -12.4%      -      67%
-KILLED (tracked)            863    +0.1%    -3.4%   -52.8%    +3.7%    27%
+KILLED (tracked)            868    +0.1%    -3.4%   -52.8%    +3.7%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -85,14 +85,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-11 17:30   12-11 17:30   12-11 17:30   12-11 17:30   12-11 17:30
-equity                       $461.89       $498.83       $500.00       $431.55       $528.32
-return                         -7.6%         -0.2%         +0.0%        -13.7%         +5.7%
-closed trades                      5             7             0            12             2
-win rate                         20%           57%             -           25%           50%
+equity                       $461.89       $498.83       $500.00       $424.14       $528.32
+return                         -7.6%         -0.2%         +0.0%        -15.2%         +5.7%
+closed trades                      5             7             0            13             2
+win rate                         20%           57%             -           23%           50%
 avg net / trade               -31.9%         -0.6%             -        -24.0%        +57.7%
-expectancy $/trade            $-7.78        $-0.17             -        $-5.88       $+14.16
+expectancy $/trade            $-7.78        $-0.17             -        $-5.84       $+14.16
 max drawdown                   -7.9%         -2.6%          0.0%        -18.3%         -4.3%
-open now                           1             0             0             1             0
+open now                           1             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -105,7 +105,7 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 15.4h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 15.5h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
@@ -147,15 +147,12 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-11 17:30 UTC
 ================================================================
-equity $431.55 (-13.7%) | cash $407.96 | open 1 | max drawdown -18.3%
+equity $424.14 (-15.2%) | cash $424.14 | open 0 | max drawdown -18.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 12 | win 3/12 (25%) | avg net -24.0% | realized $-70.57 | expectancy $-5.88/trade
-exits: stop 9, trail 3
-  (n=12 < 100: noise, not evidence)
-open:
-  WDOG         cost $21.47  now $23.59 (+9.9%)  held 0.5h
+closed 13 | win 3/13 (23%) | avg net -24.0% | realized $-75.86 | expectancy $-5.84/trade
+exits: stop 10, trail 3
+  (n=13 < 100: noise, not evidence)
 last trades:
-  ASTRA        $21.48 -> $22.14 (+3.1%)  trail  0.8h
   BEAT         $21.51 -> $52.54 (+144.3%)  trail  1.2h
   MM           $23.06 -> $16.29 (-29.4%)  stop  0.2h
   ignite       $22.72 -> $18.90 (-16.8%)  stop  0.7h
@@ -163,6 +160,7 @@ last trades:
   briefed      $21.81 -> $15.49 (-29.0%)  stop  0.2h
   MOPWHEEL     $21.49 -> $12.05 (-43.9%)  stop  0.3h
   QSD          $21.02 -> $30.06 (+43.0%)  trail  0.5h
+  WDOG         $21.47 -> $16.18 (-24.6%)  stop  0.7h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 15, daily_loss_limit 1
 
 ================================================================
