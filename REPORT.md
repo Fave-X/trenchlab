@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-12 15:32 UTC
+Updated: 2026-12-12 15:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           6763
+pools seen           6803
 passed SCOUT         19
   killed by SCORE    0
   killed by AUDIT    8
 FINAL PASS           11
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     6557
-  liquidity_low                 6306
-  few_unique_buyers             6293
-  volume_below_liquidity        4924
-  sells_dominate                2025
-  wash_churn                    1739
-  overheated                     694
+  too_young                     6595
+  liquidity_low                 6343
+  few_unique_buyers             6326
+  volume_below_liquidity        4949
+  sells_dominate                2030
+  wash_churn                    1751
+  overheated                     700
   too_old                        146
   missing                        117
   coresight_call                  21
 
-OUTCOMES (median price change from first sighting / first pass; 323 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 333 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   11    +2.4%   -15.5%   -42.9%      -      36%
 SCOUT PASS, killed later      8    +9.0%   +11.6%   -12.4%      -      50%
-KILLED (tracked)            764    +0.1%    -3.4%   -27.5%      -      27%
+KILLED (tracked)            770    +0.1%    -3.5%   -30.0%      -      27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -37,8 +37,8 @@ too_young                      36     +0.0%       -      14%
 coresight_call                 20    -65.7%       -      20%
 wash_churn                      8    -31.2%       -      38%
 too_old                         4    -15.2%       -       0%
-overheated                      3    -99.9%       -      67%
-liquidity_low                   2     -7.3%       -       0%
+liquidity_low                   3     -7.3%       -       0%
+overheated                      3    -99.4%       -      67%
 volume_below_liquidity          2    +41.4%       -       0%
 
 SCORE CHECK: scout passers by score (higher buckets should do better;
@@ -51,7 +51,7 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       90     +0.4%     -5.0%       -      27%
+none       90     +0.4%     -5.3%       -      27%
 <15%       61    +21.3%     +0.8%       -      13%
 15-30%      2     +4.2%    +11.9%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
@@ -60,7 +60,7 @@ none       91     +0.3%     -0.2%       -      24%
 20%+        7    -44.5%    +12.1%       -      29%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      153     +2.6%     -0.1%       -      21%
-tokens analysed: 134 | helius credits today: 5998/25000
+tokens analysed: 134 | helius credits today: 6016/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -85,13 +85,13 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-11 17:30   12-11 17:30   12-11 17:30   12-11 17:30   12-11 17:30
-equity                       $461.89       $498.83       $500.00       $429.83       $528.32
-return                         -7.6%         -0.2%         +0.0%        -14.0%         +5.7%
+equity                       $461.89       $498.83       $500.00       $427.05       $528.32
+return                         -7.6%         -0.2%         +0.0%        -14.6%         +5.7%
 closed trades                      5             7             0            10             2
 win rate                         20%           57%             -           20%           50%
 avg net / trade               -31.9%         -0.6%             -        -28.7%        +57.7%
 expectancy $/trade            $-7.78        $-0.17             -        $-7.02       $+14.16
-max drawdown                   -7.9%         -2.6%          0.0%        -16.5%         -4.3%
+max drawdown                   -7.9%         -2.6%          0.0%        -17.0%         -4.3%
 open now                           1             0             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
@@ -105,7 +105,7 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 12.2h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 12.4h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
@@ -147,13 +147,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-11 17:30 UTC
 ================================================================
-equity $429.83 (-14.0%) | cash $408.34 | open 1 | max drawdown -16.5%
+equity $427.05 (-14.6%) | cash $408.34 | open 1 | max drawdown -17.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 10 | win 2/10 (20%) | avg net -28.7% | realized $-70.17 | expectancy $-7.02/trade
 exits: stop 8, trail 2
   (n=10 < 100: noise, not evidence)
 open:
-  MOPWHEEL     cost $21.49  now $21.49 (+0.0%)  held 0.0h
+  MOPWHEEL     cost $21.49  now $18.71 (-12.9%)  held 0.2h
 last trades:
   KEYSTONE     $23.23 -> $10.99 (-52.7%)  stop  0.2h
   FIPUNCH      $23.23 -> $0.38 (-98.4%)  stop  1.3h
