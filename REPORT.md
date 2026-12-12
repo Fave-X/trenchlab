@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-12 03:52 UTC
+Updated: 2026-12-12 04:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           3269
+pools seen           3317
 passed SCOUT         10
   killed by SCORE    0
   killed by AUDIT    4
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     3134
-  few_unique_buyers             3056
-  liquidity_low                 3014
-  volume_below_liquidity        2393
-  sells_dominate                1045
-  wash_churn                     795
-  overheated                     318
-  too_old                         97
+  too_young                     3181
+  few_unique_buyers             3102
+  liquidity_low                 3062
+  volume_below_liquidity        2426
+  sells_dominate                1059
+  wash_churn                     812
+  overheated                     326
+  too_old                         98
   missing                         84
   coresight_call                  12
 
-OUTCOMES (median price change from first sighting / first pass; 124 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 125 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    +3.2%   -23.0%   -62.3%      -      17%
-SCOUT PASS, killed later      4    +1.3%   -15.0%   -19.5%      -      50%
-KILLED (tracked)            356    +0.0%    -1.0%   -11.1%      -      22%
+SCOUT PASS, killed later      4    +1.3%   -56.9%   -19.5%      -      50%
+KILLED (tracked)            360    +0.0%    -1.0%   -11.1%      -      22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -50,15 +50,15 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       42     +0.3%     -0.8%       -      19%
-<15%       32     +1.1%     +0.1%       -       9%
+none       43     +0.2%     -0.8%       -      19%
+<15%       32     +0.7%     +0.1%       -      12%
 15-30%      1     +0.4%     +1.9%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       46     +0.2%     -0.1%       -      17%
-<20%       29    +22.4%    +10.8%       -      10%
+none       47     +0.1%     -0.1%       -      17%
+<20%       29    +22.2%    +10.8%       -      14%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       75     +0.4%     -0.1%       -      15%
-tokens analysed: 61 | helius credits today: 1280/25000
+<20%       76     +0.4%     -0.1%       -      16%
+tokens analysed: 62 | helius credits today: 1342/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -103,7 +103,7 @@ closed 4 | win 1/4 (25%) | avg net -19.3% | realized $-19.15 | expectancy $-4.79
 exits: stop 3, trail 1
   (n=4 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 0.5h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 0.7h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
@@ -123,7 +123,7 @@ exits: stop 1, trail 1
 last trades:
   TRUMP        $25.00 -> $20.98 (-16.1%)  stop  0.2h
   TA           $24.80 -> $25.59 (+3.2%)  trail  0.8h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 3
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 3, setup_rejected:sellers_dominate_now 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -159,17 +159,17 @@ equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 9, cs_e:bundler_high 2, cs_e:top10_high 1
 
-CORESIGHT ARCHIVE (770 calls archived, 768 measured)
+CORESIGHT ARCHIVE (770 calls archived, 770 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             770   768     1.50x    34%     7%
-tier 1                   119   118     1.75x    42%     8%
+all archived             770   770     1.50x    34%     8%
+tier 1                   119   119     1.75x    42%     8%
 tier 2                   419   419     1.48x    32%     6%
-tier 3                   187   186     1.41x    33%     9%
+tier 3                   187   187     1.41x    33%     9%
 tier 5                    45    45     1.79x    40%    11%
-bundler 0%               129   128     1.66x    41%     8%
-bundler >0-20%           158   157     1.43x    31%     5%
+bundler 0%               129   129     1.68x    40%     8%
+bundler >0-20%           158   158     1.43x    31%     5%
 bundler >20%             483   483     1.51x    34%     8%
-smart money 0            154   152     1.58x    39%     9%
+smart money 0            154   154     1.59x    40%     9%
 smart money 1-4          243   243     1.44x    30%     6%
 smart money 5+           373   373     1.56x    35%     8%
 
