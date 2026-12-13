@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-13 01:22 UTC
+Updated: 2026-12-13 01:33 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9720
+pools seen           9760
 passed SCOUT         26
   killed by SCORE    0
   killed by AUDIT    11
 FINAL PASS           15
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9445
-  liquidity_low                 9103
-  few_unique_buyers             9065
-  volume_below_liquidity        7167
-  sells_dominate                2836
-  wash_churn                    2401
-  overheated                     994
+  too_young                     9485
+  liquidity_low                 9143
+  few_unique_buyers             9103
+  volume_below_liquidity        7198
+  sells_dominate                2849
+  wash_churn                    2413
+  overheated                     999
   too_old                        188
   missing                        184
   coresight_call                  28
 
-OUTCOMES (median price change from first sighting / first pass; 476 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 479 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   15    +0.9%   -24.7%   -41.1%   -37.8%    33%
 SCOUT PASS, killed later     11    +8.5%    -1.7%   -59.1%      -      64%
-KILLED (tracked)           1054    +0.2%    -3.8%   -60.1%    +1.7%    29%
+KILLED (tracked)           1056    +0.2%    -3.5%   -60.8%    +1.6%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -64,19 +64,19 @@ tokens analysed: 178 | helius credits today: 816/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%   14    29%     -3.0%   -17.0%   -99.8%
-   -6%     20%   14    29%     -5.3%   -18.4%   -99.8%
-   -6%     30%   14    29%     -5.3%   -18.4%   -99.8%
-  -10%     12%   14    29%     -4.4%   -18.4%   -99.8%
-  -10%     20%   14    29%     -6.6%   -19.9%   -99.8%
-  -10%     30%   14    29%     -6.6%   -19.9%   -99.8%
-  -15%     12%   14    29%    -10.2%   -19.9%   -99.8%
-  -15%     20%   14    29%    -12.5%   -23.4%   -99.8%
-  -15%     30%   14    29%    -12.5%   -23.4%   -99.8%
-  -25%     12%   14    29%    -11.6%   -22.8%   -99.8%
-  -25%     20%   14    36%    -11.8%   -31.8%   -99.8%
-  -25%     30%   14    36%    -11.8%   -31.8%   -99.8%
-  best so far: stop -6%, trail from +12% -> avg -3.0% per trade over n=14
+   -6%     12%   15    27%     -4.4%   -18.1%   -99.8%
+   -6%     20%   15    27%     -6.6%   -18.7%   -99.8%
+   -6%     30%   15    27%     -6.6%   -18.7%   -99.8%
+  -10%     12%   15    27%     -5.7%   -18.7%   -99.8%
+  -10%     20%   15    27%     -7.8%   -21.0%   -99.8%
+  -10%     30%   15    27%     -7.8%   -21.0%   -99.8%
+  -15%     12%   15    27%    -11.2%   -21.0%   -99.8%
+  -15%     20%   15    27%    -13.3%   -24.1%   -99.8%
+  -15%     30%   15    27%    -13.3%   -24.1%   -99.8%
+  -25%     12%   15    27%    -12.4%   -24.1%   -99.8%
+  -25%     20%   15    33%    -12.6%   -28.7%   -99.8%
+  -25%     30%   15    33%    -12.6%   -28.7%   -99.8%
+  best so far: stop -6%, trail from +12% -> avg -4.4% per trade over n=15
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -92,20 +92,21 @@ win rate                         17%           50%             -           25%  
 avg net / trade               -30.7%         -3.3%             -        +30.9%        +57.7%
 expectancy $/trade            $-7.44        $-0.83             -        $+5.74       $+14.16
 max drawdown                   -9.1%         -3.6%          0.0%        -18.5%         -4.3%
-open now                           1             0             0             0             0
+open now                           2             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-11 17:30 UTC
 ================================================================
-equity $456.14 (-8.8%) | cash $430.70 | open 1 | max drawdown -9.1%
+equity $456.14 (-8.8%) | cash $407.89 | open 2 | max drawdown -9.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 6 | win 1/6 (17%) | avg net -30.7% | realized $-44.65 | expectancy $-7.44/trade
 exits: stop 5, trail 1
   (n=6 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 22.0h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 22.2h
+  BEPE         cost $22.81  now $22.81 (+0.0%)  held 0.1h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
