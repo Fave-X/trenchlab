@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-13 21:23 UTC
+Updated: 2026-12-13 21:34 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           15620
+pools seen           15672
 passed SCOUT         38
   killed by SCORE    1
   killed by AUDIT    17
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    15241
-  liquidity_low                14676
-  few_unique_buyers            14578
-  volume_below_liquidity       11439
-  sells_dominate                4545
-  wash_churn                    3783
-  overheated                    1626
+  too_young                    15292
+  liquidity_low                14726
+  few_unique_buyers            14628
+  volume_below_liquidity       11481
+  sells_dominate                4565
+  wash_churn                    3796
+  overheated                    1632
   missing                        276
   too_old                        258
-  coresight_call                  35
+  coresight_call                  36
 
-OUTCOMES (median price change from first sighting / first pass; 793 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 794 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    +0.9%   -21.2%   -62.3%   -64.2%    50%
 SCOUT PASS, killed later     18    +8.8%    +0.6%   -19.5%      -      61%
-KILLED (tracked)           1742    +1.3%    -2.6%   -64.3%    +1.6%    29%
+KILLED (tracked)           1747    +1.2%    -2.6%   -65.1%    +1.6%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      68    -59.3%       -      22%
-coresight_call                 34    -40.9%       -      18%
+too_young                      68    -63.2%       -      22%
+coresight_call                 35    -40.9%       -      17%
 wash_churn                     15    +17.0%   +111.3%    20%
 overheated                      8    -90.3%       -     100%
 volume_below_liquidity          7    +10.4%       -      14%
@@ -51,15 +51,15 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      191     +0.9%    -29.9%     +0.7%    32%
-<15%      115    +19.4%     +0.8%     +1.7%    18%
+none      191     +0.9%    -30.0%     +0.7%    32%
+<15%      115    +19.4%     +0.5%     +1.7%    18%
 15-30%      2     +1.4%     +9.4%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      185     +0.4%     -5.0%     +1.4%    32%
-<20%      111    +22.1%     +6.3%   +130.1%    20%
+none      185     +0.4%     -5.3%     +1.4%    32%
+<20%      111    +22.1%     +5.9%   +130.1%    20%
 20%+       12    -47.2%    -42.4%       -      17%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      308     +4.8%     -2.4%     +1.6%    27%
+<20%      308     +4.8%     -4.6%     +1.6%    27%
 tokens analysed: 283 | helius credits today: 7903/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
@@ -133,7 +133,7 @@ last trades:
   RAGEPROMPT   $24.94 -> $19.46 (-22.0%)  stop  0.2h
   BEPE         $24.67 -> $20.13 (-18.4%)  stop  0.2h
   TRUMPMAS     $24.44 -> $5.06 (-79.3%)  stop  0.7h
-signals skipped by the sizer/risk rules: setup_rejected:sellers_dominate_now 8, setup_rejected:lp_not_locked 7, setup_rejected:dumping_now 4, daily_loss_limit 3, setup_rejected:unknown:rugcheck_no_report 2, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:sellers_dominate_now 8, setup_rejected:lp_not_locked 7, setup_rejected:dumping_now 4, daily_loss_limit 4, setup_rejected:unknown:rugcheck_no_report 2, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -163,7 +163,7 @@ last trades:
   FUCKOFF      $28.28 -> $26.84 (-5.1%)  trail  0.5h
   JEMO         $28.21 -> $4.35 (-84.6%)  stop  0.2h
   deFLOP       $28.21 -> $22.77 (-19.3%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 26, daily_loss_limit 3
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 27, daily_loss_limit 3
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -180,19 +180,19 @@ last trades:
   Anticipate   $26.42 -> $28.98 (+9.7%)  trail  0.7h
   Uni          $26.54 -> $0.56 (-97.9%)  stop  0.3h
   deFLOP       $25.24 -> $20.38 (-19.3%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 35, cs_e:bundler_high 8, cs_e:unknown:rugcheck_no_report 1, cs_e:top10_high 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 36, cs_e:bundler_high 8, cs_e:unknown:rugcheck_no_report 1, cs_e:top10_high 1
 
-CORESIGHT ARCHIVE (816 calls archived, 814 measured)
+CORESIGHT ARCHIVE (817 calls archived, 814 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             816   814     1.50x    34%     7%
-tier 1                   132   131     1.71x    41%     8%
+all archived             817   814     1.50x    34%     7%
+tier 1                   133   131     1.71x    41%     8%
 tier 2                   446   445     1.47x    31%     6%
 tier 3                   189   189     1.41x    33%     9%
 tier 5                    49    49     1.79x    41%    10%
-bundler 0%               142   141     1.65x    40%     8%
+bundler 0%               143   141     1.65x    40%     8%
 bundler >0-20%           164   164     1.43x    31%     5%
 bundler >20%             510   509     1.49x    33%     8%
-smart money 0            186   184     1.54x    38%     9%
+smart money 0            187   184     1.54x    38%     9%
 smart money 1-4          257   257     1.43x    29%     5%
 smart money 5+           373   373     1.56x    35%     8%
 
