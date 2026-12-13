@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-13 19:22 UTC
+Updated: 2026-12-13 19:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           15031
+pools seen           15071
 passed SCOUT         37
   killed by SCORE    1
   killed by AUDIT    16
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    14666
-  liquidity_low                14120
-  few_unique_buyers            14010
-  volume_below_liquidity       10985
-  sells_dominate                4365
-  wash_churn                    3673
-  overheated                    1577
+  too_young                    14706
+  liquidity_low                14159
+  few_unique_buyers            14049
+  volume_below_liquidity       11016
+  sells_dominate                4377
+  wash_churn                    3680
+  overheated                    1581
   missing                        263
   too_old                        249
   coresight_call                  32
 
-OUTCOMES (median price change from first sighting / first pass; 764 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 765 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    +0.9%   -17.7%   -62.3%   -49.6%    50%
 SCOUT PASS, killed later     17    +9.0%    +0.6%   -19.5%      -      65%
-KILLED (tracked)           1700    +1.4%    -2.6%   -62.7%    +1.5%    29%
+KILLED (tracked)           1703    +1.3%    -2.4%   -62.0%    +1.5%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -73,9 +73,9 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     12%   20    35%     -6.5%   -18.6%   -99.8%
   -15%     20%   20    35%     -8.0%   -18.8%   -99.8%
   -15%     30%   20    35%     -7.7%   -18.8%   -99.8%
-  -25%     12%   20    35%     -8.5%   -15.6%   -99.8%
-  -25%     20%   20    40%     -8.7%   -22.8%   -99.8%
-  -25%     30%   20    40%     -8.3%   -22.8%   -99.8%
+  -25%     12%   20    35%     -9.2%   -22.6%   -99.8%
+  -25%     20%   20    40%     -9.4%   -28.4%   -99.8%
+  -25%     30%   20    40%     -9.0%   -28.4%   -99.8%
   best so far: stop -10%, trail from +12% -> avg -2.3% per trade over n=20
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -133,7 +133,7 @@ last trades:
   RAGEPROMPT   $24.94 -> $19.46 (-22.0%)  stop  0.2h
   BEPE         $24.67 -> $20.13 (-18.4%)  stop  0.2h
   TRUMPMAS     $24.44 -> $5.06 (-79.3%)  stop  0.7h
-signals skipped by the sizer/risk rules: setup_rejected:sellers_dominate_now 8, setup_rejected:lp_not_locked 7, setup_rejected:dumping_now 3, setup_rejected:unknown:rugcheck_no_report 1, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:sellers_dominate_now 8, setup_rejected:lp_not_locked 7, setup_rejected:dumping_now 3, setup_rejected:unknown:rugcheck_no_report 2, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
