@@ -1,42 +1,42 @@
 # TrenchLab report
 
-Updated: 2026-12-13 01:12 UTC
+Updated: 2026-12-13 01:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9675
-passed SCOUT         25
+pools seen           9720
+passed SCOUT         26
   killed by SCORE    0
   killed by AUDIT    11
-FINAL PASS           14
+FINAL PASS           15
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9402
-  liquidity_low                 9060
-  few_unique_buyers             9024
-  volume_below_liquidity        7131
-  sells_dominate                2826
-  wash_churn                    2396
-  overheated                     990
+  too_young                     9445
+  liquidity_low                 9103
+  few_unique_buyers             9065
+  volume_below_liquidity        7167
+  sells_dominate                2836
+  wash_churn                    2401
+  overheated                     994
   too_old                        188
   missing                        184
-  coresight_call                  27
+  coresight_call                  28
 
-OUTCOMES (median price change from first sighting / first pass; 475 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 476 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   14    +0.9%   -24.7%   -41.1%   -37.8%    36%
+FINAL PASS                   15    +0.9%   -24.7%   -41.1%   -37.8%    33%
 SCOUT PASS, killed later     11    +8.5%    -1.7%   -59.1%      -      64%
-KILLED (tracked)           1050    +0.2%    -4.1%   -60.1%    +1.7%    29%
+KILLED (tracked)           1054    +0.2%    -3.8%   -60.1%    +1.7%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      45     +0.0%       -      13%
-coresight_call                 26    -65.7%       -      23%
+too_young                      44     +0.0%       -      14%
+coresight_call                 27    -65.7%       -      22%
 wash_churn                     10    -31.2%       -      30%
-overheated                      6    -91.3%       -     100%
+overheated                      7    -91.3%       -      86%
 too_old                         5     -0.6%    -36.3%     0%
 liquidity_low                   4    +10.6%       -       0%
 volume_below_liquidity          2    +41.4%       -       0%
@@ -46,21 +46,21 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         5    -98.8%       -      60%
 70-79      13    -23.6%    -37.8%    54%
-60-69       7    -41.1%       -      29%
+60-69       8    -41.1%       -      25%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      122     +0.7%    -23.3%     +2.2%    28%
-<15%       75    +20.1%     +0.8%     +1.6%    12%
+none      123     +0.8%    -23.3%     +2.2%    28%
+<15%       76    +20.1%     +0.8%     +1.6%    12%
 15-30%      1     +0.4%     +1.9%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      121     +0.4%     -3.5%     +1.6%    26%
-<20%       69    +22.2%     +6.8%       -      13%
+none      122     +0.4%     -3.5%     +1.6%    26%
+<20%       70    +22.2%     +6.8%       -      13%
 20%+        8    -96.9%    -96.9%       -      25%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      198     +6.0%     -2.3%     +1.6%    22%
-tokens analysed: 176 | helius credits today: 702/25000
+<20%      200     +6.1%     -2.3%     +1.6%    22%
+tokens analysed: 178 | helius credits today: 816/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -73,9 +73,9 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     12%   14    29%    -10.2%   -19.9%   -99.8%
   -15%     20%   14    29%    -12.5%   -23.4%   -99.8%
   -15%     30%   14    29%    -12.5%   -23.4%   -99.8%
-  -25%     12%   14    29%    -10.2%   -19.8%   -99.8%
-  -25%     20%   14    36%    -10.4%   -25.6%   -99.8%
-  -25%     30%   14    36%    -10.4%   -25.6%   -99.8%
+  -25%     12%   14    29%    -11.6%   -22.8%   -99.8%
+  -25%     20%   14    36%    -11.8%   -31.8%   -99.8%
+  -25%     30%   14    36%    -11.8%   -31.8%   -99.8%
   best so far: stop -6%, trail from +12% -> avg -3.0% per trade over n=14
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -105,7 +105,7 @@ closed 6 | win 1/6 (17%) | avg net -30.7% | realized $-44.65 | expectancy $-7.44
 exits: stop 5, trail 1
   (n=6 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 21.9h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 22.0h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
@@ -113,7 +113,7 @@ last trades:
   Calypsius    $24.46 -> $16.14 (-34.0%)  stop  0.4h
   MoonPepe     $24.08 -> $4.33 (-82.0%)  stop  0.8h
   CONCENTRIC   $23.09 -> $17.34 (-24.9%)  stop  0.2h
-signals skipped by the sizer/risk rules: daily_loss_limit 29, already_traded_token 29, cooldown_after_loss 2, max_open_positions 1
+signals skipped by the sizer/risk rules: daily_loss_limit 29, already_traded_token 29, cooldown_after_loss 3, max_open_positions 1
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -163,7 +163,7 @@ last trades:
   COUNCIL      $21.21 -> $16.50 (-22.2%)  stop  0.5h
   CONCENTRIC   $20.97 -> $198.61 (+847.1%)  trail  1.0h
   throwing     $29.85 -> $24.58 (-17.7%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 17, daily_loss_limit 1
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 18, daily_loss_limit 1
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -177,19 +177,19 @@ exits: trail 1, stop 1
 last trades:
   BEAT         $25.00 -> $61.07 (+144.3%)  trail  1.2h
   briefed      $26.80 -> $19.05 (-28.9%)  stop  0.2h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 25, cs_e:bundler_high 6, cs_e:top10_high 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 26, cs_e:bundler_high 6, cs_e:top10_high 1
 
-CORESIGHT ARCHIVE (796 calls archived, 796 measured)
+CORESIGHT ARCHIVE (797 calls archived, 797 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             796   796     1.50x    34%     8%
-tier 1                   126   126     1.70x    41%     9%
+all archived             797   797     1.50x    34%     8%
+tier 1                   127   127     1.71x    42%     9%
 tier 2                   435   435     1.46x    31%     6%
 tier 3                   188   188     1.41x    33%     9%
 tier 5                    47    47     1.67x    38%    11%
-bundler 0%               136   136     1.62x    40%     8%
+bundler 0%               137   137     1.65x    40%     8%
 bundler >0-20%           161   161     1.42x    30%     5%
 bundler >20%             499   499     1.50x    33%     8%
-smart money 0            170   170     1.57x    38%     9%
+smart money 0            171   171     1.58x    39%     9%
 smart money 1-4          253   253     1.43x    29%     6%
 smart money 5+           373   373     1.56x    35%     8%
 
