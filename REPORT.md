@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-13 10:42 UTC
+Updated: 2026-12-13 10:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           12558
+pools seen           12618
 passed SCOUT         34
   killed by SCORE    0
   killed by AUDIT    15
 FINAL PASS           19
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    12246
-  liquidity_low                11793
-  few_unique_buyers            11699
-  volume_below_liquidity        9164
-  sells_dominate                3673
-  wash_churn                    3111
-  overheated                    1305
+  too_young                    12306
+  liquidity_low                11853
+  few_unique_buyers            11758
+  volume_below_liquidity        9207
+  sells_dominate                3689
+  wash_churn                    3120
+  overheated                    1312
   too_old                        215
   missing                        211
   coresight_call                  31
 
-OUTCOMES (median price change from first sighting / first pass; 639 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 642 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   19    +1.6%   -17.7%   -80.9%   -34.9%    47%
 SCOUT PASS, killed later     15    +8.5%   -10.4%   -98.8%      -      67%
-KILLED (tracked)           1392    +0.5%    -3.2%   -63.6%    +1.5%    30%
+KILLED (tracked)           1397    +0.5%    -2.8%   -62.7%    +1.5%    30%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      61    -63.2%       -      20%
+too_young                      61    -67.2%       -      20%
 coresight_call                 30    -40.9%       -      20%
 wash_churn                     11    +14.8%   +111.3%    27%
 overheated                      7    -90.5%       -     100%
@@ -51,7 +51,7 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      164     +1.2%    -32.2%     +1.4%    30%
+none      164     +1.5%    -32.2%     +1.4%    30%
 <15%       95    +20.9%     +0.2%     +1.7%    17%
 15-30%      2     +1.4%     +9.4%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
@@ -59,8 +59,8 @@ none      157     +0.5%    -10.2%     +1.5%    30%
 <20%       92    +22.4%    -26.9%   +130.1%    18%
 20%+       12    -47.2%    -42.4%       -      17%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      261     +6.1%    -10.2%     +1.6%    25%
-tokens analysed: 238 | helius credits today: 4661/25000
+<20%      261     +6.2%    -10.2%     +1.6%    25%
+tokens analysed: 238 | helius credits today: 4719/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -73,9 +73,9 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     12%   19    37%     -5.8%   -18.7%   -99.8%
   -15%     20%   19    37%     -7.5%   -19.0%   -99.8%
   -15%     30%   19    37%     -7.1%   -19.0%   -99.8%
-  -25%     12%   19    37%     -7.4%   -17.0%   -99.8%
-  -25%     20%   19    42%     -7.6%   -20.9%   -99.8%
-  -25%     30%   19    42%     -7.2%   -20.9%   -99.8%
+  -25%     12%   19    37%     -7.5%   -17.0%   -99.8%
+  -25%     20%   19    42%     -7.7%   -22.6%   -99.8%
+  -25%     30%   19    42%     -7.3%   -22.6%   -99.8%
   best so far: stop -10%, trail from +12% -> avg -1.5% per trade over n=19
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
