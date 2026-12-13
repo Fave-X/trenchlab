@@ -1,33 +1,33 @@
 # TrenchLab report
 
-Updated: 2026-12-13 23:16 UTC
+Updated: 2026-12-13 23:21 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           526
+pools seen           572
 passed SCOUT         1
   killed by SCORE    0
   killed by AUDIT    0
 FINAL PASS           1
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers              477
-  too_young                      455
-  liquidity_low                  451
-  volume_below_liquidity         400
-  sells_dominate                 178
-  wash_churn                     116
+  few_unique_buyers              523
+  too_young                      501
+  liquidity_low                  495
+  volume_below_liquidity         438
+  sells_dominate                 197
+  wash_churn                     126
   too_old                         57
-  overheated                      45
-  missing                         14
+  overheated                      50
+  missing                         16
   coresight_call                   2
 
-OUTCOMES (median price change from first sighting / first pass; 7 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 10 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    1   +12.2%   +16.1%      -        -       0%
-KILLED (tracked)             85    -0.2%    +0.1%      -        -       5%
+KILLED (tracked)             85    -0.1%    +0.1%      -        -       5%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -55,19 +55,19 @@ tokens analysed: 9 | helius credits today: 559/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%    1   100%    +24.7%   +24.7%   +24.7%
-   -6%     20%    1   100%    +24.7%   +24.7%   +24.7%
-   -6%     30%    1   100%    +24.7%   +24.7%   +24.7%
-  -10%     12%    1   100%    +24.7%   +24.7%   +24.7%
-  -10%     20%    1   100%    +24.7%   +24.7%   +24.7%
-  -10%     30%    1   100%    +24.7%   +24.7%   +24.7%
-  -15%     12%    1   100%    +24.7%   +24.7%   +24.7%
-  -15%     20%    1   100%    +24.7%   +24.7%   +24.7%
-  -15%     30%    1   100%    +24.7%   +24.7%   +24.7%
-  -25%     12%    1   100%    +24.7%   +24.7%   +24.7%
-  -25%     20%    1   100%    +24.7%   +24.7%   +24.7%
-  -25%     30%    1   100%    +24.7%   +24.7%   +24.7%
-  best so far: stop -6%, trail from +12% -> avg +24.7% per trade over n=1
+   -6%     12%    1   100%     +8.3%    +8.3%    +8.3%
+   -6%     20%    1   100%     +8.3%    +8.3%    +8.3%
+   -6%     30%    1   100%     +8.3%    +8.3%    +8.3%
+  -10%     12%    1   100%     +8.3%    +8.3%    +8.3%
+  -10%     20%    1   100%     +8.3%    +8.3%    +8.3%
+  -10%     30%    1   100%     +8.3%    +8.3%    +8.3%
+  -15%     12%    1   100%     +8.3%    +8.3%    +8.3%
+  -15%     20%    1   100%     +8.3%    +8.3%    +8.3%
+  -15%     30%    1   100%     +8.3%    +8.3%    +8.3%
+  -25%     12%    1   100%     +8.3%    +8.3%    +8.3%
+  -25%     20%    1   100%     +8.3%    +8.3%    +8.3%
+  -25%     30%    1   100%     +8.3%    +8.3%    +8.3%
+  best so far: stop -6%, trail from +12% -> avg +8.3% per trade over n=1
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -76,24 +76,27 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $506.61       $500.00       $500.00       $494.02       $494.02
-return                         +1.3%         +0.0%         +0.0%         -1.2%         -1.2%
-closed trades                      0             0             0             1             1
-win rate                           -             -             -            0%            0%
-avg net / trade                    -             -             -        -23.9%        -23.9%
-expectancy $/trade                 -             -             -        $-5.98        $-5.98
-max drawdown                   -0.3%          0.0%          0.0%         -1.2%         -1.2%
-open now                           1             0             0             0             0
+equity                       $502.45       $500.00       $500.00       $494.02       $494.02
+return                         +0.5%         +0.0%         +0.0%         -1.2%         -1.2%
+closed trades                      1             0             0             1             1
+win rate                        100%             -             -            0%            0%
+avg net / trade                +9.8%             -             -        -23.9%        -23.9%
+expectancy $/trade            $+2.45             -             -        $-5.98        $-5.98
+max drawdown                   -0.8%          0.0%          0.0%         -1.2%         -1.2%
+open now                           0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $506.61 (+1.3%) | cash $475.00 | open 1 | max drawdown -0.3%
+equity $502.45 (+0.5%) | cash $502.45 | open 0 | max drawdown -0.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-open:
-  ORDILINK     cost $25.00  now $31.61 (+26.5%)  held 1.3h
+closed 1 | win 1/1 (100%) | avg net +9.8% | realized $+2.45 | expectancy $+2.45/trade
+exits: trail 1
+  (n=1 < 100: noise, not evidence)
+last trades:
+  ORDILINK     $25.00 -> $27.45 (+9.8%)  trail  1.3h
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
