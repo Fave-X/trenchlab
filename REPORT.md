@@ -1,33 +1,33 @@
 # TrenchLab report
 
-Updated: 2026-12-13 22:11 UTC
+Updated: 2026-12-13 22:21 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           165
+pools seen           215
 passed SCOUT         1
   killed by SCORE    0
   killed by AUDIT    0
 FINAL PASS           1
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers              128
-  volume_below_liquidity         121
-  too_young                      116
-  liquidity_low                  114
-  sells_dominate                  64
-  too_old                         37
-  wash_churn                      26
-  overheated                      13
+  few_unique_buyers              178
+  volume_below_liquidity         165
+  too_young                      165
+  liquidity_low                  163
+  sells_dominate                  85
+  too_old                         38
+  wash_churn                      34
+  overheated                      16
   missing                          9
   coresight_call                   2
 
-OUTCOMES (median price change from first sighting / first pass; 0 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 3 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    1      -        -        -        -       0%
-KILLED (tracked)             52      -        -        -        -       0%
+FINAL PASS                    1   +12.2%      -        -        -       0%
+KILLED (tracked)             53    -0.4%      -        -        -       0%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -44,29 +44,29 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none        6       -         -         -       0%
+none        7       -         -         -       0%
 <15%        2       -         -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none        8       -         -         -       0%
+none        9       -         -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%        8       -         -         -       0%
-tokens analysed: 6 | helius credits today: 299/25000
+<20%        9       -         -         -       0%
+tokens analysed: 7 | helius credits today: 389/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%    1   100%     +7.4%    +7.4%    +7.4%
-   -6%     20%    1   100%     +7.4%    +7.4%    +7.4%
-   -6%     30%    1   100%     +7.4%    +7.4%    +7.4%
-  -10%     12%    1   100%     +7.4%    +7.4%    +7.4%
-  -10%     20%    1   100%     +7.4%    +7.4%    +7.4%
-  -10%     30%    1   100%     +7.4%    +7.4%    +7.4%
-  -15%     12%    1   100%     +7.4%    +7.4%    +7.4%
-  -15%     20%    1   100%     +7.4%    +7.4%    +7.4%
-  -15%     30%    1   100%     +7.4%    +7.4%    +7.4%
-  -25%     12%    1   100%     +7.4%    +7.4%    +7.4%
-  -25%     20%    1   100%     +7.4%    +7.4%    +7.4%
-  -25%     30%    1   100%     +7.4%    +7.4%    +7.4%
-  best so far: stop -6%, trail from +12% -> avg +7.4% per trade over n=1
+   -6%     12%    1   100%     +7.8%    +7.8%    +7.8%
+   -6%     20%    1   100%     +7.8%    +7.8%    +7.8%
+   -6%     30%    1   100%     +7.8%    +7.8%    +7.8%
+  -10%     12%    1   100%     +7.8%    +7.8%    +7.8%
+  -10%     20%    1   100%     +7.8%    +7.8%    +7.8%
+  -10%     30%    1   100%     +7.8%    +7.8%    +7.8%
+  -15%     12%    1   100%     +7.8%    +7.8%    +7.8%
+  -15%     20%    1   100%     +7.8%    +7.8%    +7.8%
+  -15%     30%    1   100%     +7.8%    +7.8%    +7.8%
+  -25%     12%    1   100%     +7.8%    +7.8%    +7.8%
+  -25%     20%    1   100%     +7.8%    +7.8%    +7.8%
+  -25%     30%    1   100%     +7.8%    +7.8%    +7.8%
+  best so far: stop -6%, trail from +12% -> avg +7.8% per trade over n=1
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -75,8 +75,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $502.22       $500.00       $500.00       $500.00       $500.00
-return                         +0.4%         +0.0%         +0.0%         +0.0%         +0.0%
+equity                       $502.32       $500.00       $500.00       $500.00       $500.00
+return                         +0.5%         +0.0%         +0.0%         +0.0%         +0.0%
 closed trades                      0             0             0             0             0
 win rate                           -             -             -             -             -
 avg net / trade                    -             -             -             -             -
@@ -89,10 +89,10 @@ Judge on expectancy after >=100 trades each, not on win rate or a few days.
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $502.22 (+0.4%) | cash $475.00 | open 1 | max drawdown 0.0%
+equity $502.32 (+0.5%) | cash $475.00 | open 1 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 open:
-  ORDILINK     cost $25.00  now $27.22 (+8.9%)  held 0.2h
+  ORDILINK     cost $25.00  now $27.32 (+9.3%)  held 0.3h
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
