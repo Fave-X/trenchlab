@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-13 02:42 UTC
+Updated: 2026-12-13 02:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           10120
-passed SCOUT         28
+pools seen           10170
+passed SCOUT         29
   killed by SCORE    0
   killed by AUDIT    12
-FINAL PASS           16
+FINAL PASS           17
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9837
-  liquidity_low                 9482
-  few_unique_buyers             9433
-  volume_below_liquidity        7446
-  sells_dominate                2942
-  wash_churn                    2504
-  overheated                    1041
+  too_young                     9887
+  liquidity_low                 9531
+  few_unique_buyers             9480
+  volume_below_liquidity        7483
+  sells_dominate                2957
+  wash_churn                    2515
+  overheated                    1046
   too_old                        191
   missing                        186
   coresight_call                  30
 
-OUTCOMES (median price change from first sighting / first pass; 501 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 505 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   16    +0.9%   -25.8%   -41.1%   -34.9%    31%
+FINAL PASS                   17    +0.9%   -25.3%   -41.1%   -34.9%    29%
 SCOUT PASS, killed later     12    +8.2%    -1.7%   -59.1%      -      58%
-KILLED (tracked)           1100    +0.2%    -3.4%   -62.3%    +1.8%    29%
+KILLED (tracked)           1105    +0.2%    -3.3%   -62.9%    +1.8%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,37 +45,37 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         5    -98.8%       -      60%
-70-79      15    -23.6%    -34.9%    47%
+70-79      16    -23.6%    -34.9%    44%
 60-69       8    -41.1%       -      25%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      130     +0.7%    -23.3%     +1.4%    28%
+none      131     +0.8%    -23.3%     +1.4%    27%
 <15%       82    +20.1%     +0.8%     +1.6%    13%
 15-30%      1     +0.4%     +1.9%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      128     +0.4%     -3.5%     +1.5%    27%
+none      129     +0.4%     -3.5%     +1.5%    26%
 <20%       76    +22.3%     +6.8%   +148.9%    14%
 20%+        9    -96.9%    -96.9%       -      22%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      213     +6.0%     -2.3%     +1.6%    22%
-tokens analysed: 190 | helius credits today: 1561/25000
+<20%      214     +6.1%     -2.3%     +1.6%    22%
+tokens analysed: 191 | helius credits today: 1652/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
    -6%     12%   16    31%     -3.6%   -17.0%   -99.8%
    -6%     20%   16    31%     -5.6%   -18.4%   -99.8%
-   -6%     30%   16    31%     -5.6%   -18.4%   -99.8%
+   -6%     30%   16    31%     -5.0%   -18.4%   -99.8%
   -10%     12%   16    31%     -4.8%   -18.4%   -99.8%
   -10%     20%   16    31%     -6.8%   -19.9%   -99.8%
-  -10%     30%   16    31%     -6.8%   -19.9%   -99.8%
+  -10%     30%   16    31%     -6.1%   -19.9%   -99.8%
   -15%     12%   16    31%     -9.9%   -19.9%   -99.8%
   -15%     20%   16    31%    -11.9%   -22.6%   -99.8%
-  -15%     30%   16    31%    -11.9%   -22.6%   -99.8%
+  -15%     30%   16    31%    -11.3%   -22.6%   -99.8%
   -25%     12%   16    31%    -11.7%   -22.8%   -99.8%
   -25%     20%   16    38%    -11.9%   -31.7%   -99.8%
-  -25%     30%   16    38%    -11.9%   -31.7%   -99.8%
+  -25%     30%   16    38%    -11.3%   -31.7%   -99.8%
   best so far: stop -6%, trail from +12% -> avg -3.6% per trade over n=16
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -92,20 +92,21 @@ win rate                         14%           50%             -           29%  
 avg net / trade               -28.6%         -3.3%             -        +29.7%        +41.7%
 expectancy $/trade            $-6.90        $-0.83             -        $+5.57       $+10.29
 max drawdown                   -9.8%         -3.6%          0.0%        -18.5%         -4.3%
-open now                           1             0             0             0             0
+open now                           2             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-11 17:30 UTC
 ================================================================
-equity $452.45 (-9.5%) | cash $427.02 | open 1 | max drawdown -9.8%
+equity $452.45 (-9.5%) | cash $404.40 | open 2 | max drawdown -9.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 7 | win 1/7 (14%) | avg net -28.6% | realized $-48.33 | expectancy $-6.90/trade
 exits: stop 6, trail 1
   (n=7 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 23.4h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 23.5h
+  TRUMPMAS     cost $22.62  now $22.62 (+0.0%)  held 0.0h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
