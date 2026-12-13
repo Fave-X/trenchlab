@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-13 18:11 UTC
+Updated: 2026-12-13 18:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           14683
-passed SCOUT         35
-  killed by SCORE    1
+pools seen           14726
+passed SCOUT         36
+  killed by SCORE    2
   killed by AUDIT    15
 FINAL PASS           19
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    14335
-  liquidity_low                13801
-  few_unique_buyers            13676
-  volume_below_liquidity       10734
-  sells_dominate                4250
-  wash_churn                    3612
-  overheated                    1540
-  missing                        248
-  too_old                        236
+  too_young                    14375
+  liquidity_low                13840
+  few_unique_buyers            13719
+  volume_below_liquidity       10771
+  sells_dominate                4263
+  wash_churn                    3618
+  overheated                    1545
+  missing                        249
+  too_old                        239
   coresight_call                  32
 
-OUTCOMES (median price change from first sighting / first pass; 752 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 756 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   19    +1.6%   -17.7%   -62.3%   -49.6%    53%
-SCOUT PASS, killed later     16    +8.8%    +0.6%   -59.1%      -      69%
-KILLED (tracked)           1671    +1.4%    -2.1%   -62.9%    +1.5%    29%
+SCOUT PASS, killed later     17    +9.0%   +11.6%   -59.1%      -      65%
+KILLED (tracked)           1673    +1.4%    -2.3%   -62.4%    +1.5%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      68    -30.4%       -      22%
+too_young                      68    -59.3%       -      22%
 coresight_call                 31    -40.9%       -      19%
 wash_churn                     14    +17.0%   +111.3%    21%
 overheated                      8    -90.3%       -     100%
@@ -47,20 +47,21 @@ score       n   +4h med  +24h med   rug%
 80+         8    -99.7%       -      62%
 70-79      20    -40.6%    -34.9%    65%
 60-69       7    -47.8%    -64.2%    43%
+<60         1       -         -       0%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      187     +1.0%    -30.1%     -0.1%    33%
-<15%      107    +19.8%     +1.2%     +1.7%    18%
+none      188     +1.0%    -32.2%     -0.1%    33%
+<15%      107    +19.7%     +1.2%     +1.7%    18%
 15-30%      2     +1.4%     +9.4%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      178     +0.5%    -11.3%     +1.3%    33%
-<20%      104    +22.4%     +5.9%   +130.1%    19%
+none      179     +0.5%    -12.4%     +1.3%    33%
+<20%      104    +22.3%     +5.9%   +130.1%    19%
 20%+       14     +1.0%    +14.5%       -      14%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      296     +6.1%     -5.0%     +1.5%    27%
-tokens analysed: 272 | helius credits today: 6857/25000
+<20%      297     +6.1%     -5.3%     +1.5%    27%
+tokens analysed: 273 | helius credits today: 6931/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -182,17 +183,17 @@ last trades:
   deFLOP       $25.24 -> $20.38 (-19.3%)  stop  0.3h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 32, cs_e:bundler_high 8, cs_e:top10_high 1
 
-CORESIGHT ARCHIVE (811 calls archived, 811 measured)
+CORESIGHT ARCHIVE (812 calls archived, 811 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             811   811     1.50x    34%     7%
+all archived             812   811     1.50x    34%     7%
 tier 1                   130   130     1.71x    42%     8%
-tier 2                   443   443     1.46x    31%     6%
+tier 2                   444   443     1.46x    31%     6%
 tier 3                   189   189     1.41x    33%     9%
 tier 5                    49    49     1.67x    39%    10%
 bundler 0%               140   140     1.66x    40%     8%
 bundler >0-20%           164   164     1.42x    30%     5%
-bundler >20%             507   507     1.50x    33%     8%
-smart money 0            181   181     1.58x    38%     9%
+bundler >20%             508   507     1.50x    33%     8%
+smart money 0            182   181     1.58x    38%     9%
 smart money 1-4          257   257     1.43x    29%     5%
 smart money 5+           373   373     1.56x    35%     8%
 
