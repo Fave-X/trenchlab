@@ -1,33 +1,33 @@
 # TrenchLab report
 
-Updated: 2026-12-13 23:11 UTC
+Updated: 2026-12-13 23:16 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           480
+pools seen           526
 passed SCOUT         1
   killed by SCORE    0
   killed by AUDIT    0
 FINAL PASS           1
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers              433
-  too_young                      409
-  liquidity_low                  406
-  volume_below_liquidity         363
-  sells_dominate                 165
-  wash_churn                     104
+  few_unique_buyers              477
+  too_young                      455
+  liquidity_low                  451
+  volume_below_liquidity         400
+  sells_dominate                 178
+  wash_churn                     116
   too_old                         57
-  overheated                      38
+  overheated                      45
   missing                         14
   coresight_call                   2
 
-OUTCOMES (median price change from first sighting / first pass; 6 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 7 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    1   +12.2%   +16.1%      -        -       0%
-KILLED (tracked)             82    -0.2%    +0.1%      -        -       5%
+KILLED (tracked)             85    -0.2%    +0.1%      -        -       5%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -44,30 +44,30 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none        7     -0.6%       -         -       0%
+none       11     +1.3%       -         -       0%
 <15%        3    +12.4%       -         -      33%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none        9     +2.8%       -         -       0%
+none       13     +2.5%       -         -       0%
 <20%        1       -         -         -     100%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       10     +2.8%       -         -      10%
-tokens analysed: 8 | helius credits today: 486/25000
+<20%       14     +2.5%       -         -       7%
+tokens analysed: 9 | helius credits today: 559/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%    1   100%    +11.6%   +11.6%   +11.6%
-   -6%     20%    1   100%    +11.6%   +11.6%   +11.6%
-   -6%     30%    1   100%    +11.6%   +11.6%   +11.6%
-  -10%     12%    1   100%    +11.6%   +11.6%   +11.6%
-  -10%     20%    1   100%    +11.6%   +11.6%   +11.6%
-  -10%     30%    1   100%    +11.6%   +11.6%   +11.6%
-  -15%     12%    1   100%    +11.6%   +11.6%   +11.6%
-  -15%     20%    1   100%    +11.6%   +11.6%   +11.6%
-  -15%     30%    1   100%    +11.6%   +11.6%   +11.6%
-  -25%     12%    1   100%    +11.6%   +11.6%   +11.6%
-  -25%     20%    1   100%    +11.6%   +11.6%   +11.6%
-  -25%     30%    1   100%    +11.6%   +11.6%   +11.6%
-  best so far: stop -6%, trail from +12% -> avg +11.6% per trade over n=1
+   -6%     12%    1   100%    +24.7%   +24.7%   +24.7%
+   -6%     20%    1   100%    +24.7%   +24.7%   +24.7%
+   -6%     30%    1   100%    +24.7%   +24.7%   +24.7%
+  -10%     12%    1   100%    +24.7%   +24.7%   +24.7%
+  -10%     20%    1   100%    +24.7%   +24.7%   +24.7%
+  -10%     30%    1   100%    +24.7%   +24.7%   +24.7%
+  -15%     12%    1   100%    +24.7%   +24.7%   +24.7%
+  -15%     20%    1   100%    +24.7%   +24.7%   +24.7%
+  -15%     30%    1   100%    +24.7%   +24.7%   +24.7%
+  -25%     12%    1   100%    +24.7%   +24.7%   +24.7%
+  -25%     20%    1   100%    +24.7%   +24.7%   +24.7%
+  -25%     30%    1   100%    +24.7%   +24.7%   +24.7%
+  best so far: stop -6%, trail from +12% -> avg +24.7% per trade over n=1
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -76,8 +76,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $503.29       $500.00       $500.00       $494.02       $494.02
-return                         +0.7%         +0.0%         +0.0%         -1.2%         -1.2%
+equity                       $506.61       $500.00       $500.00       $494.02       $494.02
+return                         +1.3%         +0.0%         +0.0%         -1.2%         -1.2%
 closed trades                      0             0             0             1             1
 win rate                           -             -             -            0%            0%
 avg net / trade                    -             -             -        -23.9%        -23.9%
@@ -90,10 +90,10 @@ Judge on expectancy after >=100 trades each, not on win rate or a few days.
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $503.29 (+0.7%) | cash $475.00 | open 1 | max drawdown -0.3%
+equity $506.61 (+1.3%) | cash $475.00 | open 1 | max drawdown -0.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 open:
-  ORDILINK     cost $25.00  now $28.29 (+13.2%)  held 1.2h
+  ORDILINK     cost $25.00  now $31.61 (+26.5%)  held 1.3h
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
