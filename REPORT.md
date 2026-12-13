@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-13 00:22 UTC
+Updated: 2026-12-13 00:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9411
+pools seen           9457
 passed SCOUT         24
   killed by SCORE    0
   killed by AUDIT    11
 FINAL PASS           13
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9146
-  liquidity_low                 8805
-  few_unique_buyers             8782
-  volume_below_liquidity        6937
-  sells_dominate                2757
-  wash_churn                    2315
-  overheated                     960
+  too_young                     9192
+  liquidity_low                 8850
+  few_unique_buyers             8821
+  volume_below_liquidity        6970
+  sells_dominate                2769
+  wash_churn                    2326
+  overheated                     966
   missing                        184
   too_old                        181
   coresight_call                  27
 
-OUTCOMES (median price change from first sighting / first pass; 466 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 467 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   13    +1.6%   -20.1%   -41.1%   -37.8%    38%
 SCOUT PASS, killed later     11    +8.5%   +11.6%   -59.1%      -      64%
-KILLED (tracked)           1026    +0.1%    -4.1%   -60.1%    +1.8%    29%
+KILLED (tracked)           1030    +0.1%    -4.1%   -59.3%    +1.8%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      43     +0.0%       -      14%
+too_young                      44     +0.0%       -      14%
 coresight_call                 26    -65.7%       -      23%
 wash_churn                     10    -31.2%       -      30%
 overheated                      6    -92.1%       -      83%
@@ -51,16 +51,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      120     +0.7%    -23.3%     +2.2%    28%
+none      122     +0.7%    -23.3%     +2.2%    27%
 <15%       72    +20.9%     +0.8%     +1.6%    12%
 15-30%      1     +0.4%     +1.9%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      119     +0.4%     -3.3%     +1.6%    26%
+none      121     +0.4%     -3.3%     +1.6%    26%
 <20%       66    +22.2%     +6.8%       -      14%
 20%+        8    -96.9%    -96.9%       -      25%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      193     +6.9%     -1.7%     +1.6%    22%
-tokens analysed: 171 | helius credits today: 388/25000
+<20%      195     +6.9%     -1.7%     +1.6%    22%
+tokens analysed: 173 | helius credits today: 534/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -105,7 +105,7 @@ closed 5 | win 1/5 (20%) | avg net -31.9% | realized $-38.90 | expectancy $-7.78
 exits: stop 4, trail 1
   (n=5 < 100: noise, not evidence)
 open:
-  QOGE         cost $24.65  now $25.43 (+3.2%)  held 21.0h
+  QOGE         cost $24.65  now $25.43 (+3.2%)  held 21.2h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
@@ -178,18 +178,18 @@ last trades:
   briefed      $26.80 -> $19.05 (-28.9%)  stop  0.2h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 25, cs_e:bundler_high 6, cs_e:top10_high 1
 
-CORESIGHT ARCHIVE (795 calls archived, 793 measured)
+CORESIGHT ARCHIVE (796 calls archived, 793 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             795   793     1.50x    34%     8%
+all archived             796   793     1.50x    34%     8%
 tier 1                   126   125     1.71x    42%     9%
-tier 2                   434   433     1.47x    32%     6%
+tier 2                   435   433     1.47x    32%     6%
 tier 3                   188   188     1.41x    33%     9%
 tier 5                    47    47     1.67x    38%    11%
 bundler 0%               136   135     1.65x    40%     8%
 bundler >0-20%           161   161     1.42x    30%     5%
-bundler >20%             498   497     1.50x    33%     8%
+bundler >20%             499   497     1.50x    33%     8%
 smart money 0            170   169     1.58x    38%     9%
-smart money 1-4          252   251     1.43x    29%     6%
+smart money 1-4          253   251     1.43x    29%     6%
 smart money 5+           373   373     1.56x    35%     8%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
