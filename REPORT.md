@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-13 03:42 UTC
+Updated: 2026-12-13 03:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           10448
+pools seen           10481
 passed SCOUT         29
   killed by SCORE    0
   killed by AUDIT    12
 FINAL PASS           17
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    10163
-  liquidity_low                 9792
-  few_unique_buyers             9738
-  volume_below_liquidity        7674
-  sells_dominate                3024
-  wash_churn                    2572
-  overheated                    1070
+  too_young                    10196
+  liquidity_low                 9824
+  few_unique_buyers             9768
+  volume_below_liquidity        7701
+  sells_dominate                3030
+  wash_churn                    2579
+  overheated                    1077
   missing                        193
   too_old                        191
   coresight_call                  30
 
-OUTCOMES (median price change from first sighting / first pass; 515 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 518 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   17    +1.6%   -25.3%   -47.8%   -34.9%    29%
 SCOUT PASS, killed later     12    +8.2%   -10.5%   -59.1%      -      67%
-KILLED (tracked)           1138    +0.2%    -4.1%   -62.7%    +1.8%    29%
+KILLED (tracked)           1142    +0.2%    -4.1%   -62.3%    +1.8%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -51,32 +51,32 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      134     +0.6%    -23.6%     +1.4%    28%
-<15%       86    +19.3%     +1.0%     +1.6%    13%
+none      134     +0.7%    -23.6%     +1.4%    28%
+<15%       87    +19.3%     +1.0%     +1.6%    13%
 15-30%      1     +0.4%     +1.9%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      132     +0.3%     -3.5%     +1.5%    27%
-<20%       80    +22.0%     +6.8%   +148.9%    14%
+none      132     +0.4%     -3.5%     +1.5%    27%
+<20%       81    +22.0%     +6.8%   +148.9%    14%
 20%+        9    -96.9%    -96.9%       -      22%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      221     +3.4%     -2.3%     +1.6%    22%
-tokens analysed: 198 | helius credits today: 2134/25000
+<20%      222     +3.4%     -2.3%     +1.6%    22%
+tokens analysed: 199 | helius credits today: 2190/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
    -6%     12%   17    29%     -4.0%   -16.0%   -99.8%
    -6%     20%   17    29%     -5.9%   -18.1%   -99.8%
    -6%     30%   17    29%     -5.5%   -18.1%   -99.8%
-  -10%     12%   17    35%     -2.1%   -18.1%   -99.8%
-  -10%     20%   17    35%     -3.9%   -18.7%   -99.8%
-  -10%     30%   17    35%     -3.5%   -18.7%   -99.8%
-  -15%     12%   17    35%     -6.9%   -18.7%   -99.8%
-  -15%     20%   17    35%     -8.8%   -21.0%   -99.8%
-  -15%     30%   17    35%     -8.3%   -21.0%   -99.8%
-  -25%     12%   17    35%     -8.6%   -17.0%   -99.8%
-  -25%     20%   17    41%     -8.8%   -28.7%   -99.8%
-  -25%     30%   17    41%     -8.3%   -28.7%   -99.8%
-  best so far: stop -10%, trail from +12% -> avg -2.1% per trade over n=17
+  -10%     12%   17    35%     -2.6%   -18.1%   -99.8%
+  -10%     20%   17    35%     -4.5%   -18.7%   -99.8%
+  -10%     30%   17    35%     -4.0%   -18.7%   -99.8%
+  -15%     12%   17    35%     -7.5%   -18.7%   -99.8%
+  -15%     20%   17    35%     -9.3%   -21.0%   -99.8%
+  -15%     30%   17    35%     -8.9%   -21.0%   -99.8%
+  -25%     12%   17    35%     -9.2%   -17.0%   -99.8%
+  -25%     20%   17    41%     -9.3%   -28.7%   -99.8%
+  -25%     30%   17    41%     -8.9%   -28.7%   -99.8%
+  best so far: stop -10%, trail from +12% -> avg -2.6% per trade over n=17
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -85,8 +85,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-11 17:30   12-11 17:30   12-11 17:30   12-11 17:30   12-11 17:30
-equity                       $461.14       $488.81       $500.00       $594.65       $530.88
-return                         -7.8%         -2.2%         +0.0%        +18.9%         +6.2%
+equity                       $459.58       $488.81       $500.00       $594.65       $530.88
+return                         -8.1%         -2.2%         +0.0%        +18.9%         +6.2%
 closed trades                      8             9             0            17             3
 win rate                         25%           44%             -           29%           67%
 avg net / trade               -24.6%         -5.0%             -        +29.7%        +41.7%
@@ -99,14 +99,14 @@ Judge on expectancy after >=100 trades each, not on win rate or a few days.
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-11 17:30 UTC
 ================================================================
-equity $461.14 (-7.8%) | cash $407.25 | open 2 | max drawdown -10.3%
+equity $459.58 (-8.1%) | cash $407.25 | open 2 | max drawdown -10.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 8 | win 2/8 (25%) | avg net -24.6% | realized $-47.55 | expectancy $-5.94/trade
 exits: stop 6, trail 1, time 1
   (n=8 < 100: noise, not evidence)
 open:
-  TRUMPMAS     cost $22.62  now $32.40 (+43.2%)  held 0.9h
-  BTC          cost $22.58  now $21.49 (-4.8%)  held 0.2h
+  TRUMPMAS     cost $22.62  now $30.24 (+33.7%)  held 1.0h
+  BTC          cost $22.58  now $22.09 (-2.2%)  held 0.4h
 last trades:
   PUNCH        $25.00 -> $15.46 (-38.2%)  stop  0.3h
   CALYPSO      $24.52 -> $19.65 (-19.9%)  stop  0.2h
