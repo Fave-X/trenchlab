@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-13 19:32 UTC
+Updated: 2026-12-13 19:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           15071
+pools seen           15121
 passed SCOUT         37
   killed by SCORE    1
   killed by AUDIT    16
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    14706
-  liquidity_low                14159
-  few_unique_buyers            14049
-  volume_below_liquidity       11016
-  sells_dominate                4377
-  wash_churn                    3680
-  overheated                    1581
+  too_young                    14755
+  liquidity_low                14206
+  few_unique_buyers            14096
+  volume_below_liquidity       11061
+  sells_dominate                4395
+  wash_churn                    3686
+  overheated                    1583
   missing                        263
   too_old                        249
-  coresight_call                  32
+  coresight_call                  33
 
-OUTCOMES (median price change from first sighting / first pass; 765 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 768 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   20    +0.9%   -17.7%   -62.3%   -49.6%    50%
-SCOUT PASS, killed later     17    +9.0%    +0.6%   -19.5%      -      65%
-KILLED (tracked)           1703    +1.3%    -2.4%   -62.0%    +1.5%    29%
+SCOUT PASS, killed later     17    +9.0%   +11.6%   -19.5%      -      65%
+KILLED (tracked)           1709    +1.4%    -2.5%   -62.0%    +1.5%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      68    -59.3%       -      22%
-coresight_call                 31    -40.9%       -      19%
+coresight_call                 32    -40.9%       -      19%
 wash_churn                     14    +17.0%   +111.3%    21%
 overheated                      8    -90.3%       -     100%
 volume_below_liquidity          7    +11.1%       -      14%
@@ -52,15 +52,15 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      189     +0.9%    -30.1%     -0.1%    33%
-<15%      109    +19.7%     +3.4%     +1.7%    18%
+<15%      110    +19.6%     +2.3%     +1.7%    18%
 15-30%      2     +1.4%     +9.4%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      180     +0.4%    -11.3%     +1.3%    33%
-<20%      106    +22.3%     +6.5%   +130.1%    20%
+<20%      107    +22.2%     +6.3%   +130.1%    20%
 20%+       14     +1.0%    +14.5%       -      14%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      300     +6.0%     -4.6%     +1.5%    27%
-tokens analysed: 276 | helius credits today: 7206/25000
+<20%      301     +6.0%     -4.6%     +1.5%    27%
+tokens analysed: 277 | helius credits today: 7347/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -163,7 +163,7 @@ last trades:
   FUCKOFF      $28.28 -> $26.84 (-5.1%)  trail  0.5h
   JEMO         $28.21 -> $4.35 (-84.6%)  stop  0.2h
   deFLOP       $28.21 -> $22.77 (-19.3%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 24, daily_loss_limit 2
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 25, daily_loss_limit 2
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -180,19 +180,19 @@ last trades:
   Anticipate   $26.42 -> $28.98 (+9.7%)  trail  0.7h
   Uni          $26.54 -> $0.56 (-97.9%)  stop  0.3h
   deFLOP       $25.24 -> $20.38 (-19.3%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 32, cs_e:bundler_high 8, cs_e:unknown:rugcheck_no_report 1, cs_e:top10_high 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 33, cs_e:bundler_high 8, cs_e:unknown:rugcheck_no_report 1, cs_e:top10_high 1
 
-CORESIGHT ARCHIVE (813 calls archived, 812 measured)
+CORESIGHT ARCHIVE (814 calls archived, 812 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             813   812     1.50x    34%     7%
+all archived             814   812     1.50x    34%     7%
 tier 1                   131   130     1.71x    42%     8%
-tier 2                   444   444     1.47x    31%     6%
+tier 2                   445   444     1.47x    31%     6%
 tier 3                   189   189     1.41x    33%     9%
 tier 5                    49    49     1.67x    39%    10%
 bundler 0%               141   140     1.66x    40%     8%
 bundler >0-20%           164   164     1.43x    30%     5%
-bundler >20%             508   508     1.49x    33%     8%
-smart money 0            183   182     1.57x    38%     9%
+bundler >20%             509   508     1.49x    33%     8%
+smart money 0            184   182     1.57x    38%     9%
 smart money 1-4          257   257     1.43x    29%     5%
 smart money 5+           373   373     1.56x    35%     8%
 
