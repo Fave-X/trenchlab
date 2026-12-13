@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-13 12:41 UTC
+Updated: 2026-12-13 12:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           13097
+pools seen           13140
 passed SCOUT         34
   killed by SCORE    0
   killed by AUDIT    15
 FINAL PASS           19
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    12782
-  liquidity_low                12309
-  few_unique_buyers            12199
-  volume_below_liquidity        9551
-  sells_dominate                3818
-  wash_churn                    3269
-  overheated                    1367
+  too_young                    12825
+  liquidity_low                12351
+  few_unique_buyers            12238
+  volume_below_liquidity        9583
+  sells_dominate                3822
+  wash_churn                    3281
+  overheated                    1371
   too_old                        216
   missing                        215
   coresight_call                  31
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 672 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   19    +1.6%   -17.7%   -80.9%   -34.9%    47%
 SCOUT PASS, killed later     15    +8.5%   -10.4%   -98.8%      -      67%
-KILLED (tracked)           1460    +0.8%    -2.3%   -61.9%    +1.5%    29%
+KILLED (tracked)           1465    +0.8%    -2.3%   -62.0%    +1.5%    29%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -163,7 +163,7 @@ last trades:
   throwing     $29.85 -> $24.58 (-17.7%)  stop  0.3h
   Anticipate   $29.59 -> $32.45 (+9.7%)  trail  0.7h
   Uni          $29.73 -> $0.63 (-97.9%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 21, daily_loss_limit 1
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 22, daily_loss_limit 1
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -179,19 +179,19 @@ last trades:
   briefed      $26.80 -> $19.05 (-28.9%)  stop  0.2h
   Anticipate   $26.42 -> $28.98 (+9.7%)  trail  0.7h
   Uni          $26.54 -> $0.56 (-97.9%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 29, cs_e:bundler_high 6, cs_e:top10_high 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 30, cs_e:bundler_high 6, cs_e:top10_high 1
 
-CORESIGHT ARCHIVE (804 calls archived, 804 measured)
+CORESIGHT ARCHIVE (805 calls archived, 804 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             804   804     1.50x    34%     7%
+all archived             805   804     1.50x    34%     7%
 tier 1                   129   129     1.71x    42%     9%
-tier 2                   438   438     1.47x    32%     6%
+tier 2                   439   438     1.47x    32%     6%
 tier 3                   189   189     1.41x    33%     9%
 tier 5                    48    48     1.73x    40%    10%
 bundler 0%               139   139     1.65x    40%     8%
 bundler >0-20%           163   163     1.42x    31%     5%
-bundler >20%             502   502     1.50x    33%     8%
-smart money 0            174   174     1.58x    39%     9%
+bundler >20%             503   502     1.50x    33%     8%
+smart money 0            175   174     1.58x    39%     9%
 smart money 1-4          257   257     1.43x    29%     5%
 smart money 5+           373   373     1.56x    35%     8%
 
