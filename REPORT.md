@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-13 06:42 UTC
+Updated: 2026-12-13 06:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11328
+pools seen           11389
 passed SCOUT         31
   killed by SCORE    0
   killed by AUDIT    13
 FINAL PASS           18
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    11031
-  liquidity_low                10633
-  few_unique_buyers            10548
-  volume_below_liquidity        8302
-  sells_dominate                3323
-  wash_churn                    2807
-  overheated                    1167
+  too_young                    11092
+  liquidity_low                10692
+  few_unique_buyers            10606
+  volume_below_liquidity        8343
+  sells_dominate                3332
+  wash_churn                    2823
+  overheated                    1173
   missing                        202
   too_old                        200
   coresight_call                  31
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 553 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   18    +2.4%   -20.1%   -55.0%   -34.9%    50%
 SCOUT PASS, killed later     13    +8.5%    +0.6%   -98.8%      -      77%
-KILLED (tracked)           1234    +0.3%    -3.4%   -61.1%    +1.8%    30%
+KILLED (tracked)           1240    +0.3%    -3.4%   -61.4%    +1.8%    30%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -184,7 +184,7 @@ CORESIGHT ARCHIVE (802 calls archived, 802 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
 all archived             802   802     1.50x    34%     7%
 tier 1                   128   128     1.70x    41%     9%
-tier 2                   438   438     1.46x    32%     6%
+tier 2                   438   438     1.47x    32%     6%
 tier 3                   188   188     1.41x    33%     9%
 tier 5                    48    48     1.73x    40%    10%
 bundler 0%               138   138     1.62x    40%     8%
