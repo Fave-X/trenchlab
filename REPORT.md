@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-14 10:51 UTC
+Updated: 2026-12-14 10:53 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           4100
+pools seen           4156
 passed SCOUT         7
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           5
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     3944
-  liquidity_low                 3807
-  few_unique_buyers             3795
-  volume_below_liquidity        2971
-  sells_dominate                1251
-  wash_churn                    1036
-  overheated                     428
+  too_young                     4000
+  liquidity_low                 3862
+  few_unique_buyers             3848
+  volume_below_liquidity        3013
+  sells_dominate                1268
+  wash_churn                    1044
+  overheated                     437
   too_old                        116
   missing                         62
   coresight_call                  11
@@ -27,8 +27,8 @@ top kill reasons at first sighting (a pool can have several):
 OUTCOMES (median price change from first sighting / first pass; 194 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    5    -7.4%    +0.0%    -4.9%      -      40%
-SCOUT PASS, killed later      2   +23.1%   +55.8%  +170.0%      -       0%
-KILLED (tracked)            498    +1.1%    -0.3%    -3.1%      -      23%
+SCOUT PASS, killed later      2   +23.1%   +55.8%   +97.5%      -       0%
+KILLED (tracked)            505    +1.1%    -0.3%    -3.1%      -      23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -44,7 +44,7 @@ liquidity_low                   1       -         -       0%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+         2   +170.0%       -       0%
+80+         2    +97.5%       -       0%
 70-79       4    -52.1%       -      50%
 60-69       1    +37.2%       -       0%
 
@@ -56,11 +56,11 @@ none       45     +1.3%     -1.0%       -      20%
 15-30%      1     +4.3%       -         -       0%
 30%+        3+457559.3%    -68.9%       -      67%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       44     +2.7%     -1.0%       -      16%
+none       44     +2.7%     -0.9%       -      16%
 <20%       25    +23.4%    +59.9%       -      16%
 20%+        6     +4.3%  +4164.5%       -      17%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       74     +3.0%     -0.8%       -      16%
+<20%       74     +3.0%     -0.7%       -      16%
 20-40%      1+915184.8%       -         -       0%
 tokens analysed: 68 | helius credits today: 3763/25000
 
