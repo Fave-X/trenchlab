@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-14 11:02 UTC
+Updated: 2026-12-14 11:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           4209
+pools seen           4263
 passed SCOUT         7
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           5
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     4053
-  liquidity_low                 3912
-  few_unique_buyers             3897
-  volume_below_liquidity        3056
-  sells_dominate                1283
-  wash_churn                    1051
-  overheated                     443
-  too_old                        116
-  missing                         62
-  coresight_call                  11
+  too_young                     4105
+  liquidity_low                 3961
+  few_unique_buyers             3948
+  volume_below_liquidity        3096
+  sells_dominate                1298
+  wash_churn                    1065
+  overheated                     450
+  too_old                        117
+  missing                         63
+  coresight_call                  12
 
-OUTCOMES (median price change from first sighting / first pass; 203 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 205 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    5    -7.4%    +0.0%    -6.2%      -      40%
 SCOUT PASS, killed later      2   +23.1%   +55.8%   +97.5%      -       0%
-KILLED (tracked)            513    +1.2%    -0.3%    -5.0%      -      23%
+KILLED (tracked)            520    +1.1%    -0.3%    -5.1%      -      23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      19  +4158.4%       -      11%
-coresight_call                 11     -8.7%       -       0%
+coresight_call                 12     -6.7%       -       0%
 wash_churn                      4  +3785.8%       -       0%
 too_old                         3     -9.2%       -       0%
 volume_below_liquidity          2    +10.4%       -       0%
@@ -112,7 +112,7 @@ last trades:
   Dogeball     $24.76 -> $35.96 (+45.2%)  trail  0.5h
   WEIGHTS      $25.32 -> $30.97 (+22.3%)  trail  2.0h
   SI-01        $25.60 -> $20.56 (-19.7%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 24
+signals skipped by the sizer/risk rules: already_traded_token 25
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -157,7 +157,7 @@ last trades:
   DAUNTLESS    $22.94 -> $17.85 (-22.2%)  stop  0.8h
   FAUCAT       $22.97 -> $29.64 (+29.0%)  trail  3.5h
   BTCSEAL      $23.35 -> $19.50 (-16.5%)  stop  2.5h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 6
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 7
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -171,19 +171,19 @@ exits: stop 2
 last trades:
   DREAMOOR     $25.00 -> $19.02 (-23.9%)  stop  0.2h
   NORMALFIT    $24.70 -> $20.36 (-17.6%)  stop  0.5h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 11, cs_e:bundler_high 4, cs_e:top10_high 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 12, cs_e:bundler_high 4, cs_e:top10_high 1
 
-CORESIGHT ARCHIVE (767 calls archived, 766 measured)
+CORESIGHT ARCHIVE (768 calls archived, 766 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             767   766     1.48x    33%     7%
+all archived             768   766     1.48x    33%     7%
 tier 1                   135   135     1.69x    41%     9%
-tier 2                   420   419     1.44x    29%     5%
+tier 2                   421   419     1.44x    29%     5%
 tier 3                   166   166     1.36x    34%     9%
 tier 5                    46    46     1.87x    43%    13%
 bundler 0%               144   144     1.59x    39%     8%
 bundler >0-20%           150   150     1.42x    31%     5%
-bundler >20%             473   472     1.46x    32%     8%
-smart money 0            194   193     1.55x    37%     9%
+bundler >20%             474   472     1.46x    32%     8%
+smart money 0            195   193     1.55x    37%     9%
 smart money 1-4          239   239     1.41x    28%     5%
 smart money 5+           334   334     1.54x    35%     7%
 
