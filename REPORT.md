@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-14 15:02 UTC
+Updated: 2026-12-14 15:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           5408
+pools seen           5459
 passed SCOUT         7
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           5
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     5213
-  liquidity_low                 5051
-  few_unique_buyers             5048
-  volume_below_liquidity        3988
-  sells_dominate                1625
-  wash_churn                    1358
-  overheated                     570
-  too_old                        149
+  too_young                     5262
+  liquidity_low                 5099
+  few_unique_buyers             5098
+  volume_below_liquidity        4031
+  sells_dominate                1635
+  wash_churn                    1372
+  overheated                     575
+  too_old                        150
   missing                         71
-  coresight_call                  14
+  coresight_call                  15
 
-OUTCOMES (median price change from first sighting / first pass; 277 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 287 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    5    -7.4%    +0.0%    -7.6%      -      40%
 SCOUT PASS, killed later      2   +23.1%   +55.8%   +97.5%      -       0%
-KILLED (tracked)            663    +1.0%    -0.6%    -5.9%      -      24%
+KILLED (tracked)            671    +1.0%    -0.6%    -6.1%      -      25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -51,15 +51,15 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       51     +1.9%     -1.4%       -      20%
+none       51     +1.9%     -1.4%       -      22%
 <15%       34    +18.3%    +18.4%       -       6%
 30%+        3+457559.3%    -66.2%       -     100%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       50     +2.8%     -1.0%       -      16%
+none       50     +2.8%     -1.0%       -      18%
 <20%       33    +20.5%    +10.4%       -      18%
 20%+        5  +4164.5%  +4164.5%       -      20%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       87     +3.4%     -0.9%       -      16%
+<20%       87     +3.4%     -0.9%       -      17%
 20-40%      1+915184.8%+915184.8%       -     100%
 tokens analysed: 81 | helius credits today: 4855/25000
 
@@ -156,7 +156,7 @@ last trades:
   BTCSEAL      $23.35 -> $19.50 (-16.5%)  stop  2.5h
   i will win   $22.73 -> $15.75 (-30.7%)  stop  0.2h
   XTC          $22.38 -> $15.32 (-31.6%)  stop  0.2h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 9
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 10
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -170,20 +170,20 @@ exits: stop 2
 last trades:
   DREAMOOR     $25.00 -> $19.02 (-23.9%)  stop  0.2h
   NORMALFIT    $24.70 -> $20.36 (-17.6%)  stop  0.5h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 15, cs_e:bundler_high 4, cs_e:top10_high 2
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 16, cs_e:bundler_high 4, cs_e:top10_high 2
 
-CORESIGHT ARCHIVE (773 calls archived, 772 measured)
+CORESIGHT ARCHIVE (774 calls archived, 772 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             773   772     1.48x    33%     7%
+all archived             774   772     1.48x    33%     7%
 tier 1                   137   137     1.65x    40%     9%
-tier 2                   424   423     1.44x    30%     5%
+tier 2                   425   423     1.44x    30%     5%
 tier 3                   166   166     1.36x    34%     9%
 tier 5                    46    46     1.87x    43%    13%
 bundler 0%               146   146     1.58x    38%     8%
-bundler >0-20%           152   151     1.42x    31%     5%
+bundler >0-20%           153   151     1.42x    31%     5%
 bundler >20%             475   475     1.45x    32%     8%
 smart money 0            199   198     1.51x    37%    10%
-smart money 1-4          240   240     1.41x    28%     5%
+smart money 1-4          241   240     1.41x    28%     5%
 smart money 5+           334   334     1.56x    35%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
