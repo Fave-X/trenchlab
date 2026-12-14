@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-14 07:42 UTC
+Updated: 2026-12-14 07:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           3153
+pools seen           3209
 passed SCOUT         6
   killed by SCORE    1
   killed by AUDIT    1
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     3022
-  few_unique_buyers             2921
-  liquidity_low                 2909
-  volume_below_liquidity        2323
-  sells_dominate                1003
-  wash_churn                     783
-  overheated                     329
+  too_young                     3078
+  few_unique_buyers             2970
+  liquidity_low                 2963
+  volume_below_liquidity        2354
+  sells_dominate                1017
+  wash_churn                     797
+  overheated                     339
   too_old                        100
   missing                         57
   coresight_call                   8
 
-OUTCOMES (median price change from first sighting / first pass; 126 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 132 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    +2.4%   +16.1%    -4.9%      -      25%
 SCOUT PASS, killed later      2   +16.5%   +36.0%  +121.1%      -       0%
-KILLED (tracked)            370    +0.7%    -0.3%    -2.0%      -      20%
+KILLED (tracked)            377    +0.8%    -0.3%    -1.9%      -      20%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      14       -         -       7%
+too_young                      15       -         -       7%
 coresight_call                  8     -8.7%       -       0%
 too_old                         3     -9.2%       -       0%
 wash_churn                      3  +3785.8%       -       0%
@@ -44,39 +44,39 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         1   +170.0%       -       0%
-70-79       2    -52.1%       -      50%
-60-69       2    +37.2%       -       0%
+70-79       3    -52.1%       -      33%
+60-69       1    +37.2%       -       0%
 <60         1    +72.1%       -       0%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       37     +2.5%     -1.0%       -      11%
-<15%       21    +20.9%    +37.2%       -       5%
+none       38     +2.7%     -1.0%       -      11%
+<15%       21    +22.1%    +37.2%       -       5%
 30%+        2    -66.2%       -         -      50%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       37     +2.8%     -1.0%       -       8%
-<20%       18    +25.7%   +464.6%       -      11%
+none       38     +2.9%     -1.0%       -       8%
+<20%       18    +23.9%   +464.6%       -      11%
 20%+        5  +4164.5%       -         -      20%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       60     +2.9%     -0.5%       -      10%
-tokens analysed: 54 | helius credits today: 2765/25000
+<20%       61     +3.2%     -0.5%       -      10%
+tokens analysed: 55 | helius credits today: 2826/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
    -6%     12%    4    50%     +2.7%    -1.4%   -29.5%
    -6%     20%    4    50%     +2.7%    -1.4%   -29.5%
    -6%     30%    4    25%     -3.6%   -14.1%   -29.5%
-  -10%     12%    4    50%     +5.2%    +3.5%   -29.5%
-  -10%     20%    4    50%     +5.2%    +3.5%   -29.5%
-  -10%     30%    4    25%     -1.2%    -9.3%   -29.5%
-  -15%     12%    4    50%     +5.2%    +3.5%   -29.5%
-  -15%     20%    4    50%     +5.2%    +3.5%   -29.5%
-  -15%     30%    4    50%     +7.3%    +7.8%   -29.5%
-  -25%     12%    4    50%     +5.2%    +3.5%   -29.5%
-  -25%     20%    4    50%     +5.2%    +3.5%   -29.5%
-  -25%     30%    4    50%     +7.3%    +7.8%   -29.5%
-  best so far: stop -15%, trail from +30% -> avg +7.3% per trade over n=4
+  -10%     12%    4    75%     +8.2%    +9.6%   -29.5%
+  -10%     20%    4    75%     +8.2%    +9.6%   -29.5%
+  -10%     30%    4    50%     +1.9%    -3.2%   -29.5%
+  -15%     12%    4    75%     +8.2%    +9.6%   -29.5%
+  -15%     20%    4    75%     +8.2%    +9.6%   -29.5%
+  -15%     30%    4    75%    +10.4%   +13.9%   -29.5%
+  -25%     12%    4    75%     +8.2%    +9.6%   -29.5%
+  -25%     20%    4    75%     +8.2%    +9.6%   -29.5%
+  -25%     30%    4    75%    +10.4%   +13.9%   -29.5%
+  best so far: stop -15%, trail from +30% -> avg +10.4% per trade over n=4
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -85,8 +85,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $506.46       $525.93       $500.00       $461.30       $494.02
-return                         +1.3%         +5.2%         +0.0%         -7.7%         -1.2%
+equity                       $509.60       $525.93       $500.00       $468.20       $494.02
+return                         +1.9%         +5.2%         +0.0%         -6.4%         -1.2%
 closed trades                      3             3             0             7             1
 win rate                         67%           33%             -           14%            0%
 avg net / trade                +8.8%        +34.9%             -        -23.9%        -23.9%
@@ -99,18 +99,18 @@ Judge on expectancy after >=100 trades each, not on win rate or a few days.
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $506.46 (+1.3%) | cash $481.12 | open 1 | max drawdown -2.2%
+equity $509.60 (+1.9%) | cash $481.12 | open 1 | max drawdown -2.2%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 3 | win 2/3 (67%) | avg net +8.8% | realized $+6.44 | expectancy $+2.15/trade
 exits: trail 2, stop 1
   (n=3 < 100: noise, not evidence)
 open:
-  WEIGHTS      cost $25.32  now $25.33 (+0.1%)  held 0.7h
+  WEIGHTS      cost $25.32  now $28.47 (+12.5%)  held 0.9h
 last trades:
   ORDILINK     $25.00 -> $27.45 (+9.8%)  trail  1.3h
   BitDog       $25.12 -> $17.92 (-28.7%)  stop  0.2h
   Dogeball     $24.76 -> $35.96 (+45.2%)  trail  0.5h
-signals skipped by the sizer/risk rules: already_traded_token 13
+signals skipped by the sizer/risk rules: already_traded_token 14
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -141,14 +141,14 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $461.30 (-7.7%) | cash $413.49 | open 2 | max drawdown -8.6%
+equity $468.20 (-6.4%) | cash $413.49 | open 2 | max drawdown -8.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 7 | win 1/7 (14%) | avg net -23.9% | realized $-40.57 | expectancy $-5.80/trade
 exits: stop 6, trail 1
   (n=7 < 100: noise, not evidence)
 open:
-  FAUCAT       cost $22.97  now $25.45 (+10.8%)  held 0.5h
-  BOB          cost $22.97  now $22.37 (-2.6%)  held 0.5h
+  FAUCAT       cost $22.97  now $24.76 (+7.8%)  held 0.7h
+  BOB          cost $22.97  now $29.96 (+30.4%)  held 0.7h
 last trades:
   DREAMOOR     $25.00 -> $19.02 (-23.9%)  stop  0.2h
   GIN          $24.70 -> $8.74 (-64.6%)  stop  0.2h
