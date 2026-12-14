@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-14 01:31 UTC
+Updated: 2026-12-14 01:41 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           1242
+pools seen           1295
 passed SCOUT         2
   killed by SCORE    0
   killed by AUDIT    0
 FINAL PASS           2
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers             1152
-  too_young                     1148
-  liquidity_low                 1121
-  volume_below_liquidity         950
-  sells_dominate                 417
-  wash_churn                     279
-  overheated                     133
+  few_unique_buyers             1205
+  too_young                     1201
+  liquidity_low                 1174
+  volume_below_liquidity         993
+  sells_dominate                 427
+  wash_churn                     286
+  overheated                     135
   too_old                         76
   missing                         25
   coresight_call                   5
@@ -27,7 +27,7 @@ top kill reasons at first sighting (a pool can have several):
 OUTCOMES (median price change from first sighting / first pass; 26 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    2   -43.6%   +16.1%      -        -      50%
-KILLED (tracked)            149    -0.0%    -0.2%      -        -      11%
+KILLED (tracked)            152    -0.0%    -0.2%      -        -      11%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -65,10 +65,10 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     30%    2     0%    -23.4%   -23.4%   -29.5%
   -15%     12%    2    50%    -10.6%   -10.6%   -29.5%
   -15%     20%    2    50%    -10.6%   -10.6%   -29.5%
-  -15%     30%    2     0%    -22.6%   -22.6%   -29.5%
+  -15%     30%    2     0%    -20.0%   -20.0%   -29.5%
   -25%     12%    2    50%    -10.6%   -10.6%   -29.5%
   -25%     20%    2    50%    -10.6%   -10.6%   -29.5%
-  -25%     30%    2     0%    -22.6%   -22.6%   -29.5%
+  -25%     30%    2     0%    -20.0%   -20.0%   -29.5%
   best so far: stop -6%, trail from +12% -> avg -10.6% per trade over n=2
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -146,17 +146,17 @@ last trades:
   DREAMOOR     $25.00 -> $19.02 (-23.9%)  stop  0.2h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 5
 
-CORESIGHT ARCHIVE (755 calls archived, 754 measured)
+CORESIGHT ARCHIVE (755 calls archived, 755 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             755   754     1.48x    33%     7%
-tier 1                   134   133     1.69x    41%     8%
+all archived             755   755     1.48x    33%     7%
+tier 1                   134   134     1.67x    40%     8%
 tier 2                   411   411     1.45x    29%     5%
 tier 3                   164   164     1.36x    34%     9%
 tier 5                    46    46     1.87x    43%    13%
-bundler 0%               143   142     1.59x    39%     8%
+bundler 0%               143   143     1.58x    38%     8%
 bundler >0-20%           147   147     1.42x    31%     5%
 bundler >20%             465   465     1.47x    32%     8%
-smart money 0            189   188     1.57x    37%     9%
+smart money 0            189   189     1.55x    37%     9%
 smart money 1-4          233   233     1.41x    28%     5%
 smart money 5+           333   333     1.56x    35%     8%
 
