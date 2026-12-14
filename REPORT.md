@@ -1,42 +1,42 @@
 # TrenchLab report
 
-Updated: 2026-12-14 21:02 UTC
+Updated: 2026-12-14 21:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           7180
+pools seen           7232
 passed SCOUT         14
   killed by SCORE    1
   killed by AUDIT    5
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     6930
-  few_unique_buyers             6752
-  liquidity_low                 6722
-  volume_below_liquidity        5315
-  sells_dominate                2147
-  wash_churn                    1762
-  overheated                     738
-  too_old                        191
-  missing                        127
+  too_young                     6976
+  few_unique_buyers             6802
+  liquidity_low                 6763
+  volume_below_liquidity        5353
+  sells_dominate                2167
+  wash_churn                    1771
+  overheated                     742
+  too_old                        197
+  missing                        134
   coresight_call                  17
 
-OUTCOMES (median price change from first sighting / first pass; 364 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 367 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    8    -7.7%   -15.5%    -8.0%      -      25%
 SCOUT PASS, killed later      6   +15.4%   +48.1%   +97.5%      -       0%
-KILLED (tracked)            814    +0.9%    -0.7%    -9.2%      -      25%
+KILLED (tracked)            819    +0.9%    -0.7%    -9.2%      -      25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      21  +4158.4%       -      10%
 coresight_call                 16     -3.5%       -       0%
+too_old                         6     -9.2%       -       0%
 wash_churn                      6    +20.1%       -      17%
-too_old                         5     -9.2%       -       0%
 volume_below_liquidity          4    +11.6%       -       0%
 overheated                      2       -         -       0%
 liquidity_low                   2   +106.5%       -      50%
@@ -52,17 +52,17 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       62     +1.2%     -4.9%       -      21%
-<15%       45     +4.3%    +10.4%       -       4%
+none       63     +1.2%     -4.9%       -      22%
+<15%       46     +4.3%    +10.4%       -       4%
 30%+        4     -0.0%    -66.2%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       70     +0.4%     -1.0%       -      16%
-<20%       36    +21.3%    +11.6%       -      17%
+none       72     +0.4%     -1.0%       -      15%
+<20%       36    +21.3%    +11.6%       -      19%
 20%+        5  +4164.5%  +4164.5%       -      20%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      110     +2.5%     -0.7%       -      15%
+<20%      112     +2.5%     -0.7%       -      16%
 20-40%      1+915184.8%+915184.8%       -     100%
-tokens analysed: 97 | helius credits today: 6348/25000
+tokens analysed: 98 | helius credits today: 6401/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -87,13 +87,13 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $497.97       $517.83       $500.00       $440.47       $489.68
-return                         -0.4%         +3.6%         +0.0%        -11.9%         -2.1%
+equity                       $497.97       $515.27       $500.00       $440.47       $489.68
+return                         -0.4%         +3.1%         +0.0%        -11.9%         -2.1%
 closed trades                      8             5             0            14             2
 win rate                         38%           20%             -           21%            0%
 avg net / trade                -0.9%        +13.4%             -        -17.9%        -20.7%
 expectancy $/trade            $-0.25        $+3.22             -        $-4.25        $-5.16
-max drawdown                   -3.8%         -4.1%          0.0%        -24.0%        -20.5%
+max drawdown                   -3.8%         -4.6%          0.0%        -24.0%        -20.5%
 open now                           0             1             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
@@ -121,20 +121,20 @@ signals skipped by the sizer/risk rules: already_traded_token 54
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $517.83 (+3.6%) | cash $490.12 | open 1 | max drawdown -4.1%
+equity $515.27 (+3.1%) | cash $490.12 | open 1 | max drawdown -4.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 5 | win 1/5 (20%) | avg net +13.4% | realized $+16.11 | expectancy $+3.22/trade
 exits: stop 3, trail 2
   (n=5 < 100: noise, not evidence)
 open:
-  WEIGHTS      cost $25.99  now $27.71 (+6.6%)  held 0.5h
+  WEIGHTS      cost $25.99  now $25.15 (-3.2%)  held 0.7h
 last trades:
   SI-01        $25.00 -> $55.38 (+121.5%)  trail  0.8h
   Dogeball     $26.54 -> $25.70 (-3.2%)  trail  0.7h
   ORDILINK     $26.52 -> $22.90 (-13.6%)  stop  2.0h
   BDOG         $26.30 -> $20.24 (-23.0%)  stop  0.7h
   BEIGHTS      $25.99 -> $22.23 (-14.5%)  stop  0.3h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 13, setup_rejected:sellers_dominate_now 6, setup_rejected:dumping_now 4, max_open_positions 3
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 13, setup_rejected:sellers_dominate_now 6, setup_rejected:dumping_now 4, max_open_positions 3, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
