@@ -1,26 +1,26 @@
 # TrenchLab report
 
-Updated: 2026-12-14 13:02 UTC
+Updated: 2026-12-14 13:11 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           4844
+pools seen           4914
 passed SCOUT         7
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           5
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     4674
-  liquidity_low                 4517
-  few_unique_buyers             4499
-  volume_below_liquidity        3540
-  sells_dominate                1456
-  wash_churn                    1239
-  overheated                     514
-  too_old                        127
+  too_young                     4727
+  liquidity_low                 4576
+  few_unique_buyers             4568
+  volume_below_liquidity        3600
+  sells_dominate                1480
+  wash_churn                    1248
+  overheated                     520
+  too_old                        144
   missing                         66
   coresight_call                  12
 
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 247 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    5    -7.4%    +0.0%    -6.2%      -      40%
 SCOUT PASS, killed later      2   +23.1%   +55.8%   +97.5%      -       0%
-KILLED (tracked)            591    +1.1%    -0.5%    -5.9%      -      25%
+KILLED (tracked)            609    +1.1%    -0.5%    -5.9%      -      24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -112,7 +112,7 @@ last trades:
   Dogeball     $24.76 -> $35.96 (+45.2%)  trail  0.5h
   WEIGHTS      $25.32 -> $30.97 (+22.3%)  trail  2.0h
   SI-01        $25.60 -> $20.56 (-19.7%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 28
+signals skipped by the sizer/risk rules: already_traded_token 29
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
