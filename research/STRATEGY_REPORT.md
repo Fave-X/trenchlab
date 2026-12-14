@@ -1,0 +1,78 @@
+# TrenchLab Strategy Lab — Walk-Forward Audit
+
+Generated from live `trenchlab.db` (777 CoreSight calls) and `backup-Thu.db` (39,798 Solana pools).
+All trade simulations deduct **4.0% round-trip slippage/fees** on **$25/trade**.
+
+## 1. CoreSight 777-Call Factor Audit (60% Train n=466 / 40% Out-of-Sample Test n=311)
+
+| Filter Rule | Train n | Train Med Peak | Train >=2x | Test n | Test Med Peak | Test >=2x | Test >=5x |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `ALL_CALLS` | 466 | 1.51x | 35.2% | 311 | 1.38x | 29.6% | 8.4% |
+| `TIER_1` | 71 | 1.84x | 46.5% | 66 | 1.4x | 33.3% | 9.1% |
+| `TIER_2` | 246 | 1.47x | 30.1% | 182 | 1.38x | 28.0% | 7.1% |
+| `TIER_3` | 126 | 1.41x | 38.1% | 40 | 1.33x | 20.0% | 10.0% |
+| `TIER_5` | 23 | 1.89x | 39.1% | 23 | 1.85x | 47.8% | 13.0% |
+| `BUNDLER_0` | 76 | 1.78x | 43.4% | 70 | 1.4x | 32.9% | 8.6% |
+| `BUNDLER_LE_15` | 66 | 1.49x | 31.8% | 43 | 1.43x | 32.6% | 4.7% |
+| `RUG_0` | 464 | 1.51x | 35.3% | 311 | 1.38x | 29.6% | 8.4% |
+| `TOP10_LE_25` | 260 | 1.48x | 33.8% | 166 | 1.33x | 25.9% | 7.2% |
+| `SMART_5_PLUS` | 242 | 1.57x | 36.8% | 92 | 1.52x | 29.3% | 8.7% |
+| `LIQ_GE_20K` | 26 | 1.63x | 30.8% | 14 | 1.07x | 21.4% | 7.1% |
+| `RULE_E_CURRENT` | 66 | 1.49x | 33.3% | 38 | 1.32x | 23.7% | 7.9% |
+| `T1_OR_T5_CLEAN` | 26 | 1.52x | 30.8% | 23 | 1.21x | 17.4% | 8.7% |
+| `CLEAN_HIGH_LIQ` | 6 | 1.49x | 16.7% | 2 | 1.39x | 0.0% | 0.0% |
+| `ALPHA_GE_60_CLEAN` | 40 | 1.44x | 30.0% | 6 | 1.46x | 33.3% | 16.7% |
+
+## 2. CoreSight Real Historical 5m Candle Backtest (Out-of-Sample, 4% Round-Trip Cost)
+
+| Filter | Entry Delay | Exit Rule | Trades | Win % | Avg Net % | Med Net % | Expectancy / $25 |
+|---|---|---|---:|---:|---:|---:|---:|
+| `ALL_LIQ10K` | 15m_Starter | `S-15_T+30/10` | 2 | 0.0% | -12.08% | -12.08% | $-3.02 |
+| `ALL_LIQ10K` | 15m_Starter | `S-25_T+50/15` | 2 | 0.0% | -16.88% | -16.88% | $-4.22 |
+| `ALL_LIQ10K` | 15m_Starter | `S-25_TP2x` | 2 | 0.0% | -16.88% | -16.88% | $-4.22 |
+| `ALL_LIQ10K` | 15m_Starter | `S-35_T+40/15` | 2 | 0.0% | -21.68% | -21.68% | $-5.42 |
+| `ALL_LIQ10K` | 1m_Pro | `S-15_T+30/10` | 2 | 0.0% | -12.36% | -12.36% | $-3.09 |
+| `ALL_LIQ10K` | 1m_Pro | `S-25_T+50/15` | 2 | 0.0% | -17.16% | -17.16% | $-4.29 |
+| `ALL_LIQ10K` | 1m_Pro | `S-25_TP2x` | 2 | 0.0% | -17.16% | -17.16% | $-4.29 |
+| `ALL_LIQ10K` | 1m_Pro | `S-35_T+40/15` | 2 | 0.0% | -21.96% | -21.96% | $-5.49 |
+| `RULE_E_CURRENT` | 15m_Starter | `S-15_T+30/10` | 1 | 0.0% | -5.76% | -5.76% | $-1.44 |
+| `RULE_E_CURRENT` | 15m_Starter | `S-25_T+50/15` | 1 | 0.0% | -5.76% | -5.76% | $-1.44 |
+| `RULE_E_CURRENT` | 15m_Starter | `S-25_TP2x` | 1 | 0.0% | -5.76% | -5.76% | $-1.44 |
+| `RULE_E_CURRENT` | 15m_Starter | `S-35_T+40/15` | 1 | 0.0% | -5.76% | -5.76% | $-1.44 |
+| `RULE_E_CURRENT` | 1m_Pro | `S-15_T+30/10` | 1 | 0.0% | -6.33% | -6.33% | $-1.58 |
+| `RULE_E_CURRENT` | 1m_Pro | `S-25_T+50/15` | 1 | 0.0% | -6.33% | -6.33% | $-1.58 |
+| `RULE_E_CURRENT` | 1m_Pro | `S-25_TP2x` | 1 | 0.0% | -6.33% | -6.33% | $-1.58 |
+| `RULE_E_CURRENT` | 1m_Pro | `S-35_T+40/15` | 1 | 0.0% | -6.33% | -6.33% | $-1.58 |
+| `CLEAN_HIGH_LIQ` | 15m_Starter | `S-15_T+30/10` | 0 | 0.0% | +0.00% | +0.00% | $+0.00 |
+| `CLEAN_HIGH_LIQ` | 15m_Starter | `S-25_T+50/15` | 0 | 0.0% | +0.00% | +0.00% | $+0.00 |
+| `CLEAN_HIGH_LIQ` | 15m_Starter | `S-25_TP2x` | 0 | 0.0% | +0.00% | +0.00% | $+0.00 |
+| `CLEAN_HIGH_LIQ` | 15m_Starter | `S-35_T+40/15` | 0 | 0.0% | +0.00% | +0.00% | $+0.00 |
+| `CLEAN_HIGH_LIQ` | 1m_Pro | `S-15_T+30/10` | 0 | 0.0% | +0.00% | +0.00% | $+0.00 |
+| `CLEAN_HIGH_LIQ` | 1m_Pro | `S-25_T+50/15` | 0 | 0.0% | +0.00% | +0.00% | $+0.00 |
+| `CLEAN_HIGH_LIQ` | 1m_Pro | `S-25_TP2x` | 0 | 0.0% | +0.00% | +0.00% | $+0.00 |
+| `CLEAN_HIGH_LIQ` | 1m_Pro | `S-35_T+40/15` | 0 | 0.0% | +0.00% | +0.00% | $+0.00 |
+| `T1_OR_T5_CLEAN` | 15m_Starter | `S-15_T+30/10` | 1 | 0.0% | -5.76% | -5.76% | $-1.44 |
+| `T1_OR_T5_CLEAN` | 15m_Starter | `S-25_T+50/15` | 1 | 0.0% | -5.76% | -5.76% | $-1.44 |
+| `T1_OR_T5_CLEAN` | 15m_Starter | `S-25_TP2x` | 1 | 0.0% | -5.76% | -5.76% | $-1.44 |
+| `T1_OR_T5_CLEAN` | 15m_Starter | `S-35_T+40/15` | 1 | 0.0% | -5.76% | -5.76% | $-1.44 |
+| `T1_OR_T5_CLEAN` | 1m_Pro | `S-15_T+30/10` | 1 | 0.0% | -6.33% | -6.33% | $-1.58 |
+| `T1_OR_T5_CLEAN` | 1m_Pro | `S-25_T+50/15` | 1 | 0.0% | -6.33% | -6.33% | $-1.58 |
+| `T1_OR_T5_CLEAN` | 1m_Pro | `S-25_TP2x` | 1 | 0.0% | -6.33% | -6.33% | $-1.58 |
+| `T1_OR_T5_CLEAN` | 1m_Pro | `S-35_T+40/15` | 1 | 0.0% | -6.33% | -6.33% | $-1.58 |
+
+## 3. On-Chain Pool Scanner Formats (60% Train n=23878 / 40% Out-of-Sample Test n=15920)
+
+| Format | Exit Rule | Train n | Train Win% | Train Exp | Test n | Test Win% | Test Avg% | Test Exp / $25 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| `ALL_TRACKED_BASELINE` | `S-10_T+20/10` | 2196 | 48.0% | $+15.55 | 1175 | 43.1% | +60.97% | $+15.24 |
+| `ALL_TRACKED_BASELINE` | `S-15_T+30/10` | 2193 | 48.2% | $+15.65 | 1172 | 43.5% | +61.39% | $+15.35 |
+| `ALL_TRACKED_BASELINE` | `S-25_T+50/15` | 2186 | 48.5% | $+15.70 | 1156 | 43.9% | +64.38% | $+16.10 |
+| `EARLY_HIGH_BUYERS_CLEAN` | `S-10_T+20/10` | 7 | 85.7% | $+2.18 | 3 | 33.3% | -21.71% | $-5.43 |
+| `EARLY_HIGH_BUYERS_CLEAN` | `S-15_T+30/10` | 7 | 85.7% | $+2.18 | 3 | 0.0% | -30.02% | $-7.51 |
+| `EARLY_HIGH_BUYERS_CLEAN` | `S-25_T+50/15` | 7 | 100.0% | $+6.32 | 3 | 33.3% | +0.24% | $+0.06 |
+| `VELOCITY_BREAKOUT` | `S-10_T+20/10` | 230 | 71.3% | $+25.71 | 125 | 65.6% | +128.48% | $+32.12 |
+| `VELOCITY_BREAKOUT` | `S-15_T+30/10` | 230 | 72.2% | $+26.48 | 125 | 66.4% | +128.75% | $+32.19 |
+| `VELOCITY_BREAKOUT` | `S-25_T+50/15` | 229 | 73.4% | $+26.69 | 124 | 69.4% | +133.50% | $+33.37 |
+| `BROAD_RETAIL_ZERO_CABAL` | `S-10_T+20/10` | 0 | 0.0% | $+0.00 | 0 | 0.0% | +0.00% | $+0.00 |
+| `BROAD_RETAIL_ZERO_CABAL` | `S-15_T+30/10` | 0 | 0.0% | $+0.00 | 0 | 0.0% | +0.00% | $+0.00 |
+| `BROAD_RETAIL_ZERO_CABAL` | `S-25_T+50/15` | 0 | 0.0% | $+0.00 | 0 | 0.0% | +0.00% | $+0.00 |

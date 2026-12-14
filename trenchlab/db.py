@@ -161,6 +161,25 @@ CREATE TABLE IF NOT EXISTS coresight_calls (
     first_ingested_ts REAL,
     raw_json          TEXT
 );
+CREATE TABLE IF NOT EXISTS bot_orders (
+    id                INTEGER PRIMARY KEY AUTOINCREMENT,
+    ts                REAL,
+    mint              TEXT,
+    symbol            TEXT,
+    side              TEXT,
+    mode              TEXT,
+    status            TEXT,
+    strategy          TEXT,
+    amount_sol        REAL,
+    est_out_tokens    REAL,
+    price_impact_pct  REAL,
+    stop_pct          REAL,
+    trail_activate_pct REAL,
+    trail_distance_pct REAL,
+    reason            TEXT,
+    tx_sig            TEXT
+);
+CREATE INDEX IF NOT EXISTS bot_orders_mint ON bot_orders(mint, ts);
 """
 
 

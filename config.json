@@ -213,5 +213,26 @@
     "max_bundler_rate": 20,
     "max_rug_ratio": 10,
     "max_top10_rate": 30
+  },
+  "bot": {
+    "enabled": true,
+    "dry_run": true,
+    "live_trading": false,
+    "trade_sol": 0.1,
+    "max_open_positions": 3,
+    "max_daily_loss_sol": 0.5,
+    "max_price_impact_pct": 3.5,
+    "slippage_bps": 300,
+    "max_signal_age_min": 35,
+    "allowed_tiers": [1, 3, 5],
+    "min_liquidity_usd": 15000,
+    "max_bundler_rate": 15,
+    "max_rug_ratio": 5,
+    "max_top10_rate": 28,
+    "min_smart_money": 0,
+    "stop_pct": -25,
+    "trail_activate_pct": 50,
+    "trail_distance_pct": 15,
+    "max_hold_hours": 12
   }
 }

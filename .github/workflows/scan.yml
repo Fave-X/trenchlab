@@ -32,9 +32,32 @@ jobs:
 
       - name: Restore database from the 'data' release
         run: |
-          gh release view data >/dev/null 2>&1 || gh release create data --title "TrenchLab data" \
-            --notes "Rolling database store. trenchlab.db.gz is overwritten every run. Not a software release."
-          if gh release download data -p trenchlab.db.gz --clobber; then gunzip -f trenchlab.db.gz; fi
+          if ! gh release view data >/dev/null 2>&1; then
+            gh release create data --title "TrenchLab data" \
+              --notes "Rolling database store. trenchlab.db.gz is overwritten every run. Not a software release."
+          fi
+          assets=$(gh release view data --json assets --jq '.assets[].name') || {
+            echo "::error::Failed to inspect 'data' release assets - refusing to start a fresh DB"
+            exit 1
+          }
+          if echo "$assets" | grep -qx 'trenchlab.db.gz'; then
+            ok=0
+            for attempt in 1 2 3; do
+              if gh release download data -p trenchlab.db.gz --clobber; then
+                ok=1
+                break
+              fi
+              echo "download attempt $attempt failed; retrying in 5s..."
+              sleep 5
+            done
+            if [ "$ok" -ne 1 ]; then
+              echo "::error::Failed to download existing trenchlab.db.gz after 3 attempts - refusing to start a fresh DB"
+              exit 1
+            fi
+            gunzip -f trenchlab.db.gz
+          else
+            echo "no database yet on 'data' release - starting fresh"
+          fi
           ls -la trenchlab.db 2>/dev/null || echo "no database yet - starting fresh"
           # refuse to run on a damaged database (a damaged one must never be scanned or saved again)
           if [ -f trenchlab.db ]; then

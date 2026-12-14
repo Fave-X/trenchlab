@@ -67,7 +67,7 @@ def print_table(rows, show_all=False, now=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="trenchlab")
-    ap.add_argument("cmd", choices=["scan", "run", "report", "probe", "coresight-probe", "wallets", "wallets2", "alive", "compact"])
+    ap.add_argument("cmd", choices=["scan", "run", "report", "probe", "coresight-probe", "wallets", "wallets2", "alive", "compact", "bot"])
     ap.add_argument("mint", nargs="?")
     ap.add_argument("--config", default="config.json")
     ap.add_argument("--db", default="trenchlab.db")
@@ -165,6 +165,13 @@ def main(argv=None):
         return 0
     if args.cmd == "report":
         print(build_report(db, cfg, time.time()))
+        return 0
+    if args.cmd == "bot":
+        from . import bot
+        res = bot.run_bot_cycle(db, cfg, notifier=telegram)
+        print(f"[bot] evaluated {len(res)} candidates")
+        for item in res:
+            print(f"  {item.get('status'):<11} {item.get('symbol') or item.get('mint','')[:8]:<12} {item.get('reason','')}")
         return 0
 
     auditor = Auditor(cfg)
