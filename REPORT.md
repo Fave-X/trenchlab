@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-14 04:21 UTC
+Updated: 2026-12-14 04:31 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           2110
+pools seen           2155
 passed SCOUT         4
   killed by SCORE    1
   killed by AUDIT    0
 FINAL PASS           3
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     1999
-  few_unique_buyers             1978
-  liquidity_low                 1931
-  volume_below_liquidity        1574
-  sells_dominate                 672
-  wash_churn                     493
-  overheated                     219
-  too_old                         89
+  too_young                     2042
+  few_unique_buyers             2020
+  liquidity_low                 1974
+  volume_below_liquidity        1607
+  sells_dominate                 683
+  wash_churn                     506
+  overheated                     222
+  too_old                         90
   missing                         46
   coresight_call                   6
 
-OUTCOMES (median price change from first sighting / first pass; 63 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 65 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    3   +12.2%   +16.1%   +37.2%      -      33%
 SCOUT PASS, killed later      1    +2.8%   +10.2%   +72.1%      -       0%
-KILLED (tracked)            241    +0.3%    -0.3%    -1.0%      -      17%
+KILLED (tracked)            244    +0.3%    -0.2%    -1.0%      -      17%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -36,7 +36,7 @@ rule                            n   +4h med  +24h med   rug%
 coresight_call                  6     -5.1%       -       0%
 too_young                       4       -         -       0%
 too_old                         3    -26.0%       -       0%
-wash_churn                      2  +3785.8%       -       0%
+wash_churn                      3  +3785.8%       -       0%
 volume_below_liquidity          1       -         -       0%
 
 SCORE CHECK: scout passers by score (higher buckets should do better;
@@ -49,15 +49,15 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       26     +1.3%     -1.0%       -       8%
+none       29     +1.3%     -1.0%       -       7%
 <15%       10    +16.1%    +28.6%       -      10%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       26     +1.9%     -0.7%       -       8%
+none       29     +1.9%     -0.7%       -       7%
 <20%        9    +27.4%  +4699.8%       -      11%
 20%+        1       -         -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       36     +2.7%     -0.7%       -       8%
-tokens analysed: 30 | helius credits today: 1188/25000
+<20%       39     +2.7%     -0.7%       -       8%
+tokens analysed: 33 | helius credits today: 1342/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -105,7 +105,7 @@ last trades:
   ORDILINK     $25.00 -> $27.45 (+9.8%)  trail  1.3h
   BitDog       $25.12 -> $17.92 (-28.7%)  stop  0.2h
   Dogeball     $24.76 -> $35.96 (+45.2%)  trail  0.5h
-signals skipped by the sizer/risk rules: already_traded_token 2
+signals skipped by the sizer/risk rules: already_traded_token 3
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
