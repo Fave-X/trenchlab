@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-14 19:11 UTC
+Updated: 2026-12-14 19:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           6676
-passed SCOUT         13
+pools seen           6732
+passed SCOUT         14
   killed by SCORE    1
-  killed by AUDIT    4
+  killed by AUDIT    5
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     6434
-  few_unique_buyers             6268
-  liquidity_low                 6258
-  volume_below_liquidity        4927
-  sells_dominate                2004
-  wash_churn                    1643
-  overheated                     688
-  too_old                        183
-  missing                         99
+  too_young                     6489
+  few_unique_buyers             6321
+  liquidity_low                 6312
+  volume_below_liquidity        4969
+  sells_dominate                2024
+  wash_churn                    1657
+  overheated                     696
+  too_old                        184
+  missing                        100
   coresight_call                  17
 
-OUTCOMES (median price change from first sighting / first pass; 340 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 344 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    8    -7.7%    -3.8%    -7.6%      -      25%
-SCOUT PASS, killed later      5   +14.8%   +21.2%   +97.5%      -       0%
-KILLED (tracked)            780    +1.0%    -0.6%    -7.0%      -      24%
+SCOUT PASS, killed later      6   +15.4%   +49.8%   +97.5%      -       0%
+KILLED (tracked)            781    +0.9%    -0.7%    -7.0%      -      24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -36,7 +36,7 @@ rule                            n   +4h med  +24h med   rug%
 too_young                      21  +4158.4%       -      10%
 coresight_call                 16     -3.5%       -       0%
 wash_churn                      6    +20.1%       -       0%
-too_old                         4     -9.2%       -       0%
+too_old                         5     -9.2%       -       0%
 volume_below_liquidity          4    +11.6%       -       0%
 overheated                      2       -         -       0%
 liquidity_low                   2   +106.5%       -       0%
@@ -46,23 +46,23 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         3    +97.5%       -       0%
 70-79       6     -8.0%       -      33%
-60-69       3    +37.2%       -       0%
+60-69       4    +37.2%       -       0%
 <60         1       -         -       0%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       58     +1.2%     -3.1%       -      21%
-<15%       36    +18.3%    +14.2%       -       6%
+none       59     +1.3%     -3.1%       -      20%
+<15%       38    +16.1%    +13.5%       -       5%
 30%+        4+457559.3%    -66.2%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       58     +1.9%     -1.1%       -      17%
+none       61     +1.9%     -1.0%       -      16%
 <20%       35    +21.3%    +10.4%       -      17%
 20%+        5  +4164.5%  +4164.5%       -      20%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       97     +3.1%     -0.8%       -      16%
+<20%      100     +3.1%     -0.7%       -      16%
 20-40%      1+915184.8%+915184.8%       -     100%
-tokens analysed: 91 | helius credits today: 5788/25000
+tokens analysed: 93 | helius credits today: 5931/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -75,9 +75,9 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     12%    8    38%     -2.2%   -12.0%   -29.5%
   -15%     20%    8    50%     +0.9%    -5.9%   -29.5%
   -15%     30%    8    50%     +2.0%    -1.6%   -29.5%
-  -25%     12%    8    38%     -4.5%    -9.1%   -45.5%
-  -25%     20%    8    50%     -1.4%    -3.0%   -45.5%
-  -25%     30%    8    50%     -0.4%    +1.3%   -45.5%
+  -25%     12%    8    38%     -6.9%    -9.0%   -45.5%
+  -25%     20%    8    50%     -3.8%    -2.9%   -45.5%
+  -25%     30%    8    50%     -2.7%    +1.4%   -45.5%
   best so far: stop -15%, trail from +30% -> avg +2.0% per trade over n=8
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -115,7 +115,7 @@ last trades:
   BDOG         $25.35 -> $21.84 (-13.8%)  stop  0.3h
   BEIGHTS      $25.18 -> $22.26 (-11.6%)  stop  0.2h
   ORDYNALS     $25.18 -> $22.53 (-10.5%)  stop  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 48
+signals skipped by the sizer/risk rules: already_traded_token 49
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
