@@ -1,33 +1,33 @@
 # TrenchLab report
 
-Updated: 2026-12-13 23:51 UTC
+Updated: 2026-12-14 00:01 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           728
+pools seen           789
 passed SCOUT         1
   killed by SCORE    0
   killed by AUDIT    0
 FINAL PASS           1
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers              668
-  too_young                      652
-  liquidity_low                  643
-  volume_below_liquidity         559
-  sells_dominate                 243
-  wash_churn                     162
-  overheated                      71
-  too_old                         62
+  few_unique_buyers              724
+  too_young                      709
+  liquidity_low                  699
+  volume_below_liquidity         606
+  sells_dominate                 261
+  wash_churn                     181
+  overheated                      80
+  too_old                         66
   missing                         18
   coresight_call                   2
 
 OUTCOMES (median price change from first sighting / first pass; 12 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    1   +12.2%   +16.1%      -        -       0%
-KILLED (tracked)             97    -0.1%    +0.1%      -        -       6%
+KILLED (tracked)            107    -0.1%    +0.1%      -        -       6%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -51,22 +51,22 @@ none       15     +2.5%       -         -       0%
 <20%        1    -99.1%       -         -     100%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%       16     +1.9%       -         -       6%
-tokens analysed: 10 | helius credits today: 581/25000
+tokens analysed: 10 | helius credits today: 0/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
    -6%     12%    1   100%     +8.3%    +8.3%    +8.3%
    -6%     20%    1   100%     +8.3%    +8.3%    +8.3%
-   -6%     30%    1   100%     +6.7%    +6.7%    +6.7%
+   -6%     30%    1   100%     +1.7%    +1.7%    +1.7%
   -10%     12%    1   100%     +8.3%    +8.3%    +8.3%
   -10%     20%    1   100%     +8.3%    +8.3%    +8.3%
-  -10%     30%    1   100%     +6.7%    +6.7%    +6.7%
+  -10%     30%    1   100%     +1.7%    +1.7%    +1.7%
   -15%     12%    1   100%     +8.3%    +8.3%    +8.3%
   -15%     20%    1   100%     +8.3%    +8.3%    +8.3%
-  -15%     30%    1   100%     +6.7%    +6.7%    +6.7%
+  -15%     30%    1   100%     +1.7%    +1.7%    +1.7%
   -25%     12%    1   100%     +8.3%    +8.3%    +8.3%
   -25%     20%    1   100%     +8.3%    +8.3%    +8.3%
-  -25%     30%    1   100%     +6.7%    +6.7%    +6.7%
+  -25%     30%    1   100%     +1.7%    +1.7%    +1.7%
   best so far: stop -6%, trail from +12% -> avg +8.3% per trade over n=1
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -104,6 +104,7 @@ PAPER BOOK B: pullback (safety-first, buy the dip)
 ================================================================
 equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
+signals skipped by the sizer/risk rules: setup_rejected:dumping_now 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
