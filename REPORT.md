@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-14 05:42 UTC
+Updated: 2026-12-14 05:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           2517
+pools seen           2571
 passed SCOUT         5
   killed by SCORE    1
   killed by AUDIT    1
 FINAL PASS           3
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     2398
-  few_unique_buyers             2346
-  liquidity_low                 2312
-  volume_below_liquidity        1875
-  sells_dominate                 802
-  wash_churn                     627
-  overheated                     268
-  too_old                         94
+  too_young                     2451
+  few_unique_buyers             2397
+  liquidity_low                 2364
+  volume_below_liquidity        1918
+  sells_dominate                 819
+  wash_churn                     645
+  overheated                     276
+  too_old                         95
   missing                         51
   coresight_call                   6
 
-OUTCOMES (median price change from first sighting / first pass; 86 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 92 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    3   +12.2%   +16.1%   -31.1%      -      33%
 SCOUT PASS, killed later      2   +16.5%   +36.0%   +72.1%      -       0%
-KILLED (tracked)            290    +0.4%    -0.3%    -1.0%      -      18%
+KILLED (tracked)            295    +0.4%    -0.3%    -1.0%      -      18%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -84,14 +84,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $506.44       $530.79       $500.00       $464.65       $494.02
-return                         +1.3%         +6.2%         +0.0%         -7.1%         -1.2%
+equity                       $506.44       $534.20       $500.00       $464.82       $494.02
+return                         +1.3%         +6.8%         +0.0%         -7.0%         -1.2%
 closed trades                      3             1             0             6             1
 win rate                         67%          100%             -           17%            0%
 avg net / trade                +8.8%       +121.5%             -        -23.4%        -23.9%
 expectancy $/trade            $+2.15       $+30.38             -        $-5.72        $-5.98
 max drawdown                   -2.2%         -1.8%          0.0%         -8.6%         -1.2%
-open now                           0             1             0             1             0
+open now                           0             2             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -107,19 +107,20 @@ last trades:
   ORDILINK     $25.00 -> $27.45 (+9.8%)  trail  1.3h
   BitDog       $25.12 -> $17.92 (-28.7%)  stop  0.2h
   Dogeball     $24.76 -> $35.96 (+45.2%)  trail  0.5h
-signals skipped by the sizer/risk rules: already_traded_token 5
+signals skipped by the sizer/risk rules: already_traded_token 6
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $530.79 (+6.2%) | cash $503.86 | open 1 | max drawdown -1.8%
+equity $534.20 (+6.8%) | cash $477.32 | open 2 | max drawdown -1.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 1 | win 1/1 (100%) | avg net +121.5% | realized $+30.38 | expectancy $+30.38/trade
 exits: trail 1
   (n=1 < 100: noise, not evidence)
 open:
-  ORDILINK     cost $26.52  now $26.93 (+1.6%)  held 0.7h
+  ORDILINK     cost $26.52  now $30.34 (+14.4%)  held 0.9h
+  Dogeball     cost $26.54  now $26.54 (+0.0%)  held 0.0h
 last trades:
   SI-01        $25.00 -> $55.38 (+121.5%)  trail  0.8h
 signals skipped by the sizer/risk rules: setup_rejected:dumping_now 3, setup_rejected:lp_not_locked 1
@@ -138,13 +139,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $464.65 (-7.1%) | cash $442.40 | open 1 | max drawdown -8.6%
+equity $464.82 (-7.0%) | cash $442.40 | open 1 | max drawdown -8.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 6 | win 1/6 (17%) | avg net -23.4% | realized $-34.32 | expectancy $-5.72/trade
 exits: stop 5, trail 1
   (n=6 < 100: noise, not evidence)
 open:
-  LOLCAT       cost $23.28  now $22.25 (-4.4%)  held 0.7h
+  LOLCAT       cost $23.28  now $22.42 (-3.7%)  held 0.9h
 last trades:
   DREAMOOR     $25.00 -> $19.02 (-23.9%)  stop  0.2h
   GIN          $24.70 -> $8.74 (-64.6%)  stop  0.2h
