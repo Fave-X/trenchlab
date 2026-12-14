@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-14 09:52 UTC
+Updated: 2026-12-14 10:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           3815
+pools seen           3865
 passed SCOUT         7
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           5
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     3665
-  liquidity_low                 3535
-  few_unique_buyers             3530
-  volume_below_liquidity        2776
-  sells_dominate                1167
-  wash_churn                     954
-  overheated                     405
-  too_old                        112
+  too_young                     3714
+  liquidity_low                 3584
+  few_unique_buyers             3575
+  volume_below_liquidity        2810
+  sells_dominate                1177
+  wash_churn                     970
+  overheated                     411
+  too_old                        113
   missing                         62
   coresight_call                  10
 
-OUTCOMES (median price change from first sighting / first pass; 177 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 180 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    5    -7.4%    +8.1%    -4.9%      -      40%
 SCOUT PASS, killed later      2   +23.1%   +55.8%  +170.0%      -       0%
-KILLED (tracked)            460    +1.1%    -0.3%    -2.1%      -      21%
+KILLED (tracked)            466    +1.1%    -0.3%    -2.4%      -      22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -87,8 +87,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $507.06       $525.93       $500.00       $455.43       $489.68
-return                         +1.4%         +5.2%         +0.0%         -8.9%         -2.1%
+equity                       $507.06       $525.93       $500.00       $457.37       $489.68
+return                         +1.4%         +5.2%         +0.0%         -8.5%         -2.1%
 closed trades                      5             3             0             9             2
 win rate                         60%           33%             -           22%            0%
 avg net / trade                +5.8%        +34.9%             -        -19.9%        -20.7%
@@ -112,7 +112,7 @@ last trades:
   Dogeball     $24.76 -> $35.96 (+45.2%)  trail  0.5h
   WEIGHTS      $25.32 -> $30.97 (+22.3%)  trail  2.0h
   SI-01        $25.60 -> $20.56 (-19.7%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 17
+signals skipped by the sizer/risk rules: already_traded_token 18
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -143,15 +143,15 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $455.43 (-8.9%) | cash $387.53 | open 3 | max drawdown -21.5%
+equity $457.37 (-8.5%) | cash $387.53 | open 3 | max drawdown -21.5%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 9 | win 2/9 (22%) | avg net -19.9% | realized $-43.21 | expectancy $-4.80/trade
 exits: stop 7, trail 2
   (n=9 < 100: noise, not evidence)
 open:
-  FAUCAT       cost $22.97  now $24.05 (+4.7%)  held 2.7h
-  BTCSEAL      cost $23.35  now $23.48 (+0.5%)  held 1.7h
-  DAUNTLESS    cost $22.94  now $20.37 (-11.2%)  held 0.2h
+  FAUCAT       cost $22.97  now $25.62 (+11.6%)  held 2.9h
+  BTCSEAL      cost $23.35  now $23.13 (-0.9%)  held 1.9h
+  DAUNTLESS    cost $22.94  now $21.08 (-8.1%)  held 0.4h
 last trades:
   GIN          $24.70 -> $8.74 (-64.6%)  stop  0.2h
   BCAT         $23.90 -> $19.88 (-16.8%)  stop  0.2h
@@ -177,17 +177,17 @@ last trades:
   NORMALFIT    $24.70 -> $20.36 (-17.6%)  stop  0.5h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 10, cs_e:bundler_high 4, cs_e:top10_high 1
 
-CORESIGHT ARCHIVE (766 calls archived, 765 measured)
+CORESIGHT ARCHIVE (766 calls archived, 766 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             766   765     1.48x    33%     7%
-tier 1                   135   135     1.69x    41%     8%
-tier 2                   419   418     1.44x    29%     5%
+all archived             766   766     1.48x    33%     7%
+tier 1                   135   135     1.69x    41%     9%
+tier 2                   419   419     1.44x    29%     5%
 tier 3                   166   166     1.36x    34%     9%
 tier 5                    46    46     1.87x    43%    13%
 bundler 0%               144   144     1.59x    39%     8%
-bundler >0-20%           150   150     1.41x    31%     5%
-bundler >20%             472   471     1.45x    32%     8%
-smart money 0            193   192     1.54x    37%     9%
+bundler >0-20%           150   150     1.42x    31%     5%
+bundler >20%             472   472     1.46x    32%     8%
+smart money 0            193   193     1.55x    37%     9%
 smart money 1-4          239   239     1.41x    28%     5%
 smart money 5+           334   334     1.54x    35%     7%
 
