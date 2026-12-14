@@ -1,38 +1,38 @@
 # TrenchLab report
 
-Updated: 2026-12-14 00:51 UTC
+Updated: 2026-12-14 01:01 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           1031
+pools seen           1074
 passed SCOUT         1
   killed by SCORE    0
   killed by AUDIT    0
 FINAL PASS           1
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers              953
-  too_young                      941
-  liquidity_low                  921
-  volume_below_liquidity         789
-  sells_dominate                 334
-  wash_churn                     237
-  overheated                     109
-  too_old                         74
+  few_unique_buyers              994
+  too_young                      982
+  liquidity_low                  962
+  volume_below_liquidity         820
+  sells_dominate                 346
+  wash_churn                     246
+  overheated                     112
+  too_old                         75
   missing                         23
-  coresight_call                   4
+  coresight_call                   5
 
-OUTCOMES (median price change from first sighting / first pass; 22 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 24 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    1   +12.2%   +16.1%      -        -       0%
-KILLED (tracked)            132    +0.0%    -0.0%      -        -      10%
+KILLED (tracked)            134    -0.0%    -0.1%      -        -      10%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-coresight_call                  4       -         -       0%
+coresight_call                  5       -         -       0%
 too_old                         2       -         -       0%
 wash_churn                      2       -         -       0%
 too_young                       1       -         -       0%
@@ -45,14 +45,14 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       15     +1.2%       -         -       0%
+none       17     +1.3%       -         -       0%
 <15%        4    +12.4%       -         -      25%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       17     +1.9%       -         -       0%
+none       19     +2.5%       -         -       0%
 <20%        2    -36.7%       -         -      50%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       19     +1.9%       -         -       5%
-tokens analysed: 13 | helius credits today: 161/25000
+<20%       21     +2.5%       -         -       5%
+tokens analysed: 15 | helius credits today: 247/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -64,10 +64,10 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     30%    1     0%    -17.2%   -17.2%   -17.2%
   -15%     12%    1   100%     +8.3%    +8.3%    +8.3%
   -15%     20%    1   100%     +8.3%    +8.3%    +8.3%
-  -15%     30%    1     0%    -14.3%   -14.3%   -14.3%
+  -15%     30%    1     0%    -16.3%   -16.3%   -16.3%
   -25%     12%    1   100%     +8.3%    +8.3%    +8.3%
   -25%     20%    1   100%     +8.3%    +8.3%    +8.3%
-  -25%     30%    1     0%    -14.3%   -14.3%   -14.3%
+  -25%     30%    1     0%    -16.3%   -16.3%   -16.3%
   best so far: stop -6%, trail from +12% -> avg +8.3% per trade over n=1
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -129,7 +129,7 @@ exits: stop 2
 last trades:
   DREAMOOR     $25.00 -> $19.02 (-23.9%)  stop  0.2h
   GIN          $24.70 -> $8.74 (-64.6%)  stop  0.2h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 3
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 4
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -142,19 +142,19 @@ exits: stop 1
   (n=1 < 100: noise, not evidence)
 last trades:
   DREAMOOR     $25.00 -> $19.02 (-23.9%)  stop  0.2h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 4
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 5
 
-CORESIGHT ARCHIVE (754 calls archived, 754 measured)
+CORESIGHT ARCHIVE (755 calls archived, 754 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             754   754     1.48x    33%     7%
-tier 1                   133   133     1.69x    41%     8%
+all archived             755   754     1.48x    33%     7%
+tier 1                   134   133     1.69x    41%     8%
 tier 2                   411   411     1.45x    29%     5%
 tier 3                   164   164     1.36x    34%     9%
 tier 5                    46    46     1.87x    43%    13%
-bundler 0%               142   142     1.59x    39%     8%
+bundler 0%               143   142     1.59x    39%     8%
 bundler >0-20%           147   147     1.42x    31%     5%
 bundler >20%             465   465     1.47x    32%     8%
-smart money 0            188   188     1.57x    37%     9%
+smart money 0            189   188     1.57x    37%     9%
 smart money 1-4          233   233     1.41x    28%     5%
 smart money 5+           333   333     1.56x    35%     8%
 
