@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-14 14:22 UTC
+Updated: 2026-12-14 14:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           5226
+pools seen           5266
 passed SCOUT         7
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           5
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     5037
-  liquidity_low                 4875
-  few_unique_buyers             4869
-  volume_below_liquidity        3847
-  sells_dominate                1573
-  wash_churn                    1326
-  overheated                     555
+  too_young                     5077
+  liquidity_low                 4915
+  few_unique_buyers             4909
+  volume_below_liquidity        3882
+  sells_dominate                1586
+  wash_churn                    1338
+  overheated                     561
   too_old                        145
   missing                         70
   coresight_call                  13
 
-OUTCOMES (median price change from first sighting / first pass; 272 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 273 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    5    -7.4%    +0.0%    -7.6%      -      40%
 SCOUT PASS, killed later      2   +23.1%   +55.8%   +97.5%      -       0%
-KILLED (tracked)            644    +1.0%    -0.5%    -5.8%      -      25%
+KILLED (tracked)            651    +1.0%    -0.5%    -5.8%      -      25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -111,7 +111,7 @@ last trades:
   Dogeball     $24.76 -> $35.96 (+45.2%)  trail  0.5h
   WEIGHTS      $25.32 -> $30.97 (+22.3%)  trail  2.0h
   SI-01        $25.60 -> $20.56 (-19.7%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 33
+signals skipped by the sizer/risk rules: already_traded_token 34
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
