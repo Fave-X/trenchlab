@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-14 21:52 UTC
+Updated: 2026-12-14 22:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           7425
+pools seen           7478
 passed SCOUT         14
   killed by SCORE    1
   killed by AUDIT    5
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     7165
-  few_unique_buyers             6991
-  liquidity_low                 6953
-  volume_below_liquidity        5518
-  sells_dominate                2241
-  wash_churn                    1819
-  overheated                     756
-  too_old                        199
+  too_young                     7217
+  few_unique_buyers             7043
+  liquidity_low                 7005
+  volume_below_liquidity        5556
+  sells_dominate                2255
+  wash_churn                    1826
+  overheated                     760
+  too_old                        200
   missing                        134
   coresight_call                  17
 
-OUTCOMES (median price change from first sighting / first pass; 374 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 376 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    8    -7.7%   -15.5%    -8.0%      -      25%
 SCOUT PASS, killed later      6   +15.4%   +48.1%   +20.7%      -       0%
-KILLED (tracked)            831    +0.9%    -0.7%    -9.0%      -      25%
+KILLED (tracked)            836    +0.9%    -0.7%    -9.0%      -      25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -52,15 +52,15 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       65     +1.2%     -4.9%       -      23%
+none       65     +1.2%     -4.9%       -      25%
 <15%       46     +3.7%    +11.6%       -       4%
 30%+        4     -0.0%    -66.2%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       74     +0.6%     -1.0%       -      16%
+none       74     +0.6%     -1.0%       -      18%
 <20%       36    +20.5%    +11.6%       -      19%
 20%+        5  +4164.5%  +4164.5%       -      20%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      114     +2.4%     -0.8%       -      17%
+<20%      114     +2.4%     -0.8%       -      18%
 20-40%      1+915184.8%+915184.8%       -     100%
 tokens analysed: 100 | helius credits today: 6565/25000
 
@@ -87,8 +87,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $497.97       $514.61       $500.00       $440.47       $489.68
-return                         -0.4%         +2.9%         +0.0%        -11.9%         -2.1%
+equity                       $497.97       $522.29       $500.00       $440.47       $489.68
+return                         -0.4%         +4.5%         +0.0%        -11.9%         -2.1%
 closed trades                      8             5             0            14             2
 win rate                         38%           20%             -           21%            0%
 avg net / trade                -0.9%        +13.4%             -        -17.9%        -20.7%
@@ -121,13 +121,13 @@ signals skipped by the sizer/risk rules: already_traded_token 54
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $514.61 (+2.9%) | cash $490.12 | open 1 | max drawdown -4.7%
+equity $522.29 (+4.5%) | cash $490.12 | open 1 | max drawdown -4.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 5 | win 1/5 (20%) | avg net +13.4% | realized $+16.11 | expectancy $+3.22/trade
 exits: stop 3, trail 2
   (n=5 < 100: noise, not evidence)
 open:
-  WEIGHTS      cost $25.99  now $24.49 (-5.8%)  held 1.4h
+  WEIGHTS      cost $25.99  now $32.17 (+23.8%)  held 1.5h
 last trades:
   SI-01        $25.00 -> $55.38 (+121.5%)  trail  0.8h
   Dogeball     $26.54 -> $25.70 (-3.2%)  trail  0.7h
@@ -180,18 +180,18 @@ last trades:
   NORMALFIT    $24.70 -> $20.36 (-17.6%)  stop  0.5h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 19, cs_e:bundler_high 4, cs_e:top10_high 2
 
-CORESIGHT ARCHIVE (779 calls archived, 778 measured)
+CORESIGHT ARCHIVE (779 calls archived, 779 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             779   778     1.48x    33%     7%
+all archived             779   779     1.48x    33%     7%
 tier 1                   137   137     1.65x    40%     9%
 tier 2                   429   429     1.44x    29%     5%
-tier 3                   167   166     1.36x    34%     9%
+tier 3                   167   167     1.36x    34%     9%
 tier 5                    46    46     1.87x    43%    13%
 bundler 0%               146   146     1.58x    38%     8%
 bundler >0-20%           153   153     1.42x    31%     5%
-bundler >20%             480   479     1.45x    32%     8%
-smart money 0            203   203     1.50x    36%     9%
-smart money 1-4          242   241     1.41x    28%     5%
+bundler >20%             480   480     1.45x    32%     8%
+smart money 0            203   203     1.51x    36%     9%
+smart money 1-4          242   242     1.40x    28%     5%
 smart money 5+           334   334     1.56x    35%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
