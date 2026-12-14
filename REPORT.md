@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-14 09:42 UTC
+Updated: 2026-12-14 09:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           3766
+pools seen           3815
 passed SCOUT         7
   killed by SCORE    0
   killed by AUDIT    2
 FINAL PASS           5
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     3616
-  liquidity_low                 3487
-  few_unique_buyers             3483
-  volume_below_liquidity        2742
-  sells_dominate                1161
-  wash_churn                     943
-  overheated                     401
+  too_young                     3665
+  liquidity_low                 3535
+  few_unique_buyers             3530
+  volume_below_liquidity        2776
+  sells_dominate                1167
+  wash_churn                     954
+  overheated                     405
   too_old                        112
   missing                         62
   coresight_call                  10
 
-OUTCOMES (median price change from first sighting / first pass; 176 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 177 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    5    +2.4%    +8.1%    -4.9%      -      40%
+FINAL PASS                    5    -7.4%    +8.1%    -4.9%      -      40%
 SCOUT PASS, killed later      2   +23.1%   +55.8%  +170.0%      -       0%
-KILLED (tracked)            456    +1.1%    -0.3%    -2.4%      -      21%
+KILLED (tracked)            460    +1.1%    -0.3%    -2.1%      -      21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -51,18 +51,18 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       43     +1.3%     -1.0%       -      16%
+none       44     +1.3%     -1.0%       -      16%
 <15%       22    +23.4%    +37.2%       -       5%
 15-30%      1     +4.3%       -         -       0%
 30%+        3+457559.3%    -66.2%       -      33%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       42     +2.7%     -0.9%       -      14%
+none       43     +2.7%     -0.9%       -      14%
 <20%       21    +24.6%   +109.4%       -      10%
 20%+        6     +4.3%  +4164.5%       -      17%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       68     +3.2%     -0.5%       -      13%
+<20%       69     +3.2%     -0.5%       -      13%
 20-40%      1+915184.8%       -         -       0%
-tokens analysed: 63 | helius credits today: 3332/25000
+tokens analysed: 64 | helius credits today: 3356/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -75,9 +75,9 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     12%    5    40%     -0.5%    -3.9%   -29.5%
   -15%     20%    5    60%     +4.4%    +8.3%   -29.5%
   -15%     30%    5    60%     +6.1%   +16.8%   -29.5%
-  -25%     12%    5    40%     -0.5%    -3.9%   -29.5%
-  -25%     20%    5    60%     +4.4%    +8.3%   -29.5%
-  -25%     30%    5    60%     +6.1%   +16.8%   -29.5%
+  -25%     12%    5    40%     -5.5%    -3.9%   -45.5%
+  -25%     20%    5    60%     -0.6%    +8.3%   -45.5%
+  -25%     30%    5    60%     +1.1%   +16.8%   -45.5%
   best so far: stop -15%, trail from +30% -> avg +6.1% per trade over n=5
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -87,8 +87,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $507.06       $525.93       $500.00       $458.65       $489.68
-return                         +1.4%         +5.2%         +0.0%         -8.3%         -2.1%
+equity                       $507.06       $525.93       $500.00       $455.43       $489.68
+return                         +1.4%         +5.2%         +0.0%         -8.9%         -2.1%
 closed trades                      5             3             0             9             2
 win rate                         60%           33%             -           22%            0%
 avg net / trade                +5.8%        +34.9%             -        -19.9%        -20.7%
@@ -112,7 +112,7 @@ last trades:
   Dogeball     $24.76 -> $35.96 (+45.2%)  trail  0.5h
   WEIGHTS      $25.32 -> $30.97 (+22.3%)  trail  2.0h
   SI-01        $25.60 -> $20.56 (-19.7%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 16
+signals skipped by the sizer/risk rules: already_traded_token 17
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -143,15 +143,15 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $458.65 (-8.3%) | cash $387.53 | open 3 | max drawdown -21.5%
+equity $455.43 (-8.9%) | cash $387.53 | open 3 | max drawdown -21.5%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 9 | win 2/9 (22%) | avg net -19.9% | realized $-43.21 | expectancy $-4.80/trade
 exits: stop 7, trail 2
   (n=9 < 100: noise, not evidence)
 open:
-  FAUCAT       cost $22.97  now $23.93 (+4.2%)  held 2.5h
-  BTCSEAL      cost $23.35  now $24.24 (+3.8%)  held 1.5h
-  DAUNTLESS    cost $22.94  now $22.94 (+0.0%)  held 0.0h
+  FAUCAT       cost $22.97  now $24.05 (+4.7%)  held 2.7h
+  BTCSEAL      cost $23.35  now $23.48 (+0.5%)  held 1.7h
+  DAUNTLESS    cost $22.94  now $20.37 (-11.2%)  held 0.2h
 last trades:
   GIN          $24.70 -> $8.74 (-64.6%)  stop  0.2h
   BCAT         $23.90 -> $19.88 (-16.8%)  stop  0.2h
