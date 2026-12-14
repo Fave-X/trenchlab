@@ -1,26 +1,26 @@
 # TrenchLab report
 
-Updated: 2026-12-14 17:22 UTC
+Updated: 2026-12-14 17:31 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           6057
+pools seen           6112
 passed SCOUT         9
   killed by SCORE    1
   killed by AUDIT    2
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     5841
-  few_unique_buyers             5674
-  liquidity_low                 5671
-  volume_below_liquidity        4484
-  sells_dominate                1829
-  wash_churn                    1502
-  overheated                     624
-  too_old                        168
+  too_young                     5894
+  liquidity_low                 5725
+  few_unique_buyers             5725
+  volume_below_liquidity        4521
+  sells_dominate                1847
+  wash_churn                    1521
+  overheated                     630
+  too_old                        169
   missing                         84
   coresight_call                  15
 
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 318 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -9.4%    +0.0%    -7.6%      -      33%
 SCOUT PASS, killed later      3   +30.2%   +61.8%   +97.5%      -       0%
-KILLED (tracked)            719    +0.9%    -0.6%    -6.1%      -      25%
+KILLED (tracked)            724    +0.9%    -0.6%    -6.1%      -      25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -113,7 +113,7 @@ last trades:
   WEIGHTS      $25.32 -> $30.97 (+22.3%)  trail  2.0h
   SI-01        $25.60 -> $20.56 (-19.7%)  stop  0.2h
   BDOG         $25.35 -> $21.84 (-13.8%)  stop  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 41
+signals skipped by the sizer/risk rules: already_traded_token 42
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -128,7 +128,7 @@ last trades:
   SI-01        $25.00 -> $55.38 (+121.5%)  trail  0.8h
   Dogeball     $26.54 -> $25.70 (-3.2%)  trail  0.7h
   ORDILINK     $26.52 -> $22.90 (-13.6%)  stop  2.0h
-signals skipped by the sizer/risk rules: setup_rejected:sellers_dominate_now 6, setup_rejected:lp_not_locked 6, setup_rejected:dumping_now 3, max_open_positions 3
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 7, setup_rejected:sellers_dominate_now 6, setup_rejected:dumping_now 3, max_open_positions 3
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
