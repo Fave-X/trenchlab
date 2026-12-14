@@ -1,33 +1,33 @@
 # TrenchLab report
 
-Updated: 2026-12-14 02:11 UTC
+Updated: 2026-12-14 02:21 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           1482
+pools seen           1513
 passed SCOUT         2
   killed by SCORE    0
   killed by AUDIT    0
 FINAL PASS           2
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     1382
-  few_unique_buyers             1382
-  liquidity_low                 1344
-  volume_below_liquidity        1119
-  sells_dominate                 481
-  wash_churn                     332
-  overheated                     156
+  too_young                     1413
+  few_unique_buyers             1412
+  liquidity_low                 1365
+  volume_below_liquidity        1133
+  sells_dominate                 491
+  wash_churn                     339
+  overheated                     157
   too_old                         80
-  missing                         34
+  missing                         41
   coresight_call                   6
 
 OUTCOMES (median price change from first sighting / first pass; 35 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    2   -43.6%   -41.6%   +37.2%      -      50%
-KILLED (tracked)            174    +0.0%    -0.3%    -0.4%      -      13%
+KILLED (tracked)            178    +0.0%    -0.2%    -0.3%      -      13%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -46,13 +46,13 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       20     +1.2%     -1.4%       -       5%
+none       20     +1.3%     -1.4%       -       5%
 <15%        5    +12.4%    +28.6%       -      20%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none       21     +1.9%     -1.1%       -       5%
-<20%        4    -36.7%       -         -      25%
+<20%        4    +25.7%       -         -      25%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       25     +1.9%     -1.1%       -       8%
+<20%       25     +2.5%     -1.1%       -       8%
 tokens analysed: 19 | helius credits today: 432/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
@@ -65,11 +65,11 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     30%    2     0%    -23.4%   -23.4%   -29.5%
   -15%     12%    2    50%    -10.6%   -10.6%   -29.5%
   -15%     20%    2    50%    -10.6%   -10.6%   -29.5%
-  -15%     30%    2    50%     +1.1%    +1.1%   -29.5%
+  -15%     30%    2    50%     -6.4%    -6.4%   -29.5%
   -25%     12%    2    50%    -10.6%   -10.6%   -29.5%
   -25%     20%    2    50%    -10.6%   -10.6%   -29.5%
-  -25%     30%    2    50%     +1.1%    +1.1%   -29.5%
-  best so far: stop -15%, trail from +30% -> avg +1.1% per trade over n=2
+  -25%     30%    2    50%     -6.4%    -6.4%   -29.5%
+  best so far: stop -15%, trail from +30% -> avg -6.4% per trade over n=2
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -129,7 +129,7 @@ closed 3 | win 0/3 (0%) | avg net -35.1% | realized $-25.96 | expectancy $-8.65/
 exits: stop 3
   (n=3 < 100: noise, not evidence)
 open:
-  BUDDY        cost $23.90  now $24.37 (+2.0%)  held 0.4h
+  BUDDY        cost $23.90  now $24.37 (+2.0%)  held 0.5h
 last trades:
   DREAMOOR     $25.00 -> $19.02 (-23.9%)  stop  0.2h
   GIN          $24.70 -> $8.74 (-64.6%)  stop  0.2h
