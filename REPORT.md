@@ -1,41 +1,41 @@
 # TrenchLab report
 
-Updated: 2026-12-15 04:22 UTC
+Updated: 2026-12-15 04:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9373
+pools seen           9419
 passed SCOUT         17
   killed by SCORE    2
   killed by AUDIT    7
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9068
-  few_unique_buyers             8850
-  liquidity_low                 8801
-  volume_below_liquidity        7027
-  sells_dominate                2895
-  wash_churn                    2282
-  overheated                     938
-  too_old                        221
+  too_young                     9111
+  few_unique_buyers             8892
+  liquidity_low                 8846
+  volume_below_liquidity        7059
+  sells_dominate                2914
+  wash_churn                    2293
+  overheated                     946
+  too_old                        222
   missing                        182
   coresight_call                  22
 
-OUTCOMES (median price change from first sighting / first pass; 432 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 434 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    8    -7.7%   -15.5%    -8.0%   -81.1%    38%
 SCOUT PASS, killed later      9   +16.0%   +48.1%   +25.1%      -      22%
-KILLED (tracked)            984    +0.9%    -1.0%   -12.8%    -3.8%    27%
+KILLED (tracked)            991    +0.8%    -0.9%   -13.1%    -3.8%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      22  +4158.4%       -       9%
 coresight_call                 21     -3.5%       -       5%
-wash_churn                      8    +14.2%       -      38%
+wash_churn                      8    -22.7%       -      38%
 too_old                         6     -3.1%       -       0%
 volume_below_liquidity          4    +11.6%       -       0%
 liquidity_low                   4     -0.2%       -      25%
