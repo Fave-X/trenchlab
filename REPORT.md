@@ -1,43 +1,43 @@
 # TrenchLab report
 
-Updated: 2026-12-15 16:02 UTC
+Updated: 2026-12-15 16:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           12934
-passed SCOUT         22
-  killed by SCORE    3
+pools seen           12978
+passed SCOUT         23
+  killed by SCORE    4
   killed by AUDIT    10
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    12536
-  few_unique_buyers            12217
-  liquidity_low                12190
-  volume_below_liquidity        9581
-  sells_dominate                3911
-  wash_churn                    3281
-  overheated                    1329
-  too_old                        290
-  missing                        213
+  too_young                    12579
+  few_unique_buyers            12259
+  liquidity_low                12229
+  volume_below_liquidity        9617
+  sells_dominate                3921
+  wash_churn                    3289
+  overheated                    1334
+  too_old                        291
+  missing                        215
   coresight_call                  23
 
-OUTCOMES (median price change from first sighting / first pass; 654 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 657 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%    -7.6%    -8.5%   -82.6%    56%
-SCOUT PASS, killed later     13   +16.6%   +46.4%   +48.2%      -      38%
-KILLED (tracked)           1368    +1.1%    -0.5%   -14.6%    -3.2%    27%
+SCOUT PASS, killed later     14   +16.3%   +41.4%   +48.2%      -      36%
+KILLED (tracked)           1373    +1.1%    -0.5%   -14.6%    -3.2%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      31    -78.5%       -      10%
+too_young                      32    -78.5%       -       9%
 coresight_call                 22     -3.5%       -       9%
 wash_churn                     11    -59.7%       -      27%
 too_old                         7     -1.6%    -24.9%     0%
-overheated                      7    -77.8%       -      43%
+overheated                      6    -77.8%       -      50%
 liquidity_low                   6     +0.0%       -      17%
 volume_below_liquidity          5    +10.4%    +78.6%     0%
 
@@ -47,23 +47,23 @@ score       n   +4h med  +24h med   rug%
 80+         6    +25.1%       -      67%
 70-79       9     -7.6%    -99.7%    44%
 60-69       5     +6.8%    -62.6%    20%
-<60         2   +102.1%       -      50%
+<60         3   +102.1%       -      33%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      104    +10.7%     -8.5%     -7.7%    32%
-<15%       72     +4.3%     -0.6%    -13.1%    12%
+none      104    +11.2%     -8.5%     -7.7%    32%
+<15%       73     +4.3%     -0.6%    -13.1%    12%
 15-30%      1     -0.4%     -0.4%     -0.4%     0%
 30%+        4     -0.0%    -33.1%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      117     +2.7%     -2.8%     -8.3%    26%
+none      118     +2.8%     -2.8%     -8.3%    25%
 <20%       57    +22.3%    -29.7%    +78.6%    25%
 20%+        7    +31.2%  +4164.5%       -      14%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      180     +6.9%     -4.1%     -8.0%    24%
+<20%      181     +7.8%     -4.1%     -8.0%    24%
 20-40%      1+915184.8%+915184.8%       -     100%
-tokens analysed: 161 | helius credits today: 3723/25000
+tokens analysed: 162 | helius credits today: 3795/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
