@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-15 15:22 UTC
+Updated: 2026-12-15 15:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           12735
+pools seen           12796
 passed SCOUT         22
   killed by SCORE    3
   killed by AUDIT    10
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    12340
-  few_unique_buyers            12026
-  liquidity_low                11999
-  volume_below_liquidity        9430
-  sells_dominate                3856
-  wash_churn                    3236
-  overheated                    1318
-  too_old                        289
+  too_young                    12400
+  few_unique_buyers            12083
+  liquidity_low                12059
+  volume_below_liquidity        9470
+  sells_dominate                3879
+  wash_churn                    3253
+  overheated                    1320
+  too_old                        290
   missing                        211
   coresight_call                  22
 
-OUTCOMES (median price change from first sighting / first pass; 644 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 650 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%    -7.6%    -8.5%   -82.6%    56%
 SCOUT PASS, killed later     13   +16.6%   +46.4%   +48.2%      -      31%
-KILLED (tracked)           1354    +1.1%    -0.4%   -14.6%    -3.8%    27%
+KILLED (tracked)           1358    +1.1%    -0.4%   -15.1%    -3.2%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      31    -78.5%       -      10%
-coresight_call                 21     -3.5%       -       5%
+coresight_call                 21     -3.5%       -      10%
 wash_churn                     10    -59.7%       -      30%
 too_old                         7     -1.6%    -24.9%     0%
 overheated                      7    -77.8%       -      43%
