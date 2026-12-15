@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 00:42 UTC
+Updated: 2026-12-15 00:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8240
-passed SCOUT         14
+pools seen           8303
+passed SCOUT         15
   killed by SCORE    1
-  killed by AUDIT    5
+  killed by AUDIT    6
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     7959
-  few_unique_buyers             7766
-  liquidity_low                 7727
-  volume_below_liquidity        6130
-  sells_dominate                2492
-  wash_churn                    2018
-  overheated                     826
+  too_young                     8020
+  few_unique_buyers             7825
+  liquidity_low                 7787
+  volume_below_liquidity        6182
+  sells_dominate                2520
+  wash_churn                    2031
+  overheated                     830
   too_old                        207
-  missing                        153
+  missing                        154
   coresight_call                  22
 
 OUTCOMES (median price change from first sighting / first pass; 402 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    8    -7.7%   -15.5%    -8.0%   -62.6%    38%
-SCOUT PASS, killed later      6   +15.4%   +48.1%   +55.4%      -      33%
-KILLED (tracked)            896    +0.9%    -0.7%   -11.4%    -3.8%    25%
+SCOUT PASS, killed later      7   +14.8%   +48.1%   +55.4%      -      29%
+KILLED (tracked)            900    +0.9%    -0.7%   -11.4%    -3.8%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,7 +45,7 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         3    +85.7%       -      33%
-70-79       6     -8.0%       -      50%
+70-79       7     -8.0%       -      43%
 60-69       4    +16.3%    -62.6%    25%
 <60         1    +16.3%       -       0%
 
@@ -180,18 +180,18 @@ last trades:
   Win          $24.48 -> $17.54 (-28.3%)  stop  0.2h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 24, cs_e:bundler_high 4, cs_e:top10_high 2
 
-CORESIGHT ARCHIVE (785 calls archived, 783 measured)
+CORESIGHT ARCHIVE (785 calls archived, 785 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             785   783     1.48x    33%     7%
+all archived             785   785     1.48x    33%     7%
 tier 1                   138   138     1.67x    40%     9%
-tier 2                   433   432     1.44x    29%     6%
+tier 2                   433   433     1.44x    29%     5%
 tier 3                   167   167     1.36x    34%     9%
-tier 5                    47    46     1.87x    43%    13%
+tier 5                    47    47     1.85x    43%    13%
 bundler 0%               147   147     1.58x    38%     8%
-bundler >0-20%           154   153     1.42x    31%     5%
-bundler >20%             484   483     1.45x    32%     8%
-smart money 0            206   205     1.51x    36%     9%
-smart money 1-4          245   244     1.40x    28%     5%
+bundler >0-20%           154   154     1.42x    31%     5%
+bundler >20%             484   484     1.44x    32%     8%
+smart money 0            206   206     1.51x    36%     9%
+smart money 1-4          245   245     1.40x    27%     5%
 smart money 5+           334   334     1.56x    35%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
