@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 05:52 UTC
+Updated: 2026-12-15 06:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9837
+pools seen           9894
 passed SCOUT         19
   killed by SCORE    3
   killed by AUDIT    7
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9523
-  few_unique_buyers             9287
-  liquidity_low                 9243
-  volume_below_liquidity        7361
-  sells_dominate                3042
-  wash_churn                    2434
-  overheated                     992
-  too_old                        226
-  missing                        187
+  too_young                     9579
+  few_unique_buyers             9341
+  liquidity_low                 9295
+  volume_below_liquidity        7405
+  sells_dominate                3056
+  wash_churn                    2448
+  overheated                     996
+  too_old                        227
+  missing                        190
   coresight_call                  22
 
-OUTCOMES (median price change from first sighting / first pass; 454 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 457 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%   -15.5%    -8.0%   -81.1%    33%
 SCOUT PASS, killed later     10   +23.1%   +41.4%   +25.1%      -      20%
-KILLED (tracked)           1028    +0.9%    -0.9%   -13.7%    -4.3%    27%
+KILLED (tracked)           1031    +0.9%    -0.9%   -13.7%    -4.3%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -44,8 +44,8 @@ overheated                      3    -70.3%       -      33%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+         3    +85.7%       -      33%
-70-79      10     -8.5%    -99.7%    30%
+80+         4    +85.7%       -      25%
+70-79       9     -8.5%    -99.7%    33%
 60-69       4    +16.3%    -62.6%    25%
 <60         2    +16.3%       -       0%
 
@@ -66,19 +66,19 @@ tokens analysed: 124 | helius credits today: 1303/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%    9    33%     -3.7%   -11.6%   -29.5%
-   -6%     20%    9    33%     -3.7%   -11.6%   -29.5%
-   -6%     30%    9    22%     -6.5%   -12.7%   -29.5%
-  -10%     12%    9    33%     -4.8%   -15.0%   -29.5%
-  -10%     20%    9    44%     -2.0%   -15.0%   -29.5%
-  -10%     30%    9    33%     -4.9%   -17.2%   -29.5%
-  -15%     12%    9    44%     -0.2%    -3.9%   -29.5%
-  -15%     20%    9    56%     +2.6%    +8.3%   -29.5%
-  -15%     30%    9    56%     +3.5%   +16.0%   -29.5%
-  -25%     12%    9    56%     +5.8%    +8.3%   -45.5%
-  -25%     20%    9    67%     +8.5%   +16.0%   -45.5%
-  -25%     30%    9    67%     +9.5%   +16.8%   -45.5%
-  best so far: stop -25%, trail from +30% -> avg +9.5% per trade over n=9
+   -6%     12%    9    33%     -4.7%   -11.6%   -29.5%
+   -6%     20%    9    33%     -4.7%   -11.6%   -29.5%
+   -6%     30%    9    22%     -7.6%   -12.7%   -29.5%
+  -10%     12%    9    33%     -5.8%   -15.0%   -29.5%
+  -10%     20%    9    44%     -3.1%   -15.0%   -29.5%
+  -10%     30%    9    33%     -5.9%   -17.2%   -29.5%
+  -15%     12%    9    44%     -1.2%    -3.9%   -29.5%
+  -15%     20%    9    56%     +1.5%    +6.6%   -29.5%
+  -15%     30%    9    56%     +2.5%    +6.6%   -29.5%
+  -25%     12%    9    56%     +4.7%    +6.6%   -45.5%
+  -25%     20%    9    67%     +7.5%    +8.3%   -45.5%
+  -25%     30%    9    67%     +8.4%   +16.8%   -45.5%
+  best so far: stop -25%, trail from +30% -> avg +8.4% per trade over n=9
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -87,8 +87,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $502.35       $517.20       $500.00       $440.47       $482.74
-return                         +0.5%         +3.4%         +0.0%        -11.9%         -3.5%
+equity                       $499.97       $517.20       $500.00       $440.47       $482.74
+return                         -0.0%         +3.4%         +0.0%        -11.9%         -3.5%
 closed trades                      8             6             0            14             3
 win rate                         38%           33%             -           21%            0%
 avg net / trade                -0.9%        +11.9%             -        -17.9%        -23.3%
@@ -101,13 +101,13 @@ Judge on expectancy after >=100 trades each, not on win rate or a few days.
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $502.35 (+0.5%) | cash $473.07 | open 1 | max drawdown -3.8%
+equity $499.97 (-0.0%) | cash $473.07 | open 1 | max drawdown -3.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 8 | win 3/8 (38%) | avg net -0.9% | realized $-2.03 | expectancy $-0.25/trade
 exits: stop 5, trail 3
   (n=8 < 100: noise, not evidence)
 open:
-  2HEARTS      cost $24.90  now $29.28 (+17.6%)  held 0.5h
+  2HEARTS      cost $24.90  now $26.90 (+8.0%)  held 0.7h
 last trades:
   ORDILINK     $25.00 -> $27.45 (+9.8%)  trail  1.3h
   BitDog       $25.12 -> $17.92 (-28.7%)  stop  0.2h
@@ -135,7 +135,7 @@ last trades:
   BDOG         $26.30 -> $20.24 (-23.0%)  stop  0.7h
   BEIGHTS      $25.99 -> $22.23 (-14.5%)  stop  0.3h
   WEIGHTS      $25.99 -> $27.08 (+4.2%)  trail  1.8h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 23, setup_rejected:sellers_dominate_now 11, setup_rejected:dumping_now 5, max_open_positions 3, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 24, setup_rejected:sellers_dominate_now 12, setup_rejected:dumping_now 5, max_open_positions 3, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
