@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 18:02 UTC
+Updated: 2026-12-15 18:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           13484
-passed SCOUT         24
+pools seen           13529
+passed SCOUT         25
   killed by SCORE    4
-  killed by AUDIT    11
+  killed by AUDIT    12
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    13079
-  few_unique_buyers            12746
-  liquidity_low                12723
-  volume_below_liquidity       10011
-  sells_dominate                4076
-  wash_churn                    3418
-  overheated                    1387
+  too_young                    13123
+  few_unique_buyers            12788
+  liquidity_low                12767
+  volume_below_liquidity       10043
+  sells_dominate                4101
+  wash_churn                    3428
+  overheated                    1392
   too_old                        294
   missing                        220
   coresight_call                  24
 
-OUTCOMES (median price change from first sighting / first pass; 670 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 674 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%    -7.6%    -8.5%   -75.8%    56%
-SCOUT PASS, killed later     15   +16.0%   +41.4%   +25.1%   +17.6%    40%
-KILLED (tracked)           1408    +1.2%    -0.5%   -15.1%    -2.1%    27%
+SCOUT PASS, killed later     16   +16.3%   +36.4%   +25.1%   +17.6%    38%
+KILLED (tracked)           1410    +1.2%    -0.5%   -15.1%    -2.1%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,7 +45,7 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         7    +25.1%       -      57%
-70-79       9     -7.6%    -87.7%    56%
+70-79      10     -7.6%    -87.7%    50%
 60-69       5     +6.8%    -62.6%    20%
 <60         3    +16.3%    +17.6%    33%
 
@@ -57,8 +57,8 @@ none      107    +11.2%     -8.5%     -8.0%    33%
 15-30%      1     -0.4%     -0.4%     -0.4%     0%
 30%+        4     -0.0%    -33.1%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      120     +2.9%     -2.8%     -8.3%    27%
-<20%       58    +22.3%    -58.6%    +78.6%    28%
+none      120     +2.8%     -2.8%     -8.3%    27%
+<20%       58    +22.5%    -58.6%    +78.6%    28%
 20%+        7    +31.2%  +4164.5%       -      14%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      184     +8.2%     -4.2%     -8.0%    26%
@@ -88,14 +88,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $506.99       $540.65       $500.00       $439.81       $482.74
-return                         +1.4%         +8.1%         +0.0%        -12.0%         -3.5%
-closed trades                      9             9             0            14             3
-win rate                         44%           33%             -           21%            0%
-avg net / trade                +3.2%        +18.1%             -        -17.9%        -23.3%
-expectancy $/trade            $+0.78        $+4.52             -        $-4.25        $-5.75
-max drawdown                   -3.8%         -7.3%          0.0%        -24.1%        -21.6%
-open now                           0             0             0             1             0
+equity                       $506.99       $540.65       $500.00       $435.99       $482.74
+return                         +1.4%         +8.1%         +0.0%        -12.8%         -3.5%
+closed trades                      9             9             0            15             3
+win rate                         44%           33%             -           20%            0%
+avg net / trade                +3.2%        +18.1%             -        -18.1%        -23.3%
+expectancy $/trade            $+0.78        $+4.52             -        $-4.27        $-5.75
+max drawdown                   -3.8%         -7.3%          0.0%        -24.8%        -21.6%
+open now                           0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -152,15 +152,12 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $439.81 (-12.0%) | cash $418.45 | open 1 | max drawdown -24.1%
+equity $435.99 (-12.8%) | cash $435.99 | open 0 | max drawdown -24.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 14 | win 3/14 (21%) | avg net -17.9% | realized $-59.53 | expectancy $-4.25/trade
-exits: stop 11, trail 3
-  (n=14 < 100: noise, not evidence)
-open:
-  Dogimus      cost $22.02  now $21.35 (-3.0%)  held 0.2h
+closed 15 | win 3/15 (20%) | avg net -18.1% | realized $-64.01 | expectancy $-4.27/trade
+exits: stop 12, trail 3
+  (n=15 < 100: noise, not evidence)
 last trades:
-  LOLCAT       $23.28 -> $17.03 (-26.9%)  stop  1.0h
   BOB          $22.97 -> $24.41 (+6.3%)  trail  1.0h
   NORMALFIT    $23.22 -> $19.14 (-17.6%)  stop  0.5h
   DAUNTLESS    $22.94 -> $17.85 (-22.2%)  stop  0.8h
@@ -168,6 +165,7 @@ last trades:
   BTCSEAL      $23.35 -> $19.50 (-16.5%)  stop  2.5h
   i will win   $22.73 -> $15.75 (-30.7%)  stop  0.2h
   XTC          $22.38 -> $15.32 (-31.6%)  stop  0.2h
+  Dogimus      $22.02 -> $17.53 (-20.4%)  stop  0.3h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 20, daily_loss_limit 2
 
 ================================================================
