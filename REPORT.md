@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 08:22 UTC
+Updated: 2026-12-15 08:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           10679
+pools seen           10722
 passed SCOUT         20
   killed by SCORE    3
   killed by AUDIT    8
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    10330
-  few_unique_buyers            10076
-  liquidity_low                10035
-  volume_below_liquidity        7929
-  sells_dominate                3279
-  wash_churn                    2650
-  overheated                    1095
+  too_young                    10373
+  few_unique_buyers            10115
+  liquidity_low                10077
+  volume_below_liquidity        7955
+  sells_dominate                3295
+  wash_churn                    2664
+  overheated                    1106
   too_old                        259
   missing                        195
   coresight_call                  22
 
-OUTCOMES (median price change from first sighting / first pass; 503 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 510 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%    -7.6%    -8.0%   -65.5%    44%
 SCOUT PASS, killed later     11   +30.2%   +46.4%   +55.4%      -      27%
-KILLED (tracked)           1133    +0.9%    -0.7%   -16.0%    -5.2%    27%
+KILLED (tracked)           1137    +0.9%    -0.7%   -15.8%    -4.9%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -135,7 +135,7 @@ last trades:
   2HEARTS      $26.68 -> $23.76 (-10.9%)  stop  0.2h
   illusion     $25.86 -> $55.32 (+113.9%)  trail  1.0h
   HAMX         $27.19 -> $24.10 (-11.4%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 41, setup_rejected:sellers_dominate_now 13, setup_rejected:dumping_now 6, max_open_positions 3, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 42, setup_rejected:sellers_dominate_now 13, setup_rejected:dumping_now 6, max_open_positions 3, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
