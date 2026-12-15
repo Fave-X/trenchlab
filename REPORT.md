@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 20:51 UTC
+Updated: 2026-12-15 21:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           14367
+pools seen           14411
 passed SCOUT         26
   killed by SCORE    4
   killed by AUDIT    12
 FINAL PASS           10
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    13948
-  few_unique_buyers            13599
-  liquidity_low                13560
-  volume_below_liquidity       10680
-  sells_dominate                4356
-  wash_churn                    3668
-  overheated                    1474
+  too_young                    13992
+  few_unique_buyers            13640
+  liquidity_low                13603
+  volume_below_liquidity       10709
+  sells_dominate                4374
+  wash_churn                    3685
+  overheated                    1478
   too_old                        299
   missing                        247
   coresight_call                  28
 
-OUTCOMES (median price change from first sighting / first pass; 703 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 708 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   10    -3.3%    -3.8%    -8.5%   -87.7%    50%
 SCOUT PASS, killed later     16   +16.3%   +31.9%   +20.7%   +17.6%    38%
-KILLED (tracked)           1472    +1.1%    -0.5%   -16.4%    -2.1%    27%
+KILLED (tracked)           1477    +1.1%    -0.6%   -16.2%    -2.1%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,15 +53,15 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      116     +6.6%     -4.9%     -3.7%    32%
-<15%       77     +3.7%     -0.9%     -6.2%    16%
+<15%       77     +3.1%     -0.9%     -6.2%    16%
 15-30%      1     -0.4%     -0.4%     -0.4%     0%
 30%+        4     -0.0%    -33.1%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      130     +1.7%     -1.1%     -3.9%    25%
-<20%       61    +22.3%    -57.1%    +78.6%    30%
+<20%       61    +22.1%    -57.1%    +78.6%    30%
 20%+        7    +31.2%  +4164.5%       -      14%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      197     +3.4%     -1.4%     -0.4%    26%
+<20%      197     +3.3%     -1.4%     -0.4%    26%
 20-40%      1+915184.8%+915184.8%       -     100%
 tokens analysed: 173 | helius credits today: 4792/25000
 
@@ -88,8 +88,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $501.49       $540.65       $500.00       $396.26       $457.59
-return                         +0.3%         +8.1%         +0.0%        -20.7%         -8.5%
+equity                       $501.49       $540.65       $500.00       $408.24       $463.31
+return                         +0.3%         +8.1%         +0.0%        -18.4%         -7.3%
 closed trades                     10             9             0            17             4
 win rate                         40%           33%             -           18%            0%
 avg net / trade                +0.8%        +18.1%             -        -27.6%        -42.4%
@@ -136,7 +136,7 @@ last trades:
   2HEARTS      $26.68 -> $23.76 (-10.9%)  stop  0.2h
   illusion     $25.86 -> $55.32 (+113.9%)  trail  1.0h
   HAMX         $27.19 -> $24.10 (-11.4%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 69, setup_rejected:sellers_dominate_now 14, setup_rejected:dumping_now 13, max_open_positions 3, setup_rejected:few_buyers_now 1, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 70, setup_rejected:sellers_dominate_now 14, setup_rejected:dumping_now 13, max_open_positions 3, setup_rejected:few_buyers_now 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -152,15 +152,15 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $396.26 (-20.7%) | cash $331.31 | open 3 | max drawdown -32.1%
+equity $408.24 (-18.4%) | cash $331.31 | open 3 | max drawdown -32.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 17 | win 3/17 (18%) | avg net -27.6% | realized $-107.35 | expectancy $-6.31/trade
 exits: stop 14, trail 3
   (n=17 < 100: noise, not evidence)
 open:
-  SKLTN        cost $21.80  now $27.00 (+23.9%)  held 1.9h
-  DMR          cost $19.72  now $18.82 (-4.6%)  held 0.5h
-  WAVE         cost $19.82  now $19.12 (-3.5%)  held 0.2h
+  SKLTN        cost $21.80  now $27.84 (+27.7%)  held 2.0h
+  DMR          cost $19.72  now $23.74 (+20.4%)  held 0.7h
+  WAVE         cost $19.82  now $25.34 (+27.9%)  held 0.4h
 last trades:
   DAUNTLESS    $22.94 -> $17.85 (-22.2%)  stop  0.8h
   FAUCAT       $22.97 -> $29.64 (+29.0%)  trail  3.5h
@@ -176,13 +176,13 @@ signals skipped by the sizer/risk rules: cs:liquidity_too_low 20, daily_loss_lim
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $457.59 (-8.5%) | cash $435.70 | open 1 | max drawdown -25.7%
+equity $463.31 (-7.3%) | cash $435.70 | open 1 | max drawdown -25.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 4 | win 0/4 (0%) | avg net -42.4% | realized $-41.37 | expectancy $-10.34/trade
 exits: stop 4
   (n=4 < 100: noise, not evidence)
 open:
-  DMR          cost $22.93  now $21.90 (-4.5%)  held 0.5h
+  DMR          cost $22.93  now $27.62 (+20.4%)  held 0.7h
 last trades:
   DREAMOOR     $25.00 -> $19.02 (-23.9%)  stop  0.2h
   NORMALFIT    $24.70 -> $20.36 (-17.6%)  stop  0.5h
