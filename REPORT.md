@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 18:32 UTC
+Updated: 2026-12-15 18:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           13645
+pools seen           13692
 passed SCOUT         25
   killed by SCORE    4
   killed by AUDIT    12
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    13237
-  few_unique_buyers            12896
-  liquidity_low                12880
-  volume_below_liquidity       10131
-  sells_dominate                4137
-  wash_churn                    3473
-  overheated                    1402
+  too_young                    13284
+  few_unique_buyers            12943
+  liquidity_low                12922
+  volume_below_liquidity       10168
+  sells_dominate                4151
+  wash_churn                    3479
+  overheated                    1404
   too_old                        295
-  missing                        222
+  missing                        226
   coresight_call                  24
 
-OUTCOMES (median price change from first sighting / first pass; 679 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 681 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%    -7.6%    -8.5%   -87.7%    56%
 SCOUT PASS, killed later     16   +16.3%   +31.9%   +20.7%   +17.6%    38%
-KILLED (tracked)           1416    +1.2%    -0.5%   -15.8%    -2.1%    27%
+KILLED (tracked)           1417    +1.2%    -0.5%   -15.8%    -2.1%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,17 +53,17 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      112     +7.8%     -8.5%     -3.7%    32%
-<15%       73     +5.2%     -0.9%    -13.1%    15%
+<15%       74     +4.3%     -1.0%     -6.2%    15%
 15-30%      1     -0.4%     -0.4%     -0.4%     0%
 30%+        4     -0.0%    -33.1%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      125     +1.3%     -1.5%     -7.3%    26%
+none      126     +1.5%     -1.4%     -3.9%    26%
 <20%       58    +22.5%    -57.1%    +78.6%    28%
 20%+        7    +31.2%  +4164.5%       -      14%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      189     +3.9%     -4.1%     -3.9%    26%
+<20%      190     +3.4%     -2.8%     -0.4%    26%
 20-40%      1+915184.8%+915184.8%       -     100%
-tokens analysed: 165 | helius credits today: 4102/25000
+tokens analysed: 166 | helius credits today: 4168/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -183,17 +183,17 @@ last trades:
   Win          $24.48 -> $17.54 (-28.3%)  stop  0.2h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 28, cs_e:bundler_high 4, cs_e:top10_high 2
 
-CORESIGHT ARCHIVE (789 calls archived, 788 measured)
+CORESIGHT ARCHIVE (790 calls archived, 788 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             789   788     1.48x    33%     7%
+all archived             790   788     1.48x    33%     7%
 tier 1                   140   140     1.63x    39%     9%
-tier 2                   434   434     1.43x    29%     6%
+tier 2                   435   434     1.43x    29%     6%
 tier 3                   167   167     1.36x    34%     9%
 tier 5                    48    47     1.85x    43%    13%
 bundler 0%               149   149     1.58x    38%     8%
 bundler >0-20%           156   155     1.42x    30%     5%
-bundler >20%             484   484     1.44x    32%     8%
-smart money 0            208   208     1.51x    36%    10%
+bundler >20%             485   484     1.44x    32%     8%
+smart money 0            209   208     1.51x    36%    10%
 smart money 1-4          247   246     1.40x    27%     5%
 smart money 5+           334   334     1.56x    35%     7%
 
