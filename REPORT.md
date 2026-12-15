@@ -1,26 +1,26 @@
 # TrenchLab report
 
-Updated: 2026-12-15 20:02 UTC
+Updated: 2026-12-15 20:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           14111
+pools seen           14161
 passed SCOUT         26
   killed by SCORE    4
   killed by AUDIT    12
 FINAL PASS           10
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    13696
-  few_unique_buyers            13352
-  liquidity_low                13318
-  volume_below_liquidity       10483
-  sells_dominate                4288
-  wash_churn                    3603
-  overheated                    1448
-  too_old                        297
+  too_young                    13743
+  few_unique_buyers            13399
+  liquidity_low                13366
+  volume_below_liquidity       10520
+  sells_dominate                4308
+  wash_churn                    3616
+  overheated                    1453
+  too_old                        299
   missing                        240
   coresight_call                  27
 
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 691 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   10    -3.3%    -7.6%    -8.5%   -87.7%    50%
 SCOUT PASS, killed later     16   +16.3%   +31.9%   +20.7%   +17.6%    38%
-KILLED (tracked)           1448    +1.2%    -0.5%   -16.2%    -2.1%    27%
+KILLED (tracked)           1454    +1.2%    -0.5%   -16.2%    -2.1%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -76,8 +76,8 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     12%   10    40%     -4.0%   -12.0%   -29.5%
   -15%     20%   10    50%     -1.5%   -10.0%   -29.5%
   -15%     30%   10    50%     +2.7%    -1.6%   -29.5%
-  -25%     12%   10    60%     +3.9%    +1.7%   -45.5%
-  -25%     20%   10    70%     +6.4%    +5.8%   -45.5%
+  -25%     12%   10    60%     +3.9%    +1.5%   -45.5%
+  -25%     20%   10    70%     +6.4%    +5.6%   -45.5%
   -25%     30%   10    70%    +10.7%   +18.7%   -45.5%
   best so far: stop -25%, trail from +30% -> avg +10.7% per trade over n=10
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
@@ -88,8 +88,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $501.49       $540.65       $500.00       $393.65       $458.63
-return                         +0.3%         +8.1%         +0.0%        -21.3%         -8.3%
+equity                       $501.49       $540.65       $500.00       $394.41       $458.63
+return                         +0.3%         +8.1%         +0.0%        -21.1%         -8.3%
 closed trades                     10             9             0            17             4
 win rate                         40%           33%             -           18%            0%
 avg net / trade                +0.8%        +18.1%             -        -27.6%        -42.4%
@@ -152,13 +152,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $393.65 (-21.3%) | cash $370.85 | open 1 | max drawdown -32.1%
+equity $394.41 (-21.1%) | cash $370.85 | open 1 | max drawdown -32.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 17 | win 3/17 (18%) | avg net -27.6% | realized $-107.35 | expectancy $-6.31/trade
 exits: stop 14, trail 3
   (n=17 < 100: noise, not evidence)
 open:
-  SKLTN        cost $21.80  now $22.80 (+4.6%)  held 1.0h
+  SKLTN        cost $21.80  now $23.55 (+8.0%)  held 1.2h
 last trades:
   DAUNTLESS    $22.94 -> $17.85 (-22.2%)  stop  0.8h
   FAUCAT       $22.97 -> $29.64 (+29.0%)  trail  3.5h
@@ -190,13 +190,13 @@ CORESIGHT ARCHIVE (793 calls archived, 793 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
 all archived             793   793     1.48x    33%     7%
 tier 1                   141   141     1.65x    40%     9%
-tier 2                   437   437     1.42x    29%     5%
+tier 2                   437   437     1.43x    29%     5%
 tier 3                   167   167     1.36x    34%     9%
 tier 5                    48    48     1.82x    42%    12%
-bundler 0%               150   150     1.59x    38%     8%
+bundler 0%               150   150     1.59x    38%     9%
 bundler >0-20%           157   157     1.42x    30%     4%
 bundler >20%             486   486     1.44x    32%     8%
-smart money 0            212   212     1.50x    35%     9%
+smart money 0            212   212     1.51x    35%    10%
 smart money 1-4          247   247     1.40x    27%     5%
 smart money 5+           334   334     1.56x    35%     7%
 
