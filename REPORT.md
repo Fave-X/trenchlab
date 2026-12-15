@@ -1,26 +1,26 @@
 # TrenchLab report
 
-Updated: 2026-12-15 21:32 UTC
+Updated: 2026-12-15 21:41 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           14565
+pools seen           14597
 passed SCOUT         26
   killed by SCORE    4
   killed by AUDIT    12
 FINAL PASS           10
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    14143
-  few_unique_buyers            13790
-  liquidity_low                13746
-  volume_below_liquidity       10830
-  sells_dominate                4427
-  wash_churn                    3709
-  overheated                    1494
-  too_old                        301
+  too_young                    14174
+  few_unique_buyers            13821
+  liquidity_low                13777
+  volume_below_liquidity       10856
+  sells_dominate                4439
+  wash_churn                    3717
+  overheated                    1497
+  too_old                        302
   missing                        249
   coresight_call                  29
 
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 717 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   10    -3.3%    -3.8%    -8.5%   -87.7%    50%
 SCOUT PASS, killed later     16   +16.3%   +31.9%   +20.7%   +17.6%    38%
-KILLED (tracked)           1494    +1.1%    -0.5%   -16.2%    -1.4%    27%
+KILLED (tracked)           1498    +1.1%    -0.5%   -16.2%    -1.4%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -158,7 +158,7 @@ closed 19 | win 5/19 (26%) | avg net -23.3% | realized $-101.58 | expectancy $-5
 exits: stop 14, trail 5
   (n=19 < 100: noise, not evidence)
 open:
-  WAVE         cost $19.82  now $25.24 (+27.3%)  held 0.9h
+  WAVE         cost $19.82  now $25.24 (+27.3%)  held 1.0h
 last trades:
   BTCSEAL      $23.35 -> $19.50 (-16.5%)  stop  2.5h
   i will win   $22.73 -> $15.75 (-30.7%)  stop  0.2h
