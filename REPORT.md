@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 07:42 UTC
+Updated: 2026-12-15 07:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           10398
+pools seen           10456
 passed SCOUT         20
   killed by SCORE    3
   killed by AUDIT    8
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    10053
-  few_unique_buyers             9817
-  liquidity_low                 9767
-  volume_below_liquidity        7753
-  sells_dominate                3210
-  wash_churn                    2592
-  overheated                    1054
-  too_old                        256
+  too_young                    10110
+  few_unique_buyers             9871
+  liquidity_low                 9822
+  volume_below_liquidity        7794
+  sells_dominate                3221
+  wash_churn                    2605
+  overheated                    1062
+  too_old                        257
   missing                        195
   coresight_call                  22
 
-OUTCOMES (median price change from first sighting / first pass; 486 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 488 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%    -7.6%    -8.0%   -65.5%    33%
-SCOUT PASS, killed later     11   +30.2%   +46.4%   +55.4%      -      18%
-KILLED (tracked)           1093    +0.8%    -0.7%   -15.7%    -5.2%    27%
+SCOUT PASS, killed later     11   +30.2%   +46.4%   +25.1%      -      18%
+KILLED (tracked)           1100    +0.8%    -0.7%   -15.7%    -5.2%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -44,25 +44,25 @@ overheated                      3    -70.3%       -      33%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+         4    +85.7%       -      25%
-70-79      10     -8.5%    -82.6%    30%
+80+         5    +55.4%       -      20%
+70-79       9     -8.5%    -82.6%    33%
 60-69       4    +16.3%    -62.6%    25%
 <60         2   +102.1%       -       0%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       86     +7.8%     -8.5%     -8.0%    27%
+none       87     +7.8%     -8.5%     -8.0%    26%
 <15%       60     +4.3%     -0.0%    -13.2%     7%
 30%+        4     -0.0%    -33.1%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       98     +1.5%     -4.2%    -10.9%    20%
+none       99     +1.5%     -4.2%    -10.9%    20%
 <20%       47    +23.4%     +4.5%       -      19%
 20%+        5  +4164.5%  +4164.5%       -      20%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      149     +3.9%     -4.1%    -10.9%    19%
+<20%      150     +3.9%     -4.2%    -10.9%    19%
 20-40%      1+915184.8%+915184.8%       -     100%
-tokens analysed: 132 | helius credits today: 1823/25000
+tokens analysed: 133 | helius credits today: 1878/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -115,7 +115,7 @@ last trades:
   BEIGHTS      $25.18 -> $22.26 (-11.6%)  stop  0.2h
   ORDYNALS     $25.18 -> $22.53 (-10.5%)  stop  0.3h
   2HEARTS      $24.90 -> $33.92 (+36.2%)  trail  1.3h
-signals skipped by the sizer/risk rules: already_traded_token 57
+signals skipped by the sizer/risk rules: already_traded_token 58
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -135,7 +135,7 @@ last trades:
   WEIGHTS      $25.99 -> $27.08 (+4.2%)  trail  1.8h
   2HEARTS      $26.68 -> $23.76 (-10.9%)  stop  0.2h
   illusion     $25.86 -> $55.32 (+113.9%)  trail  1.0h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 33, setup_rejected:sellers_dominate_now 13, setup_rejected:dumping_now 6, max_open_positions 3, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 34, setup_rejected:sellers_dominate_now 13, setup_rejected:dumping_now 6, max_open_positions 3, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
