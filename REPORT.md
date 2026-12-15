@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 06:42 UTC
+Updated: 2026-12-15 06:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           10104
+pools seen           10148
 passed SCOUT         19
   killed by SCORE    3
   killed by AUDIT    7
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9763
-  few_unique_buyers             9534
-  liquidity_low                 9483
-  volume_below_liquidity        7558
-  sells_dominate                3115
-  wash_churn                    2507
-  overheated                    1026
-  too_old                        253
+  too_young                     9806
+  few_unique_buyers             9574
+  liquidity_low                 9526
+  volume_below_liquidity        7586
+  sells_dominate                3135
+  wash_churn                    2519
+  overheated                    1030
+  too_old                        254
   missing                        191
   coresight_call                  22
 
-OUTCOMES (median price change from first sighting / first pass; 465 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 470 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%    -7.6%    -8.0%   -81.1%    33%
 SCOUT PASS, killed later     10   +23.1%   +41.4%   +25.1%      -      20%
-KILLED (tracked)           1068    +0.8%    -0.9%   -15.2%    -5.5%    26%
+KILLED (tracked)           1071    +0.8%    -0.9%   -15.7%    -5.5%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -87,14 +87,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $506.99       $533.57       $500.00       $440.47       $482.74
-return                         +1.4%         +6.7%         +0.0%        -11.9%         -3.5%
+equity                       $506.99       $541.45       $500.00       $440.47       $482.74
+return                         +1.4%         +8.3%         +0.0%        -11.9%         -3.5%
 closed trades                      9             6             0            14             3
 win rate                         44%           33%             -           21%            0%
 avg net / trade                +3.2%        +11.9%             -        -17.9%        -23.3%
 expectancy $/trade            $+0.78        $+2.87             -        $-4.25        $-5.75
 max drawdown                   -3.8%         -4.7%          0.0%        -24.0%        -21.6%
-open now                           0             1             0             0             0
+open now                           0             2             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -121,13 +121,14 @@ signals skipped by the sizer/risk rules: already_traded_token 56
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $533.57 (+6.7%) | cash $491.34 | open 1 | max drawdown -4.7%
+equity $541.45 (+8.3%) | cash $464.66 | open 2 | max drawdown -4.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 6 | win 2/6 (33%) | avg net +11.9% | realized $+17.20 | expectancy $+2.87/trade
 exits: trail 3, stop 3
   (n=6 < 100: noise, not evidence)
 open:
-  illusion     cost $25.86  now $42.24 (+63.3%)  held 0.4h
+  illusion     cost $25.86  now $50.12 (+93.8%)  held 0.5h
+  2HEARTS      cost $26.68  now $26.68 (+0.0%)  held 0.0h
 last trades:
   SI-01        $25.00 -> $55.38 (+121.5%)  trail  0.8h
   Dogeball     $26.54 -> $25.70 (-3.2%)  trail  0.7h
@@ -135,7 +136,7 @@ last trades:
   BDOG         $26.30 -> $20.24 (-23.0%)  stop  0.7h
   BEIGHTS      $25.99 -> $22.23 (-14.5%)  stop  0.3h
   WEIGHTS      $25.99 -> $27.08 (+4.2%)  trail  1.8h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 28, setup_rejected:sellers_dominate_now 13, setup_rejected:dumping_now 5, max_open_positions 3, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 29, setup_rejected:sellers_dominate_now 13, setup_rejected:dumping_now 5, max_open_positions 3, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
