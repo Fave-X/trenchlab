@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 05:12 UTC
+Updated: 2026-12-15 05:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9627
-passed SCOUT         18
+pools seen           9683
+passed SCOUT         19
   killed by SCORE    2
   killed by AUDIT    8
-FINAL PASS           8
+FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9315
-  few_unique_buyers             9091
-  liquidity_low                 9044
-  volume_below_liquidity        7213
-  sells_dominate                2977
-  wash_churn                    2360
-  overheated                     967
+  too_young                     9370
+  few_unique_buyers             9144
+  liquidity_low                 9099
+  volume_below_liquidity        7246
+  sells_dominate                2998
+  wash_churn                    2378
+  overheated                     971
   too_old                        226
   missing                        184
   coresight_call                  22
 
-OUTCOMES (median price change from first sighting / first pass; 446 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 448 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    8    -7.7%   -15.5%    -8.0%   -81.1%    38%
+FINAL PASS                    9    -7.7%   -15.5%    -8.0%   -81.1%    33%
 SCOUT PASS, killed later     10   +23.1%   +41.4%   +25.1%      -      20%
-KILLED (tracked)           1007    +0.8%    -0.9%   -13.0%    -3.8%    27%
+KILLED (tracked)           1011    +0.8%    -0.9%   -13.1%    -3.8%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -37,8 +37,8 @@ too_young                      22  +4158.4%       -       9%
 coresight_call                 21     -3.5%       -       5%
 wash_churn                      8    -22.7%       -      38%
 too_old                         7     -3.1%       -       0%
+liquidity_low                   5    +53.1%       -      20%
 volume_below_liquidity          4    +11.6%       -       0%
-liquidity_low                   4    +53.1%       -      25%
 overheated                      3    -70.3%       -      33%
 
 SCORE CHECK: scout passers by score (higher buckets should do better;
@@ -46,7 +46,7 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         3    +85.7%       -      33%
 70-79       9     -8.5%    -99.7%    33%
-60-69       4    +16.3%    -62.6%    25%
+60-69       5    +16.3%    -62.6%    20%
 <60         2    +16.3%       -       0%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
@@ -94,18 +94,20 @@ win rate                         38%           33%             -           21%  
 avg net / trade                -0.9%        +11.9%             -        -17.9%        -23.3%
 expectancy $/trade            $-0.25        $+2.87             -        $-4.25        $-5.75
 max drawdown                   -3.8%         -4.7%          0.0%        -24.0%        -21.6%
-open now                           0             0             0             0             0
+open now                           1             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $497.97 (-0.4%) | cash $497.97 | open 0 | max drawdown -3.8%
+equity $497.97 (-0.4%) | cash $473.07 | open 1 | max drawdown -3.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 8 | win 3/8 (38%) | avg net -0.9% | realized $-2.03 | expectancy $-0.25/trade
 exits: stop 5, trail 3
   (n=8 < 100: noise, not evidence)
+open:
+  2HEARTS      cost $24.90  now $24.90 (+0.0%)  held 0.0h
 last trades:
   ORDILINK     $25.00 -> $27.45 (+9.8%)  trail  1.3h
   BitDog       $25.12 -> $17.92 (-28.7%)  stop  0.2h
@@ -133,7 +135,7 @@ last trades:
   BDOG         $26.30 -> $20.24 (-23.0%)  stop  0.7h
   BEIGHTS      $25.99 -> $22.23 (-14.5%)  stop  0.3h
   WEIGHTS      $25.99 -> $27.08 (+4.2%)  trail  1.8h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 20, setup_rejected:sellers_dominate_now 8, setup_rejected:dumping_now 5, max_open_positions 3, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 20, setup_rejected:sellers_dominate_now 9, setup_rejected:dumping_now 5, max_open_positions 3, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
