@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-15 18:51 UTC
+Updated: 2026-12-15 19:03 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           13733
+pools seen           13778
 passed SCOUT         25
   killed by SCORE    4
   killed by AUDIT    12
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    13324
-  few_unique_buyers            12982
-  liquidity_low                12962
-  volume_below_liquidity       10204
-  sells_dominate                4161
-  wash_churn                    3486
-  overheated                    1411
+  too_young                    13367
+  few_unique_buyers            13025
+  liquidity_low                13005
+  volume_below_liquidity       10237
+  sells_dominate                4172
+  wash_churn                    3506
+  overheated                    1415
   too_old                        295
   missing                        226
-  coresight_call                  25
+  coresight_call                  27
 
-OUTCOMES (median price change from first sighting / first pass; 681 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 683 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%    -7.6%    -8.5%   -87.7%    56%
 SCOUT PASS, killed later     16   +16.3%   +31.9%   +20.7%   +17.6%    38%
-KILLED (tracked)           1418    +1.2%    -0.5%   -16.0%    -2.1%    27%
+KILLED (tracked)           1420    +1.2%    -0.5%   -16.0%    -2.1%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      32    -67.1%       -      12%
-coresight_call                 24     -3.5%       -       8%
+coresight_call                 26     -3.5%       -       8%
 wash_churn                     11    -59.7%       -      27%
 too_old                         7     -1.6%    -24.9%     0%
 overheated                      6    -77.8%       -      83%
@@ -88,14 +88,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $506.99       $540.65       $500.00       $435.99       $482.74
-return                         +1.4%         +8.1%         +0.0%        -12.8%         -3.5%
+equity                       $506.99       $540.65       $500.00       $437.98       $484.96
+return                         +1.4%         +8.1%         +0.0%        -12.4%         -3.0%
 closed trades                      9             9             0            15             3
 win rate                         44%           33%             -           20%            0%
 avg net / trade                +3.2%        +18.1%             -        -18.1%        -23.3%
 expectancy $/trade            $+0.78        $+4.52             -        $-4.27        $-5.75
 max drawdown                   -3.8%         -7.3%          0.0%        -24.8%        -21.6%
-open now                           0             0             0             1             1
+open now                           0             0             0             3             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -136,7 +136,7 @@ last trades:
   2HEARTS      $26.68 -> $23.76 (-10.9%)  stop  0.2h
   illusion     $25.86 -> $55.32 (+113.9%)  trail  1.0h
   HAMX         $27.19 -> $24.10 (-11.4%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 64, setup_rejected:sellers_dominate_now 14, setup_rejected:dumping_now 12, max_open_positions 3, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 65, setup_rejected:sellers_dominate_now 14, setup_rejected:dumping_now 12, max_open_positions 3, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -152,13 +152,15 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $435.99 (-12.8%) | cash $414.19 | open 1 | max drawdown -24.8%
+equity $437.98 (-12.4%) | cash $370.59 | open 3 | max drawdown -24.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 15 | win 3/15 (20%) | avg net -18.1% | realized $-64.01 | expectancy $-4.27/trade
 exits: stop 12, trail 3
   (n=15 < 100: noise, not evidence)
 open:
-  VIBESCHOOL   cost $21.80  now $21.80 (+0.0%)  held 0.0h
+  VIBESCHOOL   cost $21.80  now $23.80 (+9.2%)  held 0.2h
+  AVENGERS     cost $21.80  now $21.80 (+0.0%)  held 0.0h
+  SKLTN        cost $21.80  now $21.80 (+0.0%)  held 0.0h
 last trades:
   BOB          $22.97 -> $24.41 (+6.3%)  trail  1.0h
   NORMALFIT    $23.22 -> $19.14 (-17.6%)  stop  0.5h
@@ -174,31 +176,31 @@ signals skipped by the sizer/risk rules: cs:liquidity_too_low 20, daily_loss_lim
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $482.74 (-3.5%) | cash $458.60 | open 1 | max drawdown -21.6%
+equity $484.96 (-3.0%) | cash $458.60 | open 1 | max drawdown -21.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 3 | win 0/3 (0%) | avg net -23.3% | realized $-17.26 | expectancy $-5.75/trade
 exits: stop 3
   (n=3 < 100: noise, not evidence)
 open:
-  VIBESCHOOL   cost $24.14  now $24.14 (+0.0%)  held 0.0h
+  VIBESCHOOL   cost $24.14  now $26.35 (+9.2%)  held 0.2h
 last trades:
   DREAMOOR     $25.00 -> $19.02 (-23.9%)  stop  0.2h
   NORMALFIT    $24.70 -> $20.36 (-17.6%)  stop  0.5h
   Win          $24.48 -> $17.54 (-28.3%)  stop  0.2h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 28, cs_e:bundler_high 4, cs_e:top10_high 2
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 29, cs_e:bundler_high 4, cs_e:top10_high 3
 
-CORESIGHT ARCHIVE (791 calls archived, 788 measured)
+CORESIGHT ARCHIVE (793 calls archived, 793 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             791   788     1.48x    33%     7%
-tier 1                   141   140     1.63x    39%     9%
-tier 2                   435   434     1.43x    29%     6%
+all archived             793   793     1.48x    33%     7%
+tier 1                   141   141     1.65x    40%     9%
+tier 2                   437   437     1.42x    29%     5%
 tier 3                   167   167     1.36x    34%     9%
-tier 5                    48    47     1.85x    43%    13%
-bundler 0%               150   149     1.58x    38%     8%
-bundler >0-20%           156   155     1.42x    30%     5%
-bundler >20%             485   484     1.44x    32%     8%
-smart money 0            210   208     1.51x    36%    10%
-smart money 1-4          247   246     1.40x    27%     5%
+tier 5                    48    48     1.82x    42%    12%
+bundler 0%               150   150     1.59x    38%     8%
+bundler >0-20%           157   157     1.42x    30%     4%
+bundler >20%             486   486     1.44x    32%     8%
+smart money 0            212   212     1.50x    35%     9%
+smart money 1-4          247   247     1.40x    27%     5%
 smart money 5+           334   334     1.56x    35%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
