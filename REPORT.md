@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 21:22 UTC
+Updated: 2026-12-15 21:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           14505
+pools seen           14565
 passed SCOUT         26
   killed by SCORE    4
   killed by AUDIT    12
 FINAL PASS           10
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    14083
-  few_unique_buyers            13731
-  liquidity_low                13690
-  volume_below_liquidity       10784
-  sells_dominate                4410
-  wash_churn                    3698
-  overheated                    1487
+  too_young                    14143
+  few_unique_buyers            13790
+  liquidity_low                13746
+  volume_below_liquidity       10830
+  sells_dominate                4427
+  wash_churn                    3709
+  overheated                    1494
   too_old                        301
   missing                        249
   coresight_call                  29
 
-OUTCOMES (median price change from first sighting / first pass; 713 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 717 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   10    -3.3%    -3.8%    -8.5%   -87.7%    50%
 SCOUT PASS, killed later     16   +16.3%   +31.9%   +20.7%   +17.6%    38%
-KILLED (tracked)           1485    +1.1%    -0.5%   -16.2%    -1.4%    27%
+KILLED (tracked)           1494    +1.1%    -0.5%   -16.2%    -1.4%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -88,8 +88,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00   12-13 22:00
-equity                       $501.49       $540.65       $500.00       $405.62       $461.83
-return                         +0.3%         +8.1%         +0.0%        -18.9%         -7.6%
+equity                       $501.49       $540.65       $500.00       $403.84       $461.83
+return                         +0.3%         +8.1%         +0.0%        -19.2%         -7.6%
 closed trades                     10             9             0            19             5
 win rate                         40%           33%             -           26%           20%
 avg net / trade                +0.8%        +18.1%             -        -23.3%        -31.1%
@@ -152,13 +152,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $405.62 (-18.9%) | cash $378.60 | open 1 | max drawdown -32.1%
+equity $403.84 (-19.2%) | cash $378.60 | open 1 | max drawdown -32.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 19 | win 5/19 (26%) | avg net -23.3% | realized $-101.58 | expectancy $-5.35/trade
 exits: stop 14, trail 5
   (n=19 < 100: noise, not evidence)
 open:
-  WAVE         cost $19.82  now $27.02 (+36.3%)  held 0.7h
+  WAVE         cost $19.82  now $25.24 (+27.3%)  held 0.9h
 last trades:
   BTCSEAL      $23.35 -> $19.50 (-16.5%)  stop  2.5h
   i will win   $22.73 -> $15.75 (-30.7%)  stop  0.2h
@@ -187,18 +187,18 @@ last trades:
   DMR          $22.93 -> $26.14 (+14.0%)  trail  1.0h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 31, cs_e:bundler_high 4, cs_e:top10_high 3
 
-CORESIGHT ARCHIVE (796 calls archived, 794 measured)
+CORESIGHT ARCHIVE (796 calls archived, 795 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             796   794     1.48x    33%     7%
-tier 1                   143   142     1.67x    40%     9%
-tier 2                   438   437     1.43x    29%     5%
+all archived             796   795     1.48x    33%     7%
+tier 1                   143   142     1.67x    40%    10%
+tier 2                   438   438     1.43x    29%     5%
 tier 3                   167   167     1.36x    34%     9%
 tier 5                    48    48     1.82x    42%    12%
 bundler 0%               152   151     1.59x    38%     9%
 bundler >0-20%           157   157     1.42x    30%     4%
-bundler >20%             487   486     1.44x    32%     8%
+bundler >20%             487   487     1.44x    32%     8%
 smart money 0            214   213     1.51x    36%    10%
-smart money 1-4          248   247     1.40x    27%     5%
+smart money 1-4          248   248     1.40x    27%     5%
 smart money 5+           334   334     1.56x    35%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
