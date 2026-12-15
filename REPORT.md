@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-15 18:22 UTC
+Updated: 2026-12-15 18:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           13585
+pools seen           13645
 passed SCOUT         25
   killed by SCORE    4
   killed by AUDIT    12
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    13178
-  few_unique_buyers            12841
-  liquidity_low                12820
-  volume_below_liquidity       10088
-  sells_dominate                4115
-  wash_churn                    3445
-  overheated                    1393
+  too_young                    13237
+  few_unique_buyers            12896
+  liquidity_low                12880
+  volume_below_liquidity       10131
+  sells_dominate                4137
+  wash_churn                    3473
+  overheated                    1402
   too_old                        295
   missing                        222
   coresight_call                  24
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 679 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%    -7.6%    -8.5%   -87.7%    56%
 SCOUT PASS, killed later     16   +16.3%   +31.9%   +20.7%   +17.6%    38%
-KILLED (tracked)           1412    +1.2%    -0.5%   -15.2%    -2.1%    27%
+KILLED (tracked)           1416    +1.2%    -0.5%   -15.8%    -2.1%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -37,7 +37,7 @@ too_young                      32    -67.1%       -      12%
 coresight_call                 23     -3.5%       -       9%
 wash_churn                     11    -59.7%       -      27%
 too_old                         7     -1.6%    -24.9%     0%
-overheated                      6    -74.0%       -      67%
+overheated                      6    -77.8%       -      83%
 liquidity_low                   6     +0.0%       -      17%
 volume_below_liquidity          5    +10.4%    +78.6%     0%
 
@@ -52,16 +52,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      112     +7.8%     -4.9%     -3.7%    31%
+none      112     +7.8%     -8.5%     -3.7%    32%
 <15%       73     +5.2%     -0.9%    -13.1%    15%
 15-30%      1     -0.4%     -0.4%     -0.4%     0%
 30%+        4     -0.0%    -33.1%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      125     +1.3%     -1.2%     -7.3%    26%
+none      125     +1.3%     -1.5%     -7.3%    26%
 <20%       58    +22.5%    -57.1%    +78.6%    28%
 20%+        7    +31.2%  +4164.5%       -      14%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      189     +3.9%     -1.6%     -3.9%    25%
+<20%      189     +3.9%     -4.1%     -3.9%    26%
 20-40%      1+915184.8%+915184.8%       -     100%
 tokens analysed: 165 | helius credits today: 4102/25000
 
