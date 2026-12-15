@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 02:21 UTC
+Updated: 2026-12-15 02:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8745
+pools seen           8790
 passed SCOUT         15
   killed by SCORE    1
   killed by AUDIT    6
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8456
-  few_unique_buyers             8248
-  liquidity_low                 8211
-  volume_below_liquidity        6533
-  sells_dominate                2666
-  wash_churn                    2137
-  overheated                     875
-  too_old                        211
+  too_young                     8500
+  few_unique_buyers             8290
+  liquidity_low                 8255
+  volume_below_liquidity        6576
+  sells_dominate                2677
+  wash_churn                    2144
+  overheated                     880
+  too_old                        212
   missing                        162
   coresight_call                  22
 
-OUTCOMES (median price change from first sighting / first pass; 410 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 412 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    8    -7.7%   -15.5%    -8.0%   -62.6%    38%
 SCOUT PASS, killed later      7   +14.8%   +46.4%   +55.4%      -      29%
-KILLED (tracked)            941    +0.8%    -0.7%   -11.5%    -2.7%    26%
+KILLED (tracked)            944    +0.8%    -0.7%   -11.5%    -2.7%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -57,10 +57,10 @@ none       72     +2.5%     -6.7%     -2.9%    29%
 30%+        4     -0.0%    -33.1%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none       81     +0.6%     -1.6%     -7.7%    22%
-<20%       41    +22.1%     +9.6%       -      20%
+<20%       41    +22.1%     +8.8%       -      20%
 20%+        5  +4164.5%  +4164.5%       -      20%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      126     +2.5%     -1.2%     -7.7%    21%
+<20%      126     +2.5%     -1.4%     -7.7%    21%
 20-40%      1+915184.8%+915184.8%       -     100%
 tokens analysed: 112 | helius credits today: 676/25000
 
@@ -133,7 +133,7 @@ last trades:
   BDOG         $26.30 -> $20.24 (-23.0%)  stop  0.7h
   BEIGHTS      $25.99 -> $22.23 (-14.5%)  stop  0.3h
   WEIGHTS      $25.99 -> $27.08 (+4.2%)  trail  1.8h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 17, setup_rejected:sellers_dominate_now 7, setup_rejected:dumping_now 4, max_open_positions 3, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 18, setup_rejected:sellers_dominate_now 7, setup_rejected:dumping_now 4, max_open_positions 3, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
