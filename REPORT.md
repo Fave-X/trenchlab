@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-15 22:52 UTC
+Updated: 2026-12-15 23:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           14919
+pools seen           14969
 passed SCOUT         28
   killed by SCORE    6
   killed by AUDIT    12
 FINAL PASS           10
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    14485
-  few_unique_buyers            14126
-  liquidity_low                14091
-  volume_below_liquidity       11100
-  sells_dominate                4529
-  wash_churn                    3802
-  overheated                    1535
+  too_young                    14535
+  few_unique_buyers            14175
+  liquidity_low                14141
+  volume_below_liquidity       11137
+  sells_dominate                4544
+  wash_churn                    3816
+  overheated                    1540
   too_old                        308
   missing                        249
   coresight_call                  29
 
-OUTCOMES (median price change from first sighting / first pass; 736 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 739 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   10    -3.3%    -3.8%    -8.5%   -87.7%    60%
 SCOUT PASS, killed later     18   +15.4%   +19.4%   +20.7%   +17.6%    39%
-KILLED (tracked)           1533    +1.1%    -0.6%   -17.3%    -1.4%    28%
+KILLED (tracked)           1535    +1.1%    -0.6%   -17.7%    -1.2%    28%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      34    -55.7%       -      15%
-coresight_call                 28     -4.7%       -      14%
+coresight_call                 28     -5.7%       -      14%
 wash_churn                     12    -59.7%       -      33%
 too_old                         8     -1.6%    -15.3%     0%
 overheated                      6    -77.8%       -      83%
@@ -52,16 +52,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      123     +5.5%     -6.7%     +0.0%    33%
-<15%       77     +3.7%     -0.8%     -5.8%    16%
+none      123     +4.4%     -8.5%     +0.0%    33%
+<15%       77     +3.7%     -0.8%     -3.4%    16%
 15-30%      1     -0.4%     -0.4%     -0.4%     0%
 30%+        4     -0.0%    -33.1%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      135     +1.7%     -1.2%     -3.1%    26%
-<20%       62    +21.3%    -55.7%    +78.6%    31%
+none      135     +1.5%     -1.2%     -0.9%    26%
+<20%       62    +21.3%    -57.1%    +78.6%    31%
 20%+        8    +48.9%  +4164.5%       -      12%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      204     +3.3%     -1.4%     -0.4%    26%
+<20%      204     +3.1%     -1.5%     -0.6%    26%
 20-40%      1+915184.8%+915184.8%       -     100%
 tokens analysed: 180 | helius credits today: 5240/25000
 
@@ -95,7 +95,7 @@ win rate                         40%           33%             -           30%  
 avg net / trade                +0.8%        +18.1%             -        -21.5%        -31.1%
 expectancy $/trade            $+0.15        $+4.52             -        $-4.97        $-7.63
 max drawdown                   -3.8%         -7.3%          0.0%        -32.1%        -25.7%
-open now                           0             0             0             0             0
+open now                           0             0             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -136,7 +136,7 @@ last trades:
   2HEARTS      $26.68 -> $23.76 (-10.9%)  stop  0.2h
   illusion     $25.86 -> $55.32 (+113.9%)  trail  1.0h
   HAMX         $27.19 -> $24.10 (-11.4%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 77, setup_rejected:sellers_dominate_now 14, setup_rejected:dumping_now 13, max_open_positions 3, setup_rejected:few_buyers_now 1, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 77, setup_rejected:sellers_dominate_now 14, setup_rejected:dumping_now 14, max_open_positions 3, setup_rejected:few_buyers_now 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -152,11 +152,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-13 22:00 UTC
 ================================================================
-equity $400.62 (-19.9%) | cash $400.62 | open 0 | max drawdown -32.1%
+equity $400.62 (-19.9%) | cash $380.59 | open 1 | max drawdown -32.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 20 | win 6/20 (30%) | avg net -21.5% | realized $-99.38 | expectancy $-4.97/trade
 exits: stop 14, trail 6
   (n=20 < 100: noise, not evidence)
+open:
+  wifmas       cost $20.03  now $20.03 (+0.0%)  held 0.0h
 last trades:
   i will win   $22.73 -> $15.75 (-30.7%)  stop  0.2h
   XTC          $22.38 -> $15.32 (-31.6%)  stop  0.2h
@@ -183,20 +185,20 @@ last trades:
   Win          $24.48 -> $17.54 (-28.3%)  stop  0.2h
   VIBESCHOOL   $24.14 -> $0.02 (-99.9%)  stop  0.7h
   DMR          $22.93 -> $26.14 (+14.0%)  trail  1.0h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 31, cs_e:bundler_high 4, cs_e:top10_high 3
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 31, cs_e:bundler_high 5, cs_e:top10_high 3
 
-CORESIGHT ARCHIVE (797 calls archived, 797 measured)
+CORESIGHT ARCHIVE (798 calls archived, 798 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             797   797     1.48x    33%     7%
+all archived             798   798     1.48x    33%     7%
 tier 1                   144   144     1.67x    40%    10%
-tier 2                   438   438     1.44x    29%     5%
+tier 2                   439   439     1.44x    29%     5%
 tier 3                   167   167     1.36x    34%     9%
 tier 5                    48    48     1.82x    42%    12%
 bundler 0%               153   153     1.59x    39%     9%
 bundler >0-20%           157   157     1.42x    30%     4%
-bundler >20%             487   487     1.44x    32%     8%
+bundler >20%             488   488     1.44x    32%     8%
 smart money 0            215   215     1.52x    36%    10%
-smart money 1-4          248   248     1.40x    27%     5%
+smart money 1-4          249   249     1.40x    27%     5%
 smart money 5+           334   334     1.56x    35%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
