@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-15 13:02 UTC
+Updated: 2026-12-15 13:11 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           12080
+pools seen           12110
 passed SCOUT         21
   killed by SCORE    3
   killed by AUDIT    9
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    11699
-  few_unique_buyers            11402
-  liquidity_low                11374
-  volume_below_liquidity        8937
-  sells_dominate                3675
-  wash_churn                    3079
-  overheated                    1253
+  too_young                    11729
+  few_unique_buyers            11432
+  liquidity_low                11404
+  volume_below_liquidity        8962
+  sells_dominate                3681
+  wash_churn                    3087
+  overheated                    1254
   too_old                        283
   missing                        201
   coresight_call                  22
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 603 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%    -7.6%    -8.5%   -82.6%    56%
 SCOUT PASS, killed later     12   +23.1%   +41.4%   +71.2%      -      33%
-KILLED (tracked)           1295    +1.0%    -0.5%   -15.1%    -4.9%    26%
+KILLED (tracked)           1296    +1.0%    -0.5%   -15.1%    -4.3%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
