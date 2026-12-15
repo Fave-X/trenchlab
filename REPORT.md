@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 04:52 UTC
+Updated: 2026-12-15 05:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9535
-passed SCOUT         17
+pools seen           9572
+passed SCOUT         18
   killed by SCORE    2
-  killed by AUDIT    7
+  killed by AUDIT    8
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9224
-  few_unique_buyers             9001
-  liquidity_low                 8957
-  volume_below_liquidity        7146
-  sells_dominate                2949
-  wash_churn                    2335
-  overheated                     959
+  too_young                     9261
+  few_unique_buyers             9036
+  liquidity_low                 8992
+  volume_below_liquidity        7173
+  sells_dominate                2961
+  wash_churn                    2344
+  overheated                     962
   too_old                        225
   missing                        182
   coresight_call                  22
 
-OUTCOMES (median price change from first sighting / first pass; 439 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 441 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    8    -7.7%   -15.5%    -8.0%   -81.1%    38%
-SCOUT PASS, killed later      9   +16.0%   +46.4%   +25.1%      -      22%
-KILLED (tracked)           1002    +0.8%    -0.9%   -13.3%    -3.8%    27%
+SCOUT PASS, killed later     10   +23.1%   +41.4%   +25.1%      -      20%
+KILLED (tracked)           1006    +0.8%    -0.9%   -13.2%    -3.8%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,7 +45,7 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         3    +85.7%       -      33%
-70-79       8     -8.5%    -99.7%    38%
+70-79       9     -8.5%    -99.7%    33%
 60-69       4    +16.3%    -62.6%    25%
 <60         2    +16.3%       -       0%
 
@@ -56,7 +56,7 @@ none       80     +2.9%     -8.5%     -7.3%    28%
 <15%       55     +3.1%     +0.3%    -13.1%     7%
 30%+        4     -0.0%    -33.1%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       92     +0.9%     -4.2%     -8.0%    21%
+none       92     +1.2%     -4.2%     -8.0%    21%
 <20%       42    +22.1%     +8.8%       -      21%
 20%+        5  +4164.5%  +4164.5%       -      20%
 fresh       n   +1h med   +4h med  +24h med   rug%
