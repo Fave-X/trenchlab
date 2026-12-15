@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 10:52 UTC
+Updated: 2026-12-15 11:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11417
+pools seen           11479
 passed SCOUT         21
   killed by SCORE    3
   killed by AUDIT    9
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    11053
-  few_unique_buyers            10766
-  liquidity_low                10742
-  volume_below_liquidity        8436
-  sells_dominate                3460
-  wash_churn                    2895
-  overheated                    1197
-  too_old                        270
-  missing                        197
+  too_young                    11113
+  few_unique_buyers            10823
+  liquidity_low                10799
+  volume_below_liquidity        8482
+  sells_dominate                3478
+  wash_churn                    2914
+  overheated                    1203
+  too_old                        272
+  missing                        198
   coresight_call                  22
 
-OUTCOMES (median price change from first sighting / first pass; 568 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 572 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%    -7.6%    -8.5%   -82.6%    56%
 SCOUT PASS, killed later     12   +23.1%   +46.4%   +71.2%      -      33%
-KILLED (tracked)           1228    +1.0%    -0.6%   -13.7%    -5.2%    26%
+KILLED (tracked)           1236    +1.0%    -0.6%   -13.7%    -5.2%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -62,7 +62,7 @@ none      105     +2.5%     -1.6%    -10.9%    26%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      161     +5.2%     -1.6%    -10.9%    24%
 20-40%      1+915184.8%+915184.8%       -     100%
-tokens analysed: 144 | helius credits today: 2627/25000
+tokens analysed: 144 | helius credits today: 2688/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -135,7 +135,7 @@ last trades:
   2HEARTS      $26.68 -> $23.76 (-10.9%)  stop  0.2h
   illusion     $25.86 -> $55.32 (+113.9%)  trail  1.0h
   HAMX         $27.19 -> $24.10 (-11.4%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 48, setup_rejected:sellers_dominate_now 14, setup_rejected:dumping_now 8, max_open_positions 3, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 48, setup_rejected:sellers_dominate_now 14, setup_rejected:dumping_now 9, max_open_positions 3, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
