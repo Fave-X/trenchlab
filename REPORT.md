@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 15:02 UTC
+Updated: 2026-12-15 15:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           12630
+pools seen           12681
 passed SCOUT         22
   killed by SCORE    3
   killed by AUDIT    10
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    12240
-  few_unique_buyers            11927
-  liquidity_low                11901
-  volume_below_liquidity        9353
-  sells_dominate                3827
-  wash_churn                    3202
-  overheated                    1306
-  too_old                        287
-  missing                        208
+  too_young                    12286
+  few_unique_buyers            11975
+  liquidity_low                11947
+  volume_below_liquidity        9392
+  sells_dominate                3840
+  wash_churn                    3212
+  overheated                    1309
+  too_old                        289
+  missing                        211
   coresight_call                  22
 
-OUTCOMES (median price change from first sighting / first pass; 639 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 643 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9    -7.4%    -7.6%    -8.5%   -82.6%    56%
 SCOUT PASS, killed later     13   +16.6%   +41.4%   +48.2%      -      31%
-KILLED (tracked)           1344    +1.1%    -0.4%   -13.7%    -3.8%    27%
+KILLED (tracked)           1350    +1.1%    -0.4%   -14.6%    -3.2%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -52,17 +52,17 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      102    +10.2%     -8.5%     -8.0%    31%
-<15%       71     +3.7%     -0.4%    -13.1%    11%
+none      103    +10.2%     -8.5%     -7.7%    31%
+<15%       71     +3.7%     -0.5%    -13.1%    13%
 30%+        4     -0.0%    -33.1%       -      75%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      114     +2.7%     -4.1%    -10.9%    25%
-<20%       56    +22.1%     +3.6%    +78.6%    23%
+none      115     +2.7%     -4.1%     -8.6%    25%
+<20%       56    +22.1%     +0.3%    +78.6%    25%
 20%+        7    +31.2%  +4164.5%       -      14%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      176     +6.0%     -2.8%     -8.6%    24%
+<20%      177     +6.0%     -4.1%     -8.3%    24%
 20-40%      1+915184.8%+915184.8%       -     100%
-tokens analysed: 159 | helius credits today: 3545/25000
+tokens analysed: 159 | helius credits today: 3620/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
