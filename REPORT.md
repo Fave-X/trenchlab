@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-15 05:02 UTC
+Updated: 2026-12-15 05:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9572
+pools seen           9627
 passed SCOUT         18
   killed by SCORE    2
   killed by AUDIT    8
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9261
-  few_unique_buyers             9036
-  liquidity_low                 8992
-  volume_below_liquidity        7173
-  sells_dominate                2961
-  wash_churn                    2344
-  overheated                     962
-  too_old                        225
-  missing                        182
+  too_young                     9315
+  few_unique_buyers             9091
+  liquidity_low                 9044
+  volume_below_liquidity        7213
+  sells_dominate                2977
+  wash_churn                    2360
+  overheated                     967
+  too_old                        226
+  missing                        184
   coresight_call                  22
 
-OUTCOMES (median price change from first sighting / first pass; 441 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 446 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    8    -7.7%   -15.5%    -8.0%   -81.1%    38%
 SCOUT PASS, killed later     10   +23.1%   +41.4%   +25.1%      -      20%
-KILLED (tracked)           1006    +0.8%    -0.9%   -13.2%    -3.8%    27%
+KILLED (tracked)           1007    +0.8%    -0.9%   -13.0%    -3.8%    27%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -133,7 +133,7 @@ last trades:
   BDOG         $26.30 -> $20.24 (-23.0%)  stop  0.7h
   BEIGHTS      $25.99 -> $22.23 (-14.5%)  stop  0.3h
   WEIGHTS      $25.99 -> $27.08 (+4.2%)  trail  1.8h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 20, setup_rejected:sellers_dominate_now 7, setup_rejected:dumping_now 5, max_open_positions 3, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 20, setup_rejected:sellers_dominate_now 8, setup_rejected:dumping_now 5, max_open_positions 3, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
