@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 20:32 UTC
+Updated: 2026-12-16 20:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           6154
+pools seen           6196
 passed SCOUT         13
   killed by SCORE    3
   killed by AUDIT    6
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     5929
-  few_unique_buyers             5855
-  liquidity_low                 5635
-  volume_below_liquidity        4468
-  sells_dominate                1864
-  wash_churn                    1495
-  overheated                     611
-  missing                        243
+  too_young                     5971
+  few_unique_buyers             5897
+  liquidity_low                 5668
+  volume_below_liquidity        4497
+  sells_dominate                1875
+  wash_churn                    1504
+  overheated                     619
+  missing                        252
   too_old                        170
   coresight_call                  13
 
-OUTCOMES (median price change from first sighting / first pass; 376 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 380 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    +2.0%   +12.5%   -12.3%      -      50%
 SCOUT PASS, killed later      9   +11.3%    -0.6%   -99.2%      -      44%
-KILLED (tracked)            728    +0.3%    -0.5%    -4.2%      -      22%
+KILLED (tracked)            728    +0.3%    -0.5%    -4.1%      -      22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -125,7 +125,7 @@ last trades:
   BitBalls     $25.00 -> $40.07 (+60.3%)  trail  2.2h
   DMR          $25.75 -> $32.01 (+24.3%)  trail  0.7h
   rock         $26.07 -> $5.74 (-78.0%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 8, setup_rejected:lp_not_locked 6, setup_rejected:sellers_dominate_now 5
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 9, setup_rejected:lp_not_locked 6, setup_rejected:sellers_dominate_now 5
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
