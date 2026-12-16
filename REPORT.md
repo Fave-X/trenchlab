@@ -1,41 +1,41 @@
 # TrenchLab report
 
-Updated: 2026-12-16 03:31 UTC
+Updated: 2026-12-16 03:41 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           1082
+pools seen           1139
 passed SCOUT         8
   killed by SCORE    2
   killed by AUDIT    3
 FINAL PASS           3
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers             1009
-  too_young                      986
-  liquidity_low                  968
-  volume_below_liquidity         802
-  sells_dominate                 339
-  wash_churn                     301
-  overheated                     115
+  few_unique_buyers             1062
+  too_young                     1043
+  liquidity_low                 1019
+  volume_below_liquidity         845
+  sells_dominate                 351
+  wash_churn                     313
+  overheated                     127
   too_old                         74
   missing                         29
   coresight_call                   4
 
-OUTCOMES (median price change from first sighting / first pass; 45 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 47 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    3    +2.9%   +18.9%      -        -      33%
 SCOUT PASS, killed later      5    -1.5%    -2.0%      -        -      20%
-KILLED (tracked)            162    +0.2%    +0.1%      -        -       7%
+KILLED (tracked)            174    +0.1%    +0.1%      -        -       8%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 coresight_call                  4       -         -       0%
 too_old                         3       -         -       0%
-too_young                       2       -         -       0%
+too_young                       3       -         -       0%
 liquidity_low                   1       -         -       0%
 
 SCORE CHECK: scout passers by score (higher buckets should do better;
@@ -49,31 +49,31 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       22     +0.2%       -         -      18%
+none       23     +0.2%       -         -      17%
 <15%        1    +20.0%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none       20     +0.2%       -         -      20%
 <20%        2    +20.0%       -         -       0%
-20%+        1    +21.0%       -         -       0%
+20%+        2    +21.0%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       23     +0.3%       -         -      17%
-tokens analysed: 19 | helius credits today: 1186/25000
+<20%       24     +0.3%       -         -      17%
+tokens analysed: 20 | helius credits today: 1242/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
    -6%     12%    3    67%    +69.7%    +9.4%   -12.4%
    -6%     20%    3    67%    +69.7%    +9.4%   -12.4%
-   -6%     30%    3    67%    +76.4%   +29.7%   -12.4%
+   -6%     30%    3    67%    +69.0%    +7.2%   -12.4%
   -10%     12%    3    67%    +73.0%    +9.4%    -2.4%
   -10%     20%    3    67%    +66.8%    +9.4%   -21.1%
-  -10%     30%    3    67%    +73.5%   +29.7%   -21.1%
+  -10%     30%    3    67%    +66.1%    +7.2%   -21.1%
   -15%     12%    3    67%    +73.0%    +9.4%    -2.4%
   -15%     20%    3    67%    +66.8%    +9.4%   -21.1%
-  -15%     30%    3    67%    +73.5%   +29.7%   -21.1%
+  -15%     30%    3    67%    +66.1%    +7.2%   -21.1%
   -25%     12%    3    67%    +73.0%    +9.4%    -2.4%
   -25%     20%    3    67%    +40.5%    +9.4%   -99.8%
-  -25%     30%    3    67%    +47.3%   +29.7%   -99.8%
-  best so far: stop -6%, trail from +30% -> avg +76.4% per trade over n=3
+  -25%     30%    3    67%    +39.8%    +7.2%   -99.8%
+  best so far: stop -10%, trail from +12% -> avg +73.0% per trade over n=3
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -82,8 +82,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $553.74       $503.42       $500.00       $500.00       $500.00
-return                        +10.7%         +0.7%         +0.0%         +0.0%         +0.0%
+equity                       $553.74       $504.41       $500.00       $500.00       $500.00
+return                        +10.7%         +0.9%         +0.0%         +0.0%         +0.0%
 closed trades                      3             0             0             0             0
 win rate                         67%             -             -             -             -
 avg net / trade               +72.1%             -             -             -             -
@@ -111,10 +111,10 @@ signals skipped by the sizer/risk rules: already_traded_token 7
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $503.42 (+0.7%) | cash $475.00 | open 1 | max drawdown 0.0%
+equity $504.41 (+0.9%) | cash $475.00 | open 1 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 open:
-  BitBalls     cost $25.00  now $28.42 (+13.7%)  held 0.4h
+  BitBalls     cost $25.00  now $29.41 (+17.6%)  held 0.5h
 signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 2
 
 ================================================================
@@ -143,17 +143,17 @@ equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 4
 
-CORESIGHT ARCHIVE (745 calls archived, 743 measured)
+CORESIGHT ARCHIVE (745 calls archived, 745 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             745   743     1.48x    33%     7%
+all archived             745   745     1.47x    33%     7%
 tier 1                   138   138     1.69x    41%    10%
-tier 2                   411   409     1.44x    29%     6%
+tier 2                   411   411     1.44x    29%     6%
 tier 3                   150   150     1.33x    33%     7%
 tier 5                    46    46     1.73x    41%    11%
 bundler 0%               144   144     1.65x    40%    10%
-bundler >0-20%           147   146     1.46x    31%     4%
-bundler >20%             454   453     1.42x    31%     7%
-smart money 0            205   203     1.58x    37%    11%
+bundler >0-20%           147   147     1.46x    31%     4%
+bundler >20%             454   454     1.42x    31%     7%
+smart money 0            205   205     1.52x    37%    11%
 smart money 1-4          239   239     1.40x    27%     5%
 smart money 5+           301   301     1.51x    34%     7%
 
