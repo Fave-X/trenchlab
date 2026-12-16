@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 11:12 UTC
+Updated: 2026-12-16 11:21 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           3387
+pools seen           3431
 passed SCOUT         12
   killed by SCORE    2
   killed by AUDIT    6
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     3224
-  few_unique_buyers             3216
-  liquidity_low                 3145
-  volume_below_liquidity        2491
-  sells_dominate                 992
-  wash_churn                     904
-  overheated                     360
-  too_old                        128
-  missing                         61
+  too_young                     3267
+  few_unique_buyers             3259
+  liquidity_low                 3186
+  volume_below_liquidity        2527
+  sells_dominate                1003
+  wash_churn                     912
+  overheated                     363
+  too_old                        129
+  missing                         63
   coresight_call                   6
 
 OUTCOMES (median price change from first sighting / first pass; 220 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    +2.0%   +18.9%   +15.8%      -      50%
 SCOUT PASS, killed later      8   +12.8%    +3.2%   -99.2%      -      50%
-KILLED (tracked)            448    +0.4%    +0.0%    -1.8%      -      18%
+KILLED (tracked)            451    +0.4%    +0.0%    -1.8%      -      18%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -67,13 +67,13 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     12%    4    50%    +50.8%    +3.5%   -15.8%
   -10%     20%    4    50%    +46.1%    -3.2%   -21.1%
   -10%     30%    4    50%    +45.6%    -4.3%   -21.1%
-  -15%     12%    4    50%    +51.6%    +3.5%   -12.7%
-  -15%     20%    4    50%    +46.9%    -1.6%   -21.1%
-  -15%     30%    4    50%    +46.4%    -2.7%   -21.1%
-  -25%     12%    4    50%    +51.6%    +3.5%   -12.7%
-  -25%     20%    4    50%    +27.2%    -1.6%   -99.8%
-  -25%     30%    4    50%    +26.7%    -2.7%   -99.8%
-  best so far: stop -15%, trail from +12% -> avg +51.6% per trade over n=4
+  -15%     12%    4    50%    +54.1%    +3.5%    -2.8%
+  -15%     20%    4    50%    +49.4%    +3.3%   -21.1%
+  -15%     30%    4    50%    +48.8%    +2.2%   -21.1%
+  -25%     12%    4    50%    +54.1%    +3.5%    -2.8%
+  -25%     20%    4    50%    +29.7%    +3.3%   -99.8%
+  -25%     30%    4    50%    +29.2%    +2.2%   -99.8%
+  best so far: stop -15%, trail from +12% -> avg +54.1% per trade over n=4
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -82,8 +82,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $550.41       $515.07       $500.00       $507.53       $500.00
-return                        +10.1%         +3.0%         +0.0%         +1.5%         +0.0%
+equity                       $550.41       $515.07       $500.00       $514.29       $500.00
+return                        +10.1%         +3.0%         +0.0%         +2.9%         +0.0%
 closed trades                      4             1             0             1             0
 win rate                         50%          100%             -          100%             -
 avg net / trade               +51.0%        +60.3%             -        +28.5%             -
@@ -106,7 +106,7 @@ last trades:
   DMR          $24.86 -> $27.60 (+11.0%)  trail  1.3h
   BitBalls     $24.86 -> $78.66 (+216.4%)  trail  1.2h
   Achi         $27.69 -> $24.36 (-12.0%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 11
+signals skipped by the sizer/risk rules: already_traded_token 12
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -135,13 +135,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $507.53 (+1.5%) | cash $482.13 | open 1 | max drawdown -2.3%
+equity $514.29 (+2.9%) | cash $482.13 | open 1 | max drawdown -2.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 1 | win 1/1 (100%) | avg net +28.5% | realized $+7.13 | expectancy $+7.13/trade
 exits: trail 1
   (n=1 < 100: noise, not evidence)
 open:
-  edgekit      cost $25.00  now $25.39 (+1.6%)  held 5.2h
+  edgekit      cost $25.00  now $32.16 (+28.6%)  held 5.4h
 last trades:
   Up           $25.00 -> $32.13 (+28.5%)  trail  0.8h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 5
@@ -156,17 +156,17 @@ signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 7
 
 CORESIGHT ARCHIVE (748 calls archived, 748 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             748   748     1.47x    32%     7%
+all archived             748   748     1.48x    33%     7%
 tier 1                   139   139     1.69x    40%    10%
 tier 2                   413   413     1.44x    29%     6%
 tier 3                   150   150     1.33x    33%     7%
 tier 5                    46    46     1.73x    41%    11%
 bundler 0%               145   145     1.61x    39%    10%
-bundler >0-20%           149   149     1.43x    30%     4%
+bundler >0-20%           149   149     1.46x    31%     4%
 bundler >20%             454   454     1.42x    31%     7%
 smart money 0            206   206     1.55x    36%    11%
 smart money 1-4          239   239     1.40x    27%     5%
-smart money 5+           303   303     1.50x    34%     7%
+smart money 5+           303   303     1.51x    34%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
 Not financial advice. Paper results overstate live results.
