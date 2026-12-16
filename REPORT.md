@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 16:52 UTC
+Updated: 2026-12-16 17:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           5064
+pools seen           5112
 passed SCOUT         12
   killed by SCORE    2
   killed by AUDIT    6
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     4862
-  few_unique_buyers             4805
-  liquidity_low                 4685
-  volume_below_liquidity        3702
-  sells_dominate                1526
-  wash_churn                    1271
-  overheated                     521
+  too_young                     4910
+  few_unique_buyers             4851
+  liquidity_low                 4728
+  volume_below_liquidity        3735
+  sells_dominate                1536
+  wash_churn                    1277
+  overheated                     523
   too_old                        152
-  missing                        138
+  missing                        142
   coresight_call                  11
 
-OUTCOMES (median price change from first sighting / first pass; 329 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 331 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    +2.0%   +12.5%   -12.3%      -      50%
 SCOUT PASS, killed later      8   +12.8%    +3.2%   -99.2%      -      50%
-KILLED (tracked)            638    +0.3%    -0.3%    -3.6%      -      21%
+KILLED (tracked)            641    +0.3%    -0.3%    -3.6%      -      21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -38,7 +38,7 @@ coresight_call                 11     -0.2%       -       0%
 too_old                         4     +2.2%       -       0%
 liquidity_low                   1    +49.7%       -       0%
 wash_churn                      1       -         -       0%
-sells_dominate                  1       -         -       0%
+sells_dominate                  1     +2.0%       -       0%
 overheated                      1       -         -       0%
 
 SCORE CHECK: scout passers by score (higher buckets should do better;
@@ -59,7 +59,7 @@ none       51     +0.1%     +2.0%       -      20%
 <20%       16    +22.6%    -89.5%       -       6%
 20%+        4    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       71     +0.8%     +1.2%       -      15%
+<20%       71     +0.8%     +2.0%       -      15%
 tokens analysed: 58 | helius credits today: 3674/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
