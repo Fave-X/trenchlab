@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-16 09:51 UTC
+Updated: 2026-12-16 10:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           3034
+pools seen           3064
 passed SCOUT         10
   killed by SCORE    2
   killed by AUDIT    5
 FINAL PASS           3
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers             2881
-  too_young                     2880
-  liquidity_low                 2812
-  volume_below_liquidity        2256
-  sells_dominate                 903
-  wash_churn                     819
-  overheated                     331
+  too_young                     2908
+  few_unique_buyers             2908
+  liquidity_low                 2841
+  volume_below_liquidity        2276
+  sells_dominate                 906
+  wash_churn                     825
+  overheated                     332
   too_old                        122
   missing                         55
-  coresight_call                   5
+  coresight_call                   6
 
-OUTCOMES (median price change from first sighting / first pass; 181 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 193 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    3    +2.9%   +18.9%   +15.8%      -      67%
 SCOUT PASS, killed later      7   +14.2%    -0.6%   -99.2%      -      57%
-KILLED (tracked)            404    +0.3%    +0.0%    -1.5%      -      18%
+KILLED (tracked)            410    +0.3%    +0.0%    -1.7%      -      18%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                       7     +6.6%       -       0%
-coresight_call                  5     -0.2%       -       0%
+coresight_call                  6     -0.1%       -       0%
 too_old                         3     +2.2%       -       0%
 liquidity_low                   1    +49.7%       -       0%
 
@@ -82,14 +82,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $553.74       $515.07       $500.00       $499.93       $500.00
+equity                       $553.74       $515.07       $500.00       $499.90       $500.00
 return                        +10.7%         +3.0%         +0.0%         -0.0%         +0.0%
 closed trades                      3             1             0             0             0
 win rate                         67%          100%             -             -             -
 avg net / trade               +72.1%        +60.3%             -             -             -
 expectancy $/trade           $+17.91       $+15.07             -             -             -
 max drawdown                   -3.8%         -0.9%          0.0%         -1.0%          0.0%
-open now                           0             0             0             1             0
+open now                           0             0             0             2             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -134,11 +134,12 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $499.93 (-0.0%) | cash $475.00 | open 1 | max drawdown -1.0%
+equity $499.90 (-0.0%) | cash $450.00 | open 2 | max drawdown -1.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 open:
-  edgekit      cost $25.00  now $24.93 (-0.3%)  held 3.9h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 4
+  edgekit      cost $25.00  now $24.90 (-0.4%)  held 4.0h
+  Up           cost $25.00  now $25.00 (+0.0%)  held 0.0h
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 5
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -146,21 +147,21 @@ PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
 ================================================================
 equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 5
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 7
 
-CORESIGHT ARCHIVE (746 calls archived, 746 measured)
+CORESIGHT ARCHIVE (748 calls archived, 748 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             746   746     1.48x    33%     7%
-tier 1                   138   138     1.69x    41%    10%
-tier 2                   412   412     1.44x    29%     6%
+all archived             748   748     1.47x    32%     7%
+tier 1                   139   139     1.69x    40%    10%
+tier 2                   413   413     1.44x    29%     6%
 tier 3                   150   150     1.33x    33%     7%
 tier 5                    46    46     1.73x    41%    11%
-bundler 0%               144   144     1.65x    40%    10%
-bundler >0-20%           148   148     1.44x    30%     4%
+bundler 0%               145   145     1.61x    39%    10%
+bundler >0-20%           149   149     1.43x    30%     4%
 bundler >20%             454   454     1.42x    31%     7%
-smart money 0            205   205     1.58x    37%    11%
+smart money 0            206   206     1.55x    36%    11%
 smart money 1-4          239   239     1.40x    27%     5%
-smart money 5+           302   302     1.50x    34%     7%
+smart money 5+           303   303     1.50x    34%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
 Not financial advice. Paper results overstate live results.
