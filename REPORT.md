@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 16:22 UTC
+Updated: 2026-12-16 16:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           4919
+pools seen           4964
 passed SCOUT         12
   killed by SCORE    2
   killed by AUDIT    6
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     4720
-  few_unique_buyers             4667
-  liquidity_low                 4552
-  volume_below_liquidity        3591
-  sells_dominate                1483
-  wash_churn                    1244
-  overheated                     505
+  too_young                     4764
+  few_unique_buyers             4710
+  liquidity_low                 4596
+  volume_below_liquidity        3625
+  sells_dominate                1503
+  wash_churn                    1249
+  overheated                     512
   too_old                        151
   missing                        131
   coresight_call                  10
 
-OUTCOMES (median price change from first sighting / first pass; 321 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 322 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    +2.0%   +12.5%   -12.3%      -      50%
 SCOUT PASS, killed later      8   +12.8%    +3.2%   -99.2%      -      50%
-KILLED (tracked)            623    +0.3%    -0.4%    -3.3%      -      20%
+KILLED (tracked)            627    +0.3%    -0.3%    -3.8%      -      20%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -166,18 +166,18 @@ last trades:
   PUSHUP98     $25.00 -> $23.92 (-4.3%)  trail  0.3h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 13
 
-CORESIGHT ARCHIVE (756 calls archived, 751 measured)
+CORESIGHT ARCHIVE (756 calls archived, 756 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             756   751     1.48x    33%     7%
-tier 1                   141   140     1.69x    41%    10%
-tier 2                   418   414     1.44x    29%     6%
+all archived             756   756     1.47x    32%     7%
+tier 1                   141   141     1.69x    40%    10%
+tier 2                   418   418     1.44x    28%     6%
 tier 3                   151   151     1.33x    33%     7%
 tier 5                    46    46     1.73x    41%    11%
-bundler 0%               147   146     1.65x    40%    10%
-bundler >0-20%           153   150     1.46x    31%     4%
-bundler >20%             456   455     1.42x    31%     7%
-smart money 0            209   207     1.58x    37%    11%
-smart money 1-4          243   240     1.40x    27%     5%
+bundler 0%               147   147     1.61x    39%    10%
+bundler >0-20%           153   153     1.46x    30%     4%
+bundler >20%             456   456     1.42x    31%     7%
+smart money 0            209   209     1.58x    36%    11%
+smart money 1-4          243   243     1.40x    27%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
