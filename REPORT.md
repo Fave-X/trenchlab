@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 10:51 UTC
+Updated: 2026-12-16 11:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           3293
+pools seen           3334
 passed SCOUT         12
   killed by SCORE    2
   killed by AUDIT    6
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     3137
-  few_unique_buyers             3126
-  liquidity_low                 3058
-  volume_below_liquidity        2426
-  sells_dominate                 958
-  wash_churn                     881
-  overheated                     352
-  too_old                        122
+  too_young                     3177
+  few_unique_buyers             3165
+  liquidity_low                 3098
+  volume_below_liquidity        2456
+  sells_dominate                 968
+  wash_churn                     894
+  overheated                     355
+  too_old                        123
   missing                         58
   coresight_call                   6
 
-OUTCOMES (median price change from first sighting / first pass; 204 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 214 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    +2.0%   +18.9%   +15.8%      -      50%
 SCOUT PASS, killed later      8   +12.8%    -0.6%   -99.2%      -      50%
-KILLED (tracked)            438    +0.4%    +0.0%    -1.7%      -      18%
+KILLED (tracked)            441    +0.4%    +0.0%    -1.8%      -      18%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -67,13 +67,13 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     12%    4    50%    +50.8%    +3.5%   -15.8%
   -10%     20%    4    50%    +46.1%    -3.2%   -21.1%
   -10%     30%    4    50%    +45.6%    -4.3%   -21.1%
-  -15%     12%    4    50%    +50.8%    +3.5%   -15.8%
-  -15%     20%    4    50%    +46.1%    -3.2%   -21.1%
-  -15%     30%    4    50%    +45.6%    -4.3%   -21.1%
-  -25%     12%    4    50%    +50.8%    +3.5%   -15.8%
-  -25%     20%    4    50%    +26.4%    -3.2%   -99.8%
-  -25%     30%    4    50%    +25.9%    -4.3%   -99.8%
-  best so far: stop -10%, trail from +12% -> avg +50.8% per trade over n=4
+  -15%     12%    4    50%    +51.6%    +3.5%   -12.7%
+  -15%     20%    4    50%    +46.9%    -1.7%   -21.1%
+  -15%     30%    4    50%    +46.4%    -2.7%   -21.1%
+  -25%     12%    4    50%    +51.6%    +3.5%   -12.7%
+  -25%     20%    4    50%    +27.2%    -1.7%   -99.8%
+  -25%     30%    4    50%    +26.7%    -2.7%   -99.8%
+  best so far: stop -15%, trail from +12% -> avg +51.6% per trade over n=4
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -82,8 +82,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $550.41       $515.07       $500.00       $503.80       $500.00
-return                        +10.1%         +3.0%         +0.0%         +0.8%         +0.0%
+equity                       $550.41       $515.07       $500.00       $506.20       $500.00
+return                        +10.1%         +3.0%         +0.0%         +1.2%         +0.0%
 closed trades                      4             1             0             1             0
 win rate                         50%          100%             -          100%             -
 avg net / trade               +51.0%        +60.3%             -        +28.5%             -
@@ -106,7 +106,7 @@ last trades:
   DMR          $24.86 -> $27.60 (+11.0%)  trail  1.3h
   BitBalls     $24.86 -> $78.66 (+216.4%)  trail  1.2h
   Achi         $27.69 -> $24.36 (-12.0%)  stop  0.2h
-signals skipped by the sizer/risk rules: already_traded_token 10
+signals skipped by the sizer/risk rules: already_traded_token 11
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -135,13 +135,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $503.80 (+0.8%) | cash $482.13 | open 1 | max drawdown -2.3%
+equity $506.20 (+1.2%) | cash $482.13 | open 1 | max drawdown -2.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 1 | win 1/1 (100%) | avg net +28.5% | realized $+7.13 | expectancy $+7.13/trade
 exits: trail 1
   (n=1 < 100: noise, not evidence)
 open:
-  edgekit      cost $25.00  now $21.66 (-13.3%)  held 4.9h
+  edgekit      cost $25.00  now $24.07 (-3.7%)  held 5.0h
 last trades:
   Up           $25.00 -> $32.13 (+28.5%)  trail  0.8h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 5
