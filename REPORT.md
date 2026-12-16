@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 08:41 UTC
+Updated: 2026-12-16 08:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           2687
+pools seen           2728
 passed SCOUT         10
   killed by SCORE    2
   killed by AUDIT    5
 FINAL PASS           3
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers             2549
-  too_young                     2543
-  liquidity_low                 2478
-  volume_below_liquidity        1988
-  sells_dominate                 791
-  wash_churn                     731
-  overheated                     294
+  few_unique_buyers             2590
+  too_young                     2584
+  liquidity_low                 2519
+  volume_below_liquidity        2028
+  sells_dominate                 802
+  wash_churn                     740
+  overheated                     298
   too_old                        113
   missing                         55
   coresight_call                   5
 
-OUTCOMES (median price change from first sighting / first pass; 157 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 161 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    3    +2.9%   +18.9%   +15.8%      -      67%
 SCOUT PASS, killed later      7   +14.2%    -0.6%   -99.2%      -      57%
-KILLED (tracked)            355    +0.4%    -0.0%    -0.5%      -      17%
+KILLED (tracked)            359    +0.3%    +0.0%    -0.5%      -      17%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -82,7 +82,7 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $553.74       $515.07       $500.00       $498.43       $500.00
+equity                       $553.74       $515.07       $500.00       $498.69       $500.00
 return                        +10.7%         +3.0%         +0.0%         -0.3%         +0.0%
 closed trades                      3             1             0             0             0
 win rate                         67%          100%             -             -             -
@@ -134,10 +134,10 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $498.43 (-0.3%) | cash $475.00 | open 1 | max drawdown -1.0%
+equity $498.69 (-0.3%) | cash $475.00 | open 1 | max drawdown -1.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 open:
-  edgekit      cost $25.00  now $23.43 (-6.3%)  held 2.7h
+  edgekit      cost $25.00  now $23.69 (-5.3%)  held 2.9h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 4
 
 ================================================================
