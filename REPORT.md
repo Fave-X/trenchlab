@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 18:32 UTC
+Updated: 2026-12-16 18:41 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           5549
+pools seen           5606
 passed SCOUT         12
   killed by SCORE    2
   killed by AUDIT    6
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     5341
-  few_unique_buyers             5278
-  liquidity_low                 5124
-  volume_below_liquidity        4053
-  sells_dominate                1672
-  wash_churn                    1370
-  overheated                     555
-  missing                        172
-  too_old                        157
+  too_young                     5396
+  few_unique_buyers             5332
+  liquidity_low                 5161
+  volume_below_liquidity        4085
+  sells_dominate                1693
+  wash_churn                    1384
+  overheated                     561
+  missing                        189
+  too_old                        159
   coresight_call                  11
 
 OUTCOMES (median price change from first sighting / first pass; 351 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    +2.0%   +12.5%   -12.3%      -      50%
 SCOUT PASS, killed later      8   +12.8%    +3.2%   -99.2%      -      50%
-KILLED (tracked)            671    +0.3%    -0.4%    -4.1%      -      21%
+KILLED (tracked)            675    +0.3%    -0.4%    -4.1%      -      21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -52,14 +52,14 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       56     +0.2%     +0.3%       -      20%
+none       56     +0.2%     +0.3%       -      21%
 <15%       21    +18.6%     -0.5%       -       5%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       54     +0.2%     +0.3%       -      19%
+none       54     +0.2%     +0.3%       -      20%
 <20%       19    +21.4%    -89.5%       -      11%
 20%+        4    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       77     +1.1%     -0.1%       -      16%
+<20%       77     +1.1%     -0.1%       -      17%
 tokens analysed: 63 | helius credits today: 4076/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
@@ -85,14 +85,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $550.41       $521.33       $500.00       $500.04       $498.92
-return                        +10.1%         +4.3%         +0.0%         +0.0%         -0.2%
-closed trades                      4             2             0             6             1
-win rate                         50%          100%             -           50%            0%
-avg net / trade               +51.0%        +42.3%             -         +0.1%         -4.3%
-expectancy $/trade           $+12.60       $+10.66             -        $+0.01        $-1.08
-max drawdown                   -4.4%         -1.3%          0.0%         -3.5%         -1.5%
-open now                           0             1             0             0             0
+equity                       $550.41       $501.00       $500.00       $500.04       $498.92
+return                        +10.1%         +0.2%         +0.0%         +0.0%         -0.2%
+closed trades                      4             3             0             6             1
+win rate                         50%           67%             -           50%            0%
+avg net / trade               +51.0%         +2.2%             -         +0.1%         -4.3%
+expectancy $/trade           $+12.60        $+0.33             -        $+0.01        $-1.08
+max drawdown                   -4.4%         -5.1%          0.0%         -3.5%         -1.5%
+open now                           0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -115,17 +115,16 @@ signals skipped by the sizer/risk rules: already_traded_token 33
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $521.33 (+4.3%) | cash $495.26 | open 1 | max drawdown -1.3%
+equity $501.00 (+0.2%) | cash $501.00 | open 0 | max drawdown -5.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 2 | win 2/2 (100%) | avg net +42.3% | realized $+21.33 | expectancy $+10.66/trade
-exits: trail 2
-  (n=2 < 100: noise, not evidence)
-open:
-  rock         cost $26.07  now $26.07 (+0.0%)  held 0.0h
+closed 3 | win 2/3 (67%) | avg net +2.2% | realized $+1.00 | expectancy $+0.33/trade
+exits: trail 2, stop 1
+  (n=3 < 100: noise, not evidence)
 last trades:
   BitBalls     $25.00 -> $40.07 (+60.3%)  trail  2.2h
   DMR          $25.75 -> $32.01 (+24.3%)  trail  0.7h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 6, setup_rejected:few_buyers_now 6, setup_rejected:sellers_dominate_now 2
+  rock         $26.07 -> $5.74 (-78.0%)  stop  0.2h
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 7, setup_rejected:lp_not_locked 6, setup_rejected:sellers_dominate_now 2
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
