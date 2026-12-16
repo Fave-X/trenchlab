@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-16 15:32 UTC
+Updated: 2026-12-16 15:41 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           4698
+pools seen           4754
 passed SCOUT         12
   killed by SCORE    2
   killed by AUDIT    6
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     4501
-  few_unique_buyers             4458
-  liquidity_low                 4362
-  volume_below_liquidity        3450
-  sells_dominate                1410
-  wash_churn                    1212
-  overheated                     489
+  too_young                     4555
+  few_unique_buyers             4509
+  liquidity_low                 4402
+  volume_below_liquidity        3476
+  sells_dominate                1426
+  wash_churn                    1228
+  overheated                     492
   too_old                        151
-  missing                        106
-  coresight_call                   8
+  missing                        120
+  coresight_call                  10
 
 OUTCOMES (median price change from first sighting / first pass; 307 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    +2.0%   +12.5%   -12.3%      -      50%
 SCOUT PASS, killed later      8   +12.8%    +3.2%   -99.2%      -      50%
-KILLED (tracked)            604    +0.3%    -0.3%    -1.8%      -      21%
+KILLED (tracked)            607    +0.3%    -0.3%    -1.9%      -      20%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      13     +6.6%       -       8%
-coresight_call                  8     -0.2%       -       0%
+coresight_call                 10     -0.2%       -       0%
 too_old                         4     +2.2%       -       0%
 liquidity_low                   1    +49.7%       -       0%
 wash_churn                      1       -         -       0%
@@ -151,7 +151,7 @@ last trades:
   Ganadi       $25.91 -> $21.99 (-15.1%)  stop  0.7h
   PUSHUP98     $25.29 -> $24.20 (-4.3%)  trail  0.3h
   nobody       $25.23 -> $20.58 (-18.4%)  stop  0.2h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 6
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 8
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -164,20 +164,20 @@ exits: trail 1
   (n=1 < 100: noise, not evidence)
 last trades:
   PUSHUP98     $25.00 -> $23.92 (-4.3%)  trail  0.3h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 11
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 13
 
-CORESIGHT ARCHIVE (753 calls archived, 751 measured)
+CORESIGHT ARCHIVE (755 calls archived, 751 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             753   751     1.48x    33%     7%
-tier 1                   140   140     1.69x    41%    10%
-tier 2                   416   414     1.44x    29%     6%
+all archived             755   751     1.48x    33%     7%
+tier 1                   141   140     1.69x    41%    10%
+tier 2                   417   414     1.44x    29%     6%
 tier 3                   151   151     1.33x    33%     7%
 tier 5                    46    46     1.73x    41%    11%
-bundler 0%               146   146     1.65x    40%    10%
-bundler >0-20%           152   150     1.46x    31%     4%
+bundler 0%               147   146     1.65x    40%    10%
+bundler >0-20%           153   150     1.46x    31%     4%
 bundler >20%             455   455     1.42x    31%     7%
-smart money 0            207   207     1.58x    37%    11%
-smart money 1-4          242   240     1.40x    27%     5%
+smart money 0            208   207     1.58x    37%    11%
+smart money 1-4          243   240     1.40x    27%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
