@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 00:51 UTC
+Updated: 2026-12-16 01:01 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           281
+pools seen           315
 passed SCOUT         3
   killed by SCORE    2
   killed by AUDIT    0
 FINAL PASS           1
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers              246
-  too_young                      229
-  liquidity_low                  220
-  volume_below_liquidity         196
-  sells_dominate                  97
-  wash_churn                      77
-  too_old                         41
-  overheated                      26
+  few_unique_buyers              279
+  too_young                      262
+  liquidity_low                  254
+  volume_below_liquidity         217
+  sells_dominate                 103
+  wash_churn                      87
+  too_old                         42
+  overheated                      29
   missing                         18
   coresight_call                   2
 
-OUTCOMES (median price change from first sighting / first pass; 6 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 7 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    1    -8.9%      -        -        -       0%
 SCOUT PASS, killed later      2    +1.8%      -        -        -       0%
-KILLED (tracked)             63    +0.3%      -        -        -       5%
+KILLED (tracked)             65    +0.3%      -        -        -       6%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -48,11 +48,11 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       15       -         -         -       0%
+none       15       -         -         -       7%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       15       -         -         -       0%
+none       15       -         -         -       7%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       15       -         -         -       0%
+<20%       15       -         -         -       7%
 tokens analysed: 11 | helius credits today: 792/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
@@ -61,14 +61,14 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
    -6%     20%    1     0%    -12.4%   -12.4%   -12.4%
    -6%     30%    1     0%    -12.4%   -12.4%   -12.4%
   -10%     12%    1     0%     -2.4%    -2.4%    -2.4%
-  -10%     20%    1     0%     -2.4%    -2.4%    -2.4%
-  -10%     30%    1     0%     -2.4%    -2.4%    -2.4%
+  -10%     20%    1     0%    -21.1%   -21.1%   -21.1%
+  -10%     30%    1     0%    -21.1%   -21.1%   -21.1%
   -15%     12%    1     0%     -2.4%    -2.4%    -2.4%
-  -15%     20%    1     0%     -2.4%    -2.4%    -2.4%
-  -15%     30%    1     0%     -2.4%    -2.4%    -2.4%
+  -15%     20%    1     0%    -21.1%   -21.1%   -21.1%
+  -15%     30%    1     0%    -21.1%   -21.1%   -21.1%
   -25%     12%    1     0%     -2.4%    -2.4%    -2.4%
-  -25%     20%    1     0%     -2.4%    -2.4%    -2.4%
-  -25%     30%    1     0%     -2.4%    -2.4%    -2.4%
+  -25%     20%    1     0%    -21.1%   -21.1%   -21.1%
+  -25%     30%    1     0%    -21.1%   -21.1%   -21.1%
   best so far: stop -10%, trail from +12% -> avg -2.4% per trade over n=1
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -99,7 +99,7 @@ exits: stop 1
   (n=1 < 100: noise, not evidence)
 last trades:
   Anthropig    $25.00 -> $22.20 (-11.2%)  stop  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 4
+signals skipped by the sizer/risk rules: already_traded_token 5
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
