@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 02:51 UTC
+Updated: 2026-12-16 03:01 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           876
+pools seen           931
 passed SCOUT         8
   killed by SCORE    2
   killed by AUDIT    3
 FINAL PASS           3
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers              812
-  too_young                      790
-  liquidity_low                  775
-  volume_below_liquidity         642
-  sells_dominate                 275
-  wash_churn                     235
-  overheated                      96
-  too_old                         69
+  few_unique_buyers              864
+  too_young                      841
+  liquidity_low                  825
+  volume_below_liquidity         687
+  sells_dominate                 289
+  wash_churn                     252
+  overheated                     101
+  too_old                         71
   missing                         27
   coresight_call                   3
 
-OUTCOMES (median price change from first sighting / first pass; 39 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 41 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    3    +2.9%   +18.9%      -        -      33%
 SCOUT PASS, killed later      5    -1.5%    -1.3%      -        -      20%
-KILLED (tracked)            137    +0.3%    +0.1%      -        -       9%
+KILLED (tracked)            146    +0.2%    +0.1%      -        -       8%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -63,17 +63,17 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
    -6%     12%    3    67%    +69.7%    +9.4%   -12.4%
    -6%     20%    3    67%    +69.7%    +9.4%   -12.4%
-   -6%     30%    3    67%    +79.5%   +39.0%   -12.4%
+   -6%     30%    3    67%    +77.2%   +32.1%   -12.4%
   -10%     12%    3    67%    +73.0%    +9.4%    -2.4%
   -10%     20%    3    67%    +66.8%    +9.4%   -21.1%
-  -10%     30%    3    67%    +76.6%   +39.0%   -21.1%
+  -10%     30%    3    67%    +74.3%   +32.1%   -21.1%
   -15%     12%    3    67%    +73.0%    +9.4%    -2.4%
   -15%     20%    3    67%    +66.8%    +9.4%   -21.1%
-  -15%     30%    3    67%    +76.6%   +39.0%   -21.1%
+  -15%     30%    3    67%    +74.3%   +32.1%   -21.1%
   -25%     12%    3    67%    +73.0%    +9.4%    -2.4%
   -25%     20%    3    67%    +40.5%    +9.4%   -99.8%
-  -25%     30%    3    67%    +50.4%   +39.0%   -99.8%
-  best so far: stop -6%, trail from +30% -> avg +79.5% per trade over n=3
+  -25%     30%    3    67%    +48.1%   +32.1%   -99.8%
+  best so far: stop -6%, trail from +30% -> avg +77.2% per trade over n=3
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
