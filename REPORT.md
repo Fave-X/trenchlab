@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 22:52 UTC
+Updated: 2026-12-16 23:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           6922
+pools seen           6983
 passed SCOUT         16
   killed by SCORE    3
   killed by AUDIT    7
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     6680
-  few_unique_buyers             6598
-  liquidity_low                 6328
-  volume_below_liquidity        5024
-  sells_dominate                2098
-  wash_churn                    1694
-  overheated                     677
-  missing                        297
+  too_young                     6741
+  few_unique_buyers             6657
+  liquidity_low                 6386
+  volume_below_liquidity        5072
+  sells_dominate                2114
+  wash_churn                    1714
+  overheated                     685
+  missing                        300
   too_old                        183
   coresight_call                  15
 
-OUTCOMES (median price change from first sighting / first pass; 403 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 406 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -3.9%    +6.1%   -12.3%      -      50%
 SCOUT PASS, killed later     10   +12.8%    +3.2%   -67.2%      -      40%
-KILLED (tracked)            777    +0.3%    -0.8%    -4.6%      -      21%
+KILLED (tracked)            780    +0.3%    -0.8%    -4.6%      -      21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -52,16 +52,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       71     +0.1%     +0.3%       -      21%
+none       72     +0.1%     +0.3%       -      22%
 <15%       26    +17.2%     -0.5%       -       4%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       69     +0.1%     +0.3%       -      20%
+none       70     +0.1%     +0.3%       -      21%
 <20%       24    +22.1%    -89.5%       -       8%
 20%+        4    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       96     +0.6%     -0.5%       -      17%
+<20%       97     +0.7%     -0.5%       -      18%
 20-40%      1    -61.2%     +3.1%       -       0%
-tokens analysed: 77 | helius credits today: 5443/25000
+tokens analysed: 78 | helius credits today: 5528/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -86,14 +86,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $537.68       $498.58       $500.00       $483.75       $498.92
-return                         +7.5%         -0.3%         +0.0%         -3.2%         -0.2%
-closed trades                      6             5             0             8             1
-win rate                         33%           60%             -           38%            0%
-avg net / trade               +26.3%         -0.6%             -         -8.1%         -4.3%
-expectancy $/trade            $+6.28        $-0.28             -        $-2.03        $-1.08
-max drawdown                   -6.6%         -5.7%          0.0%         -6.6%         -1.5%
-open now                           0             0             0             1             1
+equity                       $537.68       $498.58       $500.00       $479.32       $494.35
+return                         +7.5%         -0.3%         +0.0%         -4.1%         -1.1%
+closed trades                      6             5             0             9             2
+win rate                         33%           60%             -           33%            0%
+avg net / trade               +26.3%         -0.6%             -         -9.3%        -11.3%
+expectancy $/trade            $+6.28        $-0.28             -        $-2.30        $-2.82
+max drawdown                   -6.6%         -5.7%          0.0%         -7.5%         -2.5%
+open now                           0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -112,7 +112,7 @@ last trades:
   Achi         $27.69 -> $24.36 (-12.0%)  stop  0.2h
   PUMPDOG      $27.52 -> $22.17 (-19.4%)  stop  0.2h
   BEANIE       $27.25 -> $19.87 (-27.1%)  stop  0.1h
-signals skipped by the sizer/risk rules: already_traded_token 35
+signals skipped by the sizer/risk rules: already_traded_token 36
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -129,7 +129,7 @@ last trades:
   rock         $26.07 -> $5.74 (-78.0%)  stop  0.2h
   QUOTA        $25.05 -> $22.06 (-11.9%)  stop  0.3h
   BEANIE       $24.90 -> $25.48 (+2.3%)  trail  0.3h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 22, setup_rejected:lp_not_locked 6, setup_rejected:b_fresh 6, setup_rejected:sellers_dominate_now 5, setup_rejected:dumping_now 1, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 23, setup_rejected:b_fresh 7, setup_rejected:lp_not_locked 6, setup_rejected:sellers_dominate_now 5, setup_rejected:dumping_now 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -145,15 +145,12 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $483.75 (-3.2%) | cash $459.56 | open 1 | max drawdown -6.6%
+equity $479.32 (-4.1%) | cash $479.32 | open 0 | max drawdown -7.5%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 8 | win 3/8 (38%) | avg net -8.1% | realized $-16.25 | expectancy $-2.03/trade
-exits: trail 4, stop 4
-  (n=8 < 100: noise, not evidence)
-open:
-  REVV         cost $24.19  now $24.19 (+0.0%)  held 0.0h
+closed 9 | win 3/9 (33%) | avg net -9.3% | realized $-20.68 | expectancy $-2.30/trade
+exits: stop 5, trail 4
+  (n=9 < 100: noise, not evidence)
 last trades:
-  Up           $25.00 -> $32.13 (+28.5%)  trail  0.8h
   edgekit      $25.00 -> $25.32 (+1.3%)  trail  7.2h
   Calla        $25.60 -> $27.84 (+8.7%)  trail  1.0h
   Ganadi       $25.91 -> $21.99 (-15.1%)  stop  0.7h
@@ -161,21 +158,21 @@ last trades:
   nobody       $25.23 -> $20.58 (-18.4%)  stop  0.2h
   OpenNeon     $25.00 -> $17.04 (-31.8%)  stop  0.3h
   HandsOn      $24.60 -> $16.27 (-33.9%)  stop  0.1h
+  REVV         $24.19 -> $19.76 (-18.3%)  stop  0.2h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 12
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $498.92 (-0.2%) | cash $473.97 | open 1 | max drawdown -1.5%
+equity $494.35 (-1.1%) | cash $494.35 | open 0 | max drawdown -2.5%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 1 | win 0/1 (0%) | avg net -4.3% | realized $-1.08 | expectancy $-1.08/trade
-exits: trail 1
-  (n=1 < 100: noise, not evidence)
-open:
-  REVV         cost $24.95  now $24.95 (+0.0%)  held 0.0h
+closed 2 | win 0/2 (0%) | avg net -11.3% | realized $-5.65 | expectancy $-2.82/trade
+exits: trail 1, stop 1
+  (n=2 < 100: noise, not evidence)
 last trades:
   PUSHUP98     $25.00 -> $23.92 (-4.3%)  trail  0.3h
+  REVV         $24.95 -> $20.38 (-18.3%)  stop  0.2h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 18, cs_e:bundler_high 1
 
 CORESIGHT ARCHIVE (765 calls archived, 765 measured)
