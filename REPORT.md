@@ -1,26 +1,26 @@
 # TrenchLab report
 
-Updated: 2026-12-16 22:35 UTC
+Updated: 2026-12-16 22:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           6820
+pools seen           6860
 passed SCOUT         16
   killed by SCORE    3
   killed by AUDIT    7
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     6580
-  few_unique_buyers             6499
-  liquidity_low                 6234
-  volume_below_liquidity        4947
-  sells_dominate                2060
-  wash_churn                    1664
-  overheated                     666
-  missing                        291
+  too_young                     6620
+  few_unique_buyers             6539
+  liquidity_low                 6268
+  volume_below_liquidity        4978
+  sells_dominate                2075
+  wash_churn                    1674
+  overheated                     670
+  missing                        297
   too_old                        182
   coresight_call                  15
 
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 400 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    +1.1%    +6.1%   -12.3%      -      50%
 SCOUT PASS, killed later     10   +12.8%    +3.2%   -99.2%      -      40%
-KILLED (tracked)            770    +0.3%    -0.8%    -4.7%      -      21%
+KILLED (tracked)            771    +0.3%    -0.8%    -4.6%      -      21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -86,14 +86,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $537.68       $498.58       $500.00       $492.08       $498.92
-return                         +7.5%         -0.3%         +0.0%         -1.6%         -0.2%
-closed trades                      6             5             0             7             1
-win rate                         33%           60%             -           43%            0%
-avg net / trade               +26.3%         -0.6%             -         -4.4%         -4.3%
-expectancy $/trade            $+6.28        $-0.28             -        $-1.13        $-1.08
-max drawdown                   -6.6%         -5.7%          0.0%         -5.0%         -1.5%
-open now                           0             0             0             1             0
+equity                       $537.68       $498.58       $500.00       $483.75       $498.92
+return                         +7.5%         -0.3%         +0.0%         -3.2%         -0.2%
+closed trades                      6             5             0             8             1
+win rate                         33%           60%             -           38%            0%
+avg net / trade               +26.3%         -0.6%             -         -8.1%         -4.3%
+expectancy $/trade            $+6.28        $-0.28             -        $-2.03        $-1.08
+max drawdown                   -6.6%         -5.7%          0.0%         -6.6%         -1.5%
+open now                           0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -112,7 +112,7 @@ last trades:
   Achi         $27.69 -> $24.36 (-12.0%)  stop  0.2h
   PUMPDOG      $27.52 -> $22.17 (-19.4%)  stop  0.2h
   BEANIE       $27.25 -> $19.87 (-27.1%)  stop  0.1h
-signals skipped by the sizer/risk rules: already_traded_token 34
+signals skipped by the sizer/risk rules: already_traded_token 35
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -129,7 +129,7 @@ last trades:
   rock         $26.07 -> $5.74 (-78.0%)  stop  0.2h
   QUOTA        $25.05 -> $22.06 (-11.9%)  stop  0.3h
   BEANIE       $24.90 -> $25.48 (+2.3%)  trail  0.3h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 20, setup_rejected:lp_not_locked 6, setup_rejected:sellers_dominate_now 5, setup_rejected:b_fresh 4, setup_rejected:dumping_now 1, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 21, setup_rejected:lp_not_locked 6, setup_rejected:sellers_dominate_now 5, setup_rejected:b_fresh 5, setup_rejected:dumping_now 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -145,13 +145,11 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $492.08 (-1.6%) | cash $467.48 | open 1 | max drawdown -5.0%
+equity $483.75 (-3.2%) | cash $483.75 | open 0 | max drawdown -6.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 7 | win 3/7 (43%) | avg net -4.4% | realized $-7.92 | expectancy $-1.13/trade
-exits: trail 4, stop 3
-  (n=7 < 100: noise, not evidence)
-open:
-  HandsOn      cost $24.60  now $24.60 (+0.0%)  held 0.0h
+closed 8 | win 3/8 (38%) | avg net -8.1% | realized $-16.25 | expectancy $-2.03/trade
+exits: trail 4, stop 4
+  (n=8 < 100: noise, not evidence)
 last trades:
   Up           $25.00 -> $32.13 (+28.5%)  trail  0.8h
   edgekit      $25.00 -> $25.32 (+1.3%)  trail  7.2h
@@ -160,6 +158,7 @@ last trades:
   PUSHUP98     $25.29 -> $24.20 (-4.3%)  trail  0.3h
   nobody       $25.23 -> $20.58 (-18.4%)  stop  0.2h
   OpenNeon     $25.00 -> $17.04 (-31.8%)  stop  0.3h
+  HandsOn      $24.60 -> $16.27 (-33.9%)  stop  0.1h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 12
 
 ================================================================
