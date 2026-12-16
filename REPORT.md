@@ -1,26 +1,26 @@
 # TrenchLab report
 
-Updated: 2026-12-16 21:42 UTC
+Updated: 2026-12-16 21:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           6508
+pools seen           6542
 passed SCOUT         15
   killed by SCORE    3
   killed by AUDIT    7
 FINAL PASS           5
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     6274
-  few_unique_buyers             6200
-  liquidity_low                 5961
-  volume_below_liquidity        4719
-  sells_dominate                1964
-  wash_churn                    1589
-  overheated                     642
-  missing                        261
+  too_young                     6308
+  few_unique_buyers             6234
+  liquidity_low                 5987
+  volume_below_liquidity        4743
+  sells_dominate                1973
+  wash_churn                    1596
+  overheated                     646
+  missing                        269
   too_old                        178
   coresight_call                  14
 
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 391 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    5    +1.1%   +12.5%   -12.3%      -      60%
 SCOUT PASS, killed later     10   +12.8%    +3.2%   -99.2%      -      40%
-KILLED (tracked)            753    +0.3%    -0.8%    -4.6%      -      22%
+KILLED (tracked)            756    +0.3%    -0.8%    -4.7%      -      22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -127,7 +127,7 @@ last trades:
   DMR          $25.75 -> $32.01 (+24.3%)  trail  0.7h
   rock         $26.07 -> $5.74 (-78.0%)  stop  0.2h
   QUOTA        $25.05 -> $22.06 (-11.9%)  stop  0.3h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 14, setup_rejected:lp_not_locked 6, setup_rejected:sellers_dominate_now 5, setup_rejected:b_fresh 2, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 15, setup_rejected:lp_not_locked 6, setup_rejected:sellers_dominate_now 5, setup_rejected:b_fresh 2, setup_rejected:dumping_now 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
