@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 14:42 UTC
+Updated: 2026-12-16 14:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           4407
+pools seen           4445
 passed SCOUT         12
   killed by SCORE    2
   killed by AUDIT    6
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     4215
-  few_unique_buyers             4177
-  liquidity_low                 4093
-  volume_below_liquidity        3240
-  sells_dominate                1314
-  wash_churn                    1159
-  overheated                     460
-  too_old                        146
-  missing                         90
+  too_young                     4252
+  few_unique_buyers             4215
+  liquidity_low                 4119
+  volume_below_liquidity        3261
+  sells_dominate                1328
+  wash_churn                    1166
+  overheated                     463
+  too_old                        147
+  missing                        101
   coresight_call                   8
 
 OUTCOMES (median price change from first sighting / first pass; 291 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    +2.0%   +12.5%   -12.3%      -      50%
 SCOUT PASS, killed later      8   +12.8%    +3.2%   -99.2%      -      50%
-KILLED (tracked)            580    +0.3%    -0.3%    -1.9%      -      21%
+KILLED (tracked)            582    +0.3%    -0.3%    -1.9%      -      21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -85,14 +85,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $550.41       $516.61       $500.00       $504.68       $498.92
-return                        +10.1%         +3.3%         +0.0%         +0.9%         -0.2%
+equity                       $550.41       $524.47       $500.00       $504.68       $498.92
+return                        +10.1%         +4.9%         +0.0%         +0.9%         -0.2%
 closed trades                      4             1             0             5             1
 win rate                         50%          100%             -           60%            0%
 avg net / trade               +51.0%        +60.3%             -         +3.8%         -4.3%
 expectancy $/trade           $+12.60       $+15.07             -        $+0.94        $-1.08
 max drawdown                   -4.4%         -0.9%          0.0%         -2.6%         -1.5%
-open now                           0             1             0             0             0
+open now                           0             1             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -115,13 +115,13 @@ signals skipped by the sizer/risk rules: already_traded_token 28
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $516.61 (+3.3%) | cash $489.32 | open 1 | max drawdown -0.9%
+equity $524.47 (+4.9%) | cash $489.32 | open 1 | max drawdown -0.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 1 | win 1/1 (100%) | avg net +60.3% | realized $+15.07 | expectancy $+15.07/trade
 exits: trail 1
   (n=1 < 100: noise, not evidence)
 open:
-  DMR          cost $25.75  now $27.28 (+6.0%)  held 0.2h
+  DMR          cost $25.75  now $35.14 (+36.5%)  held 0.4h
 last trades:
   BitBalls     $25.00 -> $40.07 (+60.3%)  trail  2.2h
 signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 6
@@ -140,11 +140,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $504.68 (+0.9%) | cash $504.68 | open 0 | max drawdown -2.6%
+equity $504.68 (+0.9%) | cash $479.45 | open 1 | max drawdown -2.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 5 | win 3/5 (60%) | avg net +3.8% | realized $+4.68 | expectancy $+0.94/trade
 exits: trail 4, stop 1
   (n=5 < 100: noise, not evidence)
+open:
+  nobody       cost $25.23  now $25.23 (+0.0%)  held 0.0h
 last trades:
   Up           $25.00 -> $32.13 (+28.5%)  trail  0.8h
   edgekit      $25.00 -> $25.32 (+1.3%)  trail  7.2h
@@ -164,20 +166,20 @@ exits: trail 1
   (n=1 < 100: noise, not evidence)
 last trades:
   PUSHUP98     $25.00 -> $23.92 (-4.3%)  trail  0.3h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 9
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 10
 
-CORESIGHT ARCHIVE (751 calls archived, 751 measured)
+CORESIGHT ARCHIVE (752 calls archived, 751 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             751   751     1.48x    33%     7%
+all archived             752   751     1.48x    33%     7%
 tier 1                   140   140     1.65x    40%    10%
-tier 2                   414   414     1.44x    29%     6%
+tier 2                   415   414     1.44x    29%     6%
 tier 3                   151   151     1.34x    34%     8%
 tier 5                    46    46     1.73x    41%    11%
 bundler 0%               146   146     1.60x    39%    10%
-bundler >0-20%           150   150     1.47x    31%     5%
+bundler >0-20%           151   150     1.47x    31%     5%
 bundler >20%             455   455     1.42x    31%     7%
 smart money 0            207   207     1.52x    36%    11%
-smart money 1-4          240   240     1.40x    27%     5%
+smart money 1-4          241   240     1.40x    27%     5%
 smart money 5+           304   304     1.52x    35%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
