@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 13:02 UTC
+Updated: 2026-12-16 13:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           3976
+pools seen           4013
 passed SCOUT         12
   killed by SCORE    2
   killed by AUDIT    6
 FINAL PASS           4
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     3798
-  few_unique_buyers             3770
-  liquidity_low                 3700
-  volume_below_liquidity        2935
-  sells_dominate                1183
-  wash_churn                    1043
-  overheated                     418
-  too_old                        138
-  missing                         71
+  too_young                     3834
+  few_unique_buyers             3806
+  liquidity_low                 3734
+  volume_below_liquidity        2961
+  sells_dominate                1191
+  wash_churn                    1053
+  overheated                     419
+  too_old                        139
+  missing                         73
   coresight_call                   7
 
-OUTCOMES (median price change from first sighting / first pass; 260 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 265 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    4    +2.0%   +12.5%   +15.8%      -      50%
 SCOUT PASS, killed later      8   +12.8%    +3.2%   -99.2%      -      50%
-KILLED (tracked)            529    +0.3%    -0.0%    -1.8%      -      20%
+KILLED (tracked)            533    +0.3%    -0.2%    -1.7%      -      21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -51,14 +51,14 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       38     +0.7%     +2.0%       -      26%
+none       38     +0.5%     +2.0%       -      26%
 <15%       11    +22.6%       -         -       9%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       34     +0.5%     +2.0%       -      29%
+none       34     +0.3%     +2.0%       -      29%
 <20%       11    +24.5%       -         -       9%
 20%+        4    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%       49     +6.1%     +2.0%       -      22%
+<20%       49     +3.7%     +2.0%       -      22%
 tokens analysed: 44 | helius credits today: 2719/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
@@ -84,14 +84,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $550.41       $515.07       $500.00       $516.99       $500.00
-return                        +10.1%         +3.0%         +0.0%         +3.4%         +0.0%
-closed trades                      4             1             0             1             0
+equity                       $550.41       $515.07       $500.00       $511.42       $500.00
+return                        +10.1%         +3.0%         +0.0%         +2.3%         +0.0%
+closed trades                      4             1             0             2             0
 win rate                         50%          100%             -          100%             -
-avg net / trade               +51.0%        +60.3%             -        +28.5%             -
-expectancy $/trade           $+12.60       $+15.07             -        $+7.13             -
+avg net / trade               +51.0%        +60.3%             -        +14.9%             -
+expectancy $/trade           $+12.60       $+15.07             -        $+3.73             -
 max drawdown                   -4.4%         -0.9%          0.0%         -2.3%          0.0%
-open now                           0             0             0             3             0
+open now                           0             0             0             2             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -137,17 +137,17 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $516.99 (+3.4%) | cash $430.62 | open 3 | max drawdown -2.3%
+equity $511.42 (+2.3%) | cash $455.95 | open 2 | max drawdown -2.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 1 | win 1/1 (100%) | avg net +28.5% | realized $+7.13 | expectancy $+7.13/trade
-exits: trail 1
-  (n=1 < 100: noise, not evidence)
+closed 2 | win 2/2 (100%) | avg net +14.9% | realized $+7.46 | expectancy $+3.73/trade
+exits: trail 2
+  (n=2 < 100: noise, not evidence)
 open:
-  edgekit      cost $25.00  now $35.32 (+41.3%)  held 7.0h
-  Calla        cost $25.60  now $26.15 (+2.1%)  held 0.5h
-  Ganadi       cost $25.91  now $24.90 (-3.9%)  held 0.2h
+  Calla        cost $25.60  now $32.32 (+26.2%)  held 0.7h
+  Ganadi       cost $25.91  now $23.16 (-10.6%)  held 0.4h
 last trades:
   Up           $25.00 -> $32.13 (+28.5%)  trail  0.8h
+  edgekit      $25.00 -> $25.32 (+1.3%)  trail  7.2h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 5
 
 ================================================================
