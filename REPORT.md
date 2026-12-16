@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-16 03:44 UTC
+Updated: 2026-12-16 03:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           1186
+pools seen           1229
 passed SCOUT         8
   killed by SCORE    2
   killed by AUDIT    3
 FINAL PASS           3
 
 top kill reasons at first sighting (a pool can have several):
-  few_unique_buyers             1107
-  too_young                     1090
-  liquidity_low                 1059
-  volume_below_liquidity         881
-  sells_dominate                 359
-  wash_churn                     322
-  overheated                     133
+  few_unique_buyers             1148
+  too_young                     1133
+  liquidity_low                 1095
+  volume_below_liquidity         912
+  sells_dominate                 368
+  wash_churn                     329
+  overheated                     136
   too_old                         74
-  missing                         34
+  missing                         38
   coresight_call                   4
 
-OUTCOMES (median price change from first sighting / first pass; 47 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 58 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    3    +2.9%   +18.9%      -        -      33%
 SCOUT PASS, killed later      5    -1.5%    -2.0%      -        -      20%
-KILLED (tracked)            178    +0.1%    +0.1%      -        -       8%
+KILLED (tracked)            184    +0.1%    +0.0%      -        -      10%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -82,13 +82,13 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $553.74       $503.24       $500.00       $500.00       $500.00
-return                        +10.7%         +0.6%         +0.0%         +0.0%         +0.0%
+equity                       $553.74       $501.54       $500.00       $500.00       $500.00
+return                        +10.7%         +0.3%         +0.0%         +0.0%         +0.0%
 closed trades                      3             0             0             0             0
 win rate                         67%             -             -             -             -
 avg net / trade               +72.1%             -             -             -             -
 expectancy $/trade           $+17.91             -             -             -             -
-max drawdown                   -3.8%         -0.2%          0.0%          0.0%          0.0%
+max drawdown                   -3.8%         -0.6%          0.0%          0.0%          0.0%
 open now                           0             1             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
@@ -111,10 +111,10 @@ signals skipped by the sizer/risk rules: already_traded_token 7
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $503.24 (+0.6%) | cash $475.00 | open 1 | max drawdown -0.2%
+equity $501.54 (+0.3%) | cash $475.00 | open 1 | max drawdown -0.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 open:
-  BitBalls     cost $25.00  now $28.24 (+13.0%)  held 0.6h
+  BitBalls     cost $25.00  now $26.54 (+6.2%)  held 0.7h
 signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 2
 
 ================================================================
