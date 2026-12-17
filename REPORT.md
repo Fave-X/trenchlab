@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 20:02 UTC
+Updated: 2026-12-17 20:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           13302
+pools seen           13372
 passed SCOUT         24
   killed by SCORE    4
   killed by AUDIT    13
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    12918
-  few_unique_buyers            12727
-  liquidity_low                12188
-  volume_below_liquidity        9630
-  sells_dominate                4022
-  wash_churn                    3471
-  overheated                    1358
-  missing                        590
-  too_old                        284
+  too_young                    12984
+  few_unique_buyers            12793
+  liquidity_low                12249
+  volume_below_liquidity        9680
+  sells_dominate                4043
+  wash_churn                    3484
+  overheated                    1365
+  missing                        593
+  too_old                        286
   coresight_call                  24
 
-OUTCOMES (median price change from first sighting / first pass; 811 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 813 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    -6.0%   -54.2%   -87.7%    57%
 SCOUT PASS, killed later     17   +10.7%    +6.9%   -28.8%    +5.1%    41%
-KILLED (tracked)           1457    +0.4%    -0.7%    -8.4%    +2.3%    23%
+KILLED (tracked)           1469    +0.4%    -0.7%    -8.0%    +2.3%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -87,14 +87,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $531.83       $492.01       $500.00       $477.11       $490.54
-return                         +6.4%         -1.6%         +0.0%         -4.6%         -1.9%
-closed trades                      7             7             0            13             3
-win rate                         29%           43%             -           23%            0%
-avg net / trade               +19.4%         -4.2%             -        -12.8%        -12.7%
-expectancy $/trade            $+4.55        $-1.14             -        $-3.11        $-3.15
+equity                       $531.83       $492.01       $500.00       $470.88       $490.54
+return                         +6.4%         -1.6%         +0.0%         -5.8%         -1.9%
+closed trades                      7             7             0            14             3
+win rate                         29%           43%             -           29%            0%
+avg net / trade               +19.4%         -4.2%             -         -8.4%        -12.7%
+expectancy $/trade            $+4.55        $-1.14             -        $-2.08        $-3.15
 max drawdown                   -7.6%         -6.8%          0.0%        -11.3%         -3.2%
-open now                           0             0             0             1             0
+open now                           0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -149,15 +149,12 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $477.11 (-4.6%) | cash $436.57 | open 1 | max drawdown -11.3%
+equity $470.88 (-5.8%) | cash $470.88 | open 0 | max drawdown -11.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 13 | win 3/13 (23%) | avg net -12.8% | realized $-40.45 | expectancy $-3.11/trade
-exits: stop 9, trail 4
-  (n=13 < 100: noise, not evidence)
-open:
-  AssCoin      cost $22.98  now $40.54 (+76.4%)  held 0.4h
+closed 14 | win 4/14 (29%) | avg net -8.4% | realized $-29.12 | expectancy $-2.08/trade
+exits: stop 9, trail 5
+  (n=14 < 100: noise, not evidence)
 last trades:
-  nobody       $25.23 -> $20.58 (-18.4%)  stop  0.2h
   OpenNeon     $25.00 -> $17.04 (-31.8%)  stop  0.3h
   HandsOn      $24.60 -> $16.27 (-33.9%)  stop  0.1h
   REVV         $24.19 -> $19.76 (-18.3%)  stop  0.2h
@@ -165,6 +162,7 @@ last trades:
   HASHBROWN    $23.79 -> $17.01 (-28.5%)  stop  0.5h
   Binu         $23.31 -> $17.90 (-23.2%)  stop  0.2h
   Favela       $23.78 -> $19.90 (-16.3%)  stop  8.3h
+  AssCoin      $22.98 -> $34.31 (+49.3%)  trail  0.4h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 20
 
 ================================================================
