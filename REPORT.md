@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-17 15:11 UTC
+Updated: 2026-12-17 15:21 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11828
+pools seen           11876
 passed SCOUT         22
   killed by SCORE    4
   killed by AUDIT    11
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    11475
-  few_unique_buyers            11295
-  liquidity_low                10847
-  volume_below_liquidity        8552
-  sells_dominate                3606
-  wash_churn                    3073
-  overheated                    1187
+  too_young                    11522
+  few_unique_buyers            11342
+  liquidity_low                10894
+  volume_below_liquidity        8587
+  sells_dominate                3616
+  wash_churn                    3088
+  overheated                    1194
   missing                        496
   too_old                        263
-  coresight_call                  21
+  coresight_call                  22
 
 OUTCOMES (median price change from first sighting / first pass; 703 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    -6.0%   -54.2%   -87.7%    57%
 SCOUT PASS, killed later     15   +10.7%    +6.9%   -28.8%   -53.6%    40%
-KILLED (tracked)           1327    +0.4%    -0.8%    -7.6%    +2.3%    21%
+KILLED (tracked)           1329    +0.4%    -0.8%    -7.7%    +2.3%    21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-coresight_call                 21     -3.0%       -      10%
+coresight_call                 22     -3.6%       -       9%
 too_young                      21    -58.0%       -      10%
 too_old                         6     +0.4%       -       0%
 wash_churn                      5    -70.8%       -      40%
@@ -163,7 +163,7 @@ last trades:
   HASHBROWN    $23.79 -> $17.01 (-28.5%)  stop  0.5h
   Binu         $23.31 -> $17.90 (-23.2%)  stop  0.2h
   Favela       $23.78 -> $19.90 (-16.3%)  stop  8.3h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 17
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 18
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -178,20 +178,20 @@ last trades:
   PUSHUP98     $25.00 -> $23.92 (-4.3%)  trail  0.3h
   REVV         $24.95 -> $20.38 (-18.3%)  stop  0.2h
   PQC          $24.72 -> $20.91 (-15.4%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 25, cs_e:top10_concentrated 1, cs_e:bundler_high 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 26, cs_e:top10_concentrated 1, cs_e:bundler_high 1
 
-CORESIGHT ARCHIVE (774 calls archived, 774 measured)
+CORESIGHT ARCHIVE (775 calls archived, 774 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             774   774     1.48x    33%     7%
+all archived             775   774     1.48x    33%     7%
 tier 1                   148   148     1.60x    40%     9%
 tier 2                   426   426     1.45x    29%     6%
 tier 3                   154   154     1.33x    33%     7%
-tier 5                    46    46     1.73x    41%    11%
+tier 5                    47    46     1.73x    41%    11%
 bundler 0%               154   154     1.59x    39%     9%
-bundler >0-20%           155   155     1.46x    31%     4%
+bundler >0-20%           156   155     1.46x    31%     4%
 bundler >20%             465   465     1.44x    31%     7%
 smart money 0            223   223     1.58x    36%    10%
-smart money 1-4          247   247     1.40x    28%     5%
+smart money 1-4          248   247     1.40x    28%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
