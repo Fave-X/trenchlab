@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-17 13:41 UTC
+Updated: 2026-12-17 13:51 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11391
+pools seen           11434
 passed SCOUT         22
   killed by SCORE    4
   killed by AUDIT    11
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    11043
-  few_unique_buyers            10868
-  liquidity_low                10440
-  volume_below_liquidity        8230
-  sells_dominate                3455
-  wash_churn                    2979
-  overheated                    1147
+  too_young                    11086
+  few_unique_buyers            10910
+  liquidity_low                10482
+  volume_below_liquidity        8262
+  sells_dominate                3469
+  wash_churn                    2985
+  overheated                    1155
   missing                        477
   too_old                        259
   coresight_call                  21
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 683 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    -6.0%   -47.3%   -87.7%    57%
 SCOUT PASS, killed later     15   +10.7%    +6.9%   -23.8%   -53.6%    40%
-KILLED (tracked)           1285    +0.4%    -0.8%    -7.6%    +2.3%    21%
+KILLED (tracked)           1289    +0.4%    -0.8%    -7.6%    +2.3%    21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -55,9 +55,9 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      100     -0.1%     -4.0%    -37.6%    32%
 <15%       44    +14.8%     +0.7%     -0.7%    18%
-30%+        1       -         -         -       0%
+30%+        1    +78.6%       -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      100     -0.0%     -0.4%    -11.5%    30%
+none      100     +0.1%     -0.4%    -11.5%    30%
 <20%       40    +20.7%     -2.0%       -      25%
 20%+        5    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
@@ -94,7 +94,7 @@ win rate                         29%           43%             -           27%  
 avg net / trade               +19.4%         -4.2%             -        -11.6%        -12.7%
 expectancy $/trade            $+4.55        $-1.14             -        $-2.83        $-3.15
 max drawdown                   -7.6%         -6.8%          0.0%        -10.0%         -3.2%
-open now                           0             0             0             1             0
+open now                           0             0             0             2             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -149,13 +149,14 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $466.15 (-6.8%) | cash $445.07 | open 1 | max drawdown -10.0%
+equity $466.15 (-6.8%) | cash $421.76 | open 2 | max drawdown -10.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 11 | win 3/11 (27%) | avg net -11.6% | realized $-31.15 | expectancy $-2.83/trade
 exits: stop 7, trail 4
   (n=11 < 100: noise, not evidence)
 open:
-  Favela       cost $23.78  now $21.08 (-11.4%)  held 7.2h
+  Favela       cost $23.78  now $21.08 (-11.4%)  held 7.4h
+  Binu         cost $23.31  now $23.31 (+0.0%)  held 0.0h
 last trades:
   Ganadi       $25.91 -> $21.99 (-15.1%)  stop  0.7h
   PUSHUP98     $25.29 -> $24.20 (-4.3%)  trail  0.3h
@@ -180,19 +181,19 @@ last trades:
   PUSHUP98     $25.00 -> $23.92 (-4.3%)  trail  0.3h
   REVV         $24.95 -> $20.38 (-18.3%)  stop  0.2h
   PQC          $24.72 -> $20.91 (-15.4%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 25, cs_e:bundler_high 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 25, cs_e:top10_concentrated 1, cs_e:bundler_high 1
 
-CORESIGHT ARCHIVE (773 calls archived, 773 measured)
+CORESIGHT ARCHIVE (774 calls archived, 773 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             773   773     1.48x    33%     7%
-tier 1                   147   147     1.61x    40%    10%
+all archived             774   773     1.48x    33%     7%
+tier 1                   148   147     1.61x    40%    10%
 tier 2                   426   426     1.45x    29%     6%
 tier 3                   154   154     1.33x    33%     7%
 tier 5                    46    46     1.73x    41%    11%
-bundler 0%               153   153     1.59x    39%     9%
+bundler 0%               154   153     1.59x    39%     9%
 bundler >0-20%           155   155     1.46x    31%     4%
 bundler >20%             465   465     1.44x    31%     7%
-smart money 0            222   222     1.58x    36%    10%
+smart money 0            223   222     1.58x    36%    10%
 smart money 1-4          247   247     1.40x    28%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
