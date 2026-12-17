@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 13:32 UTC
+Updated: 2026-12-17 13:41 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11332
+pools seen           11391
 passed SCOUT         22
   killed by SCORE    4
   killed by AUDIT    11
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    10985
-  few_unique_buyers            10812
-  liquidity_low                10384
-  volume_below_liquidity        8187
-  sells_dominate                3434
-  wash_churn                    2969
-  overheated                    1138
-  missing                        475
-  too_old                        258
+  too_young                    11043
+  few_unique_buyers            10868
+  liquidity_low                10440
+  volume_below_liquidity        8230
+  sells_dominate                3455
+  wash_churn                    2979
+  overheated                    1147
+  missing                        477
+  too_old                        259
   coresight_call                  21
 
 OUTCOMES (median price change from first sighting / first pass; 683 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    -6.0%   -47.3%   -87.7%    57%
 SCOUT PASS, killed later     15   +10.7%    +6.9%   -23.8%   -53.6%    40%
-KILLED (tracked)           1279    +0.4%    -0.8%    -7.6%    +2.3%    21%
+KILLED (tracked)           1285    +0.4%    -0.8%    -7.6%    +2.3%    21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -155,7 +155,7 @@ closed 11 | win 3/11 (27%) | avg net -11.6% | realized $-31.15 | expectancy $-2.
 exits: stop 7, trail 4
   (n=11 < 100: noise, not evidence)
 open:
-  Favela       cost $23.78  now $21.08 (-11.4%)  held 7.0h
+  Favela       cost $23.78  now $21.08 (-11.4%)  held 7.2h
 last trades:
   Ganadi       $25.91 -> $21.99 (-15.1%)  stop  0.7h
   PUSHUP98     $25.29 -> $24.20 (-4.3%)  trail  0.3h
