@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-17 18:33 UTC
+Updated: 2026-12-17 18:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           12866
+pools seen           12916
 passed SCOUT         23
   killed by SCORE    4
   killed by AUDIT    12
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    12489
-  few_unique_buyers            12305
-  liquidity_low                11784
-  volume_below_liquidity        9311
-  sells_dominate                3904
-  wash_churn                    3347
-  overheated                    1305
-  missing                        570
-  too_old                        281
-  coresight_call                  22
+  too_young                    12537
+  few_unique_buyers            12353
+  liquidity_low                11825
+  volume_below_liquidity        9348
+  sells_dominate                3915
+  wash_churn                    3360
+  overheated                    1308
+  missing                        577
+  too_old                        282
+  coresight_call                  23
 
-OUTCOMES (median price change from first sighting / first pass; 787 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 790 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    -6.0%   -54.2%   -87.7%    57%
 SCOUT PASS, killed later     16   +10.1%    +7.4%   -28.8%   -53.6%    38%
-KILLED (tracked)           1424    +0.4%    -0.6%    -8.2%    +2.3%    22%
+KILLED (tracked)           1428    +0.4%    -0.6%    -8.3%    +2.3%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-coresight_call                 22     -3.6%       -       9%
+coresight_call                 23     -3.6%       -       9%
 too_young                      22    -58.0%       -       9%
 wash_churn                      7    -70.8%       -      29%
 too_old                         6     +0.3%    +44.8%     0%
@@ -163,7 +163,7 @@ last trades:
   HASHBROWN    $23.79 -> $17.01 (-28.5%)  stop  0.5h
   Binu         $23.31 -> $17.90 (-23.2%)  stop  0.2h
   Favela       $23.78 -> $19.90 (-16.3%)  stop  8.3h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 18
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 19
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -178,19 +178,19 @@ last trades:
   PUSHUP98     $25.00 -> $23.92 (-4.3%)  trail  0.3h
   REVV         $24.95 -> $20.38 (-18.3%)  stop  0.2h
   PQC          $24.72 -> $20.91 (-15.4%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 26, cs_e:top10_concentrated 1, cs_e:bundler_high 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 27, cs_e:top10_concentrated 1, cs_e:bundler_high 1
 
-CORESIGHT ARCHIVE (775 calls archived, 775 measured)
+CORESIGHT ARCHIVE (776 calls archived, 775 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             775   775     1.48x    33%     7%
-tier 1                   148   148     1.60x    40%     9%
+all archived             776   775     1.48x    33%     7%
+tier 1                   149   148     1.60x    40%     9%
 tier 2                   426   426     1.45x    29%     6%
 tier 3                   154   154     1.33x    33%     7%
 tier 5                    47    47     1.67x    40%    11%
-bundler 0%               154   154     1.59x    39%     9%
+bundler 0%               155   154     1.59x    39%     9%
 bundler >0-20%           156   156     1.46x    31%     4%
 bundler >20%             465   465     1.44x    31%     7%
-smart money 0            223   223     1.58x    36%    10%
+smart money 0            224   223     1.58x    36%    10%
 smart money 1-4          248   248     1.40x    28%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
