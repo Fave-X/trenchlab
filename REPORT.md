@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 00:32 UTC
+Updated: 2026-12-17 00:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           7438
+pools seen           7473
 passed SCOUT         18
   killed by SCORE    3
   killed by AUDIT    9
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     7177
-  few_unique_buyers             7087
-  liquidity_low                 6800
-  volume_below_liquidity        5400
-  sells_dominate                2242
-  wash_churn                    1841
-  overheated                     733
-  missing                        323
+  too_young                     7212
+  few_unique_buyers             7119
+  liquidity_low                 6831
+  volume_below_liquidity        5420
+  sells_dominate                2252
+  wash_churn                    1847
+  overheated                     740
+  missing                        327
   too_old                        198
   coresight_call                  15
 
-OUTCOMES (median price change from first sighting / first pass; 421 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 424 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -3.9%    +0.1%   -12.3%   -99.8%    50%
-SCOUT PASS, killed later     12   +10.7%    +6.9%   -27.1%      -      33%
-KILLED (tracked)            823    +0.2%    -0.8%    -7.3%    -1.1%    22%
+SCOUT PASS, killed later     12   +10.7%   +18.3%   -27.1%      -      33%
+KILLED (tracked)            828    +0.3%    -0.9%    -7.3%    -1.1%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -59,7 +59,7 @@ none       75     +0.1%     -0.5%     -1.3%    25%
 <20%       25    +21.8%    -89.5%       -       8%
 20%+        4    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      103     +0.6%     -1.3%     -1.3%    20%
+<20%      103     +0.7%     -1.3%     -1.3%    20%
 20-40%      1    -61.2%     +3.1%       -       0%
 tokens analysed: 84 | helius credits today: 243/25000
 
@@ -86,14 +86,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $537.68       $496.31       $500.00       $479.32       $494.35
-return                         +7.5%         -0.7%         +0.0%         -4.1%         -1.1%
-closed trades                      6             5             0             9             2
-win rate                         33%           60%             -           33%            0%
-avg net / trade               +26.3%         -0.6%             -         -9.3%        -11.3%
-expectancy $/trade            $+6.28        $-0.28             -        $-2.30        $-2.82
-max drawdown                   -6.6%         -6.0%          0.0%         -7.5%         -2.5%
-open now                           0             1             0             0             0
+equity                       $537.68       $495.42       $500.00       $479.32       $494.35
+return                         +7.5%         -0.9%         +0.0%         -4.1%         -1.1%
+closed trades                      6             6             0             9             2
+win rate                         33%           50%             -           33%            0%
+avg net / trade               +26.3%         -2.6%             -         -9.3%        -11.3%
+expectancy $/trade            $+6.28        $-0.76             -        $-2.30        $-2.82
+max drawdown                   -6.6%         -6.2%          0.0%         -7.5%         -2.5%
+open now                           0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -118,20 +118,19 @@ signals skipped by the sizer/risk rules: already_traded_token 36
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $496.31 (-0.7%) | cash $473.65 | open 1 | max drawdown -6.0%
+equity $495.42 (-0.9%) | cash $495.42 | open 0 | max drawdown -6.2%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 5 | win 3/5 (60%) | avg net -0.6% | realized $-1.42 | expectancy $-0.28/trade
-exits: trail 3, stop 2
-  (n=5 < 100: noise, not evidence)
-open:
-  BROKBTC      cost $24.93  now $22.66 (-9.1%)  held 0.5h
+closed 6 | win 3/6 (50%) | avg net -2.6% | realized $-4.58 | expectancy $-0.76/trade
+exits: trail 3, stop 3
+  (n=6 < 100: noise, not evidence)
 last trades:
   BitBalls     $25.00 -> $40.07 (+60.3%)  trail  2.2h
   DMR          $25.75 -> $32.01 (+24.3%)  trail  0.7h
   rock         $26.07 -> $5.74 (-78.0%)  stop  0.2h
   QUOTA        $25.05 -> $22.06 (-11.9%)  stop  0.3h
   BEANIE       $24.90 -> $25.48 (+2.3%)  trail  0.3h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 29, setup_rejected:b_fresh 10, setup_rejected:sellers_dominate_now 6, setup_rejected:lp_not_locked 6, setup_rejected:dumping_now 3, setup_rejected:volume_dried_up 2, cooldown_after_loss 1
+  BROKBTC      $24.93 -> $21.77 (-12.7%)  stop  0.7h
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 30, setup_rejected:b_fresh 10, setup_rejected:sellers_dominate_now 6, setup_rejected:lp_not_locked 6, setup_rejected:volume_dried_up 3, setup_rejected:dumping_now 3, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
