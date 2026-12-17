@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 12:33 UTC
+Updated: 2026-12-17 12:41 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11043
+pools seen           11093
 passed SCOUT         22
   killed by SCORE    4
   killed by AUDIT    11
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    10699
-  few_unique_buyers            10534
-  liquidity_low                10113
-  volume_below_liquidity        7988
-  sells_dominate                3337
-  wash_churn                    2890
-  overheated                    1103
-  missing                        467
-  too_old                        255
+  too_young                    10748
+  few_unique_buyers            10582
+  liquidity_low                10155
+  volume_below_liquidity        8018
+  sells_dominate                3350
+  wash_churn                    2910
+  overheated                    1109
+  missing                        474
+  too_old                        256
   coresight_call                  21
 
 OUTCOMES (median price change from first sighting / first pass; 663 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    -6.0%   -47.3%   -87.7%    57%
 SCOUT PASS, killed later     15   +10.7%    +6.9%   -18.8%   -53.6%    40%
-KILLED (tracked)           1246    +0.4%    -0.8%    -7.4%    +2.8%    21%
+KILLED (tracked)           1250    +0.4%    -0.8%    -7.4%    +2.8%    21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -86,13 +86,13 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $531.83       $495.42       $500.00       $467.87       $490.54
-return                         +6.4%         -0.9%         +0.0%         -6.4%         -1.9%
+equity                       $531.83       $494.66       $500.00       $467.87       $490.54
+return                         +6.4%         -1.1%         +0.0%         -6.4%         -1.9%
 closed trades                      7             6             0            11             3
 win rate                         29%           50%             -           27%            0%
 avg net / trade               +19.4%         -2.6%             -        -11.6%        -12.7%
 expectancy $/trade            $+4.55        $-0.76             -        $-2.83        $-3.15
-max drawdown                   -7.6%         -6.2%          0.0%         -9.7%         -3.2%
+max drawdown                   -7.6%         -6.3%          0.0%         -9.7%         -3.2%
 open now                           0             1             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
@@ -119,13 +119,13 @@ signals skipped by the sizer/risk rules: already_traded_token 36
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $495.42 (-0.9%) | cash $470.65 | open 1 | max drawdown -6.2%
+equity $494.66 (-1.1%) | cash $470.65 | open 1 | max drawdown -6.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 6 | win 3/6 (50%) | avg net -2.6% | realized $-4.58 | expectancy $-0.76/trade
 exits: trail 3, stop 3
   (n=6 < 100: noise, not evidence)
 open:
-  PNUT         cost $24.77  now $24.77 (+0.0%)  held 0.0h
+  PNUT         cost $24.77  now $24.02 (-3.0%)  held 0.2h
 last trades:
   BitBalls     $25.00 -> $40.07 (+60.3%)  trail  2.2h
   DMR          $25.75 -> $32.01 (+24.3%)  trail  0.7h
@@ -155,7 +155,7 @@ closed 11 | win 3/11 (27%) | avg net -11.6% | realized $-31.15 | expectancy $-2.
 exits: stop 7, trail 4
   (n=11 < 100: noise, not evidence)
 open:
-  Favela       cost $23.78  now $22.81 (-4.1%)  held 6.0h
+  Favela       cost $23.78  now $22.81 (-4.1%)  held 6.2h
 last trades:
   Ganadi       $25.91 -> $21.99 (-15.1%)  stop  0.7h
   PUSHUP98     $25.29 -> $24.20 (-4.3%)  trail  0.3h
