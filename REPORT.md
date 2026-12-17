@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 07:21 UTC
+Updated: 2026-12-17 07:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9477
+pools seen           9532
 passed SCOUT         18
   killed by SCORE    3
   killed by AUDIT    9
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9170
-  few_unique_buyers             9042
-  liquidity_low                 8686
-  volume_below_liquidity        6909
-  sells_dominate                2878
-  wash_churn                    2385
-  overheated                     932
-  missing                        394
+  too_young                     9224
+  few_unique_buyers             9095
+  liquidity_low                 8739
+  volume_below_liquidity        6951
+  sells_dominate                2893
+  wash_churn                    2406
+  overheated                     940
+  missing                        396
   too_old                        233
   coresight_call                  19
 
-OUTCOMES (median price change from first sighting / first pass; 554 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 561 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -3.9%    +0.1%   -47.3%   -99.7%    50%
 SCOUT PASS, killed later     12   +10.7%   +18.3%   -18.8%   -53.6%    42%
-KILLED (tracked)           1059    +0.3%    -0.9%    -6.2%    +1.3%    22%
+KILLED (tracked)           1063    +0.3%    -1.0%    -6.9%    +1.3%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -36,8 +36,8 @@ rule                            n   +4h med  +24h med   rug%
 coresight_call                 19     -3.0%       -      11%
 too_young                      18    -58.0%       -      11%
 too_old                         5     +0.4%       -       0%
-wash_churn                      4    -90.6%       -      25%
-liquidity_low                   1    +49.7%       -       0%
+wash_churn                      4    -90.6%       -      50%
+liquidity_low                   2    +49.7%       -       0%
 sells_dominate                  1     +2.0%       -       0%
 overheated                      1       -         -       0%
 volume_below_liquidity          1     -8.4%       -       0%
@@ -53,14 +53,14 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       87     -0.0%     -2.6%    -37.6%    32%
+none       87     -0.1%     -2.6%    -37.6%    33%
 <15%       36     +4.2%     +0.6%     -1.3%     6%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       88     +0.1%     -0.5%    -21.7%    31%
+none       88     +0.1%     -0.5%    -21.7%    32%
 <20%       31    +18.6%     +0.3%       -      10%
 20%+        4    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      123     +0.6%     -0.4%    -21.7%    24%
+<20%      123     +0.6%     -0.4%    -21.7%    25%
 tokens analysed: 99 | helius credits today: 1652/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
@@ -152,7 +152,7 @@ closed 10 | win 3/10 (30%) | avg net -9.9% | realized $-24.38 | expectancy $-2.4
 exits: stop 6, trail 4
   (n=10 < 100: noise, not evidence)
 open:
-  Favela       cost $23.78  now $21.99 (-7.5%)  held 0.9h
+  Favela       cost $23.78  now $21.99 (-7.5%)  held 1.0h
 last trades:
   Calla        $25.60 -> $27.84 (+8.7%)  trail  1.0h
   Ganadi       $25.91 -> $21.99 (-15.1%)  stop  0.7h
