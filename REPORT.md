@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 04:42 UTC
+Updated: 2026-12-17 04:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8733
+pools seen           8775
 passed SCOUT         18
   killed by SCORE    3
   killed by AUDIT    9
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8445
-  few_unique_buyers             8327
-  liquidity_low                 7981
-  volume_below_liquidity        6338
-  sells_dominate                2659
-  wash_churn                    2169
-  overheated                     863
+  too_young                     8487
+  few_unique_buyers             8369
+  liquidity_low                 8023
+  volume_below_liquidity        6375
+  sells_dominate                2674
+  wash_churn                    2176
+  overheated                     866
   missing                        379
   too_old                        217
   coresight_call                  19
 
-OUTCOMES (median price change from first sighting / first pass; 519 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 521 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -3.9%    +0.1%   -47.3%   -99.7%    50%
 SCOUT PASS, killed later     12   +10.7%   +18.3%   -18.8%      -      33%
-KILLED (tracked)            970    +0.3%    -0.8%    -7.4%    +0.2%    22%
+KILLED (tracked)            972    +0.3%    -0.8%    -7.4%    -0.1%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -57,7 +57,7 @@ none       84     +0.1%     -3.9%    -21.7%    26%
 <15%       33     +4.2%     -0.1%     -1.3%     6%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none       85     +0.1%     -2.6%    -11.5%    26%
-<20%       28    +20.7%     +0.3%       -       7%
+<20%       28    +20.0%     +0.3%       -       7%
 20%+        4    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      117     +0.8%     -1.3%    -11.5%    21%
