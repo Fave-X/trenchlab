@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 13:02 UTC
+Updated: 2026-12-17 13:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11182
+pools seen           11222
 passed SCOUT         22
   killed by SCORE    4
   killed by AUDIT    11
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    10837
-  few_unique_buyers            10667
-  liquidity_low                10238
-  volume_below_liquidity        8080
-  sells_dominate                3384
-  wash_churn                    2932
-  overheated                    1117
-  missing                        474
-  too_old                        256
+  too_young                    10876
+  few_unique_buyers            10705
+  liquidity_low                10276
+  volume_below_liquidity        8112
+  sells_dominate                3397
+  wash_churn                    2938
+  overheated                    1122
+  missing                        475
+  too_old                        257
   coresight_call                  21
 
-OUTCOMES (median price change from first sighting / first pass; 671 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 677 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    -6.0%   -47.3%   -87.7%    57%
 SCOUT PASS, killed later     15   +10.7%    +6.9%   -23.8%   -53.6%    40%
-KILLED (tracked)           1264    +0.4%    -0.8%    -7.5%    +2.3%    21%
+KILLED (tracked)           1268    +0.4%    -0.8%    -7.7%    +2.3%    21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -54,14 +54,15 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      100     +0.1%     -6.9%    -37.6%    31%
-<15%       44    +14.8%     +0.7%     -0.7%     5%
+<15%       44    +14.8%     +0.7%     -0.7%     9%
+30%+        1       -         -         -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       99     +0.1%     -0.5%    -11.5%    30%
-<20%       40    +20.7%     -2.0%       -       8%
+none      100     +0.1%     -0.5%    -11.5%    30%
+<20%       40    +20.7%     -2.0%       -      12%
 20%+        5    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      144     +0.9%     -0.9%    -11.5%    23%
-tokens analysed: 114 | helius credits today: 2578/25000
+<20%      145     +0.9%     -0.9%    -11.5%    24%
+tokens analysed: 115 | helius credits today: 2631/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -132,7 +133,7 @@ last trades:
   BEANIE       $24.90 -> $25.48 (+2.3%)  trail  0.3h
   BROKBTC      $24.93 -> $21.77 (-12.7%)  stop  0.7h
   PNUT         $24.77 -> $21.36 (-13.8%)  stop  0.5h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:lp_not_locked 7, setup_rejected:volume_dried_up 6, setup_rejected:sellers_dominate_now 6, setup_rejected:dumping_now 5, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:lp_not_locked 7, setup_rejected:volume_dried_up 6, setup_rejected:sellers_dominate_now 6, setup_rejected:dumping_now 5, setup_rejected:top10_concentrated 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -154,7 +155,7 @@ closed 11 | win 3/11 (27%) | avg net -11.6% | realized $-31.15 | expectancy $-2.
 exits: stop 7, trail 4
   (n=11 < 100: noise, not evidence)
 open:
-  Favela       cost $23.78  now $22.63 (-4.8%)  held 6.5h
+  Favela       cost $23.78  now $22.63 (-4.8%)  held 6.7h
 last trades:
   Ganadi       $25.91 -> $21.99 (-15.1%)  stop  0.7h
   PUSHUP98     $25.29 -> $24.20 (-4.3%)  trail  0.3h
