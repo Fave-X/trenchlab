@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 14:21 UTC
+Updated: 2026-12-17 14:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11588
+pools seen           11647
 passed SCOUT         22
   killed by SCORE    4
   killed by AUDIT    11
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    11239
-  few_unique_buyers            11061
-  liquidity_low                10630
-  volume_below_liquidity        8381
-  sells_dominate                3529
-  wash_churn                    3014
-  overheated                    1169
+  too_young                    11298
+  few_unique_buyers            11120
+  liquidity_low                10686
+  volume_below_liquidity        8428
+  sells_dominate                3548
+  wash_churn                    3029
+  overheated                    1171
   missing                        479
   too_old                        260
   coresight_call                  21
 
-OUTCOMES (median price change from first sighting / first pass; 686 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 689 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    -6.0%   -47.3%   -87.7%    57%
 SCOUT PASS, killed later     15   +10.7%    +6.9%   -28.8%   -53.6%    40%
-KILLED (tracked)           1303    +0.4%    -0.8%    -7.8%    +2.3%    21%
+KILLED (tracked)           1309    +0.4%    -0.8%    -7.6%    +2.3%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -155,7 +155,7 @@ closed 12 | win 3/12 (25%) | avg net -12.5% | realized $-36.57 | expectancy $-3.
 exits: stop 8, trail 4
   (n=12 < 100: noise, not evidence)
 open:
-  Favela       cost $23.78  now $23.11 (-2.8%)  held 7.9h
+  Favela       cost $23.78  now $23.11 (-2.8%)  held 8.0h
 last trades:
   PUSHUP98     $25.29 -> $24.20 (-4.3%)  trail  0.3h
   nobody       $25.23 -> $20.58 (-18.4%)  stop  0.2h
