@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 07:02 UTC
+Updated: 2026-12-17 07:11 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9364
+pools seen           9422
 passed SCOUT         18
   killed by SCORE    3
   killed by AUDIT    9
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9060
-  few_unique_buyers             8931
-  liquidity_low                 8578
-  volume_below_liquidity        6820
-  sells_dominate                2851
-  wash_churn                    2363
-  overheated                     927
+  too_young                     9115
+  few_unique_buyers             8988
+  liquidity_low                 8634
+  volume_below_liquidity        6868
+  sells_dominate                2861
+  wash_churn                    2369
+  overheated                     928
   missing                        394
-  too_old                        230
+  too_old                        233
   coresight_call                  19
 
 OUTCOMES (median price change from first sighting / first pass; 554 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -3.9%    +0.1%   -47.3%   -99.7%    50%
 SCOUT PASS, killed later     12   +10.7%   +18.3%   -18.8%   -53.6%    33%
-KILLED (tracked)           1048    +0.3%    -0.9%    -5.6%    +0.5%    22%
+KILLED (tracked)           1055    +0.3%    -0.9%    -5.6%    +1.3%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -152,7 +152,7 @@ closed 10 | win 3/10 (30%) | avg net -9.9% | realized $-24.38 | expectancy $-2.4
 exits: stop 6, trail 4
   (n=10 < 100: noise, not evidence)
 open:
-  Favela       cost $23.78  now $22.10 (-7.1%)  held 0.5h
+  Favela       cost $23.78  now $22.10 (-7.1%)  held 0.7h
 last trades:
   Calla        $25.60 -> $27.84 (+8.7%)  trail  1.0h
   Ganadi       $25.91 -> $21.99 (-15.1%)  stop  0.7h
