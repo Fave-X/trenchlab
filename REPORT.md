@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-17 00:12 UTC
+Updated: 2026-12-17 00:21 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           7345
+pools seen           7376
 passed SCOUT         18
   killed by SCORE    3
   killed by AUDIT    9
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     7086
-  few_unique_buyers             6998
-  liquidity_low                 6710
-  volume_below_liquidity        5331
-  sells_dominate                2215
-  wash_churn                    1813
-  overheated                     725
+  too_young                     7117
+  few_unique_buyers             7027
+  liquidity_low                 6741
+  volume_below_liquidity        5354
+  sells_dominate                2223
+  wash_churn                    1817
+  overheated                     728
   missing                        323
   too_old                        196
   coresight_call                  15
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 420 pools had ze
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -3.9%    +0.1%   -12.3%      -      50%
 SCOUT PASS, killed later     12   +10.7%    +6.9%   -35.3%      -      33%
-KILLED (tracked)            813    +0.3%    -0.8%    -7.3%      -      22%
+KILLED (tracked)            819    +0.3%    -0.8%    -7.3%      -      22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -44,8 +44,8 @@ overheated                      1       -         -       0%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+         6    -99.6%       -      50%
-70-79       7    -40.4%       -      43%
+80+         7    -99.2%       -      43%
+70-79       6    -69.9%       -      50%
 60-69       2    +15.8%       -       0%
 <60         3    -18.8%       -      33%
 
@@ -86,8 +86,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $537.68       $499.11       $500.00       $479.32       $494.35
-return                         +7.5%         -0.2%         +0.0%         -4.1%         -1.1%
+equity                       $537.68       $499.78       $500.00       $479.32       $494.35
+return                         +7.5%         -0.0%         +0.0%         -4.1%         -1.1%
 closed trades                      6             5             0             9             2
 win rate                         33%           60%             -           33%            0%
 avg net / trade               +26.3%         -0.6%             -         -9.3%        -11.3%
@@ -118,20 +118,20 @@ signals skipped by the sizer/risk rules: already_traded_token 36
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $499.11 (-0.2%) | cash $473.65 | open 1 | max drawdown -5.7%
+equity $499.78 (-0.0%) | cash $473.65 | open 1 | max drawdown -5.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 5 | win 3/5 (60%) | avg net -0.6% | realized $-1.42 | expectancy $-0.28/trade
 exits: trail 3, stop 2
   (n=5 < 100: noise, not evidence)
 open:
-  BROKBTC      cost $24.93  now $25.46 (+2.1%)  held 0.2h
+  BROKBTC      cost $24.93  now $26.13 (+4.8%)  held 0.4h
 last trades:
   BitBalls     $25.00 -> $40.07 (+60.3%)  trail  2.2h
   DMR          $25.75 -> $32.01 (+24.3%)  trail  0.7h
   rock         $26.07 -> $5.74 (-78.0%)  stop  0.2h
   QUOTA        $25.05 -> $22.06 (-11.9%)  stop  0.3h
   BEANIE       $24.90 -> $25.48 (+2.3%)  trail  0.3h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 27, setup_rejected:b_fresh 10, setup_rejected:sellers_dominate_now 6, setup_rejected:lp_not_locked 6, setup_rejected:dumping_now 3, setup_rejected:volume_dried_up 1, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 28, setup_rejected:b_fresh 10, setup_rejected:sellers_dominate_now 6, setup_rejected:lp_not_locked 6, setup_rejected:dumping_now 3, setup_rejected:volume_dried_up 2, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
