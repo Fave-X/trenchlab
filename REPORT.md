@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 03:22 UTC
+Updated: 2026-12-17 03:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           8320
+pools seen           8367
 passed SCOUT         18
   killed by SCORE    3
   killed by AUDIT    9
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8039
-  few_unique_buyers             7930
-  liquidity_low                 7595
-  volume_below_liquidity        6031
-  sells_dominate                2517
-  wash_churn                    2053
-  overheated                     816
-  missing                        368
-  too_old                        213
+  too_young                     8084
+  few_unique_buyers             7974
+  liquidity_low                 7636
+  volume_below_liquidity        6065
+  sells_dominate                2537
+  wash_churn                    2061
+  overheated                     820
+  missing                        371
+  too_old                        214
   coresight_call                  17
 
-OUTCOMES (median price change from first sighting / first pass; 487 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 488 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -3.9%    +0.1%   -47.3%   -99.7%    50%
-SCOUT PASS, killed later     12   +10.7%   +18.3%   -27.1%      -      33%
-KILLED (tracked)            928    +0.3%    -0.8%    -5.1%    -0.2%    22%
+SCOUT PASS, killed later     12   +10.7%   +18.3%   -18.8%      -      33%
+KILLED (tracked)            935    +0.3%    -0.8%    -5.1%    -0.2%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -36,7 +36,7 @@ rule                            n   +4h med  +24h med   rug%
 coresight_call                 17     -3.6%       -      12%
 too_young                      17    -26.6%       -      12%
 too_old                         5     +0.4%       -       0%
-wash_churn                      2       -         -       0%
+wash_churn                      3       -         -      33%
 liquidity_low                   1    +49.7%       -       0%
 sells_dominate                  1     +2.0%       -       0%
 overheated                      1       -         -       0%
@@ -46,22 +46,22 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+         7    -99.4%       -      43%
-70-79       6    -40.4%    -99.8%    50%
+70-79       6     +6.4%    -99.8%    50%
 60-69       2    -19.2%    -55.9%     0%
 <60         3    -18.8%       -      33%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       78     +0.1%     -1.3%    -21.7%    27%
-<15%       32     +6.1%     -0.1%     -1.3%     6%
+none       80     +0.1%     -1.3%    -21.7%    28%
+<15%       32     +4.2%     -0.1%     -1.3%     6%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       79     +0.1%     -0.9%    -11.5%    27%
-<20%       27    +21.4%     +0.3%       -       7%
+none       81     +0.1%     -0.9%    -11.5%    27%
+<20%       27    +20.7%     +0.3%       -       7%
 20%+        4    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      110     +0.6%     -0.5%    -11.5%    21%
-tokens analysed: 88 | helius credits today: 858/25000
+<20%      112     +0.8%     -0.5%    -11.5%    21%
+tokens analysed: 90 | helius credits today: 932/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
