@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 19:22 UTC
+Updated: 2026-12-17 19:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           13117
+pools seen           13176
 passed SCOUT         24
   killed by SCORE    4
   killed by AUDIT    13
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    12736
-  few_unique_buyers            12547
-  liquidity_low                12012
-  volume_below_liquidity        9505
-  sells_dominate                3973
-  wash_churn                    3419
-  overheated                    1336
+  too_young                    12795
+  few_unique_buyers            12604
+  liquidity_low                12070
+  volume_below_liquidity        9548
+  sells_dominate                3987
+  wash_churn                    3437
+  overheated                    1345
   missing                        586
   too_old                        283
   coresight_call                  23
 
-OUTCOMES (median price change from first sighting / first pass; 801 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 802 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    -6.0%   -54.2%   -87.7%    57%
 SCOUT PASS, killed later     17   +10.7%    +6.9%   -28.8%    +5.1%    35%
-KILLED (tracked)           1442    +0.4%    -0.7%    -8.3%    +2.8%    23%
+KILLED (tracked)           1448    +0.4%    -0.7%    -8.3%    +2.8%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -180,17 +180,17 @@ last trades:
   PQC          $24.72 -> $20.91 (-15.4%)  stop  0.3h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 27, cs_e:top10_concentrated 1, cs_e:bundler_high 1
 
-CORESIGHT ARCHIVE (776 calls archived, 775 measured)
+CORESIGHT ARCHIVE (776 calls archived, 776 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             776   775     1.48x    33%     7%
-tier 1                   149   148     1.60x    40%     9%
+all archived             776   776     1.48x    33%     7%
+tier 1                   149   149     1.61x    40%    10%
 tier 2                   426   426     1.45x    29%     6%
 tier 3                   154   154     1.33x    33%     7%
 tier 5                    47    47     1.67x    40%    11%
-bundler 0%               155   154     1.59x    39%     9%
+bundler 0%               155   155     1.59x    39%    10%
 bundler >0-20%           156   156     1.46x    31%     4%
 bundler >20%             465   465     1.44x    31%     7%
-smart money 0            224   223     1.58x    36%    10%
+smart money 0            224   224     1.58x    36%    10%
 smart money 1-4          248   248     1.40x    28%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
