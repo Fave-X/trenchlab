@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 14:32 UTC
+Updated: 2026-12-17 14:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           11647
+pools seen           11695
 passed SCOUT         22
   killed by SCORE    4
   killed by AUDIT    11
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    11298
-  few_unique_buyers            11120
-  liquidity_low                10686
-  volume_below_liquidity        8428
-  sells_dominate                3548
-  wash_churn                    3029
-  overheated                    1171
-  missing                        479
-  too_old                        260
+  too_young                    11345
+  few_unique_buyers            11168
+  liquidity_low                10730
+  volume_below_liquidity        8464
+  sells_dominate                3562
+  wash_churn                    3046
+  overheated                    1175
+  missing                        482
+  too_old                        261
   coresight_call                  21
 
-OUTCOMES (median price change from first sighting / first pass; 689 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 701 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    -6.0%   -47.3%   -87.7%    57%
 SCOUT PASS, killed later     15   +10.7%    +6.9%   -28.8%   -53.6%    40%
-KILLED (tracked)           1309    +0.4%    -0.8%    -7.6%    +2.3%    22%
+KILLED (tracked)           1310    +0.4%    -0.8%    -7.4%    +2.3%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -87,13 +87,13 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $531.83       $492.01       $500.00       $462.76       $490.54
-return                         +6.4%         -1.6%         +0.0%         -7.4%         -1.9%
+equity                       $531.83       $492.01       $500.00       $462.21       $490.54
+return                         +6.4%         -1.6%         +0.0%         -7.6%         -1.9%
 closed trades                      7             7             0            12             3
 win rate                         29%           43%             -           25%            0%
 avg net / trade               +19.4%         -4.2%             -        -12.5%        -12.7%
 expectancy $/trade            $+4.55        $-1.14             -        $-3.05        $-3.15
-max drawdown                   -7.6%         -6.8%          0.0%        -10.7%         -3.2%
+max drawdown                   -7.6%         -6.8%          0.0%        -10.8%         -3.2%
 open now                           0             0             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
@@ -149,13 +149,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $462.76 (-7.4%) | cash $439.65 | open 1 | max drawdown -10.7%
+equity $462.21 (-7.6%) | cash $439.65 | open 1 | max drawdown -10.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 12 | win 3/12 (25%) | avg net -12.5% | realized $-36.57 | expectancy $-3.05/trade
 exits: stop 8, trail 4
   (n=12 < 100: noise, not evidence)
 open:
-  Favela       cost $23.78  now $23.11 (-2.8%)  held 8.0h
+  Favela       cost $23.78  now $22.56 (-5.1%)  held 8.2h
 last trades:
   PUSHUP98     $25.29 -> $24.20 (-4.3%)  trail  0.3h
   nobody       $25.23 -> $20.58 (-18.4%)  stop  0.2h
