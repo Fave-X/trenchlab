@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-17 11:02 UTC
+Updated: 2026-12-17 11:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           10650
-passed SCOUT         20
-  killed by SCORE    3
+pools seen           10701
+passed SCOUT         21
+  killed by SCORE    4
   killed by AUDIT    10
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    10321
-  few_unique_buyers            10165
-  liquidity_low                 9748
-  volume_below_liquidity        7717
-  sells_dominate                3229
-  wash_churn                    2759
-  overheated                    1061
-  missing                        461
-  too_old                        246
+  too_young                    10371
+  few_unique_buyers            10212
+  liquidity_low                 9793
+  volume_below_liquidity        7755
+  sells_dominate                3245
+  wash_churn                    2778
+  overheated                    1068
+  missing                        463
+  too_old                        247
   coresight_call                  21
 
-OUTCOMES (median price change from first sighting / first pass; 638 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 643 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    +0.1%   -47.3%   -87.7%    43%
-SCOUT PASS, killed later     13   +10.7%    +6.9%   -18.8%   -53.6%    46%
-KILLED (tracked)           1194    +0.4%    -0.9%    -7.4%    +2.2%    21%
+SCOUT PASS, killed later     14   +11.3%    +5.0%   -18.8%   -53.6%    43%
+KILLED (tracked)           1203    +0.4%    -1.0%    -7.4%    +2.2%    21%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 coresight_call                 21     -3.0%       -      10%
-too_young                      20    -58.0%       -      10%
+too_young                      21    -58.0%       -      10%
 too_old                         5     +0.4%       -       0%
 wash_churn                      4    -70.8%       -      50%
 liquidity_low                   2    +49.7%       -       0%
@@ -48,20 +48,20 @@ score       n   +4h med  +24h med   rug%
 80+         8    -99.4%       -      50%
 70-79       7     +6.4%    -99.7%    57%
 60-69       2    -19.2%    -55.9%     0%
-<60         3    -18.8%    -53.6%    33%
+<60         4    -18.8%    -53.6%    25%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none       94     +0.1%     -4.0%    -37.6%    32%
-<15%       40     +6.1%     +0.6%    -38.5%     5%
+none       95     +0.1%     -4.0%    -37.6%    32%
+<15%       40     +6.1%     +0.6%     -1.3%     5%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none       93     +0.1%     -0.9%    -37.6%    31%
+none       94     +0.1%     -0.9%    -21.7%    31%
 <20%       36    +18.6%     -0.9%       -       8%
 20%+        5    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      134     +0.8%     -0.9%    -37.6%    24%
-tokens analysed: 108 | helius credits today: 2204/25000
+<20%      135     +0.8%     -0.9%    -21.7%    24%
+tokens analysed: 109 | helius credits today: 2323/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -86,7 +86,7 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $531.83       $495.42       $500.00       $468.82       $490.54
+equity                       $531.83       $495.42       $500.00       $468.85       $490.54
 return                         +6.4%         -0.9%         +0.0%         -6.2%         -1.9%
 closed trades                      7             6             0            11             3
 win rate                         29%           50%             -           27%            0%
@@ -147,13 +147,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $468.82 (-6.2%) | cash $445.07 | open 1 | max drawdown -9.6%
+equity $468.85 (-6.2%) | cash $445.07 | open 1 | max drawdown -9.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 11 | win 3/11 (27%) | avg net -11.6% | realized $-31.15 | expectancy $-2.83/trade
 exits: stop 7, trail 4
   (n=11 < 100: noise, not evidence)
 open:
-  Favela       cost $23.78  now $23.75 (-0.1%)  held 4.5h
+  Favela       cost $23.78  now $23.78 (+0.0%)  held 4.7h
 last trades:
   Ganadi       $25.91 -> $21.99 (-15.1%)  stop  0.7h
   PUSHUP98     $25.29 -> $24.20 (-4.3%)  trail  0.3h
