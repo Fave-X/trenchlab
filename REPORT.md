@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 22:12 UTC
+Updated: 2026-12-17 22:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           13981
+pools seen           14042
 passed SCOUT         25
   killed by SCORE    4
   killed by AUDIT    14
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    13582
-  few_unique_buyers            13384
-  liquidity_low                12822
-  volume_below_liquidity       10144
-  sells_dominate                4228
-  wash_churn                    3641
-  overheated                    1428
+  too_young                    13642
+  few_unique_buyers            13442
+  liquidity_low                12880
+  volume_below_liquidity       10190
+  sells_dominate                4249
+  wash_churn                    3658
+  overheated                    1433
   missing                        611
-  too_old                        295
+  too_old                        296
   coresight_call                  25
 
-OUTCOMES (median price change from first sighting / first pass; 838 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 844 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    -6.0%   -54.2%   -87.7%    57%
 SCOUT PASS, killed later     18   +11.3%    +7.4%   -28.8%   +12.3%    56%
-KILLED (tracked)           1524    +0.4%    -0.8%    -7.7%    +2.4%    22%
+KILLED (tracked)           1533    +0.4%    -0.8%    -7.7%    +2.4%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -186,11 +186,11 @@ group                      n  meas  med peak  >=2x%  >=5x%
 all archived             780   780     1.48x    33%     7%
 tier 1                   152   152     1.59x    39%     9%
 tier 2                   427   427     1.45x    29%     6%
-tier 3                   154   154     1.33x    33%     7%
+tier 3                   154   154     1.33x    33%     8%
 tier 5                    47    47     1.67x    40%    11%
 bundler 0%               158   158     1.58x    38%     9%
 bundler >0-20%           156   156     1.46x    31%     4%
-bundler >20%             466   466     1.43x    31%     7%
+bundler >20%             466   466     1.43x    31%     8%
 smart money 0            228   228     1.51x    36%    10%
 smart money 1-4          248   248     1.40x    28%     5%
 smart money 5+           304   304     1.51x    34%     7%
