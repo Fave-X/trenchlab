@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-17 21:31 UTC
+Updated: 2026-12-17 21:43 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           13775
+pools seen           13818
 passed SCOUT         25
   killed by SCORE    4
   killed by AUDIT    14
 FINAL PASS           7
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    13378
-  few_unique_buyers            13183
-  liquidity_low                12632
-  volume_below_liquidity        9984
-  sells_dominate                4166
-  wash_churn                    3577
-  overheated                    1409
-  missing                        603
+  too_young                    13421
+  few_unique_buyers            13225
+  liquidity_low                12671
+  volume_below_liquidity       10012
+  sells_dominate                4178
+  wash_churn                    3594
+  overheated                    1410
+  missing                        606
   too_old                        293
   coresight_call                  25
 
-OUTCOMES (median price change from first sighting / first pass; 831 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 834 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    7    -8.9%    -6.0%   -54.2%   -87.7%    57%
-SCOUT PASS, killed later     18   +11.3%    +7.4%   -23.8%   +12.3%    39%
-KILLED (tracked)           1508    +0.4%    -0.8%    -7.8%    +2.3%    22%
+SCOUT PASS, killed later     18   +11.3%    +7.4%   -23.8%   +12.3%    44%
+KILLED (tracked)           1510    +0.4%    -0.7%    -7.8%    +2.3%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -36,7 +36,7 @@ rule                            n   +4h med  +24h med   rug%
 coresight_call                 25     -8.9%       -       8%
 too_young                      22    -58.0%       -       9%
 wash_churn                      9    -70.8%       -      22%
-too_old                         6     +0.3%    +44.8%     0%
+too_old                         6     +0.3%    +23.8%     0%
 liquidity_low                   3    +44.6%       -       0%
 sells_dominate                  1     +2.0%       -       0%
 overheated                      1       -         -       0%
@@ -45,7 +45,7 @@ volume_below_liquidity          1     -8.4%       -     100%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+        10    -96.3%       -      40%
+80+        10    -96.3%       -      50%
 70-79       9    -40.4%    -87.7%    67%
 60-69       3    -28.8%    -55.9%     0%
 <60         3    -18.8%     +5.1%    33%
@@ -53,15 +53,15 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      109     +0.1%     -5.7%     -0.9%    31%
+none      109     +0.1%     -5.7%     -0.4%    32%
 <15%       50     +2.9%     +1.3%     -0.7%    20%
 30%+        1    +78.6%   +127.4%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      110     +0.1%     -0.5%     -0.9%    29%
+none      110     +0.1%     -0.5%     -0.5%    30%
 <20%       44    +20.0%     -2.0%       -      27%
 20%+        6    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      159     +0.9%     -0.9%     -0.9%    28%
+<20%      159     +0.9%     -0.9%     -0.5%    28%
 40%+        1       -         -         -       0%
 tokens analysed: 128 | helius credits today: 3983/25000
 
@@ -134,7 +134,7 @@ last trades:
   BEANIE       $24.90 -> $25.48 (+2.3%)  trail  0.3h
   BROKBTC      $24.93 -> $21.77 (-12.7%)  stop  0.7h
   PNUT         $24.77 -> $21.36 (-13.8%)  stop  0.5h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:lp_not_locked 7, setup_rejected:volume_dried_up 6, setup_rejected:sellers_dominate_now 6, setup_rejected:dumping_now 5, setup_rejected:top10_concentrated 3, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:lp_not_locked 7, setup_rejected:volume_dried_up 6, setup_rejected:sellers_dominate_now 6, setup_rejected:dumping_now 5, setup_rejected:top10_concentrated 3, setup_rejected:unknown:lp_lock 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
