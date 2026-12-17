@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-17 06:02 UTC
+Updated: 2026-12-17 06:14 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           9100
+pools seen           9122
 passed SCOUT         18
   killed by SCORE    3
   killed by AUDIT    9
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     8802
-  few_unique_buyers             8684
-  liquidity_low                 8329
-  volume_below_liquidity        6627
-  sells_dominate                2769
-  wash_churn                    2272
-  overheated                     898
-  missing                        385
-  too_old                        226
+  too_young                     8822
+  few_unique_buyers             8705
+  liquidity_low                 8349
+  volume_below_liquidity        6643
+  sells_dominate                2775
+  wash_churn                    2274
+  overheated                     900
+  missing                        386
+  too_old                        227
   coresight_call                  19
 
 OUTCOMES (median price change from first sighting / first pass; 536 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -3.9%    +0.1%   -47.3%   -99.7%    50%
 SCOUT PASS, killed later     12   +10.7%   +18.3%   -18.8%   -53.6%    33%
-KILLED (tracked)           1014    +0.3%    -0.9%    -6.9%    -0.1%    22%
+KILLED (tracked)           1020    +0.3%    -0.9%    -6.5%    +0.2%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-coresight_call                 19     -3.6%       -      11%
+coresight_call                 19     -3.0%       -      11%
 too_young                      18    -58.0%       -      11%
 too_old                         5     +0.4%       -       0%
 wash_churn                      3    -90.6%       -      33%
