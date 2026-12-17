@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-17 09:32 UTC
+Updated: 2026-12-17 09:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           10157
+pools seen           10211
 passed SCOUT         18
   killed by SCORE    3
   killed by AUDIT    9
 FINAL PASS           6
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     9834
-  few_unique_buyers             9693
-  liquidity_low                 9305
-  volume_below_liquidity        7375
-  sells_dominate                3075
-  wash_churn                    2608
-  overheated                    1008
-  missing                        430
+  too_young                     9887
+  few_unique_buyers             9743
+  liquidity_low                 9347
+  volume_below_liquidity        7403
+  sells_dominate                3088
+  wash_churn                    2625
+  overheated                    1017
+  missing                        440
   too_old                        243
-  coresight_call                  19
+  coresight_call                  20
 
-OUTCOMES (median price change from first sighting / first pass; 599 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 605 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    6    -3.9%    +0.1%   -47.3%   -99.7%    50%
 SCOUT PASS, killed later     12   +10.7%   +18.3%   -18.8%   -53.6%    42%
-KILLED (tracked)           1134    +0.3%    -1.0%    -7.3%    +1.6%    22%
+KILLED (tracked)           1143    +0.3%    -1.0%    -7.4%    +1.9%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-coresight_call                 19     -3.0%       -      11%
+coresight_call                 20     -3.0%       -      10%
 too_young                      19    -58.0%       -      11%
 too_old                         5     +0.4%       -       0%
 wash_churn                      4    -70.8%       -      50%
@@ -86,14 +86,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $537.68       $495.42       $500.00       $475.73       $490.54
-return                         +7.5%         -0.9%         +0.0%         -4.9%         -1.9%
+equity                       $537.68       $495.42       $500.00       $476.81       $490.54
+return                         +7.5%         -0.9%         +0.0%         -4.6%         -1.9%
 closed trades                      6             6             0            10             3
 win rate                         33%           50%             -           30%            0%
 avg net / trade               +26.3%         -2.6%             -         -9.9%        -12.7%
 expectancy $/trade            $+6.28        $-0.76             -        $-2.44        $-3.15
 max drawdown                   -6.6%         -6.2%          0.0%         -8.6%         -3.2%
-open now                           0             0             0             1             0
+open now                           0             0             0             2             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -146,13 +146,14 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $475.73 (-4.9%) | cash $451.84 | open 1 | max drawdown -8.6%
+equity $476.81 (-4.6%) | cash $428.05 | open 2 | max drawdown -8.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 10 | win 3/10 (30%) | avg net -9.9% | realized $-24.38 | expectancy $-2.44/trade
 exits: stop 6, trail 4
   (n=10 < 100: noise, not evidence)
 open:
-  Favela       cost $23.78  now $23.88 (+0.4%)  held 3.0h
+  Favela       cost $23.78  now $24.96 (+5.0%)  held 3.2h
+  HASHBROWN    cost $23.79  now $23.79 (+0.0%)  held 0.0h
 last trades:
   Calla        $25.60 -> $27.84 (+8.7%)  trail  1.0h
   Ganadi       $25.91 -> $21.99 (-15.1%)  stop  0.7h
@@ -177,19 +178,19 @@ last trades:
   PUSHUP98     $25.00 -> $23.92 (-4.3%)  trail  0.3h
   REVV         $24.95 -> $20.38 (-18.3%)  stop  0.2h
   PQC          $24.72 -> $20.91 (-15.4%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 23, cs_e:bundler_high 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 24, cs_e:bundler_high 1
 
-CORESIGHT ARCHIVE (771 calls archived, 771 measured)
+CORESIGHT ARCHIVE (772 calls archived, 771 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             771   771     1.48x    33%     7%
+all archived             772   771     1.48x    33%     7%
 tier 1                   147   147     1.61x    40%    10%
-tier 2                   425   425     1.45x    29%     6%
+tier 2                   426   425     1.45x    29%     6%
 tier 3                   153   153     1.33x    33%     7%
 tier 5                    46    46     1.73x    41%    11%
 bundler 0%               153   153     1.59x    39%     9%
 bundler >0-20%           155   155     1.46x    31%     4%
-bundler >20%             463   463     1.44x    31%     7%
-smart money 0            220   220     1.58x    36%    10%
+bundler >20%             464   463     1.44x    31%     7%
+smart money 0            221   220     1.58x    36%    10%
 smart money 1-4          247   247     1.40x    28%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
