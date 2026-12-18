@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 22:32 UTC
+Updated: 2026-12-18 22:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           21684
+pools seen           21720
 passed SCOUT         42
-  killed by SCORE    5
-  killed by AUDIT    25
+  killed by SCORE    6
+  killed by AUDIT    24
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    21181
-  few_unique_buyers            20671
-  liquidity_low                19981
-  volume_below_liquidity       15821
-  sells_dominate                6465
-  wash_churn                    5858
-  overheated                    2269
-  missing                        906
-  too_old                        351
+  too_young                    21216
+  few_unique_buyers            20704
+  liquidity_low                20012
+  volume_below_liquidity       15847
+  sells_dominate                6476
+  wash_churn                    5867
+  overheated                    2271
+  missing                        910
+  too_old                        352
   coresight_call                  33
 
-OUTCOMES (median price change from first sighting / first pass; 1303 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1305 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   12    -8.9%    -6.9%   -99.2%   -87.7%    50%
+FINAL PASS                   12    -8.9%    -6.9%   -76.7%   -87.7%    50%
 SCOUT PASS, killed later     30   +11.7%   +22.5%   -23.8%   +12.3%    53%
-KILLED (tracked)           2309    +0.8%    -0.6%   -19.0%    +1.6%    24%
+KILLED (tracked)           2310    +0.7%    -0.6%   -20.2%    +1.6%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -46,42 +46,42 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        18    -20.1%       -      50%
-70-79      18    -99.4%    -87.7%    61%
+70-79      18    -99.3%    -87.7%    61%
 60-69       3    -28.8%    -55.9%     0%
 <60         3    -18.8%     +5.1%    67%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      169     +0.9%    -18.5%     -1.5%    33%
+none      169     +0.8%    -18.2%     -1.5%    33%
 <15%       91    +18.9%     +1.9%     -0.1%    14%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        5    +12.8%    +64.2%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      163     +0.7%     -3.4%     -0.5%    33%
+none      163     +0.7%     -2.7%     -0.5%    33%
 <20%       87    +22.6%     +0.1%    -99.4%    17%
 20%+       16    +21.0%    +31.4%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      262     +4.8%     -1.2%     -0.9%    26%
+<20%      262     +4.4%     -1.1%     -0.9%    26%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%       -         -       0%
 tokens analysed: 224 | helius credits today: 6388/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%   11    18%     -4.8%   -20.3%   -99.2%
-   -6%     20%   11    18%     -4.8%   -20.3%   -99.2%
-   -6%     30%   11    18%     -6.1%   -20.3%   -99.2%
-  -10%     12%   11    18%     -4.1%   -20.3%   -99.2%
-  -10%     20%   11    18%     -5.8%   -20.5%   -99.2%
-  -10%     30%   11    18%     -7.2%   -20.5%   -99.2%
-  -15%     12%   11    18%     -5.1%   -20.5%   -99.2%
-  -15%     20%   11    18%     -6.8%   -21.1%   -99.2%
-  -15%     30%   11    18%    -10.3%   -22.7%   -99.2%
-  -25%     12%   11    27%    -12.0%   -28.0%   -99.3%
-  -25%     20%   11    27%    -20.9%   -32.9%   -99.8%
-  -25%     30%   11    27%    -24.4%   -38.2%   -99.8%
-  best so far: stop -10%, trail from +12% -> avg -4.1% per trade over n=11
+   -6%     12%   12    17%     -5.6%   -17.5%   -99.2%
+   -6%     20%   12    17%     -5.6%   -17.5%   -99.2%
+   -6%     30%   12    17%     -6.9%   -17.5%   -99.2%
+  -10%     12%   12    17%     -5.0%   -18.0%   -99.2%
+  -10%     20%   12    17%     -6.5%   -20.4%   -99.2%
+  -10%     30%   12    17%     -7.8%   -20.4%   -99.2%
+  -15%     12%   12    17%     -5.9%   -20.4%   -99.2%
+  -15%     20%   12    17%     -7.5%   -20.8%   -99.2%
+  -15%     30%   12    17%    -10.7%   -21.9%   -99.2%
+  -25%     12%   12    25%    -12.2%   -21.4%   -99.3%
+  -25%     20%   12    25%    -20.4%   -30.4%   -99.8%
+  -25%     30%   12    25%    -23.6%   -35.6%   -99.8%
+  best so far: stop -10%, trail from +12% -> avg -5.0% per trade over n=12
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -118,7 +118,7 @@ last trades:
   SI           $26.88 -> $21.03 (-21.8%)  stop  0.2h
   Gem          $26.59 -> $11.84 (-55.5%)  stop  0.2h
   DOOMSDAY     $25.85 -> $0.16 (-99.4%)  stop  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 37, daily_loss_limit 14
+signals skipped by the sizer/risk rules: already_traded_token 37, daily_loss_limit 15
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -200,7 +200,7 @@ last trades:
   SI           $12.29 -> $13.59 (+10.6%)  trail  1.0h
   2SAKURAS     $12.32 -> $5.42 (-56.0%)  stop  0.3h
   USCIT        $12.15 -> $7.32 (-39.7%)  stop  0.7h
-signals skipped by the sizer/risk rules: already_traded_token 29
+signals skipped by the sizer/risk rules: already_traded_token 30
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
