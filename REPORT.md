@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 07:42 UTC
+Updated: 2026-12-18 07:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           17060
+pools seen           17108
 passed SCOUT         30
   killed by SCORE    4
   killed by AUDIT    17
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    16619
-  few_unique_buyers            16319
-  liquidity_low                15678
-  volume_below_liquidity       12460
-  sells_dominate                5191
-  wash_churn                    4524
-  overheated                    1764
+  too_young                    16667
+  few_unique_buyers            16365
+  liquidity_low                15724
+  volume_below_liquidity       12501
+  sells_dominate                5206
+  wash_churn                    4537
+  overheated                    1773
   missing                        743
   too_old                        316
   coresight_call                  27
 
-OUTCOMES (median price change from first sighting / first pass; 1011 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1015 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9   -15.3%   -47.5%   -76.8%   -87.7%    67%
 SCOUT PASS, killed later     21   +10.9%    +7.8%   -32.1%   +12.3%    57%
-KILLED (tracked)           1809    +0.7%    -0.8%   -12.2%    +2.3%    23%
+KILLED (tracked)           1812    +0.6%    -0.8%   -12.3%    +2.3%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,17 +53,17 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      130     +0.1%    -18.1%     -0.9%    35%
-<15%       69    +11.1%     +1.7%     -0.7%    16%
+none      131     +0.1%    -18.1%     -0.9%    35%
+<15%       69    +13.0%     +1.7%     -0.7%    16%
 30%+        1    +78.6%   +127.4%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      128     +0.1%     -2.0%     -0.9%    34%
-<20%       63    +20.7%     +0.1%       -      21%
-20%+        9    +29.9%       -         -       0%
+none      129     +0.1%     -2.0%     -0.9%    34%
+<20%       63    +21.4%     +0.1%       -      21%
+20%+        9    +31.4%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      198     +1.2%     -1.7%     -0.9%    29%
+<20%      199     +1.2%     -1.7%     -0.9%    29%
 40%+        2    +52.0%       -         -       0%
-tokens analysed: 162 | helius credits today: 1953/25000
+tokens analysed: 163 | helius credits today: 2014/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -136,7 +136,7 @@ last trades:
   PNUT         $24.77 -> $21.36 (-13.8%)  stop  0.5h
   Gem          $24.60 -> $11.36 (-53.8%)  stop  0.2h
   AgenX        $23.94 -> $10.83 (-54.8%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:lp_not_locked 7, setup_rejected:volume_dried_up 6, setup_rejected:sellers_dominate_now 6, setup_rejected:dumping_now 6, setup_rejected:top10_concentrated 3, setup_rejected:unknown:lp_lock 1, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:lp_not_locked 7, setup_rejected:volume_dried_up 6, setup_rejected:sellers_dominate_now 6, setup_rejected:dumping_now 6, setup_rejected:top10_concentrated 3, setup_rejected:unknown:lp_lock 1, daily_loss_limit 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
