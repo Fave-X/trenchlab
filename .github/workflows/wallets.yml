@@ -5,6 +5,8 @@ name: wallet-finder
 # using dead tokens from the scanner database as a control group. Read-only, never trades.
 
 on:
+  schedule:
+    - cron: "0 2 * * 1,4"
   workflow_dispatch:
     inputs:
       mode:

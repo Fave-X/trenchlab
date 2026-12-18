@@ -187,12 +187,17 @@ def main(argv=None):
                  and os.environ.get("CORESIGHT_API_KEY", "").strip())
     trader_d = PaperTrader(cfg, db, notify=telegram, book="D") if cs_on else None
     trader_e = PaperTrader(cfg, db, notify=telegram, book="E") if cs_on else None
+    trader_f = (PaperTrader(cfg, db, notify=telegram, book="F")
+                if cfg.get("paper", {}).get("enabled") and cfg.get("velocity", {}).get("enabled") else None)
+    trader_g = (PaperTrader(cfg, db, notify=telegram, book="G")
+                if cs_on and cfg.get("coresight_g", {}).get("enabled") else None)
     if trader is not None:
         print(f"[paper] pricing mode: {trader.q.mode}"
               + ("" if trader.q.mode == "jupiter" else " (add JUPITER_API_KEY for real Jupiter quotes)"))
     if args.cmd == "scan":
         rows, tracked = run_cycle(gecko, auditor, db, cfg, cabal=cabal, trader=trader,
-                                  trader_b=trader_b, trader_c=trader_c, trader_d=trader_d, trader_e=trader_e)
+                                  trader_b=trader_b, trader_c=trader_c, trader_d=trader_d, trader_e=trader_e,
+                                  trader_f=trader_f, trader_g=trader_g)
         print_table(rows, args.all)
         print(f"  tracking {tracked} pools for outcomes")
         if cabal.enabled:
@@ -208,7 +213,8 @@ def main(argv=None):
         start = time.time()
         try:
             rows, tracked = run_cycle(gecko, auditor, db, cfg, cabal=cabal, trader=trader,
-                                      trader_b=trader_b, trader_c=trader_c, trader_d=trader_d, trader_e=trader_e)
+                                      trader_b=trader_b, trader_c=trader_c, trader_d=trader_d, trader_e=trader_e,
+                                      trader_f=trader_f, trader_g=trader_g)
             print_table(rows)
             print(f"  tracking {tracked} pools for outcomes")
             cycles += 1

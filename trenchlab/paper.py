@@ -259,6 +259,8 @@ BOOK_LABELS = {
     "C": "C: copy-trading watched wallets (30s delay, mirror exits)",
     "D": "D: CoreSight alerts (raw, 15m Starter delay)",
     "E": "E: CoreSight alerts + anti-rug/cabal filter",
+    "F": "F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)",
+    "G": "G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)",
 }
 
 

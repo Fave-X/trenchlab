@@ -146,8 +146,24 @@ def _book_e_reject_reason(item, pool, cc, now, auditor, cabal):
     return None
 
 
+def _book_g_reject_reason(item, pool, cg):
+    tiers = set(cg.get("allowed_tiers", [1, 5]))
+    tier = item.get("tier")
+    if tiers and tier not in tiers:
+        return f"cs_g:tier_{tier}_excluded"
+    if (pool.liquidity_usd or 0) < cg.get("min_liquidity_usd", 15000):
+        return "cs_g:liquidity_too_low"
+    if (item.get("bundler_rate") or 0) > cg.get("max_bundler_rate", 15):
+        return "cs_g:bundler_high"
+    if (item.get("rug_ratio") or 0) > cg.get("max_rug_ratio", 5):
+        return "cs_g:rug_ratio_high"
+    if (item.get("top10_rate") or 0) > cg.get("max_top10_rate", 30):
+        return "cs_g:top10_high"
+    return None
+
+
 def sync_and_trade(db, cfg, now, trader_d=None, trader_e=None, auditor=None, cabal=None,
-                   pricer=None, api_key=None, fetch=fetch_endpoint, log=print):
+                   pricer=None, api_key=None, fetch=fetch_endpoint, log=print, trader_g=None):
     """Archive CoreSight calls and paper-trade fresh live calls on Books D and E."""
     key = (api_key if api_key is not None else os.environ.get("CORESIGHT_API_KEY", "")).strip()
     if not key:
@@ -207,7 +223,7 @@ def sync_and_trade(db, cfg, now, trader_d=None, trader_e=None, auditor=None, cab
     db.commit()
 
     entries_d = entries_e = 0
-    if live_calls and (trader_d is not None or trader_e is not None):
+    if live_calls and (trader_d is not None or trader_e is not None or trader_g is not None):
         if pricer is None:
             from .copytrade import CandlePricer
             pricer = CandlePricer(cfg["network"])
@@ -224,6 +240,8 @@ def sync_and_trade(db, cfg, now, trader_d=None, trader_e=None, auditor=None, cab
                     db.paper_skip(now, stub, "cs:no_pool", "D")
                 if trader_e is not None:
                     db.paper_skip(now, stub, "cs:no_pool", "E")
+                if trader_g is not None:
+                    db.paper_skip(now, stub, "cs_g:no_pool", "G")
                 continue
 
             db.upsert_first_seen(pool, now, ["coresight_call"], now + 24 * 3600)
@@ -249,6 +267,13 @@ def sync_and_trade(db, cfg, now, trader_d=None, trader_e=None, auditor=None, cab
                     db.paper_skip(now, pool, rej, "E")
                 elif trader_e.on_signal(pool, item.get("alpha_score"), now, extra=info):
                     entries_e += 1
+            if trader_g is not None:
+                cg = cfg.get("coresight_g", {})
+                rej_g = _book_g_reject_reason(item, pool, cg)
+                if rej_g:
+                    db.paper_skip(now, pool, rej_g, "G")
+                else:
+                    trader_g.on_signal(pool, item.get("alpha_score"), now, extra=info)
         db.commit()
 
     return new_archived, entries_d, entries_e

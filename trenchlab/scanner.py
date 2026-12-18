@@ -29,7 +29,8 @@ def fetch_candidates(gecko, cfg, log=print):
 
 
 def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=None, dex_fetch=None,
-              trader=None, trader_b=None, trader_c=None, trader_d=None, trader_e=None):
+              trader=None, trader_b=None, trader_c=None, trader_d=None, trader_e=None,
+              trader_f=None, trader_g=None):
     now = now if now is not None else time.time()
     if dex_fetch is None:
         from .http import get_json as dex_fetch
@@ -77,6 +78,29 @@ def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=No
             db.extend_tracking(p.address, now + track_s)
             if trader is not None:
                 trader.on_signal(p, sc, now)
+        if trader_f is not None and cfg.get("velocity", {}).get("enabled"):
+            vcfg = cfg["velocity"]
+            v_ok = (
+                (p.liquidity_usd or 0) >= vcfg.get("min_liquidity_usd", 30000)
+                and (p.vol_h1 or 0) >= vcfg.get("min_vol_to_liq", 2.0) * (p.liquidity_usd or 1)
+                and (p.buys_h1 or 0) > vcfg.get("min_buy_sell_ratio", 1.5) * max(p.sells_h1 or 0, 1)
+                and (p.buyers_h1 or 0) >= vcfg.get("min_buyers_h1", 50)
+            )
+            if v_ok:
+                if audit is None and cfg["audit"].get("enabled", True) and auditor is not None:
+                    audit = auditor.audit(p.token_mint)
+                    db.set_audit(p.address, *audit)
+                audit_ok = True if (not cfg["audit"].get("enabled", True) or auditor is None) else bool(audit and audit[0])
+                cabal_ok = True
+                if audit_ok and cabal is not None and cabal.enabled:
+                    known = auditor.known_accounts.get(p.token_mint) if auditor is not None else None
+                    res_f = cabal.check(p.token_mint, now, known)
+                    if res_f is not None and res_f[0]:
+                        cabal_ok = False
+                if audit_ok and cabal_ok:
+                    db.extend_tracking(p.address, now + track_s)
+                    db.add_sample(p.address, now, p.price_usd, p.liquidity_usd)
+                    trader_f.on_signal(p, sc or 0, now)
         # log an observation when the pool is new, when its decision changes, or while it passes scout
         prev = db.last_obs_state(p.address)
         if prev is None or passed or prev != (int(passed), int(final)):
@@ -166,7 +190,7 @@ def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=No
         try:
             na, nd, ne = coresight.sync_and_trade(
                 db, cfg, now, trader_d=trader_d, trader_e=trader_e,
-                auditor=auditor, cabal=cabal, log=log,
+                auditor=auditor, cabal=cabal, log=log, trader_g=trader_g,
             )
             if na or nd or ne:
                 log(f"[CS] archived {na} call(s); book D +{nd}, book E +{ne}")
@@ -176,4 +200,8 @@ def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=No
         trader_d.manage(now)
     if trader_e is not None:
         trader_e.manage(now)
+    if trader_f is not None:
+        trader_f.manage(now)
+    if trader_g is not None:
+        trader_g.manage(now)
     return [r for r in results if r[0] == "pool"], len(to_track)
