@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 23:02 UTC
+Updated: 2026-12-18 23:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           21820
+pools seen           21883
 passed SCOUT         43
   killed by SCORE    6
   killed by AUDIT    25
 FINAL PASS           12
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    21314
-  few_unique_buyers            20795
-  liquidity_low                20103
-  volume_below_liquidity       15917
-  sells_dominate                6508
-  wash_churn                    5909
-  overheated                    2281
+  too_young                    21376
+  few_unique_buyers            20856
+  liquidity_low                20165
+  volume_below_liquidity       15971
+  sells_dominate                6523
+  wash_churn                    5928
+  overheated                    2289
   missing                        914
   too_old                        353
   coresight_call                  33
 
-OUTCOMES (median price change from first sighting / first pass; 1307 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1311 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   12    -3.9%    -6.9%   -76.7%   -87.7%    50%
-SCOUT PASS, killed later     31   +11.7%   +22.5%   -23.8%   +12.3%    52%
-KILLED (tracked)           2322    +0.7%    -0.6%   -21.7%    +1.6%    24%
+SCOUT PASS, killed later     31   +11.7%   +22.5%   -23.8%   +12.3%    55%
+KILLED (tracked)           2328    +0.7%    -0.6%   -21.7%    +1.6%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,7 +45,7 @@ sells_dominate                  2    -48.6%       -      50%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+        19    -20.1%       -      47%
+80+        19    -20.1%       -      53%
 70-79      18    -99.3%    -87.7%    61%
 60-69       3    -28.8%    -55.9%     0%
 <60         3    -18.8%     +5.1%    67%
@@ -78,9 +78,9 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     12%   12    17%     -6.5%   -21.4%   -99.2%
   -15%     20%   12    17%     -8.1%   -21.7%   -99.2%
   -15%     30%   12    17%    -11.3%   -22.5%   -99.2%
-  -25%     12%   12    25%    -12.9%   -25.1%   -99.3%
-  -25%     20%   12    25%    -21.0%   -30.4%   -99.8%
-  -25%     30%   12    25%    -24.2%   -35.6%   -99.8%
+  -25%     12%   12    25%    -11.7%   -18.0%   -99.3%
+  -25%     20%   12    25%    -19.8%   -30.4%   -99.8%
+  -25%     30%   12    25%    -23.0%   -35.6%   -99.8%
   best so far: stop -10%, trail from +12% -> avg -5.0% per trade over n=12
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
