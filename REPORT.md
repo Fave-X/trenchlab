@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 21:22 UTC
+Updated: 2026-12-18 21:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           21341
+pools seen           21384
 passed SCOUT         40
   killed by SCORE    5
   killed by AUDIT    24
 FINAL PASS           11
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    20842
-  few_unique_buyers            20344
-  liquidity_low                19654
-  volume_below_liquidity       15570
-  sells_dominate                6371
-  wash_churn                    5763
-  overheated                    2235
-  missing                        898
-  too_old                        348
+  too_young                    20884
+  few_unique_buyers            20385
+  liquidity_low                19694
+  volume_below_liquidity       15607
+  sells_dominate                6379
+  wash_churn                    5770
+  overheated                    2240
+  missing                        900
+  too_old                        349
   coresight_call                  33
 
-OUTCOMES (median price change from first sighting / first pass; 1289 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1292 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   11    -8.9%    -6.9%   -99.2%   -87.7%    55%
 SCOUT PASS, killed later     29   +11.3%   +28.8%   -23.8%   +12.3%    48%
-KILLED (tracked)           2281    +0.8%    -0.6%   -16.2%    +1.4%    23%
+KILLED (tracked)           2283    +0.8%    -0.6%   -17.0%    +1.4%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50
-equity                       $491.40       $465.66       $500.00       $430.16       $490.54       $485.81       $500.00
-return                         -1.7%         -6.9%         +0.0%        -14.0%         -1.9%         -2.8%         +0.0%
+equity                       $491.40       $465.66       $500.00       $439.10       $490.54       $485.81       $500.00
+return                         -1.7%         -6.9%         +0.0%        -12.2%         -1.9%         -2.8%         +0.0%
 closed trades                      9             9             0            19             3             4             0
 win rate                         22%           33%             -           21%            0%           50%             -
 avg net / trade                -2.1%        -15.3%             -        -15.5%        -12.7%        -28.5%             -
@@ -154,13 +154,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $430.16 (-14.0%) | cash $408.65 | open 1 | max drawdown -17.0%
+equity $439.10 (-12.2%) | cash $408.65 | open 1 | max drawdown -17.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 19 | win 4/19 (21%) | avg net -15.5% | realized $-69.84 | expectancy $-3.68/trade
 exits: stop 14, trail 5
   (n=19 < 100: noise, not evidence)
 open:
-  BAWK         cost $21.51  now $21.51 (+0.0%)  held 0.0h
+  BAWK         cost $21.51  now $30.45 (+41.6%)  held 0.2h
 last trades:
   Binu         $23.31 -> $17.90 (-23.2%)  stop  0.2h
   Favela       $23.78 -> $19.90 (-16.3%)  stop  8.3h
@@ -201,7 +201,7 @@ last trades:
   CHADMAS      $12.52 -> $3.21 (-74.3%)  stop  0.2h
   SI           $12.29 -> $13.59 (+10.6%)  trail  1.0h
   2SAKURAS     $12.32 -> $5.42 (-56.0%)  stop  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 20
+signals skipped by the sizer/risk rules: already_traded_token 21
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
