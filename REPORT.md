@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 13:42 UTC
+Updated: 2026-12-18 13:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           18962
+pools seen           18995
 passed SCOUT         33
   killed by SCORE    5
   killed by AUDIT    19
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    18499
-  few_unique_buyers            18103
-  liquidity_low                17481
-  volume_below_liquidity       13863
-  sells_dominate                5735
-  wash_churn                    5117
-  overheated                    1997
+  too_young                    18532
+  few_unique_buyers            18136
+  liquidity_low                17512
+  volume_below_liquidity       13894
+  sells_dominate                5744
+  wash_churn                    5122
+  overheated                    1998
   missing                        772
   too_old                        331
   coresight_call                  29
 
-OUTCOMES (median price change from first sighting / first pass; 1150 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1158 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9   -15.3%   -47.5%   -99.2%   -87.7%    67%
 SCOUT PASS, killed later     24   +10.9%    +7.8%   -32.1%   +12.3%    54%
-KILLED (tracked)           2021    +0.8%    -0.5%   -12.2%    +1.9%    22%
+KILLED (tracked)           2027    +0.8%    -0.5%   -11.9%    +1.9%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -138,7 +138,7 @@ last trades:
   PNUT         $24.77 -> $21.36 (-13.8%)  stop  0.5h
   Gem          $24.60 -> $11.36 (-53.8%)  stop  0.2h
   AgenX        $23.94 -> $10.83 (-54.8%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:sellers_dominate_now 9, setup_rejected:lp_not_locked 7, setup_rejected:volume_dried_up 6, setup_rejected:dumping_now 6, setup_rejected:top10_concentrated 3, daily_loss_limit 2, setup_rejected:unknown:lp_lock 1, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:sellers_dominate_now 9, setup_rejected:lp_not_locked 7, setup_rejected:volume_dried_up 6, setup_rejected:dumping_now 6, setup_rejected:top10_concentrated 3, daily_loss_limit 3, setup_rejected:unknown:lp_lock 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -185,17 +185,17 @@ last trades:
   PQC          $24.72 -> $20.91 (-15.4%)  stop  0.3h
 signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 32, cs_e:bundler_high 2, cs_e:unknown:lp_lock 1, cs_e:top10_high 1, cs_e:top10_concentrated 1
 
-CORESIGHT ARCHIVE (788 calls archived, 787 measured)
+CORESIGHT ARCHIVE (788 calls archived, 788 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             788   787     1.47x    32%     7%
+all archived             788   788     1.48x    32%     7%
 tier 1                   154   154     1.58x    38%     9%
 tier 2                   429   429     1.45x    29%     6%
-tier 3                   157   156     1.33x    33%     8%
+tier 3                   157   157     1.34x    33%     8%
 tier 5                    48    48     1.64x    40%    10%
 bundler 0%               160   160     1.55x    38%     9%
-bundler >0-20%           158   157     1.46x    31%     4%
+bundler >0-20%           158   158     1.47x    31%     4%
 bundler >20%             470   470     1.43x    31%     7%
-smart money 0            232   231     1.51x    35%    10%
+smart money 0            232   232     1.51x    35%    10%
 smart money 1-4          252   252     1.40x    27%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
