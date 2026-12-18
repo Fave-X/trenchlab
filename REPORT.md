@@ -1,25 +1,25 @@
 # TrenchLab report
 
-Updated: 2026-12-18 21:32 UTC
+Updated: 2026-12-18 21:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           21384
+pools seen           21435
 passed SCOUT         40
   killed by SCORE    5
   killed by AUDIT    24
 FINAL PASS           11
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    20884
-  few_unique_buyers            20385
-  liquidity_low                19694
-  volume_below_liquidity       15607
-  sells_dominate                6379
-  wash_churn                    5770
-  overheated                    2240
+  too_young                    20935
+  few_unique_buyers            20435
+  liquidity_low                19745
+  volume_below_liquidity       15650
+  sells_dominate                6390
+  wash_churn                    5784
+  overheated                    2246
   missing                        900
   too_old                        349
   coresight_call                  33
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 1292 pools had z
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   11    -8.9%    -6.9%   -99.2%   -87.7%    55%
 SCOUT PASS, killed later     29   +11.3%   +28.8%   -23.8%   +12.3%    48%
-KILLED (tracked)           2283    +0.8%    -0.6%   -17.0%    +1.4%    24%
+KILLED (tracked)           2288    +0.8%    -0.6%   -17.0%    +1.4%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      164     +0.5%    -18.2%     -1.5%    32%
+none      167     +0.5%    -18.2%     -1.5%    32%
 <15%       90    +18.1%     +1.9%     -0.7%    14%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        5    +12.8%    +64.2%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      159     +0.7%     -2.7%     -0.9%    32%
+none      162     +0.7%     -2.7%     -0.9%    31%
 <20%       86    +21.8%     +0.1%    -99.4%    17%
 20%+       15    +21.0%    +31.4%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      256     +4.3%     -1.1%     -1.1%    26%
+<20%      259     +4.3%     -1.1%     -1.1%    25%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%       -         -       0%
-tokens analysed: 218 | helius credits today: 5840/25000
+tokens analysed: 221 | helius credits today: 6090/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -90,14 +90,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50
-equity                       $491.40       $465.66       $500.00       $439.10       $490.54       $485.81       $500.00
-return                         -1.7%         -6.9%         +0.0%        -12.2%         -1.9%         -2.8%         +0.0%
-closed trades                      9             9             0            19             3             4             0
-win rate                         22%           33%             -           21%            0%           50%             -
-avg net / trade                -2.1%        -15.3%             -        -15.5%        -12.7%        -28.5%             -
-expectancy $/trade            $-0.96        $-3.82             -        $-3.68        $-3.15        $-3.55             -
-max drawdown                  -14.6%        -11.8%          0.0%        -17.0%         -3.2%         -5.1%          0.0%
-open now                           0             0             0             1             0             0             0
+equity                       $491.40       $465.66       $500.00       $428.89       $490.54       $485.81       $500.00
+return                         -1.7%         -6.9%         +0.0%        -14.2%         -1.9%         -2.8%         +0.0%
+closed trades                      9             9             0            20             3             4             0
+win rate                         22%           33%             -           20%            0%           50%             -
+avg net / trade                -2.1%        -15.3%             -        -15.1%        -12.7%        -28.5%             -
+expectancy $/trade            $-0.96        $-3.82             -        $-3.56        $-3.15        $-3.55             -
+max drawdown                  -14.6%        -11.8%          0.0%        -17.2%         -3.2%         -5.1%          0.0%
+open now                           0             0             0             0             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -154,15 +154,12 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $439.10 (-12.2%) | cash $408.65 | open 1 | max drawdown -17.0%
+equity $428.89 (-14.2%) | cash $428.89 | open 0 | max drawdown -17.2%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 19 | win 4/19 (21%) | avg net -15.5% | realized $-69.84 | expectancy $-3.68/trade
-exits: stop 14, trail 5
-  (n=19 < 100: noise, not evidence)
-open:
-  BAWK         cost $21.51  now $30.45 (+41.6%)  held 0.2h
+closed 20 | win 4/20 (20%) | avg net -15.1% | realized $-71.11 | expectancy $-3.56/trade
+exits: stop 14, trail 6
+  (n=20 < 100: noise, not evidence)
 last trades:
-  Binu         $23.31 -> $17.90 (-23.2%)  stop  0.2h
   Favela       $23.78 -> $19.90 (-16.3%)  stop  8.3h
   AssCoin      $22.98 -> $34.31 (+49.3%)  trail  0.4h
   豆豆           $23.54 -> $18.01 (-23.5%)  stop  0.5h
@@ -170,6 +167,7 @@ last trades:
   MrBeast      $23.07 -> $0.43 (-98.1%)  stop  0.2h
   PEPEMAS      $21.94 -> $18.51 (-15.6%)  stop  0.8h
   MULTIPOOL    $21.77 -> $16.50 (-24.2%)  stop  0.2h
+  BAWK         $21.51 -> $20.24 (-5.9%)  trail  0.3h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 27
 
 ================================================================
@@ -191,17 +189,19 @@ signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 37, cs_e:bundler
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
   pricing: model | start $500.00 on 2026-12-18 14:50 UTC
 ================================================================
-equity $485.81 (-2.8%) | cash $485.81 | open 0 | max drawdown -5.1%
+equity $485.81 (-2.8%) | cash $473.66 | open 1 | max drawdown -5.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 4 | win 2/4 (50%) | avg net -28.5% | realized $-14.19 | expectancy $-3.55/trade
 exits: trail 2, stop 2
   (n=4 < 100: noise, not evidence)
+open:
+  USCIT        cost $12.15  now $12.15 (+0.0%)  held 0.0h
 last trades:
   ABTC         $12.50 -> $13.21 (+5.7%)  trail  0.6h
   CHADMAS      $12.52 -> $3.21 (-74.3%)  stop  0.2h
   SI           $12.29 -> $13.59 (+10.6%)  trail  1.0h
   2SAKURAS     $12.32 -> $5.42 (-56.0%)  stop  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 21
+signals skipped by the sizer/risk rules: already_traded_token 22
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
