@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-18 17:12 UTC
+Updated: 2026-12-18 17:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           20064
+pools seen           20127
 passed SCOUT         36
   killed by SCORE    5
   killed by AUDIT    22
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    19584
-  few_unique_buyers            19152
-  liquidity_low                18463
-  volume_below_liquidity       14636
-  sells_dominate                6012
-  wash_churn                    5431
-  overheated                    2097
-  missing                        851
+  too_young                    19646
+  few_unique_buyers            19209
+  liquidity_low                18522
+  volume_below_liquidity       14685
+  sells_dominate                6028
+  wash_churn                    5447
+  overheated                    2104
+  missing                        852
   too_old                        342
-  coresight_call                  30
+  coresight_call                  31
 
-OUTCOMES (median price change from first sighting / first pass; 1227 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1229 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9   -15.3%   -47.5%   -99.2%   -87.7%    67%
 SCOUT PASS, killed later     27   +10.5%   +18.3%   -35.3%   +12.3%    52%
-KILLED (tracked)           2142    +0.8%    -0.5%   -12.2%    +1.6%    22%
+KILLED (tracked)           2149    +0.8%    -0.5%   -12.2%    +1.6%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      42    -12.8%       -       7%
-coresight_call                 30     -2.9%       -      10%
+coresight_call                 31     -2.9%       -      10%
 wash_churn                     11    -70.8%       -      18%
 too_old                         8     +0.1%    +23.8%     0%
 overheated                      5       -         -      20%
@@ -53,16 +53,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      152     +0.5%    -18.1%     -2.1%    34%
+none      152     +0.4%    -18.1%     -2.1%    34%
 <15%       86    +16.0%     +1.7%     -0.1%    14%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        4    +24.6%    +64.2%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      149     +0.6%     -2.0%     -0.9%    34%
+none      149     +0.5%     -2.0%     -0.9%    34%
 <20%       81    +20.7%     +0.1%    -99.4%    17%
 20%+       13    +24.6%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      240     +3.6%     -1.3%     -1.1%    27%
+<20%      240     +3.5%     -1.3%     -1.1%    27%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        1       -         -         -       0%
 tokens analysed: 203 | helius credits today: 4708/25000
@@ -138,7 +138,7 @@ last trades:
   PNUT         $24.77 -> $21.36 (-13.8%)  stop  0.5h
   Gem          $24.60 -> $11.36 (-53.8%)  stop  0.2h
   AgenX        $23.94 -> $10.83 (-54.8%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:sellers_dominate_now 9, setup_rejected:top10_concentrated 8, setup_rejected:lp_not_locked 7, setup_rejected:dumping_now 7, setup_rejected:volume_dried_up 6, daily_loss_limit 4, setup_rejected:unknown:lp_lock 1, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:top10_concentrated 9, setup_rejected:sellers_dominate_now 9, setup_rejected:lp_not_locked 7, setup_rejected:dumping_now 7, setup_rejected:volume_dried_up 6, daily_loss_limit 4, setup_rejected:unknown:lp_lock 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -168,7 +168,7 @@ last trades:
   MrBeast      $23.07 -> $0.43 (-98.1%)  stop  0.2h
   PEPEMAS      $21.94 -> $18.51 (-15.6%)  stop  0.8h
   MULTIPOOL    $21.77 -> $16.50 (-24.2%)  stop  0.2h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 24
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 25
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -183,7 +183,7 @@ last trades:
   PUSHUP98     $25.00 -> $23.92 (-4.3%)  trail  0.3h
   REVV         $24.95 -> $20.38 (-18.3%)  stop  0.2h
   PQC          $24.72 -> $20.91 (-15.4%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 34, cs_e:bundler_high 3, cs_e:unknown:lp_lock 1, cs_e:top10_high 1, cs_e:top10_concentrated 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 35, cs_e:bundler_high 3, cs_e:unknown:lp_lock 1, cs_e:top10_high 1, cs_e:top10_concentrated 1
 
 ================================================================
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
@@ -205,20 +205,20 @@ PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
 ================================================================
 equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 2, cs_g:tier_3_excluded 1
+signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 2, cs_g:tier_3_excluded 1, cs_g:liquidity_too_low 1
 
-CORESIGHT ARCHIVE (791 calls archived, 791 measured)
+CORESIGHT ARCHIVE (792 calls archived, 791 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             791   791     1.47x    32%     7%
+all archived             792   791     1.47x    32%     7%
 tier 1                   154   154     1.58x    38%     9%
 tier 2                   431   431     1.45x    29%     6%
 tier 3                   158   158     1.33x    33%     8%
-tier 5                    48    48     1.64x    40%    10%
+tier 5                    49    48     1.64x    40%    10%
 bundler 0%               160   160     1.55x    38%     9%
 bundler >0-20%           158   158     1.47x    31%     4%
-bundler >20%             473   473     1.42x    31%     7%
+bundler >20%             474   473     1.42x    31%     7%
 smart money 0            234   234     1.51x    35%    10%
-smart money 1-4          253   253     1.40x    27%     5%
+smart money 1-4          254   253     1.40x    27%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
