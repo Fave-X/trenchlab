@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 01:42 UTC
+Updated: 2026-12-18 01:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           15113
+pools seen           15172
 passed SCOUT         26
   killed by SCORE    4
   killed by AUDIT    14
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    14698
-  few_unique_buyers            14465
-  liquidity_low                13878
-  volume_below_liquidity       11001
-  sells_dominate                4596
-  wash_churn                    3982
-  overheated                    1551
-  missing                        657
+  too_young                    14755
+  few_unique_buyers            14520
+  liquidity_low                13930
+  volume_below_liquidity       11048
+  sells_dominate                4609
+  wash_churn                    4004
+  overheated                    1558
+  missing                        660
   too_old                        304
   coresight_call                  26
 
-OUTCOMES (median price change from first sighting / first pass; 905 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 906 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    8   -12.1%    -6.0%   -54.2%   -87.7%    50%
+FINAL PASS                    8   -12.1%    -6.0%   -54.2%   -87.7%    62%
 SCOUT PASS, killed later     18   +11.3%    +7.4%   -32.1%   +12.3%    56%
-KILLED (tracked)           1627    +0.4%    -1.0%    -7.8%    +2.2%    23%
+KILLED (tracked)           1633    +0.4%    -1.1%    -7.8%    +2.2%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -37,8 +37,8 @@ coresight_call                 26     -2.9%       -       8%
 too_young                      24    -58.0%       -       8%
 wash_churn                     11    -70.8%       -      18%
 too_old                         6     +0.3%    +23.8%     0%
+volume_below_liquidity          4     -8.4%       -      25%
 liquidity_low                   3    +44.6%       -       0%
-volume_below_liquidity          3     -8.4%       -      33%
 sells_dominate                  2     +2.0%       -      50%
 overheated                      1       -         -       0%
 
@@ -46,24 +46,24 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        10    -96.3%       -      50%
-70-79      10    -99.4%    -87.7%    70%
+70-79      10    -99.4%    -87.7%    80%
 60-69       3    -28.8%    -55.9%     0%
 <60         3    -18.8%     +5.1%    67%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      111     +0.1%     -8.6%     -0.4%    34%
+none      113     +0.1%     -8.6%     -0.4%    35%
 <15%       59     +2.2%     +1.3%     -0.7%    19%
 30%+        1    +78.6%   +127.4%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      112     +0.1%     -1.3%     -0.5%    32%
+none      114     +0.1%     -1.3%     -0.5%    33%
 <20%       53    +18.6%     -2.0%       -      25%
 20%+        6    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      170     +0.9%     -1.4%     -0.5%    29%
+<20%      172     +0.9%     -1.4%     -0.5%    30%
 40%+        1       -         -         -       0%
-tokens analysed: 137 | helius credits today: 315/25000
+tokens analysed: 139 | helius credits today: 466/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
