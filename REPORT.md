@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-18 19:22 UTC
+Updated: 2026-12-18 19:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           20671
+pools seen           20728
 passed SCOUT         37
   killed by SCORE    5
   killed by AUDIT    22
 FINAL PASS           10
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    20180
-  few_unique_buyers            19720
-  liquidity_low                19013
-  volume_below_liquidity       15052
-  sells_dominate                6180
-  wash_churn                    5586
-  overheated                    2169
+  too_young                    20237
+  few_unique_buyers            19775
+  liquidity_low                19070
+  volume_below_liquidity       15098
+  sells_dominate                6197
+  wash_churn                    5605
+  overheated                    2175
   missing                        891
   too_old                        346
   coresight_call                  31
 
-OUTCOMES (median price change from first sighting / first pass; 1250 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1253 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   10   -12.1%   -47.5%   -99.2%   -87.7%    60%
+FINAL PASS                   10   -12.1%   -26.8%   -99.2%   -87.7%    60%
 SCOUT PASS, killed later     27   +10.5%   +16.1%   -32.1%   +12.3%    52%
-KILLED (tracked)           2204    +0.8%    -0.5%   -13.0%    +1.9%    23%
+KILLED (tracked)           2208    +0.8%    -0.5%   -13.3%    +1.6%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      42     +1.1%       -       7%
-coresight_call                 31     -3.3%       -      10%
+coresight_call                 31     -3.6%       -      10%
 wash_churn                     12    -70.8%       -      17%
 too_old                         8     +0.1%    +23.8%     0%
 overheated                      6       -         -      17%
@@ -53,16 +53,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      155     +0.3%    -18.1%     -1.5%    34%
+none      155     +0.4%    -18.1%     -1.5%    34%
 <15%       88    +17.2%     +1.9%     -0.7%    14%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        4    +24.6%    +64.2%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      153     +0.4%     -2.0%     -0.9%    33%
+none      153     +0.6%     -2.0%     -0.9%    33%
 <20%       82    +21.4%     +0.1%    -99.4%    17%
 20%+       13    +22.8%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      245     +3.6%     -1.1%     -1.1%    26%
+<20%      245     +4.0%     -1.1%     -1.1%    26%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        1       -         -         -       0%
 tokens analysed: 208 | helius credits today: 5064/25000
@@ -118,7 +118,7 @@ last trades:
   SI           $26.88 -> $21.03 (-21.8%)  stop  0.2h
   Gem          $26.59 -> $11.84 (-55.5%)  stop  0.2h
   DOOMSDAY     $25.85 -> $0.16 (-99.4%)  stop  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 37, daily_loss_limit 3
+signals skipped by the sizer/risk rules: already_traded_token 37, daily_loss_limit 4
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -198,7 +198,7 @@ last trades:
   ABTC         $12.50 -> $13.21 (+5.7%)  trail  0.6h
   CHADMAS      $12.52 -> $3.21 (-74.3%)  stop  0.2h
   SI           $12.29 -> $13.59 (+10.6%)  trail  1.0h
-signals skipped by the sizer/risk rules: already_traded_token 15
+signals skipped by the sizer/risk rules: already_traded_token 16
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
