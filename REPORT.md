@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 10:52 UTC
+Updated: 2026-12-18 11:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           18058
+pools seen           18111
 passed SCOUT         32
   killed by SCORE    5
   killed by AUDIT    18
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    17612
-  few_unique_buyers            17258
-  liquidity_low                16619
-  volume_below_liquidity       13195
-  sells_dominate                5479
-  wash_churn                    4867
-  overheated                    1886
+  too_young                    17665
+  few_unique_buyers            17309
+  liquidity_low                16668
+  volume_below_liquidity       13237
+  sells_dominate                5500
+  wash_churn                    4880
+  overheated                    1890
   missing                        766
   too_old                        319
   coresight_call                  28
 
-OUTCOMES (median price change from first sighting / first pass; 1083 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1086 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9   -15.3%   -47.5%   -99.2%   -87.7%    67%
 SCOUT PASS, killed later     23   +10.5%    +7.8%   -32.1%   +12.3%    57%
-KILLED (tracked)           1910    +0.8%    -0.5%   -12.2%    +2.3%    23%
+KILLED (tracked)           1917    +0.8%    -0.5%   -12.1%    +2.3%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -54,14 +54,14 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      140     +0.7%     -9.7%     -0.9%    34%
-<15%       76     +7.4%     +1.7%     -0.7%    16%
+<15%       76     +7.7%     +1.7%     -0.7%    16%
 30%+        3     +1.1%    +14.0%       -      33%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      139     +0.4%     -1.7%     -0.9%    33%
 <20%       70    +20.0%     +0.1%       -      20%
 20%+       10    +26.2%    +31.4%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      215     +2.0%     -1.4%     -0.9%    27%
+<20%      215     +2.7%     -1.4%     -0.9%    27%
 20-40%      1   +257.5%       -         -       0%
 40%+        3    -23.6%    -10.9%       -      33%
 tokens analysed: 179 | helius credits today: 3039/25000
@@ -89,14 +89,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $491.40       $465.66       $500.00       $467.93       $490.54
-return                         -1.7%         -6.9%         +0.0%         -6.4%         -1.9%
-closed trades                      9             9             0            14             3
-win rate                         22%           33%             -           29%            0%
-avg net / trade                -2.1%        -15.3%             -         -8.4%        -12.7%
-expectancy $/trade            $-0.96        $-3.82             -        $-2.08        $-3.15
+equity                       $491.40       $465.66       $500.00       $467.66       $490.54
+return                         -1.7%         -6.9%         +0.0%         -6.5%         -1.9%
+closed trades                      9             9             0            15             3
+win rate                         22%           33%             -           27%            0%
+avg net / trade                -2.1%        -15.3%             -         -9.4%        -12.7%
+expectancy $/trade            $-0.96        $-3.82             -        $-2.31        $-3.15
 max drawdown                  -14.6%        -11.8%          0.0%        -11.3%         -3.2%
-open now                           0             0             0             2             0
+open now                           0             0             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -153,16 +153,14 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $467.93 (-6.4%) | cash $423.86 | open 2 | max drawdown -11.3%
+equity $467.66 (-6.5%) | cash $441.87 | open 1 | max drawdown -11.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 14 | win 4/14 (29%) | avg net -8.4% | realized $-29.12 | expectancy $-2.08/trade
-exits: stop 9, trail 5
-  (n=14 < 100: noise, not evidence)
+closed 15 | win 4/15 (27%) | avg net -9.4% | realized $-34.65 | expectancy $-2.31/trade
+exits: stop 10, trail 5
+  (n=15 < 100: noise, not evidence)
 open:
-  豆豆           cost $23.54  now $20.59 (-12.5%)  held 0.4h
-  PEERSWAP     cost $23.48  now $23.48 (+0.0%)  held 0.0h
+  PEERSWAP     cost $23.48  now $25.79 (+9.8%)  held 0.2h
 last trades:
-  OpenNeon     $25.00 -> $17.04 (-31.8%)  stop  0.3h
   HandsOn      $24.60 -> $16.27 (-33.9%)  stop  0.1h
   REVV         $24.19 -> $19.76 (-18.3%)  stop  0.2h
   PQC          $23.97 -> $20.27 (-15.4%)  stop  0.3h
@@ -170,6 +168,7 @@ last trades:
   Binu         $23.31 -> $17.90 (-23.2%)  stop  0.2h
   Favela       $23.78 -> $19.90 (-16.3%)  stop  8.3h
   AssCoin      $22.98 -> $34.31 (+49.3%)  trail  0.4h
+  豆豆           $23.54 -> $18.01 (-23.5%)  stop  0.5h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 23
 
 ================================================================
