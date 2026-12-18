@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 04:22 UTC
+Updated: 2026-12-18 04:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           16014
+pools seen           16073
 passed SCOUT         29
   killed by SCORE    4
   killed by AUDIT    17
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    15591
-  few_unique_buyers            15324
-  liquidity_low                14692
-  volume_below_liquidity       11659
-  sells_dominate                4882
-  wash_churn                    4211
-  overheated                    1650
+  too_young                    15650
+  few_unique_buyers            15383
+  liquidity_low                14749
+  volume_below_liquidity       11708
+  sells_dominate                4904
+  wash_churn                    4233
+  overheated                    1656
   missing                        713
   too_old                        308
   coresight_call                  26
 
-OUTCOMES (median price change from first sighting / first pass; 954 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 955 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    8   -12.1%   -26.8%   -54.2%   -87.7%    62%
 SCOUT PASS, killed later     21   +10.3%    +7.4%   -32.1%   +12.3%    48%
-KILLED (tracked)           1714    +0.5%    -1.0%    -9.7%    +2.2%    23%
+KILLED (tracked)           1718    +0.5%    -1.0%   -10.1%    +2.2%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -54,16 +54,16 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      120     -0.0%     -9.7%     -0.4%    34%
-<15%       62     +7.3%     +1.3%     -0.7%    18%
+<15%       64     +7.3%     +1.3%     -0.7%    17%
 30%+        1    +78.6%   +127.4%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      121     +0.1%     -1.4%     -0.5%    32%
-<20%       56    +20.0%     -2.0%       -      23%
+<20%       58    +20.0%     -2.0%       -      22%
 20%+        6    +29.9%       -         -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      182     +0.9%     -1.5%     -0.5%    29%
+<20%      184     +0.9%     -1.5%     -0.5%    28%
 40%+        1       -         -         -       0%
-tokens analysed: 149 | helius credits today: 1133/25000
+tokens analysed: 150 | helius credits today: 1191/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -88,14 +88,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $517.09       $478.77       $500.00       $470.88       $490.54
-return                         +3.4%         -4.2%         +0.0%         -5.8%         -1.9%
-closed trades                      8             8             0            14             3
-win rate                         25%           38%             -           29%            0%
-avg net / trade               +10.1%        -10.4%             -         -8.4%        -12.7%
-expectancy $/trade            $+2.14        $-2.65             -        $-2.08        $-3.15
-max drawdown                  -10.2%         -9.3%          0.0%        -11.3%         -3.2%
-open now                           0             1             0             0             0
+equity                       $517.09       $465.66       $500.00       $470.88       $490.54
+return                         +3.4%         -6.9%         +0.0%         -5.8%         -1.9%
+closed trades                      8             9             0            14             3
+win rate                         25%           33%             -           29%            0%
+avg net / trade               +10.1%        -15.3%             -         -8.4%        -12.7%
+expectancy $/trade            $+2.14        $-3.82             -        $-2.08        $-3.15
+max drawdown                  -10.2%        -11.8%          0.0%        -11.3%         -3.2%
+open now                           0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -122,15 +122,12 @@ signals skipped by the sizer/risk rules: already_traded_token 37
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $478.77 (-4.2%) | cash $454.83 | open 1 | max drawdown -9.3%
+equity $465.66 (-6.9%) | cash $465.66 | open 0 | max drawdown -11.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 8 | win 3/8 (38%) | avg net -10.4% | realized $-21.23 | expectancy $-2.65/trade
-exits: stop 5, trail 3
-  (n=8 < 100: noise, not evidence)
-open:
-  AgenX        cost $23.94  now $23.94 (+0.0%)  held 0.0h
+closed 9 | win 3/9 (33%) | avg net -15.3% | realized $-34.34 | expectancy $-3.82/trade
+exits: stop 6, trail 3
+  (n=9 < 100: noise, not evidence)
 last trades:
-  BitBalls     $25.00 -> $40.07 (+60.3%)  trail  2.2h
   DMR          $25.75 -> $32.01 (+24.3%)  trail  0.7h
   rock         $26.07 -> $5.74 (-78.0%)  stop  0.2h
   QUOTA        $25.05 -> $22.06 (-11.9%)  stop  0.3h
@@ -138,6 +135,7 @@ last trades:
   BROKBTC      $24.93 -> $21.77 (-12.7%)  stop  0.7h
   PNUT         $24.77 -> $21.36 (-13.8%)  stop  0.5h
   Gem          $24.60 -> $11.36 (-53.8%)  stop  0.2h
+  AgenX        $23.94 -> $10.83 (-54.8%)  stop  0.2h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:lp_not_locked 7, setup_rejected:volume_dried_up 6, setup_rejected:sellers_dominate_now 6, setup_rejected:dumping_now 5, setup_rejected:top10_concentrated 3, setup_rejected:unknown:lp_lock 1, cooldown_after_loss 1
 
 ================================================================
