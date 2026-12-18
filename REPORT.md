@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-18 13:22 UTC
+Updated: 2026-12-18 13:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           18859
+pools seen           18914
 passed SCOUT         32
   killed by SCORE    5
   killed by AUDIT    18
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    18397
-  few_unique_buyers            18006
-  liquidity_low                17386
-  volume_below_liquidity       13787
-  sells_dominate                5716
-  wash_churn                    5100
-  overheated                    1985
-  missing                        767
+  too_young                    18452
+  few_unique_buyers            18059
+  liquidity_low                17438
+  volume_below_liquidity       13830
+  sells_dominate                5725
+  wash_churn                    5110
+  overheated                    1991
+  missing                        769
   too_old                        330
   coresight_call                  29
 
-OUTCOMES (median price change from first sighting / first pass; 1142 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1146 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9   -15.3%   -47.5%   -99.2%   -87.7%    67%
 SCOUT PASS, killed later     23   +10.5%    +7.8%   -32.1%   +12.3%    57%
-KILLED (tracked)           2008    +0.8%    -0.5%   -12.1%    +2.2%    22%
+KILLED (tracked)           2013    +0.8%    -0.5%   -12.1%    +2.2%    22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      37    -26.6%       -       8%
-coresight_call                 29     -2.7%       -       7%
+coresight_call                 29     -2.7%       -      10%
 wash_churn                     11    -70.8%       -      18%
 too_old                         7     +0.3%    +23.8%     0%
 overheated                      4       -         -       0%
@@ -53,8 +53,8 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      144     +0.7%    -13.9%     -1.5%    34%
-<15%       79    +11.1%     +1.0%     -0.7%    15%
+none      144     +0.5%    -13.9%     -1.5%    34%
+<15%       79    +13.0%     +1.0%     -0.7%    15%
 30%+        5    +12.8%     +1.1%       -      20%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      143     +0.4%     -2.0%     -0.9%    34%
@@ -89,14 +89,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $491.40       $465.66       $500.00       $461.50       $490.54
-return                         -1.7%         -6.9%         +0.0%         -7.7%         -1.9%
-closed trades                      9             9             0            16             3
-win rate                         22%           33%             -           25%            0%
-avg net / trade                -2.1%        -15.3%             -         -9.8%        -12.7%
-expectancy $/trade            $-0.96        $-3.82             -        $-2.41        $-3.15
-max drawdown                  -14.6%        -11.8%          0.0%        -11.3%         -3.2%
-open now                           0             0             0             1             0
+equity                       $491.40       $465.66       $500.00       $438.86       $490.54
+return                         -1.7%         -6.9%         +0.0%        -12.2%         -1.9%
+closed trades                      9             9             0            17             3
+win rate                         22%           33%             -           24%            0%
+avg net / trade                -2.1%        -15.3%             -        -15.0%        -12.7%
+expectancy $/trade            $-0.96        $-3.82             -        $-3.60        $-3.15
+max drawdown                  -14.6%        -11.8%          0.0%        -15.3%         -3.2%
+open now                           0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -153,15 +153,12 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $461.50 (-7.7%) | cash $438.43 | open 1 | max drawdown -11.3%
+equity $438.86 (-12.2%) | cash $438.86 | open 0 | max drawdown -15.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 16 | win 4/16 (25%) | avg net -9.8% | realized $-38.50 | expectancy $-2.41/trade
-exits: stop 11, trail 5
-  (n=16 < 100: noise, not evidence)
-open:
-  MrBeast      cost $23.07  now $23.07 (+0.0%)  held 0.0h
+closed 17 | win 4/17 (24%) | avg net -15.0% | realized $-61.14 | expectancy $-3.60/trade
+exits: stop 12, trail 5
+  (n=17 < 100: noise, not evidence)
 last trades:
-  REVV         $24.19 -> $19.76 (-18.3%)  stop  0.2h
   PQC          $23.97 -> $20.27 (-15.4%)  stop  0.3h
   HASHBROWN    $23.79 -> $17.01 (-28.5%)  stop  0.5h
   Binu         $23.31 -> $17.90 (-23.2%)  stop  0.2h
@@ -169,6 +166,7 @@ last trades:
   AssCoin      $22.98 -> $34.31 (+49.3%)  trail  0.4h
   豆豆           $23.54 -> $18.01 (-23.5%)  stop  0.5h
   PEERSWAP     $23.48 -> $19.63 (-16.4%)  stop  0.3h
+  MrBeast      $23.07 -> $0.43 (-98.1%)  stop  0.2h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 23
 
 ================================================================
