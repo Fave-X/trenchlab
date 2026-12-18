@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 01:32 UTC
+Updated: 2026-12-18 01:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           15051
+pools seen           15113
 passed SCOUT         26
   killed by SCORE    4
   killed by AUDIT    14
 FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    14637
-  few_unique_buyers            14405
-  liquidity_low                13817
-  volume_below_liquidity       10948
-  sells_dominate                4578
-  wash_churn                    3962
-  overheated                    1540
+  too_young                    14698
+  few_unique_buyers            14465
+  liquidity_low                13878
+  volume_below_liquidity       11001
+  sells_dominate                4596
+  wash_churn                    3982
+  overheated                    1551
   missing                        657
-  too_old                        303
+  too_old                        304
   coresight_call                  26
 
-OUTCOMES (median price change from first sighting / first pass; 897 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 905 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    8    -8.9%    -6.0%   -54.2%   -87.7%    50%
+FINAL PASS                    8   -12.1%    -6.0%   -54.2%   -87.7%    50%
 SCOUT PASS, killed later     18   +11.3%    +7.4%   -32.1%   +12.3%    56%
-KILLED (tracked)           1622    +0.4%    -1.0%    -7.8%    +2.2%    23%
+KILLED (tracked)           1627    +0.4%    -1.0%    -7.8%    +2.2%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -88,14 +88,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10
-equity                       $517.09       $492.01       $500.00       $470.88       $490.54
-return                         +3.4%         -1.6%         +0.0%         -5.8%         -1.9%
-closed trades                      8             7             0            14             3
-win rate                         25%           43%             -           29%            0%
-avg net / trade               +10.1%         -4.2%             -         -8.4%        -12.7%
-expectancy $/trade            $+2.14        $-1.14             -        $-2.08        $-3.15
-max drawdown                  -10.2%         -6.8%          0.0%        -11.3%         -3.2%
-open now                           0             1             0             0             0
+equity                       $517.09       $478.77       $500.00       $470.88       $490.54
+return                         +3.4%         -4.2%         +0.0%         -5.8%         -1.9%
+closed trades                      8             8             0            14             3
+win rate                         25%           38%             -           29%            0%
+avg net / trade               +10.1%        -10.4%             -         -8.4%        -12.7%
+expectancy $/trade            $+2.14        $-2.65             -        $-2.08        $-3.15
+max drawdown                  -10.2%         -9.3%          0.0%        -11.3%         -3.2%
+open now                           0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -122,13 +122,11 @@ signals skipped by the sizer/risk rules: already_traded_token 37
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $492.01 (-1.6%) | cash $467.41 | open 1 | max drawdown -6.8%
+equity $478.77 (-4.2%) | cash $478.77 | open 0 | max drawdown -9.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 7 | win 3/7 (43%) | avg net -4.2% | realized $-7.99 | expectancy $-1.14/trade
-exits: stop 4, trail 3
-  (n=7 < 100: noise, not evidence)
-open:
-  Gem          cost $24.60  now $24.60 (+0.0%)  held 0.0h
+closed 8 | win 3/8 (38%) | avg net -10.4% | realized $-21.23 | expectancy $-2.65/trade
+exits: stop 5, trail 3
+  (n=8 < 100: noise, not evidence)
 last trades:
   BitBalls     $25.00 -> $40.07 (+60.3%)  trail  2.2h
   DMR          $25.75 -> $32.01 (+24.3%)  trail  0.7h
@@ -137,6 +135,7 @@ last trades:
   BEANIE       $24.90 -> $25.48 (+2.3%)  trail  0.3h
   BROKBTC      $24.93 -> $21.77 (-12.7%)  stop  0.7h
   PNUT         $24.77 -> $21.36 (-13.8%)  stop  0.5h
+  Gem          $24.60 -> $11.36 (-53.8%)  stop  0.2h
 signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:lp_not_locked 7, setup_rejected:volume_dried_up 6, setup_rejected:sellers_dominate_now 6, setup_rejected:dumping_now 5, setup_rejected:top10_concentrated 3, setup_rejected:unknown:lp_lock 1, cooldown_after_loss 1
 
 ================================================================
