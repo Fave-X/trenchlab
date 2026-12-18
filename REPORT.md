@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 04:32 UTC
+Updated: 2026-12-18 04:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           16073
+pools seen           16122
 passed SCOUT         29
   killed by SCORE    4
-  killed by AUDIT    17
-FINAL PASS           8
+  killed by AUDIT    16
+FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    15650
-  few_unique_buyers            15383
-  liquidity_low                14749
-  volume_below_liquidity       11708
-  sells_dominate                4904
-  wash_churn                    4233
-  overheated                    1656
+  too_young                    15698
+  few_unique_buyers            15432
+  liquidity_low                14797
+  volume_below_liquidity       11750
+  sells_dominate                4919
+  wash_churn                    4249
+  overheated                    1665
   missing                        713
-  too_old                        308
+  too_old                        309
   coresight_call                  26
 
-OUTCOMES (median price change from first sighting / first pass; 955 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 960 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    8   -12.1%   -26.8%   -54.2%   -87.7%    62%
-SCOUT PASS, killed later     21   +10.3%    +7.4%   -32.1%   +12.3%    48%
-KILLED (tracked)           1718    +0.5%    -1.0%   -10.1%    +2.2%    23%
+FINAL PASS                    9   -12.1%   -26.8%   -54.2%   -87.7%    56%
+SCOUT PASS, killed later     20   +10.5%    +7.4%   -32.1%   +12.3%    50%
+KILLED (tracked)           1723    +0.5%    -1.0%   -10.3%    +2.3%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -63,7 +63,7 @@ none      121     +0.1%     -1.4%     -0.5%    32%
 fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      184     +0.9%     -1.5%     -0.5%    28%
 40%+        1       -         -         -       0%
-tokens analysed: 150 | helius credits today: 1191/25000
+tokens analysed: 150 | helius credits today: 1249/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -95,18 +95,20 @@ win rate                         25%           33%             -           29%  
 avg net / trade               +10.1%        -15.3%             -         -8.4%        -12.7%
 expectancy $/trade            $+2.14        $-3.82             -        $-2.08        $-3.15
 max drawdown                  -10.2%        -11.8%          0.0%        -11.3%         -3.2%
-open now                           0             0             0             0             0
+open now                           1             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $517.09 (+3.4%) | cash $517.09 | open 0 | max drawdown -10.2%
+equity $517.09 (+3.4%) | cash $491.24 | open 1 | max drawdown -10.2%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 8 | win 2/8 (25%) | avg net +10.1% | realized $+17.09 | expectancy $+2.14/trade
 exits: stop 6, trail 2
   (n=8 < 100: noise, not evidence)
+open:
+  DOOMSDAY     cost $25.85  now $25.85 (+0.0%)  held 0.0h
 last trades:
   Anthropig    $25.00 -> $22.20 (-11.2%)  stop  0.3h
   DMR          $24.86 -> $27.60 (+11.0%)  trail  1.3h
