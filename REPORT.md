@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 21:12 UTC
+Updated: 2026-12-18 21:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           21297
+pools seen           21341
 passed SCOUT         40
   killed by SCORE    5
   killed by AUDIT    24
 FINAL PASS           11
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    20798
-  few_unique_buyers            20301
-  liquidity_low                19610
-  volume_below_liquidity       15529
-  sells_dominate                6356
-  wash_churn                    5753
-  overheated                    2234
+  too_young                    20842
+  few_unique_buyers            20344
+  liquidity_low                19654
+  volume_below_liquidity       15570
+  sells_dominate                6371
+  wash_churn                    5763
+  overheated                    2235
   missing                        898
   too_old                        348
   coresight_call                  33
 
-OUTCOMES (median price change from first sighting / first pass; 1287 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1289 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   11    -8.9%    -6.9%   -99.2%   -87.7%    55%
 SCOUT PASS, killed later     29   +11.3%   +28.8%   -23.8%   +12.3%    48%
-KILLED (tracked)           2277    +0.8%    -0.5%   -16.5%    +1.4%    23%
+KILLED (tracked)           2281    +0.8%    -0.6%   -16.2%    +1.4%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -77,10 +77,10 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -10%     30%   11    18%     -7.2%   -20.5%   -99.2%
   -15%     12%   11    18%     -5.1%   -20.5%   -99.2%
   -15%     20%   11    18%     -6.8%   -21.1%   -99.2%
-  -15%     30%   11    18%     -8.3%   -21.1%   -99.2%
+  -15%     30%   11    18%    -10.3%   -22.7%   -99.2%
   -25%     12%   11    27%    -12.0%   -28.0%   -99.3%
   -25%     20%   11    27%    -20.9%   -32.9%   -99.8%
-  -25%     30%   11    27%    -22.4%   -32.9%   -99.8%
+  -25%     30%   11    27%    -24.4%   -38.2%   -99.8%
   best so far: stop -10%, trail from +12% -> avg -4.1% per trade over n=11
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -97,7 +97,7 @@ win rate                         22%           33%             -           21%  
 avg net / trade                -2.1%        -15.3%             -        -15.5%        -12.7%        -28.5%             -
 expectancy $/trade            $-0.96        $-3.82             -        $-3.68        $-3.15        $-3.55             -
 max drawdown                  -14.6%        -11.8%          0.0%        -17.0%         -3.2%         -5.1%          0.0%
-open now                           0             0             0             0             0             0             0
+open now                           0             0             0             1             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -138,7 +138,7 @@ last trades:
   PNUT         $24.77 -> $21.36 (-13.8%)  stop  0.5h
   Gem          $24.60 -> $11.36 (-53.8%)  stop  0.2h
   AgenX        $23.94 -> $10.83 (-54.8%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:sellers_dominate_now 12, setup_rejected:b_fresh 10, setup_rejected:top10_concentrated 9, setup_rejected:lp_not_locked 7, setup_rejected:dumping_now 7, daily_loss_limit 7, setup_rejected:volume_dried_up 6, setup_rejected:unknown:lp_lock 1, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:sellers_dominate_now 12, setup_rejected:b_fresh 10, setup_rejected:top10_concentrated 9, setup_rejected:dumping_now 8, setup_rejected:lp_not_locked 7, daily_loss_limit 7, setup_rejected:volume_dried_up 6, setup_rejected:unknown:lp_lock 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -154,11 +154,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $430.16 (-14.0%) | cash $430.16 | open 0 | max drawdown -17.0%
+equity $430.16 (-14.0%) | cash $408.65 | open 1 | max drawdown -17.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 19 | win 4/19 (21%) | avg net -15.5% | realized $-69.84 | expectancy $-3.68/trade
 exits: stop 14, trail 5
   (n=19 < 100: noise, not evidence)
+open:
+  BAWK         cost $21.51  now $21.51 (+0.0%)  held 0.0h
 last trades:
   Binu         $23.31 -> $17.90 (-23.2%)  stop  0.2h
   Favela       $23.78 -> $19.90 (-16.3%)  stop  8.3h
@@ -183,7 +185,7 @@ last trades:
   PUSHUP98     $25.00 -> $23.92 (-4.3%)  trail  0.3h
   REVV         $24.95 -> $20.38 (-18.3%)  stop  0.2h
   PQC          $24.72 -> $20.91 (-15.4%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 37, cs_e:bundler_high 3, cs_e:unknown:lp_lock 1, cs_e:top10_high 1, cs_e:top10_concentrated 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 37, cs_e:bundler_high 4, cs_e:unknown:lp_lock 1, cs_e:top10_high 1, cs_e:top10_concentrated 1
 
 ================================================================
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
@@ -199,7 +201,7 @@ last trades:
   CHADMAS      $12.52 -> $3.21 (-74.3%)  stop  0.2h
   SI           $12.29 -> $13.59 (+10.6%)  trail  1.0h
   2SAKURAS     $12.32 -> $5.42 (-56.0%)  stop  0.3h
-signals skipped by the sizer/risk rules: already_traded_token 19
+signals skipped by the sizer/risk rules: already_traded_token 20
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
@@ -207,20 +209,20 @@ PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
 ================================================================
 equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 4, cs_g:tier_3_excluded 1, cs_g:liquidity_too_low 1
+signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 5, cs_g:tier_3_excluded 1, cs_g:liquidity_too_low 1
 
-CORESIGHT ARCHIVE (795 calls archived, 794 measured)
+CORESIGHT ARCHIVE (796 calls archived, 796 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             795   794     1.47x    32%     7%
+all archived             796   796     1.47x    32%     7%
 tier 1                   155   155     1.58x    38%     9%
-tier 2                   433   432     1.45x    29%     6%
+tier 2                   434   434     1.45x    29%     6%
 tier 3                   158   158     1.34x    34%     9%
 tier 5                    49    49     1.60x    39%    10%
 bundler 0%               161   161     1.52x    37%     9%
 bundler >0-20%           158   158     1.47x    31%     4%
-bundler >20%             476   475     1.42x    31%     8%
+bundler >20%             477   477     1.42x    31%     8%
 smart money 0            236   236     1.51x    35%    10%
-smart money 1-4          255   254     1.40x    28%     6%
+smart money 1-4          256   256     1.40x    27%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
