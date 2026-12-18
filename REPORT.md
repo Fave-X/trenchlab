@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 11:12 UTC
+Updated: 2026-12-18 11:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           18155
+pools seen           18200
 passed SCOUT         32
   killed by SCORE    5
   killed by AUDIT    18
 FINAL PASS           9
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    17709
-  few_unique_buyers            17349
-  liquidity_low                16711
-  volume_below_liquidity       13265
-  sells_dominate                5513
-  wash_churn                    4894
-  overheated                    1899
+  too_young                    17753
+  few_unique_buyers            17393
+  liquidity_low                16754
+  volume_below_liquidity       13297
+  sells_dominate                5529
+  wash_churn                    4906
+  overheated                    1907
   missing                        766
-  too_old                        319
+  too_old                        320
   coresight_call                  28
 
-OUTCOMES (median price change from first sighting / first pass; 1089 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1095 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    9   -15.3%   -47.5%   -99.2%   -87.7%    67%
 SCOUT PASS, killed later     23   +10.5%    +7.8%   -32.1%   +12.3%    57%
-KILLED (tracked)           1921    +0.8%    -0.5%   -12.1%    +2.2%    23%
+KILLED (tracked)           1927    +0.8%    -0.5%   -12.2%    +2.2%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -137,7 +137,7 @@ last trades:
   PNUT         $24.77 -> $21.36 (-13.8%)  stop  0.5h
   Gem          $24.60 -> $11.36 (-53.8%)  stop  0.2h
   AgenX        $23.94 -> $10.83 (-54.8%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:lp_not_locked 7, setup_rejected:volume_dried_up 6, setup_rejected:sellers_dominate_now 6, setup_rejected:dumping_now 6, setup_rejected:top10_concentrated 3, setup_rejected:unknown:lp_lock 1, daily_loss_limit 1, cooldown_after_loss 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 34, setup_rejected:b_fresh 10, setup_rejected:sellers_dominate_now 7, setup_rejected:lp_not_locked 7, setup_rejected:volume_dried_up 6, setup_rejected:dumping_now 6, setup_rejected:top10_concentrated 3, setup_rejected:unknown:lp_lock 1, daily_loss_limit 1, cooldown_after_loss 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
