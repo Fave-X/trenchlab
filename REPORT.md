@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-18 01:11 UTC
+Updated: 2026-12-18 01:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           14940
-passed SCOUT         25
+pools seen           14989
+passed SCOUT         26
   killed by SCORE    4
   killed by AUDIT    14
-FINAL PASS           7
+FINAL PASS           8
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    14527
-  few_unique_buyers            14299
-  liquidity_low                13711
-  volume_below_liquidity       10866
-  sells_dominate                4528
-  wash_churn                    3925
-  overheated                    1532
+  too_young                    14576
+  few_unique_buyers            14345
+  liquidity_low                13757
+  volume_below_liquidity       10898
+  sells_dominate                4549
+  wash_churn                    3942
+  overheated                    1535
   missing                        657
   too_old                        302
   coresight_call                  26
 
-OUTCOMES (median price change from first sighting / first pass; 889 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 890 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                    7    -8.9%    -6.0%   -54.2%   -87.7%    57%
+FINAL PASS                    8    -8.9%    -6.0%   -54.2%   -87.7%    50%
 SCOUT PASS, killed later     18   +11.3%    +7.4%   -32.1%   +12.3%    56%
-KILLED (tracked)           1611    +0.4%    -0.9%    -7.8%    +2.3%    23%
+KILLED (tracked)           1617    +0.4%    -1.0%    -7.9%    +2.2%    23%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -46,7 +46,7 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        10    -96.3%       -      50%
-70-79       9    -99.4%    -87.7%    78%
+70-79      10    -99.4%    -87.7%    70%
 60-69       3    -28.8%    -55.9%     0%
 <60         3    -18.8%     +5.1%    67%
 
@@ -95,18 +95,20 @@ win rate                         29%           43%             -           29%  
 avg net / trade               +19.4%         -4.2%             -         -8.4%        -12.7%
 expectancy $/trade            $+4.55        $-1.14             -        $-2.08        $-3.15
 max drawdown                   -7.6%         -6.8%          0.0%        -11.3%         -3.2%
-open now                           0             0             0             0             0
+open now                           1             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $531.83 (+6.4%) | cash $531.83 | open 0 | max drawdown -7.6%
+equity $531.83 (+6.4%) | cash $505.24 | open 1 | max drawdown -7.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 7 | win 2/7 (29%) | avg net +19.4% | realized $+31.83 | expectancy $+4.55/trade
 exits: stop 5, trail 2
   (n=7 < 100: noise, not evidence)
+open:
+  Gem          cost $26.59  now $26.59 (+0.0%)  held 0.0h
 last trades:
   Anthropig    $25.00 -> $22.20 (-11.2%)  stop  0.3h
   DMR          $24.86 -> $27.60 (+11.0%)  trail  1.3h
