@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-19 06:12 UTC
+Updated: 2026-12-19 06:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           23972
+pools seen           24015
 passed SCOUT         47
   killed by SCORE    6
   killed by AUDIT    27
 FINAL PASS           14
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    23436
-  few_unique_buyers            22838
-  liquidity_low                22125
-  volume_below_liquidity       17554
-  sells_dominate                7162
-  wash_churn                    6558
-  overheated                    2504
+  too_young                    23478
+  few_unique_buyers            22876
+  liquidity_low                22165
+  volume_below_liquidity       17586
+  sells_dominate                7174
+  wash_churn                    6567
+  overheated                    2511
   missing                        973
   too_old                        368
   coresight_call                  36
 
-OUTCOMES (median price change from first sighting / first pass; 1454 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1456 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   14    -3.9%   -30.7%   -64.6%   -87.7%    57%
 SCOUT PASS, killed later     33   +12.2%   +28.8%   -28.8%   -20.6%    61%
-KILLED (tracked)           2564    +0.8%    -0.8%   -35.4%    +1.1%    24%
+KILLED (tracked)           2569    +0.8%    -0.8%   -35.1%    +1.1%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      59    -12.8%       -       8%
+too_young                      60    -12.8%       -       8%
 coresight_call                 35     -3.6%       -       9%
 wash_churn                     13    -51.0%       -      15%
 too_old                         9     -1.7%    +23.8%     0%
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      191     +1.2%    -18.8%    -21.7%    35%
+none      192     +1.2%    -18.8%    -21.7%    34%
 <15%      109    +18.9%     +1.7%     +1.7%    15%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        5    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      182     +0.7%     -4.0%     -1.7%    34%
-<20%      107    +22.8%     -0.1%    -99.4%    19%
+<20%      108    +22.8%     -0.1%    -99.4%    19%
 20%+       17    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      302     +6.1%     -2.7%     -2.1%    27%
+<20%      303     +6.1%     -2.7%     -2.1%    27%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
-tokens analysed: 261 | helius credits today: 2248/25000
+tokens analysed: 262 | helius credits today: 2309/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -90,14 +90,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50
-equity                       $479.22       $458.37       $500.00       $415.61       $480.26       $475.04       $500.00
-return                         -4.2%         -8.3%         +0.0%        -16.9%         -3.9%         -5.0%         +0.0%
-closed trades                     12            11             0            22             4             8             0
-win rate                         17%           27%             -           18%            0%           38%             -
-avg net / trade                -5.7%        -15.4%             -        -16.4%        -20.0%        -22.9%             -
-expectancy $/trade            $-1.73        $-3.78             -        $-3.80        $-4.94        $-2.83             -
+equity                       $479.22       $458.37       $500.00       $417.06       $480.26       $474.27       $500.00
+return                         -4.2%         -8.3%         +0.0%        -16.6%         -3.9%         -5.1%         +0.0%
+closed trades                     12            11             0            22             4             9             0
+win rate                         17%           27%             -           18%            0%           33%             -
+avg net / trade                -5.7%        -15.4%             -        -16.4%        -20.0%        -23.3%             -
+expectancy $/trade            $-1.73        $-3.78             -        $-3.80        $-4.94        $-2.86             -
 max drawdown                  -16.7%        -13.2%          0.0%        -20.0%         -5.2%         -7.6%          0.0%
-open now                           0             0             0             1             0             1             0
+open now                           0             0             0             1             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -154,13 +154,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $415.61 (-16.9%) | cash $395.58 | open 1 | max drawdown -20.0%
+equity $417.06 (-16.6%) | cash $395.58 | open 1 | max drawdown -20.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 22 | win 4/22 (18%) | avg net -16.4% | realized $-83.60 | expectancy $-3.80/trade
 exits: stop 16, trail 6
   (n=22 < 100: noise, not evidence)
 open:
-  WTP          cost $20.82  now $20.04 (-3.7%)  held 2.4h
+  WTP          cost $20.82  now $21.49 (+3.2%)  held 2.5h
 last trades:
   豆豆           $23.54 -> $18.01 (-23.5%)  stop  0.5h
   PEERSWAP     $23.48 -> $19.63 (-16.4%)  stop  0.3h
@@ -192,15 +192,12 @@ signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 43, cs_e:bundler
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
   pricing: model | start $500.00 on 2026-12-18 14:50 UTC
 ================================================================
-equity $475.04 (-5.0%) | cash $465.41 | open 1 | max drawdown -7.6%
+equity $474.27 (-5.1%) | cash $474.27 | open 0 | max drawdown -7.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 8 | win 3/8 (38%) | avg net -22.9% | realized $-22.66 | expectancy $-2.83/trade
-exits: stop 5, trail 3
-  (n=8 < 100: noise, not evidence)
-open:
-  Santa        cost $11.93  now $9.63 (-19.3%)  held 1.5h
+closed 9 | win 3/9 (33%) | avg net -23.3% | realized $-25.73 | expectancy $-2.86/trade
+exits: stop 6, trail 3
+  (n=9 < 100: noise, not evidence)
 last trades:
-  ABTC         $12.50 -> $13.21 (+5.7%)  trail  0.6h
   CHADMAS      $12.52 -> $3.21 (-74.3%)  stop  0.2h
   SI           $12.29 -> $13.59 (+10.6%)  trail  1.0h
   2SAKURAS     $12.32 -> $5.42 (-56.0%)  stop  0.3h
@@ -208,6 +205,7 @@ last trades:
   Jesus        $12.02 -> $6.86 (-42.9%)  stop  0.2h
   ANGELS       $12.02 -> $9.24 (-23.1%)  stop  0.7h
   tip          $11.83 -> $16.13 (+36.3%)  trail  0.8h
+  Santa        $11.93 -> $8.86 (-25.7%)  stop  1.7h
 signals skipped by the sizer/risk rules: already_traded_token 62
 
 ================================================================
