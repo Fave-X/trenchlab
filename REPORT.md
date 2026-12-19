@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-19 13:52 UTC
+Updated: 2026-12-19 14:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           26343
+pools seen           26391
 passed SCOUT         51
   killed by SCORE    6
   killed by AUDIT    28
 FINAL PASS           17
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    25792
-  few_unique_buyers            25047
-  liquidity_low                24373
-  volume_below_liquidity       19284
-  sells_dominate                7842
-  wash_churn                    7329
-  overheated                    2790
+  too_young                    25840
+  few_unique_buyers            25092
+  liquidity_low                24418
+  volume_below_liquidity       19323
+  sells_dominate                7857
+  wash_churn                    7336
+  overheated                    2795
   missing                       1001
   too_old                        374
   coresight_call                  37
 
-OUTCOMES (median price change from first sighting / first pass; 1630 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1633 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   17    -4.9%   -10.8%   -64.6%   -87.7%    53%
-SCOUT PASS, killed later     34   +11.7%   +24.0%   -23.8%   -20.6%    62%
-KILLED (tracked)           2872    +1.1%    -1.0%   -47.9%    +1.9%    24%
+SCOUT PASS, killed later     34   +11.7%   +24.0%   -23.8%   -20.6%    65%
+KILLED (tracked)           2877    +1.1%    -1.0%   -48.0%    +1.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,7 +45,7 @@ sells_dominate                  2    -48.6%       -      50%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+        23    -68.2%    -98.9%    61%
+80+        23    -68.2%    -98.9%    65%
 70-79      20    -71.8%    -87.7%    70%
 60-69       5     -6.5%    -55.9%     0%
 <60         3    -18.8%     +5.1%    67%
@@ -69,19 +69,19 @@ tokens analysed: 310 | helius credits today: 5447/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%   17    24%     -5.2%   -13.3%   -99.2%
-   -6%     20%   17    24%     -5.2%   -13.3%   -99.2%
-   -6%     30%   17    18%     -7.2%   -14.8%   -99.2%
-  -10%     12%   17    24%     -5.2%   -15.8%   -99.2%
-  -10%     20%   17    24%     -6.8%   -17.7%   -99.2%
-  -10%     30%   17    18%     -8.8%   -18.0%   -99.2%
-  -15%     12%   17    24%     -7.0%   -20.5%   -99.2%
-  -15%     20%   17    24%     -8.7%   -21.1%   -99.2%
-  -15%     30%   17    18%    -12.5%   -22.3%   -99.2%
-  -25%     12%   17    29%    -14.2%   -28.0%   -99.3%
-  -25%     20%   17    29%    -21.6%   -32.9%   -99.8%
-  -25%     30%   17    24%    -29.8%   -38.2%   -99.8%
-  best so far: stop -10%, trail from +12% -> avg -5.2% per trade over n=17
+   -6%     12%   17    24%     -4.8%   -13.3%   -99.2%
+   -6%     20%   17    24%     -4.8%   -13.3%   -99.2%
+   -6%     30%   17    18%     -6.8%   -14.8%   -99.2%
+  -10%     12%   17    24%     -4.8%   -15.8%   -99.2%
+  -10%     20%   17    24%     -6.4%   -17.7%   -99.2%
+  -10%     30%   17    18%     -8.4%   -18.0%   -99.2%
+  -15%     12%   17    24%     -6.6%   -20.5%   -99.2%
+  -15%     20%   17    24%     -8.2%   -21.1%   -99.2%
+  -15%     30%   17    18%    -12.1%   -22.3%   -99.2%
+  -25%     12%   17    29%    -13.8%   -28.0%   -99.3%
+  -25%     20%   17    29%    -21.2%   -32.9%   -99.8%
+  -25%     30%   17    24%    -29.4%   -38.2%   -99.8%
+  best so far: stop -10%, trail from +12% -> avg -4.8% per trade over n=17
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -214,17 +214,17 @@ equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 9, cs_g:liquidity_too_low 7, cs_g:tier_3_excluded 2
 
-CORESIGHT ARCHIVE (807 calls archived, 806 measured)
+CORESIGHT ARCHIVE (807 calls archived, 807 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             807   806     1.46x    32%     7%
+all archived             807   807     1.46x    32%     7%
 tier 1                   161   161     1.51x    37%     9%
-tier 2                   438   437     1.45x    29%     5%
+tier 2                   438   438     1.45x    29%     5%
 tier 3                   159   159     1.34x    34%     9%
 tier 5                    49    49     1.60x    39%    10%
 bundler 0%               167   167     1.50x    37%     8%
-bundler >0-20%           159   158     1.47x    31%     4%
+bundler >0-20%           159   159     1.48x    31%     4%
 bundler >20%             481   481     1.42x    31%     7%
-smart money 0            245   244     1.51x    34%     9%
+smart money 0            245   245     1.51x    34%     9%
 smart money 1-4          258   258     1.40x    28%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
