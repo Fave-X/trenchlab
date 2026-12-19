@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-19 08:32 UTC
+Updated: 2026-12-19 08:38 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           24590
-passed SCOUT         47
+pools seen           24633
+passed SCOUT         48
   killed by SCORE    6
   killed by AUDIT    27
-FINAL PASS           14
+FINAL PASS           15
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    24047
-  few_unique_buyers            23407
-  liquidity_low                22714
-  volume_below_liquidity       18013
-  sells_dominate                7333
-  wash_churn                    6768
-  overheated                    2590
+  too_young                    24090
+  few_unique_buyers            23446
+  liquidity_low                22754
+  volume_below_liquidity       18049
+  sells_dominate                7344
+  wash_churn                    6787
+  overheated                    2598
   missing                        975
   too_old                        370
   coresight_call                  36
 
-OUTCOMES (median price change from first sighting / first pass; 1493 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1512 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   14    -3.9%   -30.7%   -68.2%   -87.7%    57%
+FINAL PASS                   15    -3.9%   -30.7%   -68.2%   -87.7%    53%
 SCOUT PASS, killed later     33   +12.2%   +28.8%   -23.8%   -20.6%    61%
-KILLED (tracked)           2651    +0.8%    -0.8%   -37.0%    +1.4%    24%
+KILLED (tracked)           2656    +0.8%    -0.8%   -37.0%    +1.4%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      62    -12.8%       -       8%
+too_young                      64    -12.8%       -       9%
 coresight_call                 35     -7.6%       -       9%
 wash_churn                     13    -51.0%       -      15%
 too_old                         9     +0.1%    +23.8%     0%
@@ -47,25 +47,25 @@ if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        22    -68.2%    -98.9%    59%
 70-79      19    -71.8%    -87.7%    68%
-60-69       3    -28.8%    -55.9%     0%
+60-69       4    -28.8%    -55.9%     0%
 <60         3    -18.8%     +5.1%    67%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      200     +3.2%    -18.5%    -21.0%    34%
-<15%      112    +19.5%     +1.3%     +1.7%    14%
+none      201     +2.8%    -18.5%    -21.0%    33%
+<15%      113    +19.5%     +1.3%     +1.7%    15%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        5    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      189     +0.9%     -3.9%     -1.3%    33%
-<20%      112    +22.9%     -0.1%    -99.4%    18%
-20%+       17    +21.0%    +16.3%       -       0%
+<20%      113    +22.9%     -0.1%    -99.4%    19%
+20%+       18    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      314     +6.8%     -2.0%     -1.7%    26%
+<20%      316     +6.6%     -2.0%     -1.7%    27%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
-tokens analysed: 273 | helius credits today: 3026/25000
+tokens analysed: 275 | helius credits today: 3145/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -90,25 +90,27 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50
-equity                       $479.22       $458.37       $500.00       $405.96       $480.26       $463.55       $500.00
-return                         -4.2%         -8.3%         +0.0%        -18.8%         -3.9%         -7.3%         +0.0%
+equity                       $479.22       $458.37       $500.00       $405.96       $480.26       $463.95       $500.00
+return                         -4.2%         -8.3%         +0.0%        -18.8%         -3.9%         -7.2%         +0.0%
 closed trades                     12            11             0            23             4            10             0
 win rate                         17%           27%             -           17%            0%           30%             -
 avg net / trade                -5.7%        -15.4%             -        -17.4%        -20.0%        -30.9%             -
 expectancy $/trade            $-1.73        $-3.78             -        $-4.00        $-4.94        $-3.75             -
 max drawdown                  -16.7%        -13.2%          0.0%        -21.7%         -5.2%         -9.5%          0.0%
-open now                           0             0             0             1             0             1             0
+open now                           1             0             0             1             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $479.22 (-4.2%) | cash $479.22 | open 0 | max drawdown -16.7%
+equity $479.22 (-4.2%) | cash $455.26 | open 1 | max drawdown -16.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 12 | win 2/12 (17%) | avg net -5.7% | realized $-20.78 | expectancy $-1.73/trade
 exits: stop 10, trail 2
   (n=12 < 100: noise, not evidence)
+open:
+  RATTLE       cost $23.96  now $23.96 (+0.0%)  held 0.0h
 last trades:
   PUMPDOG      $27.52 -> $22.17 (-19.4%)  stop  0.2h
   BEANIE       $27.25 -> $19.87 (-27.1%)  stop  0.1h
@@ -160,7 +162,7 @@ closed 23 | win 4/23 (17%) | avg net -17.4% | realized $-91.97 | expectancy $-4.
 exits: stop 17, trail 6
   (n=23 < 100: noise, not evidence)
 open:
-  WTP          cost $20.82  now $18.76 (-9.9%)  held 4.7h
+  WTP          cost $20.82  now $18.76 (-9.9%)  held 4.8h
 last trades:
   PEERSWAP     $23.48 -> $19.63 (-16.4%)  stop  0.3h
   MrBeast      $23.07 -> $0.43 (-98.1%)  stop  0.2h
@@ -192,13 +194,13 @@ signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 44, cs_e:bundler
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
   pricing: model | start $500.00 on 2026-12-18 14:50 UTC
 ================================================================
-equity $463.55 (-7.3%) | cash $450.64 | open 1 | max drawdown -9.5%
+equity $463.95 (-7.2%) | cash $450.64 | open 1 | max drawdown -9.5%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 10 | win 3/10 (30%) | avg net -30.9% | realized $-37.50 | expectancy $-3.75/trade
 exits: stop 7, trail 3
   (n=10 < 100: noise, not evidence)
 open:
-  RATTLE       cost $11.86  now $12.91 (+8.9%)  held 1.2h
+  RATTLE       cost $11.86  now $13.31 (+12.3%)  held 1.3h
 last trades:
   SI           $12.29 -> $13.59 (+10.6%)  trail  1.0h
   2SAKURAS     $12.32 -> $5.42 (-56.0%)  stop  0.3h
@@ -218,17 +220,17 @@ equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 7, cs_g:liquidity_too_low 7, cs_g:tier_3_excluded 1
 
-CORESIGHT ARCHIVE (804 calls archived, 803 measured)
+CORESIGHT ARCHIVE (804 calls archived, 804 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             804   803     1.47x    32%     7%
-tier 1                   161   160     1.51x    37%     9%
+all archived             804   804     1.47x    32%     7%
+tier 1                   161   161     1.51x    37%     9%
 tier 2                   436   436     1.45x    29%     6%
 tier 3                   158   158     1.34x    34%     9%
 tier 5                    49    49     1.60x    39%    10%
-bundler 0%               167   166     1.51x    36%     8%
+bundler 0%               167   167     1.50x    37%     8%
 bundler >0-20%           158   158     1.47x    31%     4%
 bundler >20%             479   479     1.44x    31%     8%
-smart money 0            244   243     1.51x    34%     9%
+smart money 0            244   244     1.51x    34%     9%
 smart money 1-4          256   256     1.40x    28%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
