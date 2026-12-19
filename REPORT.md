@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-19 06:02 UTC
+Updated: 2026-12-19 06:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           23937
+pools seen           23972
 passed SCOUT         47
   killed by SCORE    6
   killed by AUDIT    27
 FINAL PASS           14
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    23403
-  few_unique_buyers            22804
-  liquidity_low                22091
-  volume_below_liquidity       17527
-  sells_dominate                7146
-  wash_churn                    6550
-  overheated                    2503
+  too_young                    23436
+  few_unique_buyers            22838
+  liquidity_low                22125
+  volume_below_liquidity       17554
+  sells_dominate                7162
+  wash_churn                    6558
+  overheated                    2504
   missing                        973
-  too_old                        367
+  too_old                        368
   coresight_call                  36
 
-OUTCOMES (median price change from first sighting / first pass; 1451 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1454 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   14    -3.9%   -30.7%   -64.6%   -87.7%    57%
 SCOUT PASS, killed later     33   +12.2%   +28.8%   -28.8%   -20.6%    61%
-KILLED (tracked)           2560    +0.8%    -0.8%   -35.4%    +1.1%    24%
+KILLED (tracked)           2564    +0.8%    -0.8%   -35.4%    +1.1%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50
-equity                       $479.22       $458.37       $500.00       $415.61       $480.26       $477.46       $500.00
-return                         -4.2%         -8.3%         +0.0%        -16.9%         -3.9%         -4.5%         +0.0%
+equity                       $479.22       $458.37       $500.00       $415.61       $480.26       $475.04       $500.00
+return                         -4.2%         -8.3%         +0.0%        -16.9%         -3.9%         -5.0%         +0.0%
 closed trades                     12            11             0            22             4             8             0
 win rate                         17%           27%             -           18%            0%           38%             -
 avg net / trade                -5.7%        -15.4%             -        -16.4%        -20.0%        -22.9%             -
@@ -160,7 +160,7 @@ closed 22 | win 4/22 (18%) | avg net -16.4% | realized $-83.60 | expectancy $-3.
 exits: stop 16, trail 6
   (n=22 < 100: noise, not evidence)
 open:
-  WTP          cost $20.82  now $20.04 (-3.7%)  held 2.2h
+  WTP          cost $20.82  now $20.04 (-3.7%)  held 2.4h
 last trades:
   豆豆           $23.54 -> $18.01 (-23.5%)  stop  0.5h
   PEERSWAP     $23.48 -> $19.63 (-16.4%)  stop  0.3h
@@ -192,13 +192,13 @@ signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 43, cs_e:bundler
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
   pricing: model | start $500.00 on 2026-12-18 14:50 UTC
 ================================================================
-equity $477.46 (-4.5%) | cash $465.41 | open 1 | max drawdown -7.6%
+equity $475.04 (-5.0%) | cash $465.41 | open 1 | max drawdown -7.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 8 | win 3/8 (38%) | avg net -22.9% | realized $-22.66 | expectancy $-2.83/trade
 exits: stop 5, trail 3
   (n=8 < 100: noise, not evidence)
 open:
-  Santa        cost $11.93  now $12.05 (+1.0%)  held 1.4h
+  Santa        cost $11.93  now $9.63 (-19.3%)  held 1.5h
 last trades:
   ABTC         $12.50 -> $13.21 (+5.7%)  trail  0.6h
   CHADMAS      $12.52 -> $3.21 (-74.3%)  stop  0.2h
