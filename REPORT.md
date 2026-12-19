@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-19 15:52 UTC
+Updated: 2026-12-19 16:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           27021
+pools seen           27076
 passed SCOUT         51
   killed by SCORE    6
   killed by AUDIT    28
 FINAL PASS           17
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    26459
-  few_unique_buyers            25673
-  liquidity_low                24996
-  volume_below_liquidity       19782
-  sells_dominate                8076
-  wash_churn                    7452
-  overheated                    2865
+  too_young                    26511
+  few_unique_buyers            25725
+  liquidity_low                25046
+  volume_below_liquidity       19826
+  sells_dominate                8096
+  wash_churn                    7467
+  overheated                    2874
   missing                       1021
-  too_old                        382
+  too_old                        383
   coresight_call                  38
 
-OUTCOMES (median price change from first sighting / first pass; 1691 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1694 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   17    -4.9%    -6.9%   -68.2%   -87.7%    53%
-SCOUT PASS, killed later     34   +11.7%   +24.0%   -23.8%   -20.6%    65%
-KILLED (tracked)           2962    +1.1%    -0.9%   -50.6%    +1.6%    24%
+SCOUT PASS, killed later     34   +11.7%   +24.0%   -28.8%   -20.6%    65%
+KILLED (tracked)           2969    +1.1%    -0.9%   -50.7%    +1.6%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,7 +45,7 @@ sells_dominate                  2    -48.6%       -      50%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+        23    -68.2%    -98.9%    65%
+80+        23    -61.2%    -98.9%    65%
 70-79      20    -85.4%    -87.7%    70%
 60-69       5     -6.5%    -55.9%     0%
 <60         3    -18.8%     +5.1%    67%
@@ -90,14 +90,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50
-equity                       $475.55       $444.43       $500.00       $411.02       $480.26       $453.26       $500.00
-return                         -4.9%        -11.1%         +0.0%        -17.8%         -3.9%         -9.3%         +0.0%
-closed trades                     13            12             0            27             4            13             0
-win rate                         15%           25%             -           19%            0%           23%             -
-avg net / trade                -6.5%        -19.2%             -        -16.6%        -20.0%        -29.9%             -
-expectancy $/trade            $-1.88        $-4.63             -        $-3.77        $-4.94        $-3.60             -
+equity                       $475.55       $444.43       $500.00       $408.00       $480.26       $453.26       $500.00
+return                         -4.9%        -11.1%         +0.0%        -18.4%         -3.9%         -9.3%         +0.0%
+closed trades                     13            12             0            28             4            13             0
+win rate                         15%           25%             -           21%            0%           23%             -
+avg net / trade                -6.5%        -19.2%             -        -14.3%        -20.0%        -29.9%             -
+expectancy $/trade            $-1.88        $-4.63             -        $-3.29        $-4.94        $-3.60             -
 max drawdown                  -17.4%        -15.8%          0.0%        -22.3%         -5.2%        -11.5%          0.0%
-open now                           0             0             0             1             0             0             0
+open now                           0             0             0             0             0             0             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -154,15 +154,12 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $411.02 (-17.8%) | cash $378.18 | open 1 | max drawdown -22.3%
+equity $408.00 (-18.4%) | cash $408.00 | open 0 | max drawdown -22.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 27 | win 5/27 (19%) | avg net -16.6% | realized $-101.68 | expectancy $-3.77/trade
-exits: stop 20, trail 7
-  (n=27 < 100: noise, not evidence)
-open:
-  RATTLE       cost $20.14  now $32.84 (+63.0%)  held 1.5h
+closed 28 | win 6/28 (21%) | avg net -14.3% | realized $-92.00 | expectancy $-3.29/trade
+exits: stop 20, trail 8
+  (n=28 < 100: noise, not evidence)
 last trades:
-  BAWK         $21.51 -> $20.24 (-5.9%)  trail  0.3h
   KING         $21.44 -> $12.46 (-41.9%)  stop  0.8h
   RATTLESNAKE  $21.00 -> $17.49 (-16.7%)  stop  0.2h
   Q48          $20.74 -> $12.37 (-40.4%)  stop  0.2h
@@ -170,6 +167,7 @@ last trades:
   coal         $20.24 -> $22.17 (+9.5%)  trail  1.0h
   CATEMAS      $20.33 -> $16.52 (-18.7%)  stop  0.3h
   PIKACHU      $20.36 -> $15.80 (-22.4%)  stop  0.5h
+  RATTLE       $20.14 -> $29.82 (+48.1%)  trail  1.7h
 signals skipped by the sizer/risk rules: cs:liquidity_too_low 33
 
 ================================================================
