@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-19 02:52 UTC
+Updated: 2026-12-19 03:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           23005
+pools seen           23051
 passed SCOUT         45
   killed by SCORE    6
   killed by AUDIT    26
 FINAL PASS           13
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    22487
-  few_unique_buyers            21924
-  liquidity_low                21226
-  volume_below_liquidity       16816
-  sells_dominate                6875
-  wash_churn                    6268
-  overheated                    2409
-  missing                        950
+  too_young                    22532
+  few_unique_buyers            21967
+  liquidity_low                21266
+  volume_below_liquidity       16856
+  sells_dominate                6887
+  wash_churn                    6281
+  overheated                    2417
+  missing                        951
   too_old                        358
   coresight_call                  35
 
-OUTCOMES (median price change from first sighting / first pass; 1381 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1384 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   13    -8.9%   -46.8%   -63.0%   -87.7%    46%
 SCOUT PASS, killed later     32   +11.7%   +22.5%   -28.8%   -20.6%    59%
-KILLED (tracked)           2435    +0.7%    -0.8%   -23.0%    +1.6%    24%
+KILLED (tracked)           2446    +0.7%    -0.8%   -23.0%    +1.6%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -37,8 +37,8 @@ too_young                      52     +1.1%       -      10%
 coresight_call                 34     -3.6%       -       9%
 wash_churn                     13    -51.0%       -      15%
 too_old                         8     -1.7%    +23.8%     0%
+volume_below_liquidity          7     -0.4%    -99.8%    29%
 overheated                      6    -67.5%       -      17%
-volume_below_liquidity          6     -0.4%    -99.8%    33%
 liquidity_low                   4     -0.6%    -69.7%     0%
 sells_dominate                  2    -48.6%       -      50%
 
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      179     +0.9%    -18.5%    -20.3%    34%
+none      181     +0.9%    -18.5%    -20.3%    34%
 <15%      101    +18.1%     +1.9%     +1.7%    15%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        5    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      170     +0.6%     -3.9%     -1.1%    34%
+none      172     +0.6%     -3.9%     -1.1%    34%
 <20%      100    +22.7%     +0.1%    -99.4%    18%
 20%+       16    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      282     +5.2%     -1.7%     -1.3%    27%
+<20%      284     +5.2%     -1.7%     -1.3%    27%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
-tokens analysed: 243 | helius credits today: 1075/25000
+tokens analysed: 244 | helius credits today: 1155/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50
-equity                       $483.30       $465.66       $500.00       $416.40       $480.26       $473.04       $500.00
-return                         -3.3%         -6.9%         +0.0%        -16.7%         -3.9%         -5.4%         +0.0%
+equity                       $483.30       $465.66       $500.00       $416.40       $480.26       $478.77       $500.00
+return                         -3.3%         -6.9%         +0.0%        -16.7%         -3.9%         -4.2%         +0.0%
 closed trades                     11             9             0            22             4             7             0
 win rate                         18%           33%             -           18%            0%           29%             -
 avg net / trade                -4.7%        -15.3%             -        -16.4%        -20.0%        -31.4%             -
@@ -190,13 +190,13 @@ signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 41, cs_e:bundler
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
   pricing: model | start $500.00 on 2026-12-18 14:50 UTC
 ================================================================
-equity $473.04 (-5.4%) | cash $461.21 | open 1 | max drawdown -7.6%
+equity $478.77 (-4.2%) | cash $461.21 | open 1 | max drawdown -7.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 7 | win 2/7 (29%) | avg net -31.4% | realized $-26.96 | expectancy $-3.85/trade
 exits: stop 5, trail 2
   (n=7 < 100: noise, not evidence)
 open:
-  tip          cost $11.83  now $11.83 (+0.0%)  held 0.0h
+  tip          cost $11.83  now $17.56 (+48.4%)  held 0.2h
 last trades:
   ABTC         $12.50 -> $13.21 (+5.7%)  trail  0.6h
   CHADMAS      $12.52 -> $3.21 (-74.3%)  stop  0.2h
@@ -205,7 +205,7 @@ last trades:
   USCIT        $12.15 -> $7.32 (-39.7%)  stop  0.7h
   Jesus        $12.02 -> $6.86 (-42.9%)  stop  0.2h
   ANGELS       $12.02 -> $9.24 (-23.1%)  stop  0.7h
-signals skipped by the sizer/risk rules: already_traded_token 44
+signals skipped by the sizer/risk rules: already_traded_token 45
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
