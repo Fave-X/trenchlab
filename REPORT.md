@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-19 13:32 UTC
+Updated: 2026-12-19 13:43 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           26251
+pools seen           26295
 passed SCOUT         51
   killed by SCORE    6
   killed by AUDIT    28
 FINAL PASS           17
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    25700
-  few_unique_buyers            24966
-  liquidity_low                24286
-  volume_below_liquidity       19216
-  sells_dominate                7812
-  wash_churn                    7312
-  overheated                    2782
+  too_young                    25744
+  few_unique_buyers            25002
+  liquidity_low                24327
+  volume_below_liquidity       19244
+  sells_dominate                7825
+  wash_churn                    7321
+  overheated                    2785
   missing                       1001
   too_old                        374
   coresight_call                  37
 
-OUTCOMES (median price change from first sighting / first pass; 1627 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1629 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   17    -4.9%   -10.8%   -64.6%   -87.7%    47%
+FINAL PASS                   17    -4.9%   -10.8%   -64.6%   -87.7%    53%
 SCOUT PASS, killed later     34   +11.7%   +24.0%   -23.8%   -20.6%    62%
-KILLED (tracked)           2857    +1.1%    -1.0%   -48.0%    +1.9%    24%
+KILLED (tracked)           2867    +1.1%    -1.0%   -47.9%    +1.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      73    -26.6%       -       8%
+too_young                      75    -26.6%       -       8%
 coresight_call                 36     -7.6%       -       8%
 wash_churn                     13    -51.0%       -      15%
 too_old                         9     +0.1%    +23.8%     0%
@@ -46,42 +46,42 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        23    -68.2%    -98.9%    61%
-70-79      20    -71.8%    -87.7%    65%
+70-79      20    -71.8%    -87.7%    70%
 60-69       5     -6.5%    -55.9%     0%
 <60         3    -18.8%     +5.1%    67%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      227     +4.7%    -20.3%    -21.0%    32%
-<15%      117    +22.6%     +1.0%     +1.7%    15%
+none      227     +4.7%    -20.3%    -21.0%    33%
+<15%      123    +21.3%     +1.0%     +1.7%    15%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        5    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      211     +1.1%     -4.0%     -1.3%    32%
-<20%      119    +24.3%     -1.1%    -99.4%    18%
+none      211     +1.1%     -4.0%     -1.3%    33%
+<20%      125    +24.2%     -1.1%    -99.4%    18%
 20%+       20    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      346     +8.1%     -3.7%     -1.7%    26%
+<20%      352     +7.8%     -3.7%     -1.7%    26%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
-tokens analysed: 305 | helius credits today: 5155/25000
+tokens analysed: 308 | helius credits today: 5321/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%   16    19%     -6.6%   -14.0%   -99.2%
-   -6%     20%   16    19%     -6.6%   -14.0%   -99.2%
-   -6%     30%   16    12%     -8.7%   -16.2%   -99.2%
-  -10%     12%   16    19%     -6.5%   -16.1%   -99.2%
-  -10%     20%   16    19%     -8.3%   -18.8%   -99.2%
-  -10%     30%   16    12%    -10.3%   -19.0%   -99.2%
-  -15%     12%   16    19%     -8.4%   -21.2%   -99.2%
-  -15%     20%   16    19%    -10.2%   -21.5%   -99.2%
-  -15%     30%   16    12%    -14.3%   -22.5%   -99.2%
-  -25%     12%   16    25%    -16.1%   -29.1%   -99.3%
-  -25%     20%   16    25%    -24.0%   -34.8%   -99.8%
-  -25%     30%   16    19%    -32.6%   -38.3%   -99.8%
-  best so far: stop -10%, trail from +12% -> avg -6.5% per trade over n=16
+   -6%     12%   17    18%     -6.4%   -13.3%   -99.2%
+   -6%     20%   17    18%     -6.4%   -13.3%   -99.2%
+   -6%     30%   17    12%     -8.3%   -14.8%   -99.2%
+  -10%     12%   17    18%     -6.3%   -15.8%   -99.2%
+  -10%     20%   17    18%     -7.9%   -17.7%   -99.2%
+  -10%     30%   17    12%     -9.9%   -18.0%   -99.2%
+  -15%     12%   17    18%     -8.1%   -20.5%   -99.2%
+  -15%     20%   17    18%     -9.8%   -21.1%   -99.2%
+  -15%     30%   17    12%    -13.6%   -22.3%   -99.2%
+  -25%     12%   17    24%    -15.4%   -28.0%   -99.3%
+  -25%     20%   17    24%    -22.7%   -32.9%   -99.8%
+  -25%     30%   17    18%    -30.9%   -38.2%   -99.8%
+  best so far: stop -10%, trail from +12% -> avg -6.3% per trade over n=17
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -118,7 +118,7 @@ last trades:
   TRD          $24.37 -> $20.32 (-16.6%)  stop  0.2h
   tip          $24.17 -> $20.09 (-16.9%)  stop  1.2h
   RATTLE       $23.96 -> $20.30 (-15.3%)  stop  0.9h
-signals skipped by the sizer/risk rules: already_traded_token 45, daily_loss_limit 18
+signals skipped by the sizer/risk rules: already_traded_token 45, daily_loss_limit 19
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
