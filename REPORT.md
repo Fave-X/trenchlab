@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-19 02:12 UTC
+Updated: 2026-12-19 02:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           22747
+pools seen           22790
 passed SCOUT         45
   killed by SCORE    6
   killed by AUDIT    26
 FINAL PASS           13
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    22230
-  few_unique_buyers            21674
-  liquidity_low                20980
-  volume_below_liquidity       16626
-  sells_dominate                6795
-  wash_churn                    6194
-  overheated                    2379
+  too_young                    22273
+  few_unique_buyers            21716
+  liquidity_low                21022
+  volume_below_liquidity       16663
+  sells_dominate                6806
+  wash_churn                    6206
+  overheated                    2389
   missing                        943
   too_old                        357
   coresight_call                  35
 
-OUTCOMES (median price change from first sighting / first pass; 1366 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1368 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   13    -8.9%   -26.9%   -71.8%   -87.7%    46%
-SCOUT PASS, killed later     32   +11.7%   +22.5%   -28.8%   -20.6%    53%
-KILLED (tracked)           2409    +0.7%    -0.8%   -24.9%    +1.9%    24%
+SCOUT PASS, killed later     32   +11.7%   +22.5%   -28.8%   -20.6%    59%
+KILLED (tracked)           2414    +0.7%    -0.8%   -24.3%    +1.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,24 +45,24 @@ sells_dominate                  2    -48.6%       -      50%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+        20    -68.2%    -98.9%    50%
-70-79      19    -98.9%    -87.7%    58%
+80+        20    -68.2%    -98.9%    55%
+70-79      19    -98.9%    -87.7%    63%
 60-69       3    -28.8%    -55.9%     0%
 <60         3    -18.8%     +5.1%    67%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      178     +0.8%    -18.8%    -11.2%    33%
-<15%       99    +18.9%     +1.9%     +1.7%    13%
+none      178     +0.8%    -18.8%    -11.2%    34%
+<15%       99    +18.9%     +1.9%     +1.7%    14%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        5    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      169     +0.5%     -3.7%     -0.9%    33%
-<20%       98    +22.8%     +0.1%    -99.4%    16%
+none      169     +0.5%     -3.7%     -0.9%    34%
+<20%       98    +22.8%     +0.1%    -99.4%    17%
 20%+       16    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      279     +4.4%     -1.5%     -1.1%    26%
+<20%      279     +5.2%     -1.5%     -1.1%    27%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
 tokens analysed: 241 | helius credits today: 952/25000
@@ -78,9 +78,9 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   -15%     12%   13    15%     -7.9%   -22.3%   -99.2%
   -15%     20%   13    15%     -9.3%   -22.3%   -99.2%
   -15%     30%   13    15%    -12.3%   -22.7%   -99.2%
-  -25%     12%   13    23%    -15.8%   -28.0%   -99.3%
-  -25%     20%   13    23%    -23.3%   -32.9%   -99.8%
-  -25%     30%   13    23%    -26.3%   -38.2%   -99.8%
+  -25%     12%   13    23%    -16.7%   -32.9%   -99.3%
+  -25%     20%   13    23%    -24.2%   -36.6%   -99.8%
+  -25%     30%   13    23%    -27.2%   -38.2%   -99.8%
   best so far: stop -10%, trail from +12% -> avg -5.9% per trade over n=13
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -203,7 +203,7 @@ last trades:
   USCIT        $12.15 -> $7.32 (-39.7%)  stop  0.7h
   Jesus        $12.02 -> $6.86 (-42.9%)  stop  0.2h
   ANGELS       $12.02 -> $9.24 (-23.1%)  stop  0.7h
-signals skipped by the sizer/risk rules: already_traded_token 41
+signals skipped by the sizer/risk rules: already_traded_token 42
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
@@ -213,17 +213,17 @@ equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 signals skipped by the sizer/risk rules: cs_g:liquidity_too_low 6, cs_g:tier_2_excluded 5, cs_g:tier_3_excluded 1
 
-CORESIGHT ARCHIVE (801 calls archived, 799 measured)
+CORESIGHT ARCHIVE (801 calls archived, 801 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             801   799     1.46x    32%     7%
-tier 1                   160   158     1.51x    37%     9%
+all archived             801   801     1.46x    32%     7%
+tier 1                   160   160     1.51x    37%     9%
 tier 2                   434   434     1.45x    29%     6%
 tier 3                   158   158     1.34x    34%     9%
 tier 5                    49    49     1.60x    39%    10%
-bundler 0%               166   164     1.51x    37%     9%
+bundler 0%               166   166     1.50x    36%     8%
 bundler >0-20%           158   158     1.47x    31%     4%
 bundler >20%             477   477     1.42x    31%     8%
-smart money 0            241   239     1.50x    34%    10%
+smart money 0            241   241     1.50x    34%    10%
 smart money 1-4          256   256     1.40x    28%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
