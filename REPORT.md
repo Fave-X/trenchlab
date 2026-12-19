@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-19 07:02 UTC
+Updated: 2026-12-19 07:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           24175
+pools seen           24211
 passed SCOUT         47
   killed by SCORE    6
   killed by AUDIT    27
 FINAL PASS           14
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    23634
-  few_unique_buyers            23021
-  liquidity_low                22321
-  volume_below_liquidity       17710
-  sells_dominate                7222
-  wash_churn                    6619
-  overheated                    2525
-  missing                        973
+  too_young                    23670
+  few_unique_buyers            23054
+  liquidity_low                22356
+  volume_below_liquidity       17740
+  sells_dominate                7226
+  wash_churn                    6636
+  overheated                    2531
+  missing                        974
   too_old                        369
   coresight_call                  36
 
-OUTCOMES (median price change from first sighting / first pass; 1468 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1470 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   14    -3.9%   -30.7%   -64.6%   -87.7%    57%
 SCOUT PASS, killed later     33   +12.2%   +28.8%   -28.8%   -20.6%    61%
-KILLED (tracked)           2594    +0.8%    -0.8%   -35.1%    +1.4%    24%
+KILLED (tracked)           2600    +0.8%    -0.8%   -35.1%    +1.4%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -37,7 +37,7 @@ too_young                      61    -12.8%       -       8%
 coresight_call                 35     -3.6%       -       9%
 wash_churn                     13    -51.0%       -      15%
 too_old                         9     -1.7%    +23.8%     0%
-volume_below_liquidity          7     -0.4%    -99.8%    43%
+volume_below_liquidity          7     +7.6%    -99.8%    43%
 overheated                      6    -67.5%       -      17%
 liquidity_low                   5     -0.6%    -69.7%     0%
 sells_dominate                  2    -48.6%       -      50%
@@ -160,7 +160,7 @@ closed 22 | win 4/22 (18%) | avg net -16.4% | realized $-83.60 | expectancy $-3.
 exits: stop 16, trail 6
   (n=22 < 100: noise, not evidence)
 open:
-  WTP          cost $20.82  now $20.00 (-3.9%)  held 3.2h
+  WTP          cost $20.82  now $20.00 (-3.9%)  held 3.4h
 last trades:
   豆豆           $23.54 -> $18.01 (-23.5%)  stop  0.5h
   PEERSWAP     $23.48 -> $19.63 (-16.4%)  stop  0.3h
