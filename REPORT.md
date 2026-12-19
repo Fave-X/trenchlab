@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-19 15:02 UTC
+Updated: 2026-12-19 15:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           26736
+pools seen           26787
 passed SCOUT         51
   killed by SCORE    6
   killed by AUDIT    28
 FINAL PASS           17
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    26176
-  few_unique_buyers            25405
-  liquidity_low                24726
-  volume_below_liquidity       19574
-  sells_dominate                7978
-  wash_churn                    7392
-  overheated                    2840
-  missing                       1015
+  too_young                    26227
+  few_unique_buyers            25451
+  liquidity_low                24773
+  volume_below_liquidity       19602
+  sells_dominate                7994
+  wash_churn                    7402
+  overheated                    2846
+  missing                       1017
   too_old                        381
   coresight_call                  38
 
-OUTCOMES (median price change from first sighting / first pass; 1675 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1678 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   17    -4.9%    -6.9%   -68.2%   -87.7%    53%
 SCOUT PASS, killed later     34   +11.7%   +24.0%   -23.8%   -20.6%    65%
-KILLED (tracked)           2936    +1.1%    -0.9%   -49.1%    +1.9%    24%
+KILLED (tracked)           2942    +1.1%    -0.9%   -49.8%    +1.6%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      233     +6.1%    -21.7%    -21.0%    33%
-<15%      127    +22.2%     +1.0%     +1.7%    15%
+none      234     +6.1%    -21.7%    -21.0%    32%
+<15%      128    +22.2%     +1.0%     +1.7%    15%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        5    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      217     +1.2%     -4.0%     -1.3%    33%
-<20%      129    +23.6%     -1.1%    -99.4%    19%
+none      218     +1.2%     -4.0%     -1.3%    33%
+<20%      130    +23.6%     -1.1%    -99.4%    18%
 20%+       20    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      362     +9.7%     -3.9%     -1.7%    26%
+<20%      364     +9.7%     -3.9%     -1.7%    26%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
-tokens analysed: 318 | helius credits today: 5905/25000
+tokens analysed: 320 | helius credits today: 6055/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50
-equity                       $475.55       $444.43       $500.00       $406.20       $480.26       $453.26       $500.00
-return                         -4.9%        -11.1%         +0.0%        -18.8%         -3.9%         -9.3%         +0.0%
+equity                       $475.55       $444.43       $500.00       $403.93       $480.26       $453.26       $500.00
+return                         -4.9%        -11.1%         +0.0%        -19.2%         -3.9%         -9.3%         +0.0%
 closed trades                     13            12             0            26             4            13             0
 win rate                         15%           25%             -           19%            0%           23%             -
 avg net / trade                -6.5%        -19.2%             -        -16.3%        -20.0%        -29.9%             -
@@ -154,14 +154,14 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $406.20 (-18.8%) | cash $362.39 | open 2 | max drawdown -22.3%
+equity $403.93 (-19.2%) | cash $362.39 | open 2 | max drawdown -22.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 26 | win 5/26 (19%) | avg net -16.3% | realized $-97.11 | expectancy $-3.74/trade
 exits: stop 19, trail 7
   (n=26 < 100: noise, not evidence)
 open:
-  RATTLE       cost $20.14  now $23.45 (+16.4%)  held 0.7h
-  PIKACHU      cost $20.36  now $20.36 (+0.0%)  held 0.0h
+  RATTLE       cost $20.14  now $22.17 (+10.1%)  held 0.9h
+  PIKACHU      cost $20.36  now $19.38 (-4.8%)  held 0.2h
 last trades:
   MULTIPOOL    $21.77 -> $16.50 (-24.2%)  stop  0.2h
   BAWK         $21.51 -> $20.24 (-5.9%)  trail  0.3h
