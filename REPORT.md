@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-19 23:02 UTC
+Updated: 2026-12-19 23:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           29323
+pools seen           29369
 passed SCOUT         57
   killed by SCORE    7
   killed by AUDIT    30
 FINAL PASS           20
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    28738
-  few_unique_buyers            27827
-  liquidity_low                27145
-  volume_below_liquidity       21464
-  sells_dominate                8797
-  wash_churn                    8002
-  overheated                    3123
-  missing                       1096
+  too_young                    28784
+  few_unique_buyers            27867
+  liquidity_low                27186
+  volume_below_liquidity       21489
+  sells_dominate                8808
+  wash_churn                    8017
+  overheated                    3128
+  missing                       1099
   too_old                        395
   coresight_call                  40
 
-OUTCOMES (median price change from first sighting / first pass; 1812 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1814 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   20    -4.9%    -7.9%   -64.6%   -75.7%    50%
+FINAL PASS                   20    -4.9%    -9.9%   -64.6%   -75.7%    50%
 SCOUT PASS, killed later     37   +11.7%   +29.2%   -18.8%   -20.6%    59%
-KILLED (tracked)           3216    +1.4%    -0.8%   -53.8%    +1.6%    24%
+KILLED (tracked)           3230    +1.4%    -0.8%   -53.8%    +1.6%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -54,7 +54,7 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      262     +6.9%    -28.8%    -21.7%    34%
-<15%      138    +22.6%     +0.7%     +1.7%    15%
+<15%      138    +22.4%     +0.7%     +1.7%    15%
 15-30%      1    -31.3%    +76.0%    -44.7%     0%
 30%+        5    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
@@ -62,7 +62,7 @@ none      237     +1.2%     -9.7%     -2.1%    34%
 <20%      149    +23.6%     -5.2%    -99.4%    19%
 20%+       20    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      402    +11.7%     -8.4%     -9.9%    27%
+<20%      402    +11.5%     -8.4%     -9.9%    27%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
 tokens analysed: 357 | helius credits today: 8463/25000
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50
-equity                       $475.55       $444.43       $500.00       $402.59       $480.26       $484.46       $500.00
-return                         -4.9%        -11.1%         +0.0%        -19.5%         -3.9%         -3.1%         +0.0%
+equity                       $475.55       $444.43       $500.00       $402.59       $480.26       $483.95       $500.00
+return                         -4.9%        -11.1%         +0.0%        -19.5%         -3.9%         -3.2%         +0.0%
 closed trades                     13            12             0            29             4            16             0
 win rate                         15%           25%             -           21%            0%           31%             -
 avg net / trade                -6.5%        -19.2%             -        -14.7%        -20.0%         -6.7%             -
@@ -118,7 +118,7 @@ last trades:
   TRD          $24.37 -> $20.32 (-16.6%)  stop  0.2h
   tip          $24.17 -> $20.09 (-16.9%)  stop  1.2h
   RATTLE       $23.96 -> $20.30 (-15.3%)  stop  0.9h
-signals skipped by the sizer/risk rules: already_traded_token 45, daily_loss_limit 31
+signals skipped by the sizer/risk rules: already_traded_token 45, daily_loss_limit 32
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -190,13 +190,13 @@ signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 53, cs_e:bundler
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
   pricing: model | start $500.00 on 2026-12-18 14:50 UTC
 ================================================================
-equity $484.46 (-3.1%) | cash $472.35 | open 1 | max drawdown -11.5%
+equity $483.95 (-3.2%) | cash $472.35 | open 1 | max drawdown -11.5%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 16 | win 5/16 (31%) | avg net -6.7% | realized $-15.54 | expectancy $-0.97/trade
 exits: stop 11, trail 5
   (n=16 < 100: noise, not evidence)
 open:
-  DECLAUDE     cost $12.11  now $12.11 (+0.0%)  held 0.0h
+  DECLAUDE     cost $12.11  now $11.60 (-4.2%)  held 0.2h
 last trades:
   Santa        $11.93 -> $8.86 (-25.7%)  stop  1.7h
   SCLAUDE      $11.80 -> $0.03 (-99.7%)  stop  0.2h
@@ -206,7 +206,7 @@ last trades:
   MISANTHROPIC $12.20 -> $0.00 (-100.0%)  stop  0.3h
   PUMPTRACK    $11.33 -> $45.45 (+301.2%)  trail  1.2h
   LAMPORT      $11.55 -> $20.82 (+80.3%)  trail  1.5h
-signals skipped by the sizer/risk rules: already_traded_token 91, cooldown_after_loss 3
+signals skipped by the sizer/risk rules: already_traded_token 92, cooldown_after_loss 3
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
