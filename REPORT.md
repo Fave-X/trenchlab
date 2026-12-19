@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-19 13:02 UTC
+Updated: 2026-12-19 13:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           26102
+pools seen           26145
 passed SCOUT         50
   killed by SCORE    6
   killed by AUDIT    28
 FINAL PASS           16
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    25553
-  few_unique_buyers            24824
-  liquidity_low                24142
-  volume_below_liquidity       19099
-  sells_dominate                7761
-  wash_churn                    7284
-  overheated                    2773
+  too_young                    25595
+  few_unique_buyers            24865
+  liquidity_low                24181
+  volume_below_liquidity       19130
+  sells_dominate                7773
+  wash_churn                    7289
+  overheated                    2774
   missing                       1001
   too_old                        374
-  coresight_call                  36
+  coresight_call                  37
 
-OUTCOMES (median price change from first sighting / first pass; 1615 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1618 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   16    -4.9%   -10.8%   -64.6%   -87.7%    50%
 SCOUT PASS, killed later     34   +11.7%   +24.0%   -23.8%   -20.6%    62%
-KILLED (tracked)           2839    +1.0%    -0.9%   -43.6%    +1.9%    24%
+KILLED (tracked)           2849    +1.0%    -0.9%   -45.8%    +1.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                      73    -26.6%       -       8%
-coresight_call                 35     -7.6%       -       9%
+coresight_call                 36     -7.6%       -       8%
 wash_churn                     13    -51.0%       -      15%
 too_old                         9     +0.1%    +23.8%     0%
 volume_below_liquidity          7     +7.6%    -99.8%    43%
@@ -53,16 +53,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      226     +4.7%    -18.5%    -21.0%    32%
+none      226     +4.7%    -18.8%    -21.0%    32%
 <15%      117    +22.6%     +1.0%     +1.7%    15%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        5    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
 none      210     +1.1%     -3.9%     -1.3%    32%
-<20%      119    +24.3%     -0.1%    -99.4%    18%
+<20%      119    +24.3%     -1.1%    -99.4%    18%
 20%+       20    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      345     +8.1%     -2.7%     -1.7%    26%
+<20%      345     +8.1%     -3.4%     -1.7%    26%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
 tokens analysed: 304 | helius credits today: 5015/25000
@@ -168,7 +168,7 @@ last trades:
   WTP          $20.82 -> $17.56 (-15.7%)  stop  5.2h
   coal         $20.24 -> $22.17 (+9.5%)  trail  1.0h
   CATEMAS      $20.33 -> $16.52 (-18.7%)  stop  0.3h
-signals skipped by the sizer/risk rules: cs:liquidity_too_low 31
+signals skipped by the sizer/risk rules: cs:liquidity_too_low 32
 
 ================================================================
 PAPER BOOK E: CoreSight alerts + anti-rug/cabal filter
@@ -184,7 +184,7 @@ last trades:
   REVV         $24.95 -> $20.38 (-18.3%)  stop  0.2h
   PQC          $24.72 -> $20.91 (-15.4%)  stop  0.3h
   KING         $24.53 -> $14.25 (-41.9%)  stop  0.8h
-signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 46, cs_e:bundler_high 4, cs_e:unknown:lp_lock 1, cs_e:top10_high 1, cs_e:top10_concentrated 1
+signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 47, cs_e:bundler_high 4, cs_e:unknown:lp_lock 1, cs_e:top10_high 1, cs_e:top10_concentrated 1
 
 ================================================================
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
@@ -212,19 +212,19 @@ PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
 ================================================================
 equity $500.00 (+0.0%) | cash $500.00 | open 0 | max drawdown 0.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 8, cs_g:liquidity_too_low 7, cs_g:tier_3_excluded 2
+signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 9, cs_g:liquidity_too_low 7, cs_g:tier_3_excluded 2
 
-CORESIGHT ARCHIVE (806 calls archived, 806 measured)
+CORESIGHT ARCHIVE (807 calls archived, 806 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
-all archived             806   806     1.46x    32%     7%
+all archived             807   806     1.46x    32%     7%
 tier 1                   161   161     1.51x    37%     9%
-tier 2                   437   437     1.45x    29%     5%
+tier 2                   438   437     1.45x    29%     5%
 tier 3                   159   159     1.34x    34%     9%
 tier 5                    49    49     1.60x    39%    10%
 bundler 0%               167   167     1.50x    37%     8%
-bundler >0-20%           158   158     1.47x    31%     4%
+bundler >0-20%           159   158     1.47x    31%     4%
 bundler >20%             481   481     1.42x    31%     7%
-smart money 0            244   244     1.51x    34%     9%
+smart money 0            245   244     1.51x    34%     9%
 smart money 1-4          258   258     1.40x    28%     5%
 smart money 5+           304   304     1.51x    34%     7%
 
