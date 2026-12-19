@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-19 06:22 UTC
+Updated: 2026-12-19 06:32 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           24015
+pools seen           24058
 passed SCOUT         47
   killed by SCORE    6
   killed by AUDIT    27
 FINAL PASS           14
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    23478
-  few_unique_buyers            22876
-  liquidity_low                22165
-  volume_below_liquidity       17586
-  sells_dominate                7174
-  wash_churn                    6567
-  overheated                    2511
+  too_young                    23519
+  few_unique_buyers            22915
+  liquidity_low                22207
+  volume_below_liquidity       17621
+  sells_dominate                7185
+  wash_churn                    6582
+  overheated                    2516
   missing                        973
   too_old                        368
   coresight_call                  36
 
-OUTCOMES (median price change from first sighting / first pass; 1456 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1460 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   14    -3.9%   -30.7%   -64.6%   -87.7%    57%
 SCOUT PASS, killed later     33   +12.2%   +28.8%   -28.8%   -20.6%    61%
-KILLED (tracked)           2569    +0.8%    -0.8%   -35.1%    +1.1%    24%
+KILLED (tracked)           2575    +0.8%    -0.8%   -35.7%    +1.1%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -39,7 +39,7 @@ wash_churn                     13    -51.0%       -      15%
 too_old                         9     -1.7%    +23.8%     0%
 volume_below_liquidity          7     -0.4%    -99.8%    43%
 overheated                      6    -67.5%       -      17%
-liquidity_low                   4     -0.6%    -69.7%     0%
+liquidity_low                   5     -0.6%    -69.7%     0%
 sells_dominate                  2    -48.6%       -      50%
 
 SCORE CHECK: scout passers by score (higher buckets should do better;
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      192     +1.2%    -18.8%    -21.7%    34%
+none      193     +1.2%    -18.8%    -21.7%    34%
 <15%      109    +18.9%     +1.7%     +1.7%    15%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        5    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      182     +0.7%     -4.0%     -1.7%    34%
+none      183     +0.7%     -4.0%     -1.7%    34%
 <20%      108    +22.8%     -0.1%    -99.4%    19%
 20%+       17    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      303     +6.1%     -2.7%     -2.1%    27%
+<20%      304     +6.1%     -2.7%     -2.1%    27%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
-tokens analysed: 262 | helius credits today: 2309/25000
+tokens analysed: 263 | helius credits today: 2329/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -160,7 +160,7 @@ closed 22 | win 4/22 (18%) | avg net -16.4% | realized $-83.60 | expectancy $-3.
 exits: stop 16, trail 6
   (n=22 < 100: noise, not evidence)
 open:
-  WTP          cost $20.82  now $21.49 (+3.2%)  held 2.5h
+  WTP          cost $20.82  now $21.49 (+3.2%)  held 2.7h
 last trades:
   豆豆           $23.54 -> $18.01 (-23.5%)  stop  0.5h
   PEERSWAP     $23.48 -> $19.63 (-16.4%)  stop  0.3h
