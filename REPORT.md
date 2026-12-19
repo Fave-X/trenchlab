@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-19 03:02 UTC
+Updated: 2026-12-19 03:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           23051
-passed SCOUT         45
+pools seen           23095
+passed SCOUT         46
   killed by SCORE    6
   killed by AUDIT    26
-FINAL PASS           13
+FINAL PASS           14
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    22532
-  few_unique_buyers            21967
-  liquidity_low                21266
-  volume_below_liquidity       16856
-  sells_dominate                6887
-  wash_churn                    6281
-  overheated                    2417
-  missing                        951
-  too_old                        358
+  too_young                    22574
+  few_unique_buyers            22011
+  liquidity_low                21306
+  volume_below_liquidity       16893
+  sells_dominate                6900
+  wash_churn                    6293
+  overheated                    2419
+  missing                        953
+  too_old                        360
   coresight_call                  35
 
-OUTCOMES (median price change from first sighting / first pass; 1384 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1392 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   13    -8.9%   -46.8%   -63.0%   -87.7%    46%
-SCOUT PASS, killed later     32   +11.7%   +22.5%   -28.8%   -20.6%    59%
-KILLED (tracked)           2446    +0.7%    -0.8%   -23.0%    +1.6%    24%
+FINAL PASS                   14    -8.9%   -46.8%   -63.0%   -87.7%    43%
+SCOUT PASS, killed later     32   +11.7%   +22.5%   -32.1%   -20.6%    59%
+KILLED (tracked)           2449    +0.8%    -0.8%   -23.1%    +1.6%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -45,24 +45,24 @@ sells_dominate                  2    -48.6%       -      50%
 SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
-80+        20    -68.2%    -98.9%    55%
-70-79      19    -85.4%    -87.7%    63%
+80+        20    -71.9%    -98.9%    55%
+70-79      20    -85.4%    -87.7%    60%
 60-69       3    -28.8%    -55.9%     0%
 <60         3    -18.8%     +5.1%    67%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      181     +0.9%    -18.5%    -20.3%    34%
+none      181     +0.9%    -18.8%    -20.3%    34%
 <15%      101    +18.1%     +1.9%     +1.7%    15%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        5    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      172     +0.6%     -3.9%     -1.1%    34%
+none      172     +0.6%     -4.0%     -1.1%    34%
 <20%      100    +22.7%     +0.1%    -99.4%    18%
 20%+       16    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      284     +5.2%     -1.7%     -1.3%    27%
+<20%      284     +5.2%     -2.0%     -1.3%    27%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
 tokens analysed: 244 | helius credits today: 1155/25000
@@ -90,25 +90,27 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50
-equity                       $483.30       $465.66       $500.00       $416.40       $480.26       $478.77       $500.00
-return                         -3.3%         -6.9%         +0.0%        -16.7%         -3.9%         -4.2%         +0.0%
+equity                       $483.30       $465.66       $500.00       $416.40       $480.26       $476.70       $500.00
+return                         -3.3%         -6.9%         +0.0%        -16.7%         -3.9%         -4.7%         +0.0%
 closed trades                     11             9             0            22             4             7             0
 win rate                         18%           33%             -           18%            0%           29%             -
 avg net / trade                -4.7%        -15.3%             -        -16.4%        -20.0%        -31.4%             -
 expectancy $/trade            $-1.52        $-3.82             -        $-3.80        $-4.94        $-3.85             -
 max drawdown                  -16.0%        -11.8%          0.0%        -19.6%         -5.2%         -7.6%          0.0%
-open now                           0             0             0             0             0             1             0
+open now                           1             0             0             0             0             1             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
 PAPER BOOK A: momentum (thread filters)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $483.30 (-3.3%) | cash $483.30 | open 0 | max drawdown -16.0%
+equity $483.30 (-3.3%) | cash $459.13 | open 1 | max drawdown -16.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 11 | win 2/11 (18%) | avg net -4.7% | realized $-16.70 | expectancy $-1.52/trade
 exits: stop 9, trail 2
   (n=11 < 100: noise, not evidence)
+open:
+  tip          cost $24.17  now $24.17 (+0.0%)  held 0.0h
 last trades:
   Achi         $27.69 -> $24.36 (-12.0%)  stop  0.2h
   PUMPDOG      $27.52 -> $22.17 (-19.4%)  stop  0.2h
@@ -190,13 +192,13 @@ signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 41, cs_e:bundler
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
   pricing: model | start $500.00 on 2026-12-18 14:50 UTC
 ================================================================
-equity $478.77 (-4.2%) | cash $461.21 | open 1 | max drawdown -7.6%
+equity $476.70 (-4.7%) | cash $461.21 | open 1 | max drawdown -7.6%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 7 | win 2/7 (29%) | avg net -31.4% | realized $-26.96 | expectancy $-3.85/trade
 exits: stop 5, trail 2
   (n=7 < 100: noise, not evidence)
 open:
-  tip          cost $11.83  now $17.56 (+48.4%)  held 0.2h
+  tip          cost $11.83  now $15.49 (+30.9%)  held 0.4h
 last trades:
   ABTC         $12.50 -> $13.21 (+5.7%)  trail  0.6h
   CHADMAS      $12.52 -> $3.21 (-74.3%)  stop  0.2h
@@ -205,7 +207,7 @@ last trades:
   USCIT        $12.15 -> $7.32 (-39.7%)  stop  0.7h
   Jesus        $12.02 -> $6.86 (-42.9%)  stop  0.2h
   ANGELS       $12.02 -> $9.24 (-23.1%)  stop  0.7h
-signals skipped by the sizer/risk rules: already_traded_token 45
+signals skipped by the sizer/risk rules: already_traded_token 46
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
