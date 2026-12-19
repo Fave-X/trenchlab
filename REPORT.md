@@ -1,26 +1,26 @@
 # TrenchLab report
 
-Updated: 2026-12-19 02:32 UTC
+Updated: 2026-12-19 02:36 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           22848
+pools seen           22900
 passed SCOUT         45
   killed by SCORE    6
   killed by AUDIT    26
 FINAL PASS           13
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    22331
-  few_unique_buyers            21773
-  liquidity_low                21080
-  volume_below_liquidity       16704
-  sells_dominate                6827
-  wash_churn                    6221
-  overheated                    2397
-  missing                        943
+  too_young                    22383
+  few_unique_buyers            21823
+  liquidity_low                21126
+  volume_below_liquidity       16738
+  sells_dominate                6849
+  wash_churn                    6239
+  overheated                    2400
+  missing                        949
   too_old                        357
   coresight_call                  35
 
@@ -28,7 +28,7 @@ OUTCOMES (median price change from first sighting / first pass; 1372 pools had z
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   13    -8.9%   -26.9%   -71.8%   -87.7%    46%
 SCOUT PASS, killed later     32   +11.7%   +22.5%   -28.8%   -20.6%    59%
-KILLED (tracked)           2419    +0.7%    -0.8%   -23.7%    +1.9%    24%
+KILLED (tracked)           2422    +0.7%    -0.8%   -23.7%    +1.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,16 +53,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      178     +0.8%    -18.8%    -11.2%    34%
+none      178     +0.9%    -18.8%    -11.2%    34%
 <15%       99    +18.9%     +1.9%     +1.7%    15%
 15-30%      1    -31.3%    +76.0%       -       0%
 30%+        5    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      169     +0.5%     -3.7%     -0.9%    34%
+none      169     +0.6%     -3.7%     -0.9%    34%
 <20%       98    +22.8%     +0.1%    -99.4%    18%
 20%+       16    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      279     +5.2%     -1.5%     -1.1%    27%
+<20%      279     +5.6%     -1.5%     -1.1%    27%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
 tokens analysed: 241 | helius credits today: 952/25000
@@ -203,7 +203,7 @@ last trades:
   USCIT        $12.15 -> $7.32 (-39.7%)  stop  0.7h
   Jesus        $12.02 -> $6.86 (-42.9%)  stop  0.2h
   ANGELS       $12.02 -> $9.24 (-23.1%)  stop  0.7h
-signals skipped by the sizer/risk rules: already_traded_token 43
+signals skipped by the sizer/risk rules: already_traded_token 44
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
