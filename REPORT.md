@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-19 06:52 UTC
+Updated: 2026-12-19 07:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           24131
+pools seen           24175
 passed SCOUT         47
   killed by SCORE    6
   killed by AUDIT    27
 FINAL PASS           14
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    23591
-  few_unique_buyers            22982
-  liquidity_low                22279
-  volume_below_liquidity       17678
-  sells_dominate                7210
-  wash_churn                    6607
-  overheated                    2520
+  too_young                    23634
+  few_unique_buyers            23021
+  liquidity_low                22321
+  volume_below_liquidity       17710
+  sells_dominate                7222
+  wash_churn                    6619
+  overheated                    2525
   missing                        973
-  too_old                        368
+  too_old                        369
   coresight_call                  36
 
-OUTCOMES (median price change from first sighting / first pass; 1462 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1468 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   14    -3.9%   -30.7%   -64.6%   -87.7%    57%
 SCOUT PASS, killed later     33   +12.2%   +28.8%   -28.8%   -20.6%    61%
-KILLED (tracked)           2587    +0.8%    -0.8%   -34.8%    +1.4%    24%
+KILLED (tracked)           2594    +0.8%    -0.8%   -35.1%    +1.4%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -90,7 +90,7 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50
-equity                       $479.22       $458.37       $500.00       $415.49       $480.26       $474.27       $500.00
+equity                       $479.22       $458.37       $500.00       $415.57       $480.26       $474.27       $500.00
 return                         -4.2%         -8.3%         +0.0%        -16.9%         -3.9%         -5.1%         +0.0%
 closed trades                     12            11             0            22             4             9             0
 win rate                         17%           27%             -           18%            0%           33%             -
@@ -154,13 +154,13 @@ BOOK C per wallet  (watching 3 wallets, 0 wallet trades seen)
 PAPER BOOK D: CoreSight alerts (raw, 15m Starter delay)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $415.49 (-16.9%) | cash $395.58 | open 1 | max drawdown -20.0%
+equity $415.57 (-16.9%) | cash $395.58 | open 1 | max drawdown -20.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 22 | win 4/22 (18%) | avg net -16.4% | realized $-83.60 | expectancy $-3.80/trade
 exits: stop 16, trail 6
   (n=22 < 100: noise, not evidence)
 open:
-  WTP          cost $20.82  now $19.92 (-4.3%)  held 3.0h
+  WTP          cost $20.82  now $20.00 (-3.9%)  held 3.2h
 last trades:
   豆豆           $23.54 -> $18.01 (-23.5%)  stop  0.5h
   PEERSWAP     $23.48 -> $19.63 (-16.4%)  stop  0.3h
