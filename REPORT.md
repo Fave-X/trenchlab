@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-19 14:02 UTC
+Updated: 2026-12-19 14:12 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           26391
+pools seen           26448
 passed SCOUT         51
   killed by SCORE    6
   killed by AUDIT    28
 FINAL PASS           17
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    25840
-  few_unique_buyers            25092
-  liquidity_low                24418
-  volume_below_liquidity       19323
-  sells_dominate                7857
-  wash_churn                    7336
-  overheated                    2795
-  missing                       1001
-  too_old                        374
+  too_young                    25892
+  few_unique_buyers            25148
+  liquidity_low                24469
+  volume_below_liquidity       19369
+  sells_dominate                7875
+  wash_churn                    7345
+  overheated                    2804
+  missing                       1002
+  too_old                        379
   coresight_call                  37
 
-OUTCOMES (median price change from first sighting / first pass; 1633 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1634 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   17    -4.9%   -10.8%   -64.6%   -87.7%    53%
 SCOUT PASS, killed later     34   +11.7%   +24.0%   -23.8%   -20.6%    65%
-KILLED (tracked)           2877    +1.1%    -1.0%   -48.0%    +1.9%    24%
+KILLED (tracked)           2886    +1.1%    -1.0%   -49.1%    +1.9%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -69,19 +69,19 @@ tokens analysed: 310 | helius credits today: 5447/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
-   -6%     12%   17    24%     -4.8%   -13.3%   -99.2%
-   -6%     20%   17    24%     -4.8%   -13.3%   -99.2%
-   -6%     30%   17    18%     -6.8%   -14.8%   -99.2%
-  -10%     12%   17    24%     -4.8%   -15.8%   -99.2%
-  -10%     20%   17    24%     -6.4%   -17.7%   -99.2%
-  -10%     30%   17    18%     -8.4%   -18.0%   -99.2%
-  -15%     12%   17    24%     -6.6%   -20.5%   -99.2%
-  -15%     20%   17    24%     -8.2%   -21.1%   -99.2%
-  -15%     30%   17    18%    -12.1%   -22.3%   -99.2%
-  -25%     12%   17    29%    -13.8%   -28.0%   -99.3%
-  -25%     20%   17    29%    -21.2%   -32.9%   -99.8%
-  -25%     30%   17    24%    -29.4%   -38.2%   -99.8%
-  best so far: stop -10%, trail from +12% -> avg -4.8% per trade over n=17
+   -6%     12%   17    24%     -3.8%   -13.3%   -99.2%
+   -6%     20%   17    24%     -3.8%   -13.3%   -99.2%
+   -6%     30%   17    18%     -5.8%   -14.8%   -99.2%
+  -10%     12%   17    24%     -3.8%   -15.8%   -99.2%
+  -10%     20%   17    24%     -5.4%   -17.7%   -99.2%
+  -10%     30%   17    18%     -7.4%   -18.0%   -99.2%
+  -15%     12%   17    24%     -5.6%   -20.5%   -99.2%
+  -15%     20%   17    24%     -7.2%   -21.1%   -99.2%
+  -15%     30%   17    18%    -11.1%   -22.3%   -99.2%
+  -25%     12%   17    29%    -12.8%   -28.0%   -99.3%
+  -25%     20%   17    29%    -20.2%   -32.9%   -99.8%
+  -25%     30%   17    24%    -28.4%   -38.2%   -99.8%
+  best so far: stop -10%, trail from +12% -> avg -3.8% per trade over n=17
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
