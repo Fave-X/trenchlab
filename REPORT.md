@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-19 20:32 UTC
+Updated: 2026-12-19 20:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           28536
-passed SCOUT         54
+pools seen           28590
+passed SCOUT         55
   killed by SCORE    7
   killed by AUDIT    30
-FINAL PASS           17
+FINAL PASS           18
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    27957
-  few_unique_buyers            27089
-  liquidity_low                26411
-  volume_below_liquidity       20889
-  sells_dominate                8555
-  wash_churn                    7822
-  overheated                    3037
-  missing                       1064
+  too_young                    28011
+  few_unique_buyers            27141
+  liquidity_low                26462
+  volume_below_liquidity       20926
+  sells_dominate                8573
+  wash_churn                    7830
+  overheated                    3044
+  missing                       1066
   too_old                        391
   coresight_call                  38
 
-OUTCOMES (median price change from first sighting / first pass; 1780 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 1781 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   17    -4.9%    -6.9%   -64.6%   -87.6%    53%
+FINAL PASS                   18    -4.9%    -6.9%   -64.6%   -87.6%    50%
 SCOUT PASS, killed later     37   +11.7%   +29.2%   -23.8%   -20.6%    59%
-KILLED (tracked)           3147    +1.3%    -0.8%   -51.4%    +1.6%    24%
+KILLED (tracked)           3150    +1.3%    -0.8%   -51.7%    +1.6%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                      85    -58.0%       -       9%
+too_young                      85    -89.5%       -       9%
 coresight_call                 37    -11.6%   +478.4%     8%
 wash_churn                     13    -51.0%       -      15%
 too_old                        10     +0.1%    +23.8%     0%
@@ -46,23 +46,23 @@ SCORE CHECK: scout passers by score (higher buckets should do better;
 if they don't, the score is decoration - change it)
 score       n   +4h med  +24h med   rug%
 80+        25    -61.2%    -98.9%    60%
-70-79      20    -85.4%    -87.6%    70%
+70-79      21    -85.4%    -87.6%    67%
 60-69       5    +15.8%    -55.9%     0%
 <60         4     -7.9%     +5.1%    50%
 
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      257     +6.9%    -27.7%    -21.7%    33%
-<15%      136    +22.2%     +0.8%     +1.7%    15%
+none      257     +6.9%    -28.8%    -21.7%    33%
+<15%      136    +22.2%     +0.7%     +1.7%    15%
 15-30%      1    -31.3%    +76.0%    -44.7%     0%
 30%+        5    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      234     +1.2%     -8.6%     -2.1%    33%
-<20%      145    +24.2%     -2.0%    -99.4%    19%
+none      234     +1.2%     -9.7%     -2.1%    33%
+<20%      145    +23.6%     -5.2%    -99.4%    19%
 20%+       20    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      395    +11.3%     -7.4%     -9.9%    27%
+<20%      395    +11.3%     -8.4%     -9.9%    27%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
 tokens analysed: 350 | helius credits today: 7931/25000
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50
-equity                       $475.55       $444.43       $500.00       $408.00       $480.26       $483.19       $500.00
-return                         -4.9%        -11.1%         +0.0%        -18.4%         -3.9%         -3.4%         +0.0%
+equity                       $475.55       $444.43       $500.00       $408.00       $480.26       $481.42       $500.00
+return                         -4.9%        -11.1%         +0.0%        -18.4%         -3.9%         -3.7%         +0.0%
 closed trades                     13            12             0            28             4            15             0
 win rate                         15%           25%             -           21%            0%           27%             -
 avg net / trade                -6.5%        -19.2%             -        -14.3%        -20.0%        -12.5%             -
@@ -118,7 +118,7 @@ last trades:
   TRD          $24.37 -> $20.32 (-16.6%)  stop  0.2h
   tip          $24.17 -> $20.09 (-16.9%)  stop  1.2h
   RATTLE       $23.96 -> $20.30 (-15.3%)  stop  0.9h
-signals skipped by the sizer/risk rules: already_traded_token 45, daily_loss_limit 19
+signals skipped by the sizer/risk rules: already_traded_token 45, daily_loss_limit 20
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -190,13 +190,13 @@ signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 50, cs_e:bundler
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
   pricing: model | start $500.00 on 2026-12-18 14:50 UTC
 ================================================================
-equity $483.19 (-3.4%) | cash $463.64 | open 1 | max drawdown -11.5%
+equity $481.42 (-3.7%) | cash $463.64 | open 1 | max drawdown -11.5%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 15 | win 4/15 (27%) | avg net -12.5% | realized $-24.81 | expectancy $-1.65/trade
 exits: stop 11, trail 4
   (n=15 < 100: noise, not evidence)
 open:
-  LAMPORT      cost $11.55  now $19.55 (+69.3%)  held 0.9h
+  LAMPORT      cost $11.55  now $17.78 (+53.9%)  held 1.0h
 last trades:
   tip          $11.83 -> $16.13 (+36.3%)  trail  0.8h
   Santa        $11.93 -> $8.86 (-25.7%)  stop  1.7h
@@ -206,7 +206,7 @@ last trades:
   SANTAMUS     $11.50 -> $9.19 (-20.1%)  stop  2.0h
   MISANTHROPIC $12.20 -> $0.00 (-100.0%)  stop  0.3h
   PUMPTRACK    $11.33 -> $45.45 (+301.2%)  trail  1.2h
-signals skipped by the sizer/risk rules: already_traded_token 89, cooldown_after_loss 3
+signals skipped by the sizer/risk rules: already_traded_token 90, cooldown_after_loss 3
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
