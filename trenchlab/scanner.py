@@ -28,9 +28,36 @@ def fetch_candidates(gecko, cfg, log=print):
     return [p for p in seen.values() if (p.symbol or "").upper() not in ignore]
 
 
+def _passes_real_2way(p, blk, now):
+    ignore = {s.upper() for s in blk.get("ignore_symbols", [])}
+    if (p.symbol or "").upper() in ignore:
+        return False
+    age = p.age_hours(now)
+    if age is None or age < blk.get("min_age_hours", 0):
+        return False
+    if (p.liquidity_usd or 0) < blk.get("min_liquidity_usd", 0):
+        return False
+    sells = p.sells_h1 or 0
+    sellers = p.sellers_h1 or 0
+    buyers = p.buyers_h1 or 0
+    buys = p.buys_h1 or 0
+    if sells < blk.get("min_sells_h1", 20) or sellers < blk.get("min_sellers_h1", 15):
+        return False
+    if buyers < blk.get("min_buyers_h1", 50):
+        return False
+    if buys > blk.get("max_buy_sell_ratio", 6.0) * max(sells, 1):
+        return False
+    if buys / max(buyers, 1) > blk.get("max_buys_per_buyer", 4.0):
+        return False
+    chg = p.chg_h1
+    if chg is None or not (blk.get("min_chg_h1_pct", -100) <= chg <= blk.get("max_chg_h1_pct", 100)):
+        return False
+    return True
+
+
 def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=None, dex_fetch=None,
               trader=None, trader_b=None, trader_c=None, trader_d=None, trader_e=None,
-              trader_f=None, trader_g=None):
+              trader_f=None, trader_g=None, trader_h=None, trader_i=None):
     now = now if now is not None else time.time()
     if dex_fetch is None:
         from .http import get_json as dex_fetch
@@ -101,6 +128,35 @@ def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=No
                     db.extend_tracking(p.address, now + track_s)
                     db.add_sample(p.address, now, p.price_usd, p.liquidity_usd)
                     trader_f.on_signal(p, sc or 0, now)
+        if trader_h is not None and cfg.get("mature_rotation", {}).get("enabled"):
+            hcfg = cfg["mature_rotation"]
+            if _passes_real_2way(p, hcfg, now) and (p.vol_h1 or 0) >= hcfg.get("min_vol_h1_usd", 25000):
+                if audit is None and cfg["audit"].get("enabled", True) and auditor is not None:
+                    audit = auditor.audit(p.token_mint)
+                    db.set_audit(p.address, *audit)
+                audit_ok = True if (not cfg["audit"].get("enabled", True) or auditor is None) else bool(audit and audit[0])
+                if audit_ok:
+                    db.extend_tracking(p.address, now + max(track_s, 36 * 3600))
+                    db.add_sample(p.address, now, p.price_usd, p.liquidity_usd)
+                    trader_h.on_signal(p, sc or 0, now)
+        if trader_i is not None and cfg.get("organic_breadth", {}).get("enabled"):
+            icfg = cfg["organic_breadth"]
+            if (_passes_real_2way(p, icfg, now)
+                    and (p.buyers_h1 or 0) > icfg.get("min_buyer_seller_ratio", 1.15) * max(p.sellers_h1 or 0, 1)):
+                if audit is None and cfg["audit"].get("enabled", True) and auditor is not None:
+                    audit = auditor.audit(p.token_mint)
+                    db.set_audit(p.address, *audit)
+                audit_ok = True if (not cfg["audit"].get("enabled", True) or auditor is None) else bool(audit and audit[0])
+                cabal_ok = True
+                if audit_ok and cabal is not None and cabal.enabled:
+                    known = auditor.known_accounts.get(p.token_mint) if auditor is not None else None
+                    res_i = cabal.check(p.token_mint, now, known)
+                    if res_i is not None and res_i[0]:
+                        cabal_ok = False
+                if audit_ok and cabal_ok:
+                    db.extend_tracking(p.address, now + track_s)
+                    db.add_sample(p.address, now, p.price_usd, p.liquidity_usd)
+                    trader_i.on_signal(p, sc or 0, now)
         # log an observation when the pool is new, when its decision changes, or while it passes scout
         prev = db.last_obs_state(p.address)
         if prev is None or passed or prev != (int(passed), int(final)):
@@ -204,4 +260,8 @@ def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=No
         trader_f.manage(now)
     if trader_g is not None:
         trader_g.manage(now)
+    if trader_h is not None:
+        trader_h.manage(now)
+    if trader_i is not None:
+        trader_i.manage(now)
     return [r for r in results if r[0] == "pool"], len(to_track)

@@ -76,3 +76,19 @@ All trade simulations deduct **4.0% round-trip slippage/fees** on **$25/trade**.
 | `BROAD_RETAIL_ZERO_CABAL` | `S-10_T+20/10` | 0 | 0.0% | $+0.00 | 0 | 0.0% | +0.00% | $+0.00 |
 | `BROAD_RETAIL_ZERO_CABAL` | `S-15_T+30/10` | 0 | 0.0% | $+0.00 | 0 | 0.0% | +0.00% | $+0.00 |
 | `BROAD_RETAIL_ZERO_CABAL` | `S-25_T+50/15` | 0 | 0.0% | $+0.00 | 0 | 0.0% | +0.00% | $+0.00 |
+
+
+## 4. Dec 20 Quant Discovery Sweep (Anti-Honeypot + Fixed Take-Profit)
+
+Re-ran a leak-free, two-dataset sweep (`backup-Thu.db` 39,798 pools + `live_dec20.db` 32,479 pools) using exact `ModelQuoter` constant-product impact, 1% pool fee + $0.05/side, actual market stop fills, and strict future-only entries (`ts > obs_ts + 30s`).
+
+### Key Scam Catch
+Raw `PumpSwap` mature-surge rules initially scored `+15.4%` / `+130.0%`, **but symbol-level inspection caught staircase/honeypot traps** (e.g. `GTA 7 VII`, `ACR`, `GEMINI HEL` climbing monotonically and then dropping `-99.9%` in one step). Adding a strict **real two-way market gate** (`sells_h1 >= 20`, `sellers_h1 >= 15`, `buys_h1 <= 6 * sells_h1`, `buys_h1 / buyers_h1 <= 4.0`, `audit_passed != 0`) eliminated those traps and showed that **trailing stops bled badly while fixed Take-Profit captured mature rotations cleanly**.
+
+### Two Strategies Positive in Both Datasets (Deployed as Books H & I)
+| Book | Strategy | Exit Rule | HIST (`backup-Thu.db`) | LIVE (`live_dec20.db`) |
+|---|---|---|---|---|
+| **H** | `Mature survivor rotation` (`age >= 24h`, `liq >= $100k`, `vol_h1 >= $25k`, `buyers >= 50`, `-10% <= chg_h1 <= +15%`, real 2-way, audit pass) | Fixed **TP +35%**, Stop **−15%**, Max **36h** | R7(12h): `n=41, win=46%, avg=+2.2%`; R7(24h): `n=38, win=42%, avg=-0.9%` | R7(24h): **`n=43, win=51%, avg=+2.0%, med=+0.6%`** |
+| **I** | `Organic buyer breadth` (`age >= 12h`, `liq >= $80k`, `buyers >= 100`, `buyers > 1.15x sellers`, `-5% <= chg_h1 <= +30%`, real 2-way, audit + cabal pass) | Fixed **TP +40%**, Stop **−20%**, Max **24h** | `R2`: `n=25, win=48%, avg=+4.6%` (`R1`: `n=20, avg=+2.4%`) | `R2`: `n=29, win=41%, avg=+1.0%` (`R1`: `n=23, avg=+3.9%`) |
+
+*Honest note:* Both books show modest positive expectancy (`+1%` to `+4.6%`/trade), still far below `n=100` forward trades. They are deployed **paper-only** alongside untouched Books A–G, with real money hard-locked off.

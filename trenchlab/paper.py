@@ -226,6 +226,8 @@ class PaperTrader:
             peak_ret = peak / pos["cost_usd"] - 1
             if ret <= c["stop_pct"] / 100:
                 self._close(pos, now, value, "stop")
+            elif c.get("take_profit_pct") is not None and ret >= c["take_profit_pct"] / 100:
+                self._close(pos, now, value, "tp")
             elif (c.get("trail_activate_pct") is not None and peak_ret >= c["trail_activate_pct"] / 100
                   and value <= peak * (1 - c["trail_distance_pct"] / 100)):
                 self._close(pos, now, value, "trail")
@@ -261,6 +263,8 @@ BOOK_LABELS = {
     "E": "E: CoreSight alerts + anti-rug/cabal filter",
     "F": "F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)",
     "G": "G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)",
+    "H": "H: Mature survivor rotation (age >= 24h, liq >= $100k, fixed TP +35%)",
+    "I": "I: Organic buyer breadth (age >= 12h, buyers >= 100, fixed TP +40%)",
 }
 
 
