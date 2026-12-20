@@ -193,6 +193,57 @@ class BooksHITests(unittest.TestCase):
         )
         self.assertEqual([p["token_mint"] for p in self.db.open_positions("I")], ["MintIOK"])
 
+    def test_book_j_midcap_sweetspot_fdv_and_filters(self):
+        cfg = json.loads(json.dumps(CFG))
+        cfg["coresight"]["enabled"] = False
+        now = 1_700_000_000.0
+
+        valid = Pool(
+            address="pool_j_ok", network="solana", name="MID / SOL", symbol="MIDMEME",
+            token_mint="MintJOK", created_ts=now - 48 * 3600, price_usd=0.05,
+            liquidity_usd=200000.0, fdv_usd=4_000_000.0, vol_h1=40000.0,
+            buys_h1=100, sells_h1=60, buyers_h1=70, sellers_h1=40, chg_h1=2.0,
+        )
+        micro = Pool(
+            address="pool_j_mic", network="solana", name="MIC / SOL", symbol="MIC",
+            token_mint="MintJMIC", created_ts=now - 48 * 3600, price_usd=0.05,
+            liquidity_usd=120000.0, fdv_usd=300_000.0, vol_h1=40000.0,
+            buys_h1=100, sells_h1=60, buyers_h1=70, sellers_h1=40, chg_h1=2.0,
+        )
+        large = Pool(
+            address="pool_j_lrg", network="solana", name="LRG / SOL", symbol="LRG",
+            token_mint="MintJLRG", created_ts=now - 48 * 3600, price_usd=0.05,
+            liquidity_usd=500000.0, fdv_usd=60_000_000.0, vol_h1=100000.0,
+            buys_h1=100, sells_h1=60, buyers_h1=70, sellers_h1=40, chg_h1=2.0,
+        )
+        stock = Pool(
+            address="pool_j_stk", network="solana", name="MCDx / SOL", symbol="MCDx",
+            token_mint="MintJSTK", created_ts=now - 48 * 3600, price_usd=250.0,
+            liquidity_usd=300000.0, fdv_usd=5_000_000.0, vol_h1=40000.0,
+            buys_h1=100, sells_h1=60, buyers_h1=70, sellers_h1=40, chg_h1=1.0,
+        )
+
+        tj = PaperTrader(cfg, self.db, book="J")
+        run_cycle(
+            _FakeGecko([valid, micro, large, stock]),
+            _FakeAuditor(ok=True), self.db, cfg, now=now, alert=False,
+            dex_fetch=lambda *a, **kw: {}, trader_j=tj,
+        )
+        self.assertEqual([p["token_mint"] for p in self.db.open_positions("J")], ["MintJOK"])
+
+        bad_audit = Pool(
+            address="pool_j_bad", network="solana", name="BAD / SOL", symbol="BADJ",
+            token_mint="MintJBAD", created_ts=now - 48 * 3600, price_usd=0.05,
+            liquidity_usd=200000.0, fdv_usd=4_000_000.0, vol_h1=40000.0,
+            buys_h1=100, sells_h1=60, buyers_h1=70, sellers_h1=40, chg_h1=2.0,
+        )
+        run_cycle(
+            _FakeGecko([bad_audit]),
+            _FakeAuditor(ok=False, kills=["mint_active"]), self.db, cfg, now=now + 60, alert=False,
+            dex_fetch=lambda *a, **kw: {}, trader_j=tj,
+        )
+        self.assertEqual([p["token_mint"] for p in self.db.open_positions("J")], ["MintJOK"])
+
 
 if __name__ == "__main__":
     unittest.main()

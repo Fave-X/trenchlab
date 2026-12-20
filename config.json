@@ -241,6 +241,18 @@
       "cooldown_after_loss_min": 0,
       "max_entry_impact_pct": 3,
       "daily_loss_limit_pct": 10
+    },
+    "J": {
+      "stop_pct": -20,
+      "take_profit_pct": 45,
+      "trail_activate_pct": null,
+      "max_hold_hours": 36,
+      "fixed_position_pct": 5,
+      "max_open_positions": 5,
+      "max_exposure_pct": 30,
+      "cooldown_after_loss_min": 0,
+      "max_entry_impact_pct": 3,
+      "daily_loss_limit_pct": 10
     }
   },
   "coresight": {
@@ -297,6 +309,22 @@
     "min_chg_h1_pct": -5,
     "max_chg_h1_pct": 30,
     "ignore_symbols": ["WBTC", "BTC", "ETH", "WETH", "CBBTC", "CBLTC", "HSOL", "MSOL", "JITOSOL", "BSOL", "WSOL", "SOL", "USDC", "USDT", "SPCXX"]
+  },
+  "midcap_sweetspot": {
+    "enabled": true,
+    "min_age_hours": 24,
+    "min_fdv_usd": 1000000,
+    "max_fdv_usd": 20000000,
+    "min_liquidity_usd": 100000,
+    "min_vol_h1_usd": 20000,
+    "min_buyers_h1": 50,
+    "min_sells_h1": 20,
+    "min_sellers_h1": 15,
+    "max_buy_sell_ratio": 6.0,
+    "max_buys_per_buyer": 4.0,
+    "min_chg_h1_pct": -10,
+    "max_chg_h1_pct": 15,
+    "ignore_symbols": ["WBTC", "BTC", "PBTC", "ETH", "WETH", "CBBTC", "CBLTC", "HSOL", "MSOL", "JITOSOL", "BSOL", "WSOL", "SOL", "USDC", "USDT", "TRX", "WXRP", "SPCX", "SPCXX", "MCDX", "GMEX", "NVDA", "TSLAX", "AAPLX"]
   },
   "bot": {
     "enabled": true,

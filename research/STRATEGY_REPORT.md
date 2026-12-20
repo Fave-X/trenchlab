@@ -92,3 +92,18 @@ Raw `PumpSwap` mature-surge rules initially scored `+15.4%` / `+130.0%`, **but s
 | **I** | `Organic buyer breadth` (`age >= 12h`, `liq >= $80k`, `buyers >= 100`, `buyers > 1.15x sellers`, `-5% <= chg_h1 <= +30%`, real 2-way, audit + cabal pass) | Fixed **TP +40%**, Stop **−20%**, Max **24h** | `R2`: `n=25, win=48%, avg=+4.6%` (`R1`: `n=20, avg=+2.4%`) | `R2`: `n=29, win=41%, avg=+1.0%` (`R1`: `n=23, avg=+3.9%`) |
 
 *Honest note:* Both books show modest positive expectancy (`+1%` to `+4.6%`/trade), still far below `n=100` forward trades. They are deployed **paper-only** alongside untouched Books A–G, with real money hard-locked off.
+
+
+## 5. Book J — Midcap Memecoin Sweet-Spot (`F12_MIDCAP_FDV_1M_20M_CALM`)
+
+A second cross-dataset sweep tested **FDV/liquidity ratios, multi-timeframe pullbacks, volume acceleration, and midcap caps** under the exact same anti-honeypot real 2-way gate and `ModelQuoter` cost model. **One strategy stood out clearly — positive across all 4 tested fixed-TP exits in both datasets:**
+
+| Exit Rule | HIST (`backup-Thu.db`, `n=18`) | LIVE (`live_dec20.db`, `n=19`) |
+|---|---|---|
+| **TP +45% / Stop −20% / 36h** *(deployed as Book J)* | `win=44%`, **`avg=+4.0%`**, `med=-0.1%` | **`win=63%`, `avg=+5.4%`, `med=+2.0%`** |
+| TP +35% / Stop −15% / 36h | `win=39%`, `avg=+2.3%`, `med=-1.1%` | `win=63%`, `avg=+4.4%`, `med=+2.0%` |
+| TP +25% / Stop −15% / 24h | `win=44%`, `avg=+2.9%`, `med=-0.6%` | `win=47%`, `avg=+4.3%`, `med=-2.0%` |
+| TP +20% / Stop −12% / 18h | `win=44%`, `avg=+3.0%`, `med=-0.7%` | `win=47%`, `avg=+2.1%`, `med=-2.2%` |
+
+- **Zero rugs** across all 37 audited trades (`n=18` HIST + `n=19` LIVE). Tokenized stocks / wrapped majors (`MCDx`, `GMEx`, `NVDA`, `SPCX`, `PBTC`, `TRX`, `wXRP`) are excluded via `midcap_sweetspot.ignore_symbols`.
+- **Deployed paper-only as Book J** alongside untouched Books A–I; real money remains hard-locked off until forward paper trading reaches `n >= 100` with positive expectancy.

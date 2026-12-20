@@ -57,7 +57,7 @@ def _passes_real_2way(p, blk, now):
 
 def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=None, dex_fetch=None,
               trader=None, trader_b=None, trader_c=None, trader_d=None, trader_e=None,
-              trader_f=None, trader_g=None, trader_h=None, trader_i=None):
+              trader_f=None, trader_g=None, trader_h=None, trader_i=None, trader_j=None):
     now = now if now is not None else time.time()
     if dex_fetch is None:
         from .http import get_json as dex_fetch
@@ -157,6 +157,20 @@ def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=No
                     db.extend_tracking(p.address, now + track_s)
                     db.add_sample(p.address, now, p.price_usd, p.liquidity_usd)
                     trader_i.on_signal(p, sc or 0, now)
+        if trader_j is not None and cfg.get("midcap_sweetspot", {}).get("enabled"):
+            jcfg = cfg["midcap_sweetspot"]
+            fdv = p.fdv_usd or 0
+            if (_passes_real_2way(p, jcfg, now)
+                    and (p.vol_h1 or 0) >= jcfg.get("min_vol_h1_usd", 20000)
+                    and jcfg.get("min_fdv_usd", 1_000_000) <= fdv <= jcfg.get("max_fdv_usd", 20_000_000)):
+                if audit is None and cfg["audit"].get("enabled", True) and auditor is not None:
+                    audit = auditor.audit(p.token_mint)
+                    db.set_audit(p.address, *audit)
+                audit_ok = True if (not cfg["audit"].get("enabled", True) or auditor is None) else bool(audit and audit[0])
+                if audit_ok:
+                    db.extend_tracking(p.address, now + max(track_s, 36 * 3600))
+                    db.add_sample(p.address, now, p.price_usd, p.liquidity_usd)
+                    trader_j.on_signal(p, sc or 0, now)
         # log an observation when the pool is new, when its decision changes, or while it passes scout
         prev = db.last_obs_state(p.address)
         if prev is None or passed or prev != (int(passed), int(final)):
@@ -264,4 +278,6 @@ def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=No
         trader_h.manage(now)
     if trader_i is not None:
         trader_i.manage(now)
+    if trader_j is not None:
+        trader_j.manage(now)
     return [r for r in results if r[0] == "pool"], len(to_track)

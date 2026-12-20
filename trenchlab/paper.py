@@ -265,6 +265,7 @@ BOOK_LABELS = {
     "G": "G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)",
     "H": "H: Mature survivor rotation (age >= 24h, liq >= $100k, fixed TP +35%)",
     "I": "I: Organic buyer breadth (age >= 12h, buyers >= 100, fixed TP +40%)",
+    "J": "J: Midcap sweet-spot ($1M-$20M FDV, age >= 24h, fixed TP +45%)",
 }
 
 

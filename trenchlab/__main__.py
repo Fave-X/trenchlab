@@ -195,13 +195,16 @@ def main(argv=None):
                 if cfg.get("paper", {}).get("enabled") and cfg.get("mature_rotation", {}).get("enabled") else None)
     trader_i = (PaperTrader(cfg, db, notify=telegram, book="I")
                 if cfg.get("paper", {}).get("enabled") and cfg.get("organic_breadth", {}).get("enabled") else None)
+    trader_j = (PaperTrader(cfg, db, notify=telegram, book="J")
+                if cfg.get("paper", {}).get("enabled") and cfg.get("midcap_sweetspot", {}).get("enabled") else None)
     if trader is not None:
         print(f"[paper] pricing mode: {trader.q.mode}"
               + ("" if trader.q.mode == "jupiter" else " (add JUPITER_API_KEY for real Jupiter quotes)"))
     if args.cmd == "scan":
         rows, tracked = run_cycle(gecko, auditor, db, cfg, cabal=cabal, trader=trader,
                                   trader_b=trader_b, trader_c=trader_c, trader_d=trader_d, trader_e=trader_e,
-                                  trader_f=trader_f, trader_g=trader_g, trader_h=trader_h, trader_i=trader_i)
+                                  trader_f=trader_f, trader_g=trader_g, trader_h=trader_h, trader_i=trader_i,
+                                  trader_j=trader_j)
         print_table(rows, args.all)
         print(f"  tracking {tracked} pools for outcomes")
         if cabal.enabled:
@@ -218,7 +221,8 @@ def main(argv=None):
         try:
             rows, tracked = run_cycle(gecko, auditor, db, cfg, cabal=cabal, trader=trader,
                                       trader_b=trader_b, trader_c=trader_c, trader_d=trader_d, trader_e=trader_e,
-                                      trader_f=trader_f, trader_g=trader_g, trader_h=trader_h, trader_i=trader_i)
+                                      trader_f=trader_f, trader_g=trader_g, trader_h=trader_h, trader_i=trader_i,
+                                      trader_j=trader_j)
             print_table(rows)
             print(f"  tracking {tracked} pools for outcomes")
             cycles += 1
