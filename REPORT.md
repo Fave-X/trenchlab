@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-20 09:12 UTC
+Updated: 2026-12-20 09:22 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           32479
+pools seen           32532
 passed SCOUT         66
   killed by SCORE    7
   killed by AUDIT    34
 FINAL PASS           25
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    31860
-  few_unique_buyers            30756
-  liquidity_low                30115
-  volume_below_liquidity       23727
-  sells_dominate                9729
-  wash_churn                    9042
-  overheated                    3520
+  too_young                    31913
+  few_unique_buyers            30800
+  liquidity_low                30164
+  volume_below_liquidity       23761
+  sells_dominate                9745
+  wash_churn                    9060
+  overheated                    3530
   missing                       1143
   too_old                        415
   coresight_call                  44
 
-OUTCOMES (median price change from first sighting / first pass; 2021 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2027 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   25    -4.9%   -14.6%   -59.4%   -75.8%    56%
 SCOUT PASS, killed later     41   +13.0%   +29.2%    -9.4%   -20.6%    56%
-KILLED (tracked)           3624    +2.0%    -0.8%   -56.6%    +0.3%    24%
+KILLED (tracked)           3635    +1.9%    -0.8%   -56.6%    +0.3%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -160,7 +160,7 @@ closed 29 | win 6/29 (21%) | avg net -14.7% | realized $-97.41 | expectancy $-3.
 exits: stop 21, trail 8
   (n=29 < 100: noise, not evidence)
 open:
-  NIKUMARU     cost $20.13  now $19.32 (-4.0%)  held 6.4h
+  NIKUMARU     cost $20.13  now $19.32 (-4.0%)  held 6.5h
 last trades:
   RATTLESNAKE  $21.00 -> $17.49 (-16.7%)  stop  0.2h
   Q48          $20.74 -> $12.37 (-40.4%)  stop  0.2h
