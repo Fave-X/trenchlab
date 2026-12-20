@@ -1,39 +1,39 @@
 # TrenchLab report
 
-Updated: 2026-12-20 08:42 UTC
+Updated: 2026-12-20 08:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           32329
+pools seen           32373
 passed SCOUT         65
   killed by SCORE    7
   killed by AUDIT    33
 FINAL PASS           25
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    31710
-  few_unique_buyers            30623
-  liquidity_low                29972
-  volume_below_liquidity       23626
-  sells_dominate                9692
-  wash_churn                    8978
-  overheated                    3504
+  too_young                    31754
+  few_unique_buyers            30662
+  liquidity_low                30013
+  volume_below_liquidity       23656
+  sells_dominate                9704
+  wash_churn                    9000
+  overheated                    3509
   missing                       1142
   too_old                        415
   coresight_call                  44
 
-OUTCOMES (median price change from first sighting / first pass; 2008 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2011 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
-FINAL PASS                   25    -4.9%   -13.3%   -59.4%   -75.9%    56%
+FINAL PASS                   25    -4.9%   -14.6%   -59.4%   -75.9%    56%
 SCOUT PASS, killed later     40   +13.7%   +29.7%    -9.4%   -20.6%    57%
-KILLED (tracked)           3604    +1.9%    -0.8%   -56.5%    +0.5%    24%
+KILLED (tracked)           3610    +2.0%    -0.8%   -56.6%    +0.5%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
-too_young                     105    -26.6%       -      10%
+too_young                     107    -26.6%       -       9%
 coresight_call                 43     -3.0%   +478.4%     7%
 wash_churn                     14    -51.0%       -      14%
 too_old                        11     -1.8%    +23.8%     0%
@@ -53,19 +53,19 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      302     +7.7%    -27.7%    -33.3%    33%
-<15%      154    +22.9%     +1.0%     -0.1%    14%
+none      302     +7.6%    -27.7%    -33.3%    33%
+<15%      157    +22.9%     +1.0%     -0.1%    14%
 15-30%      1    -31.3%    +76.0%    -44.7%     0%
 30%+        6    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      269     +3.7%     -7.8%    -20.3%    33%
-<20%      170    +24.1%     -8.4%    -75.9%    19%
+none      269     +3.5%     -7.8%    -20.3%    33%
+<20%      173    +24.1%     -8.4%    -75.9%    19%
 20%+       24    +21.0%    +16.3%       -       0%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      459    +12.8%     -8.1%    -23.0%    27%
+<20%      462    +12.7%     -8.1%    -23.0%    27%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
-tokens analysed: 412 | helius credits today: 3536/25000
+tokens analysed: 415 | helius credits today: 3714/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -160,7 +160,7 @@ closed 29 | win 6/29 (21%) | avg net -14.7% | realized $-97.41 | expectancy $-3.
 exits: stop 21, trail 8
   (n=29 < 100: noise, not evidence)
 open:
-  NIKUMARU     cost $20.13  now $19.32 (-4.0%)  held 5.9h
+  NIKUMARU     cost $20.13  now $19.32 (-4.0%)  held 6.0h
 last trades:
   RATTLESNAKE  $21.00 -> $17.49 (-16.7%)  stop  0.2h
   Q48          $20.74 -> $12.37 (-40.4%)  stop  0.2h
