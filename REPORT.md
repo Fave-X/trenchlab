@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-20 20:42 UTC
+Updated: 2026-12-20 20:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           36049
+pools seen           36105
 passed SCOUT         72
   killed by SCORE    7
   killed by AUDIT    37
 FINAL PASS           28
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    35376
-  few_unique_buyers            34129
-  liquidity_low                33438
-  volume_below_liquidity       26369
-  sells_dominate               10750
-  wash_churn                   10054
-  overheated                    3893
+  too_young                    35432
+  few_unique_buyers            34184
+  liquidity_low                33493
+  volume_below_liquidity       26412
+  sells_dominate               10777
+  wash_churn                   10063
+  overheated                    3897
   missing                       1252
   too_old                        441
   coresight_call                  50
 
-OUTCOMES (median price change from first sighting / first pass; 2316 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2321 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   28    -1.9%   -13.3%   -59.4%   -75.8%    50%
 SCOUT PASS, killed later     44   +13.7%   +28.8%   -18.8%   -20.6%    61%
-KILLED (tracked)           4040    +3.0%    -0.5%   -55.1%    +0.0%    24%
+KILLED (tracked)           4044    +3.0%    -0.5%   -55.2%    +0.0%    24%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                     125     +1.1%       -      10%
-coresight_call                 49     -2.9%   +478.4%     6%
+coresight_call                 49     -3.0%   +478.4%     6%
 wash_churn                     16    -51.0%       -      12%
 too_old                        11     -1.8%    +23.8%     0%
 overheated                     11    -72.4%       -      18%
@@ -54,34 +54,34 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      342    +10.0%    -32.1%    -24.9%    33%
-<15%      187    +22.7%     +1.5%     +1.7%    13%
+<15%      188    +22.7%     +1.5%     +1.7%    13%
 15-30%      1    -31.3%    +76.0%    -44.7%     0%
 30%+        7    +12.8%     +1.1%       -       0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      306     +5.2%     -9.7%     -7.4%    34%
+none      307     +5.2%     -9.7%     -7.4%    34%
 <20%      204    +23.1%     -0.1%    -75.9%    17%
 20%+       27    +20.2%     +1.1%       -       4%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      533    +15.7%     -7.4%    -17.2%    26%
+<20%      534    +15.7%     -7.4%    -17.2%    26%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
-tokens analysed: 476 | helius credits today: 8594/25000
+tokens analysed: 476 | helius credits today: 8689/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
    -6%     12%   28    21%    -11.7%   -12.8%   -99.2%
    -6%     20%   28    21%    -11.7%   -12.8%   -99.2%
    -6%     30%   28    14%    -13.4%   -14.6%   -99.2%
-  -10%     12%   28    25%    -11.3%   -17.0%   -99.2%
-  -10%     20%   28    25%    -12.3%   -19.5%   -99.2%
-  -10%     30%   28    18%    -14.3%   -20.1%   -99.2%
-  -15%     12%   28    25%    -12.4%   -20.4%   -99.2%
-  -15%     20%   28    25%    -13.4%   -20.8%   -99.2%
-  -15%     30%   28    18%    -16.6%   -22.1%   -99.2%
-  -25%     12%   28    29%    -18.2%   -29.0%   -99.3%
-  -25%     20%   28    29%    -22.7%   -29.7%   -99.8%
-  -25%     30%   28    21%    -28.9%   -32.6%   -99.8%
-  best so far: stop -10%, trail from +12% -> avg -11.3% per trade over n=28
+  -10%     12%   28    25%    -11.5%   -17.0%   -99.2%
+  -10%     20%   28    25%    -12.5%   -19.5%   -99.2%
+  -10%     30%   28    18%    -14.5%   -20.1%   -99.2%
+  -15%     12%   28    25%    -12.6%   -20.4%   -99.2%
+  -15%     20%   28    25%    -13.6%   -20.8%   -99.2%
+  -15%     30%   28    18%    -16.7%   -22.1%   -99.2%
+  -25%     12%   28    29%    -18.3%   -29.0%   -99.3%
+  -25%     20%   28    29%    -22.8%   -29.7%   -99.8%
+  -25%     30%   28    21%    -29.0%   -32.6%   -99.8%
+  best so far: stop -10%, trail from +12% -> avg -11.5% per trade over n=28
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
 ================================================================
@@ -90,14 +90,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G             H             I             J
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50   12-20 09:30   12-20 09:30   12-20 09:40
-equity                       $445.87       $442.00       $500.00       $379.33       $457.15       $452.50       $500.00       $491.10       $499.47       $487.28
-return                        -10.8%        -11.6%         +0.0%        -24.1%         -8.6%         -9.5%         +0.0%         -1.8%         -0.1%         -2.5%
-closed trades                     17            15             0            32             5            25             0             2             1             1
+equity                       $445.87       $442.00       $500.00       $379.33       $457.15       $452.13       $500.00       $489.82       $499.71       $485.39
+return                        -10.8%        -11.6%         +0.0%        -24.1%         -8.6%         -9.6%         +0.0%         -2.0%         -0.1%         -2.9%
+closed trades                     17            15             0            32             5            25             0             2             1             2
 win rate                         12%           27%             -           19%            0%           24%             -            0%            0%            0%
-avg net / trade               -12.4%        -16.1%             -        -17.0%        -35.2%        -15.6%             -        -15.0%        -23.1%        -26.8%
-expectancy $/trade            $-3.18        $-3.87             -        $-3.77        $-8.57        $-1.97             -        $-3.75        $-5.75        $-6.70
-max drawdown                  -22.5%        -16.6%          0.0%        -26.8%         -9.8%        -12.4%          0.0%         -2.1%         -1.3%         -2.6%
-open now                           0             0             0             0             0             2             0             5             5             5
+avg net / trade               -12.4%        -16.1%             -        -17.0%        -35.2%        -15.6%             -        -15.0%        -23.1%        -23.5%
+expectancy $/trade            $-3.18        $-3.87             -        $-3.77        $-8.57        $-1.97             -        $-3.75        $-5.75        $-5.87
+max drawdown                  -22.5%        -16.6%          0.0%        -26.8%         -9.8%        -12.4%          0.0%         -2.4%         -1.3%         -2.9%
+open now                           0             0             0             0             0             2             0             5             5             4
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -118,7 +118,7 @@ last trades:
   INSTAR       $23.78 -> $21.27 (-10.6%)  stop  0.8h
   Claudn't     $23.44 -> $23.12 (-1.4%)  trail  0.7h
   DOGEMAS      $23.42 -> $0.84 (-96.4%)  stop  0.5h
-signals skipped by the sizer/risk rules: already_traded_token 68, daily_loss_limit 49, cooldown_after_loss 4, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 68, daily_loss_limit 50, cooldown_after_loss 4, max_open_positions 2
 
 ================================================================
 PAPER BOOK B: pullback (safety-first, buy the dip)
@@ -191,14 +191,14 @@ signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 64, cs_e:bundler
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
   pricing: model | start $500.00 on 2026-12-18 14:50 UTC
 ================================================================
-equity $452.50 (-9.5%) | cash $428.25 | open 2 | max drawdown -12.4%
+equity $452.13 (-9.6%) | cash $428.25 | open 2 | max drawdown -12.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 25 | win 6/25 (24%) | avg net -15.6% | realized $-49.13 | expectancy $-1.97/trade
 exits: stop 19, trail 6
   (n=25 < 100: noise, not evidence)
 open:
-  P27          cost $11.34  now $12.40 (+9.4%)  held 6.9h
-  SAKURA       cost $11.28  now $11.85 (+5.0%)  held 3.4h
+  P27          cost $11.34  now $12.33 (+8.8%)  held 7.0h
+  SAKURA       cost $11.28  now $11.54 (+2.3%)  held 3.5h
 last trades:
   INSTAR       $12.06 -> $14.40 (+19.4%)  trail  1.3h
   BOOBILLIONS  $12.10 -> $8.70 (-28.1%)  stop  0.3h
@@ -208,7 +208,7 @@ last trades:
   SANTABALLS   $12.11 -> $9.03 (-25.4%)  stop  4.0h
   DOGEMAS      $11.64 -> $0.39 (-96.6%)  stop  0.5h
   CA           $11.36 -> $7.92 (-30.3%)  stop  0.8h
-signals skipped by the sizer/risk rules: already_traded_token 182, cooldown_after_loss 5
+signals skipped by the sizer/risk rules: already_traded_token 183, cooldown_after_loss 5
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
@@ -222,59 +222,59 @@ signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 21, cs_g:liquidity
 PAPER BOOK H: Mature survivor rotation (age >= 24h, liq >= $100k, fixed TP +35%)
   pricing: model | start $500.00 on 2026-12-20 09:30 UTC
 ================================================================
-equity $491.10 (-1.8%) | cash $368.21 | open 5 | max drawdown -2.1%
+equity $489.82 (-2.0%) | cash $368.21 | open 5 | max drawdown -2.4%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 2 | win 0/2 (0%) | avg net -15.0% | realized $-7.49 | expectancy $-3.75/trade
 exits: stop 2
   (n=2 < 100: noise, not evidence)
 open:
-  AgenC        cost $25.00  now $23.92 (-4.3%)  held 11.2h
-  TWO          cost $24.78  now $27.08 (+9.3%)  held 9.9h
-  CLAUDIA      cost $24.84  now $22.55 (-9.2%)  held 9.7h
-  STONK        cost $24.93  now $24.90 (-0.1%)  held 7.2h
-  LAURA        cost $24.75  now $24.44 (-1.3%)  held 1.1h
+  AgenC        cost $25.00  now $23.98 (-4.1%)  held 11.4h
+  TWO          cost $24.78  now $27.01 (+9.0%)  held 10.0h
+  CLAUDIA      cost $24.84  now $22.80 (-8.2%)  held 9.9h
+  STONK        cost $24.93  now $24.91 (-0.1%)  held 7.4h
+  LAURA        cost $24.75  now $22.92 (-7.4%)  held 1.2h
 last trades:
   LAMPORT      $25.00 -> $21.24 (-15.0%)  stop  1.5h
   JOB          $24.83 -> $21.10 (-15.0%)  stop  9.2h
-signals skipped by the sizer/risk rules: already_traded_token 118, max_open_positions 2
+signals skipped by the sizer/risk rules: already_traded_token 121, max_open_positions 2
 
 ================================================================
 PAPER BOOK I: Organic buyer breadth (age >= 12h, buyers >= 100, fixed TP +40%)
   pricing: model | start $500.00 on 2026-12-20 09:30 UTC
 ================================================================
-equity $499.47 (-0.1%) | cash $369.65 | open 5 | max drawdown -1.3%
+equity $499.71 (-0.1%) | cash $369.65 | open 5 | max drawdown -1.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 1 | win 0/1 (0%) | avg net -23.1% | realized $-5.75 | expectancy $-5.75/trade
 exits: stop 1
   (n=1 < 100: noise, not evidence)
 open:
-  AgenC        cost $25.00  now $23.92 (-4.3%)  held 11.2h
-  USFF         cost $25.00  now $29.48 (+17.9%)  held 11.2h
-  TWO          cost $24.88  now $27.19 (+9.3%)  held 9.9h
-  GTFS         cost $24.88  now $26.26 (+5.6%)  held 9.9h
-  CLAUDIA      cost $24.84  now $22.98 (-7.5%)  held 7.9h
+  AgenC        cost $25.00  now $23.98 (-4.1%)  held 11.4h
+  USFF         cost $25.00  now $29.49 (+18.0%)  held 11.4h
+  TWO          cost $24.88  now $27.12 (+9.0%)  held 10.0h
+  GTFS         cost $24.88  now $26.24 (+5.5%)  held 10.0h
+  CLAUDIA      cost $24.84  now $23.24 (-6.5%)  held 8.0h
 last trades:
   LAMPORT      $24.96 -> $19.21 (-23.1%)  stop  2.8h
-signals skipped by the sizer/risk rules: already_traded_token 90, max_open_positions 30
+signals skipped by the sizer/risk rules: already_traded_token 92, max_open_positions 30
 
 ================================================================
 PAPER BOOK J: Midcap sweet-spot ($1M-$20M FDV, age >= 24h, fixed TP +45%)
   pricing: model | start $500.00 on 2026-12-20 09:40 UTC
 ================================================================
-equity $487.28 (-2.5%) | cash $368.95 | open 5 | max drawdown -2.6%
+equity $485.39 (-2.9%) | cash $388.91 | open 4 | max drawdown -2.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 1 | win 0/1 (0%) | avg net -26.8% | realized $-6.70 | expectancy $-6.70/trade
-exits: stop 1
-  (n=1 < 100: noise, not evidence)
+closed 2 | win 0/2 (0%) | avg net -23.5% | realized $-11.74 | expectancy $-5.87/trade
+exits: stop 2
+  (n=2 < 100: noise, not evidence)
 open:
-  AgenC        cost $25.00  now $23.71 (-5.2%)  held 11.0h
-  JOB          cost $25.00  now $20.57 (-17.7%)  held 11.0h
-  TWO          cost $24.80  now $27.10 (+9.3%)  held 9.9h
-  CLAUDIA      cost $24.87  now $22.58 (-9.2%)  held 9.7h
-  LAURA        cost $24.68  now $24.37 (-1.3%)  held 1.1h
+  AgenC        cost $25.00  now $23.77 (-4.9%)  held 11.2h
+  TWO          cost $24.80  now $27.04 (+9.0%)  held 10.0h
+  CLAUDIA      cost $24.87  now $22.83 (-8.2%)  held 9.9h
+  LAURA        cost $24.68  now $22.85 (-7.4%)  held 1.2h
 last trades:
   LAMPORT      $25.00 -> $18.30 (-26.8%)  stop  3.0h
-signals skipped by the sizer/risk rules: already_traded_token 135, max_open_positions 3
+  JOB          $25.00 -> $19.96 (-20.2%)  stop  11.2h
+signals skipped by the sizer/risk rules: already_traded_token 139, max_open_positions 3
 
 CORESIGHT ARCHIVE (831 calls archived, 829 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
