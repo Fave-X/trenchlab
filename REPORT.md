@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-21 15:42 UTC
+Updated: 2026-12-21 15:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           41775
+pools seen           41832
 passed SCOUT         85
   killed by SCORE    9
   killed by AUDIT    41
 FINAL PASS           35
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    41030
-  few_unique_buyers            39584
-  liquidity_low                38809
-  volume_below_liquidity       30752
-  sells_dominate               12446
-  wash_churn                   11592
-  overheated                    4507
-  missing                       1380
+  too_young                    41087
+  few_unique_buyers            39639
+  liquidity_low                38861
+  volume_below_liquidity       30795
+  sells_dominate               12464
+  wash_churn                   11601
+  overheated                    4514
+  missing                       1383
   too_old                        481
   coresight_call                  54
 
-OUTCOMES (median price change from first sighting / first pass; 2705 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 2707 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   35    +1.8%    -9.4%   -44.0%   -75.9%    49%
 SCOUT PASS, killed later     50   +12.2%   +27.5%   -21.6%   -20.6%    58%
-KILLED (tracked)           4701    +3.3%    -0.7%   -57.9%    -0.0%    25%
+KILLED (tracked)           4706    +3.2%    -0.7%   -57.9%    -0.0%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                     153     -2.7%       -      10%
-coresight_call                 53     -3.3%   +478.4%     6%
+coresight_call                 53     -3.3%   +478.4%     8%
 wash_churn                     19    -90.6%       -      21%
 overheated                     15    -67.5%       -      20%
 too_old                        11     -1.8%    +44.8%     0%
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G             H             I             J
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50   12-20 09:30   12-20 09:30   12-20 09:40
-equity                       $493.83       $438.80       $500.00       $381.77       $446.18       $458.86       $494.22       $491.23       $468.65       $482.24
-return                         -1.2%        -12.2%         +0.0%        -23.6%        -10.8%         -8.2%         -1.2%         -1.8%         -6.3%         -3.6%
+equity                       $493.83       $438.07       $500.00       $381.77       $446.18       $458.86       $494.22       $491.58       $468.41       $482.96
+return                         -1.2%        -12.4%         +0.0%        -23.6%        -10.8%         -8.2%         -1.2%         -1.7%         -6.3%         -3.4%
 closed trades                     24            18             0            38             7            36             1             5             7             3
 win rate                         25%           28%             -           18%            0%           25%            0%           20%           29%            0%
 avg net / trade                -0.0%        -14.3%             -        -13.8%        -32.1%         -8.3%        -57.8%         -4.7%        -19.9%        -23.1%
@@ -124,13 +124,13 @@ signals skipped by the sizer/risk rules: already_traded_token 113, daily_loss_li
 PAPER BOOK B: pullback (safety-first, buy the dip)
   pricing: model | start $500.00 on 2026-12-16 00:10 UTC
 ================================================================
-equity $438.80 (-12.2%) | cash $416.55 | open 1 | max drawdown -17.0%
+equity $438.07 (-12.4%) | cash $416.55 | open 1 | max drawdown -17.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 18 | win 5/18 (28%) | avg net -14.3% | realized $-61.53 | expectancy $-3.42/trade
 exits: stop 13, trail 5
   (n=18 < 100: noise, not evidence)
 open:
-  BANTHROPIC   cost $21.92  now $22.25 (+1.5%)  held 0.2h
+  BANTHROPIC   cost $21.92  now $21.52 (-1.8%)  held 0.4h
 last trades:
   Santa        $23.13 -> $18.98 (-18.0%)  stop  0.3h
   CLAV         $22.92 -> $8.98 (-60.8%)  stop  0.2h
@@ -209,7 +209,7 @@ last trades:
   SPEPE        $10.42 -> $21.30 (+104.4%)  trail  1.0h
   BANTHROPIC   $10.66 -> $41.00 (+284.6%)  trail  2.5h
   MYSANTA      $11.42 -> $13.41 (+17.4%)  trail  0.8h
-signals skipped by the sizer/risk rules: already_traded_token 329, cooldown_after_loss 13
+signals skipped by the sizer/risk rules: already_traded_token 330, cooldown_after_loss 13
 
 ================================================================
 PAPER BOOK G: CoreSight Tier 1/5 clean (wide -25% stop, +50% trail)
@@ -228,38 +228,38 @@ signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 25, cs_g:liquidity
 PAPER BOOK H: Mature survivor rotation (age >= 24h, liq >= $100k, fixed TP +35%)
   pricing: model | start $500.00 on 2026-12-20 09:30 UTC
 ================================================================
-equity $491.23 (-1.8%) | cash $370.56 | open 5 | max drawdown -3.0%
+equity $491.58 (-1.7%) | cash $370.56 | open 5 | max drawdown -3.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 5 | win 1/5 (20%) | avg net -4.7% | realized $-5.89 | expectancy $-1.18/trade
 exits: stop 4, tp 1
   (n=5 < 100: noise, not evidence)
 open:
-  CLAUDIA      cost $24.84  now $22.70 (-8.6%)  held 28.7h
-  STONK        cost $24.93  now $22.66 (-9.1%)  held 26.2h
-  neet         cost $24.74  now $22.93 (-7.3%)  held 12.2h
-  Rings        cost $24.54  now $28.15 (+14.7%)  held 8.0h
-  mihao        cost $24.50  now $24.22 (-1.1%)  held 3.4h
+  CLAUDIA      cost $24.84  now $22.81 (-8.2%)  held 28.9h
+  STONK        cost $24.93  now $22.55 (-9.6%)  held 26.4h
+  neet         cost $24.74  now $23.01 (-7.0%)  held 12.4h
+  Rings        cost $24.54  now $28.46 (+16.0%)  held 8.2h
+  mihao        cost $24.50  now $24.18 (-1.3%)  held 3.5h
 last trades:
   LAMPORT      $25.00 -> $21.24 (-15.0%)  stop  1.5h
   JOB          $24.83 -> $21.10 (-15.0%)  stop  9.2h
   LAURA        $24.75 -> $20.93 (-15.4%)  stop  3.3h
   TWO          $24.78 -> $34.08 (+37.5%)  tp  12.3h
   AgenC        $25.00 -> $21.13 (-15.5%)  stop  24.3h
-signals skipped by the sizer/risk rules: already_traded_token 251, max_open_positions 9
+signals skipped by the sizer/risk rules: already_traded_token 253, max_open_positions 9
 
 ================================================================
 PAPER BOOK I: Organic buyer breadth (age >= 12h, buyers >= 100, fixed TP +40%)
   pricing: model | start $500.00 on 2026-12-20 09:30 UTC
 ================================================================
-equity $468.65 (-6.3%) | cash $395.56 | open 3 | max drawdown -8.7%
+equity $468.41 (-6.3%) | cash $395.56 | open 3 | max drawdown -8.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 7 | win 2/7 (29%) | avg net -19.9% | realized $-34.40 | expectancy $-4.91/trade
 exits: time 4, stop 3
   (n=7 < 100: noise, not evidence)
 open:
-  testicle     cost $23.42  now $25.08 (+7.1%)  held 1.5h
-  Rings        cost $23.26  now $24.97 (+7.4%)  held 1.0h
-  STONK        cost $23.36  now $23.03 (-1.4%)  held 0.7h
+  testicle     cost $23.42  now $24.68 (+5.4%)  held 1.7h
+  Rings        cost $23.26  now $25.24 (+8.5%)  held 1.2h
+  STONK        cost $23.36  now $22.92 (-1.9%)  held 0.9h
 last trades:
   LAMPORT      $24.96 -> $19.21 (-23.1%)  stop  2.8h
   USFF         $25.00 -> $1.96 (-92.1%)  stop  19.3h
@@ -268,28 +268,28 @@ last trades:
   GTFS         $24.88 -> $28.24 (+13.5%)  time  24.0h
   CLAUDIA      $24.84 -> $22.58 (-9.1%)  time  24.2h
   BANTHROPIC   $23.66 -> $16.48 (-30.4%)  stop  2.2h
-signals skipped by the sizer/risk rules: already_traded_token 199, max_open_positions 38
+signals skipped by the sizer/risk rules: already_traded_token 200, max_open_positions 38
 
 ================================================================
 PAPER BOOK J: Midcap sweet-spot ($1M-$20M FDV, age >= 24h, fixed TP +45%)
   pricing: model | start $500.00 on 2026-12-20 09:40 UTC
 ================================================================
-equity $482.24 (-3.6%) | cash $359.86 | open 5 | max drawdown -4.5%
+equity $482.96 (-3.4%) | cash $359.86 | open 5 | max drawdown -4.5%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 3 | win 0/3 (0%) | avg net -23.1% | realized $-17.22 | expectancy $-5.74/trade
 exits: stop 3
   (n=3 < 100: noise, not evidence)
 open:
-  AgenC        cost $25.00  now $20.16 (-19.3%)  held 30.0h
-  TWO          cost $24.80  now $30.96 (+24.8%)  held 28.9h
-  CLAUDIA      cost $24.87  now $22.73 (-8.6%)  held 28.7h
-  CATE         cost $24.27  now $21.55 (-11.2%)  held 18.7h
-  Rings        cost $23.98  now $26.99 (+12.5%)  held 1.4h
+  AgenC        cost $25.00  now $20.52 (-17.9%)  held 30.2h
+  TWO          cost $24.80  now $30.79 (+24.2%)  held 29.0h
+  CLAUDIA      cost $24.87  now $22.84 (-8.2%)  held 28.9h
+  CATE         cost $24.27  now $21.67 (-10.7%)  held 18.9h
+  Rings        cost $23.98  now $27.27 (+13.7%)  held 1.5h
 last trades:
   LAMPORT      $25.00 -> $18.30 (-26.8%)  stop  3.0h
   JOB          $25.00 -> $19.96 (-20.2%)  stop  11.2h
   LAURA        $24.68 -> $19.20 (-22.2%)  stop  17.0h
-signals skipped by the sizer/risk rules: already_traded_token 287, max_open_positions 9
+signals skipped by the sizer/risk rules: already_traded_token 289, max_open_positions 9
 
 CORESIGHT ARCHIVE (844 calls archived, 843 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
