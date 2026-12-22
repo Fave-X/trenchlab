@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-22 11:32 UTC
+Updated: 2026-12-22 11:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           47929
+pools seen           47973
 passed SCOUT         94
   killed by SCORE    9
   killed by AUDIT    43
 FINAL PASS           42
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    47101
-  few_unique_buyers            45420
-  liquidity_low                44568
-  volume_below_liquidity       35384
-  sells_dominate               14276
-  wash_churn                   13196
-  overheated                    5187
-  missing                       1551
+  too_young                    47144
+  few_unique_buyers            45462
+  liquidity_low                44609
+  volume_below_liquidity       35412
+  sells_dominate               14290
+  wash_churn                   13208
+  overheated                    5194
+  missing                       1553
   too_old                        523
   coresight_call                  59
 
-OUTCOMES (median price change from first sighting / first pass; 3134 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 3137 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   42    +1.5%    -7.4%   -40.6%   -80.9%    48%
 SCOUT PASS, killed later     52   +12.2%   +27.5%   -21.6%   -53.6%    60%
-KILLED (tracked)           5406    +3.0%    -0.8%   -63.3%    -0.0%    25%
+KILLED (tracked)           5411    +3.0%    -0.8%   -63.3%    -0.0%    25%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -65,7 +65,7 @@ fresh       n   +1h med   +4h med  +24h med   rug%
 <20%      714     +9.4%     -7.8%    -21.7%    26%
 20-40%      2   +257.5%   +257.5%       -       0%
 40%+        2     +0.0%     +0.0%       -       0%
-tokens analysed: 629 | helius credits today: 3997/25000
+tokens analysed: 629 | helius credits today: 4057/25000
 
 EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G             H             I             J
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50   12-20 09:30   12-20 09:30   12-20 09:40
-equity                       $504.45       $417.88       $500.00       $352.91       $432.16       $480.76       $490.80       $485.76       $468.73       $467.07
-return                         +0.9%        -16.4%         +0.0%        -29.4%        -13.6%         -3.8%         -1.8%         -2.8%         -6.3%         -6.6%
+equity                       $504.45       $417.88       $500.00       $352.91       $432.16       $480.70       $490.80       $485.50       $468.93       $467.25
+return                         +0.9%        -16.4%         +0.0%        -29.4%        -13.6%         -3.9%         -1.8%         -2.9%         -6.2%         -6.5%
 closed trades                     31            23             0            44             9            45             2            12            10             9
 win rate                         26%           22%             -           16%            0%           31%            0%           17%           30%           11%
 avg net / trade                +1.5%        -15.3%             -        -15.5%        -32.0%         -2.4%        -46.2%         -6.7%        -13.4%        -16.5%
@@ -138,7 +138,7 @@ last trades:
   CC           $21.48 -> $18.36 (-14.5%)  stop  0.2h
   SOLC         $21.33 -> $16.34 (-23.4%)  stop  0.5h
   SPILLY       $21.08 -> $17.38 (-17.5%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 56, setup_rejected:lp_not_locked 50, setup_rejected:sellers_dominate_now 28, daily_loss_limit 24, setup_rejected:dumping_now 19, setup_rejected:b_fresh 10, setup_rejected:top10_concentrated 9, setup_rejected:volume_dried_up 8, setup_rejected:b_bundled 4, cooldown_after_loss 3, setup_rejected:unknown:lp_lock 1, already_traded_token 1
+signals skipped by the sizer/risk rules: setup_rejected:few_buyers_now 57, setup_rejected:lp_not_locked 50, setup_rejected:sellers_dominate_now 28, daily_loss_limit 24, setup_rejected:dumping_now 19, setup_rejected:b_fresh 10, setup_rejected:top10_concentrated 9, setup_rejected:volume_dried_up 8, setup_rejected:b_bundled 4, cooldown_after_loss 3, setup_rejected:unknown:lp_lock 1, already_traded_token 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -194,13 +194,13 @@ signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 76, cs_e:bundler
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
   pricing: model | start $500.00 on 2026-12-18 14:50 UTC
 ================================================================
-equity $480.76 (-3.8%) | cash $468.74 | open 1 | max drawdown -19.1%
+equity $480.70 (-3.9%) | cash $468.74 | open 1 | max drawdown -19.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 45 | win 14/45 (31%) | avg net -2.4% | realized $-19.24 | expectancy $-0.43/trade
 exits: stop 30, trail 14, time 1
   (n=45 < 100: noise, not evidence)
 open:
-  Cheese       cost $12.02  now $12.02 (+0.0%)  held 0.0h
+  Cheese       cost $12.02  now $11.96 (-0.5%)  held 0.2h
 last trades:
   CC           $11.33 -> $12.34 (+8.9%)  trail  1.0h
   Cheesemas    $11.33 -> $19.46 (+71.7%)  trail  1.3h
@@ -230,14 +230,14 @@ signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 29, cs_g:liquidity
 PAPER BOOK H: Mature survivor rotation (age >= 24h, liq >= $100k, fixed TP +35%)
   pricing: model | start $500.00 on 2026-12-20 09:30 UTC
 ================================================================
-equity $485.76 (-2.8%) | cash $431.08 | open 2 | max drawdown -4.9%
+equity $485.50 (-2.9%) | cash $431.08 | open 2 | max drawdown -4.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 12 | win 2/12 (17%) | avg net -6.7% | realized $-19.85 | expectancy $-1.65/trade
 exits: stop 8, tp 2, time 2
   (n=12 < 100: noise, not evidence)
 open:
-  mihao        cost $24.50  now $28.06 (+14.5%)  held 23.2h
-  WhiteWhale   cost $24.57  now $26.62 (+8.3%)  held 13.2h
+  mihao        cost $24.50  now $28.31 (+15.5%)  held 23.4h
+  WhiteWhale   cost $24.57  now $26.11 (+6.3%)  held 13.4h
 last trades:
   AgenC        $25.00 -> $21.13 (-15.5%)  stop  24.3h
   Rings        $24.54 -> $33.37 (+36.0%)  tp  11.3h
@@ -247,23 +247,23 @@ last trades:
   STONK        $24.93 -> $22.03 (-11.6%)  time  36.0h
   BANTHROPIC   $24.19 -> $19.58 (-19.1%)  stop  0.2h
   testicle     $24.63 -> $20.85 (-15.3%)  stop  8.7h
-signals skipped by the sizer/risk rules: already_traded_token 476, max_open_positions 9
+signals skipped by the sizer/risk rules: already_traded_token 478, max_open_positions 9
 
 ================================================================
 PAPER BOOK I: Organic buyer breadth (age >= 12h, buyers >= 100, fixed TP +40%)
   pricing: model | start $500.00 on 2026-12-20 09:30 UTC
 ================================================================
-equity $468.73 (-6.3%) | cash $348.84 | open 5 | max drawdown -8.7%
+equity $468.93 (-6.2%) | cash $348.84 | open 5 | max drawdown -8.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 10 | win 3/10 (30%) | avg net -13.4% | realized $-33.45 | expectancy $-3.35/trade
 exits: stop 5, time 4, tp 1
   (n=10 < 100: noise, not evidence)
 open:
-  Rings        cost $23.26  now $25.09 (+7.9%)  held 20.9h
-  STONK        cost $23.36  now $22.27 (-4.7%)  held 20.5h
-  baton        cost $24.08  now $23.70 (-1.6%)  held 10.7h
-  DOF          cost $23.58  now $24.77 (+5.1%)  held 6.2h
-  mihao        cost $23.43  now $24.05 (+2.7%)  held 2.4h
+  Rings        cost $23.26  now $25.06 (+7.7%)  held 21.0h
+  STONK        cost $23.36  now $22.11 (-5.3%)  held 20.7h
+  baton        cost $24.08  now $23.70 (-1.6%)  held 10.9h
+  DOF          cost $23.58  now $24.95 (+5.8%)  held 6.4h
+  mihao        cost $23.43  now $24.27 (+3.6%)  held 2.5h
 last trades:
   AgenC        $25.00 -> $21.35 (-14.6%)  time  24.2h
   TWO          $24.88 -> $29.00 (+16.6%)  time  24.0h
@@ -273,20 +273,20 @@ last trades:
   testicle     $23.42 -> $38.03 (+62.4%)  tp  6.8h
   WhiteWhale   $24.07 -> $19.21 (-20.2%)  stop  6.8h
   SOLC         $24.00 -> $15.21 (-36.6%)  stop  3.2h
-signals skipped by the sizer/risk rules: already_traded_token 354, max_open_positions 40
+signals skipped by the sizer/risk rules: already_traded_token 357, max_open_positions 40
 
 ================================================================
 PAPER BOOK J: Midcap sweet-spot ($1M-$20M FDV, age >= 24h, fixed TP +45%)
   pricing: model | start $500.00 on 2026-12-20 09:40 UTC
 ================================================================
-equity $467.07 (-6.6%) | cash $416.01 | open 2 | max drawdown -6.7%
+equity $467.25 (-6.5%) | cash $416.01 | open 2 | max drawdown -6.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 9 | win 1/9 (11%) | avg net -16.5% | realized $-36.61 | expectancy $-4.07/trade
 exits: stop 6, time 3
   (n=9 < 100: noise, not evidence)
 open:
-  Rings        cost $23.98  now $27.11 (+13.1%)  held 21.2h
-  mihao        cost $23.40  now $23.95 (+2.3%)  held 3.2h
+  Rings        cost $23.98  now $27.08 (+12.9%)  held 21.4h
+  mihao        cost $23.40  now $24.16 (+3.2%)  held 3.4h
 last trades:
   JOB          $25.00 -> $19.96 (-20.2%)  stop  11.2h
   LAURA        $24.68 -> $19.20 (-22.2%)  stop  17.0h
@@ -296,7 +296,7 @@ last trades:
   SOLC         $24.10 -> $19.09 (-20.8%)  stop  0.2h
   BANTHROPIC   $23.80 -> $18.62 (-21.8%)  stop  0.3h
   CATE         $24.27 -> $21.57 (-11.1%)  time  36.2h
-signals skipped by the sizer/risk rules: already_traded_token 481, max_open_positions 9
+signals skipped by the sizer/risk rules: already_traded_token 483, max_open_positions 9
 
 CORESIGHT ARCHIVE (854 calls archived, 854 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
@@ -307,10 +307,10 @@ tier 3                   161   161     1.34x    34%     9%
 tier 5                    56    56     1.64x    39%     9%
 bundler 0%               181   181     1.49x    35%     8%
 bundler >0-20%           164   164     1.46x    30%     4%
-bundler >20%             509   509     1.44x    31%     7%
+bundler >20%             509   509     1.44x    32%     7%
 smart money 0            270   270     1.49x    33%     9%
 smart money 1-4          277   277     1.41x    29%     5%
-smart money 5+           307   307     1.51x    34%     7%
+smart money 5+           307   307     1.52x    34%     7%
 
 Sampling is every scan cycle (~10 min), so intra-candle wicks are missed.
 Not financial advice. Paper results overstate live results.
