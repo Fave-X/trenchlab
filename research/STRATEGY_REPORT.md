@@ -107,3 +107,20 @@ A second cross-dataset sweep tested **FDV/liquidity ratios, multi-timeframe pull
 
 - **Zero rugs** across all 37 audited trades (`n=18` HIST + `n=19` LIVE). Tokenized stocks / wrapped majors (`MCDx`, `GMEx`, `NVDA`, `SPCX`, `PBTC`, `TRX`, `wXRP`) are excluded via `midcap_sweetspot.ignore_symbols`.
 - **Deployed paper-only as Book J** alongside untouched Books A–I; real money remains hard-locked off until forward paper trading reaches `n >= 100` with positive expectancy.
+
+
+## 6. Dec 22 Multi-Angle Quant Discovery (Books K & L — 88,029 Pools)
+
+Tested 7 completely new structural angles across `backup-Thu.db` (39,798 pools) and `live_dec22.db` (48,231 pools): market breadth (risk-on/risk-off), UTC trading sessions, liquidity growth, post-crash bounces, CoreSight dump reversals, Donchian 6h consolidation breakouts, and two-stage breakeven-lock + wide-trail exits.
+
+### Key Findings
+- **Rejected cleanly:** 30m persistence (`-27%` / `-15%`), 1h liquidity growth (`-43%` / `-22%`), capitulation flush bounces (`-17%` / `-6%`), and CoreSight post-call dip buying (no clean bounce triggers on 59 tracked pools).
+- **Critical Scam Catch — Monotonic Staircases:** Even inside 2-way audited pools, young smooth-climb wash pumps (`red_frac < 30%`, e.g., `NOAF`, `QRL`, `ACR`, `USFF`) faked breakouts. Requiring **`>= 30%` down-bars during the 6h base** strips them out completely.
+- **Breakthrough #1 — Book K (`Donchian 6h Breakout + Anti-Staircase + Breakeven-Lock`):**
+  - Positive across **all 9 neighboring parameter variants** (`+7.0%` to `+9.5%` combined average per trade, **0% rugs**).
+  - Deployed settings (`AGE24_L80K_R1.6_S20_T20`, `BE +20% -> +3% floor`, `trail +35% / 20%`, `max 36h`): **`+1.1%` HIST (`n=17, win=53%`) / `+12.7%` LIVE (`n=20, win=65%`) -> `+7.4%` combined (`n=37`)**.
+- **Breakthrough #2 — Book L (`EU/US Session Velocity Breakout + Breakeven-Lock`):**
+  - Book F live forensics showed stark session divergence: **`+12.7%` US (14–22 UTC)** and **`+8.7%` EU (08–14 UTC)** vs **`-16.8%` Asia (00–08 UTC)** and **`-10.6%` Late (22–24 UTC)**.
+  - Book L restricts Velocity Breakout entries to `08:00–22:00 UTC` and adds a two-stage exit (`stop -15%`, `BE +15% -> +2%`, `trail +30% / 15%`, `max 24h`).
+
+*Real money remains hard-locked off until forward paper trading proves positive expectancy over `n >= 100` trades.*

@@ -231,6 +231,10 @@ class PaperTrader:
             elif (c.get("trail_activate_pct") is not None and peak_ret >= c["trail_activate_pct"] / 100
                   and value <= peak * (1 - c["trail_distance_pct"] / 100)):
                 self._close(pos, now, value, "trail")
+            elif (c.get("breakeven_activate_pct") is not None
+                  and peak_ret >= c["breakeven_activate_pct"] / 100
+                  and ret <= c.get("breakeven_floor_pct", 0.0) / 100):
+                self._close(pos, now, value, "breakeven")
             elif now - pos["entry_ts"] >= c["max_hold_hours"] * 3600:
                 self._close(pos, now, value, "time")
         self.db.paper_snapshot(now, self.equity(now, marks), self.db.paper_cash(self.book),
@@ -266,6 +270,8 @@ BOOK_LABELS = {
     "H": "H: Mature survivor rotation (age >= 24h, liq >= $100k, fixed TP +35%)",
     "I": "I: Organic buyer breadth (age >= 12h, buyers >= 100, fixed TP +40%)",
     "J": "J: Midcap sweet-spot ($1M-$20M FDV, age >= 24h, fixed TP +45%)",
+    "K": "K: Donchian 6h breakout (age >= 24h, anti-staircase, BE+trail)",
+    "L": "L: EU/US velocity breakout (08-22 UTC, BE+trail)",
 }
 
 

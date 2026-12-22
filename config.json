@@ -253,6 +253,34 @@
       "cooldown_after_loss_min": 0,
       "max_entry_impact_pct": 3,
       "daily_loss_limit_pct": 10
+    },
+    "K": {
+      "stop_pct": -20,
+      "breakeven_activate_pct": 20,
+      "breakeven_floor_pct": 3,
+      "trail_activate_pct": 35,
+      "trail_distance_pct": 20,
+      "max_hold_hours": 36,
+      "fixed_position_pct": 5,
+      "max_open_positions": 5,
+      "max_exposure_pct": 30,
+      "cooldown_after_loss_min": 0,
+      "max_entry_impact_pct": 3,
+      "daily_loss_limit_pct": 10
+    },
+    "L": {
+      "stop_pct": -15,
+      "breakeven_activate_pct": 15,
+      "breakeven_floor_pct": 2,
+      "trail_activate_pct": 30,
+      "trail_distance_pct": 15,
+      "max_hold_hours": 24,
+      "fixed_position_pct": 5,
+      "max_open_positions": 4,
+      "max_exposure_pct": 25,
+      "cooldown_after_loss_min": 0,
+      "max_entry_impact_pct": 5,
+      "daily_loss_limit_pct": 10
     }
   },
   "coresight": {
@@ -325,6 +353,31 @@
     "min_chg_h1_pct": -10,
     "max_chg_h1_pct": 15,
     "ignore_symbols": ["WBTC", "BTC", "PBTC", "ETH", "WETH", "CBBTC", "CBLTC", "HSOL", "MSOL", "JITOSOL", "BSOL", "WSOL", "SOL", "USDC", "USDT", "TRX", "WXRP", "SPCX", "SPCXX", "MCDX", "GMEX", "NVDA", "TSLAX", "AAPLX"]
+  },
+  "donchian_breakout": {
+    "enabled": true,
+    "min_age_hours": 24,
+    "min_liquidity_usd": 80000,
+    "min_samples_6h": 15,
+    "max_range_ratio": 1.6,
+    "min_breakout_pct": 3.0,
+    "max_breakout_pct": 25.0,
+    "min_red_bar_frac": 0.30,
+    "min_sells_h1": 20,
+    "min_sellers_h1": 15,
+    "min_buyers_h1": 30,
+    "max_buy_sell_ratio": 6.0,
+    "max_buys_per_buyer": 4.0,
+    "ignore_symbols": ["WBTC", "BTC", "PBTC", "ETH", "WETH", "CBBTC", "CBLTC", "HSOL", "MSOL", "JITOSOL", "BSOL", "WSOL", "SOL", "USDC", "USDT", "TRX", "WXRP", "SPCX", "SPCXX", "MCDX", "GMEX", "NVDA", "TSLAX", "AAPLX"]
+  },
+  "velocity_eu_us": {
+    "enabled": true,
+    "utc_hour_start": 8,
+    "utc_hour_end": 22,
+    "min_liquidity_usd": 30000,
+    "min_vol_to_liq": 2.0,
+    "min_buy_sell_ratio": 1.5,
+    "min_buyers_h1": 50
   },
   "bot": {
     "enabled": true,

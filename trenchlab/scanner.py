@@ -1,5 +1,6 @@
 """One scan cycle: SCOUT -> ANALYST score -> AUDITOR -> CABAL FINDER -> log everything -> sample prices."""
 import time
+from datetime import datetime, timezone
 
 from .filters import scout, buys_per_buyer
 from .score import score as score_pool
@@ -8,6 +9,7 @@ from . import dexscreener
 from . import pullback
 from . import copytrade
 from . import coresight
+from . import donchian
 
 
 def fetch_candidates(gecko, cfg, log=print):
@@ -57,7 +59,8 @@ def _passes_real_2way(p, blk, now):
 
 def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=None, dex_fetch=None,
               trader=None, trader_b=None, trader_c=None, trader_d=None, trader_e=None,
-              trader_f=None, trader_g=None, trader_h=None, trader_i=None, trader_j=None):
+              trader_f=None, trader_g=None, trader_h=None, trader_i=None, trader_j=None,
+              trader_k=None, trader_l=None):
     now = now if now is not None else time.time()
     if dex_fetch is None:
         from .http import get_json as dex_fetch
@@ -128,6 +131,31 @@ def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=No
                     db.extend_tracking(p.address, now + track_s)
                     db.add_sample(p.address, now, p.price_usd, p.liquidity_usd)
                     trader_f.on_signal(p, sc or 0, now)
+        if trader_l is not None and cfg.get("velocity_eu_us", {}).get("enabled"):
+            lcfg = cfg["velocity_eu_us"]
+            utc_hr = datetime.fromtimestamp(now, tz=timezone.utc).hour
+            if lcfg.get("utc_hour_start", 8) <= utc_hr < lcfg.get("utc_hour_end", 22):
+                l_ok = (
+                    (p.liquidity_usd or 0) >= lcfg.get("min_liquidity_usd", 30000)
+                    and (p.vol_h1 or 0) >= lcfg.get("min_vol_to_liq", 2.0) * (p.liquidity_usd or 1)
+                    and (p.buys_h1 or 0) > lcfg.get("min_buy_sell_ratio", 1.5) * max(p.sells_h1 or 0, 1)
+                    and (p.buyers_h1 or 0) >= lcfg.get("min_buyers_h1", 50)
+                )
+                if l_ok:
+                    if audit is None and cfg["audit"].get("enabled", True) and auditor is not None:
+                        audit = auditor.audit(p.token_mint)
+                        db.set_audit(p.address, *audit)
+                    audit_ok = True if (not cfg["audit"].get("enabled", True) or auditor is None) else bool(audit and audit[0])
+                    cabal_ok = True
+                    if audit_ok and cabal is not None and cabal.enabled:
+                        known = auditor.known_accounts.get(p.token_mint) if auditor is not None else None
+                        res_l = cabal.check(p.token_mint, now, known)
+                        if res_l is not None and res_l[0]:
+                            cabal_ok = False
+                    if audit_ok and cabal_ok:
+                        db.extend_tracking(p.address, now + track_s)
+                        db.add_sample(p.address, now, p.price_usd, p.liquidity_usd)
+                        trader_l.on_signal(p, sc or 0, now)
         if trader_h is not None and cfg.get("mature_rotation", {}).get("enabled"):
             hcfg = cfg["mature_rotation"]
             if _passes_real_2way(p, hcfg, now) and (p.vol_h1 or 0) >= hcfg.get("min_vol_h1_usd", 25000):
@@ -280,4 +308,14 @@ def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=No
         trader_i.manage(now)
     if trader_j is not None:
         trader_j.manage(now)
+    if trader_k is not None and cfg.get("donchian_breakout", {}).get("enabled"):
+        try:
+            nk = donchian.run(db, auditor, trader_k, cfg, now, log=log)
+            if nk:
+                log(f"[K] {nk} donchian breakout entr{'y' if nk == 1 else 'ies'}")
+        except Exception as e:  # book K must never break the main scan
+            log(f"[K] donchian scan failed: {e}")
+        trader_k.manage(now)
+    if trader_l is not None:
+        trader_l.manage(now)
     return [r for r in results if r[0] == "pool"], len(to_track)
