@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-23 10:42 UTC
+Updated: 2026-12-23 10:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           54899
+pools seen           54959
 passed SCOUT         111
   killed by SCORE    11
   killed by AUDIT    51
 FINAL PASS           49
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    53988
-  few_unique_buyers            52080
-  liquidity_low                51042
-  volume_below_liquidity       40567
-  sells_dominate               16364
-  wash_churn                   15002
-  overheated                    5971
-  missing                       1870
+  too_young                    54048
+  few_unique_buyers            52139
+  liquidity_low                51097
+  volume_below_liquidity       40613
+  sells_dominate               16377
+  wash_churn                   15024
+  overheated                    5975
+  missing                       1875
   too_old                        569
   coresight_call                  65
 
-OUTCOMES (median price change from first sighting / first pass; 3604 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 3607 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   49    +1.1%    -9.5%   -40.4%   -83.7%    55%
 SCOUT PASS, killed later     62   +11.3%   +28.8%   -12.0%   -53.6%    55%
-KILLED (tracked)           6133    +2.7%    -1.2%   -66.8%    -0.2%    26%
+KILLED (tracked)           6139    +2.7%    -1.2%   -66.9%    -0.2%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -53,16 +53,16 @@ score       n   +4h med  +24h med   rug%
 CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
-none      498     +9.1%    -34.6%    -77.1%    35%
+none      498     +9.1%    -33.3%    -77.1%    35%
 <15%      307     +5.8%     +0.5%     +4.9%    15%
 15-30%      3     -0.6%     -0.5%    -44.7%    67%
 30%+        9     +0.3%     -0.3%     -0.2%     0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      494     +0.9%     -5.8%    -44.7%    32%
+none      494     +0.9%     -5.5%    -44.7%    32%
 <20%      287    +21.8%     -2.0%     -0.1%    21%
 20%+       36    +20.2%     -3.7%       -       3%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      811     +7.0%     -6.5%    -41.6%    27%
+<20%      811     +7.0%     -6.1%    -41.6%    27%
 20-40%      3   +149.9%   +201.9%       -      33%
 40%+        3     +0.0%     +0.0%       -       0%
 tokens analysed: 697 | helius credits today: 3495/25000
@@ -71,16 +71,16 @@ EXIT GRID on FINAL PASS entries (round-trip cost 4.0%, trail distance 10%)
   stop  trail@    n   win%   avg net   median    worst
    -6%     12%   49    27%     -3.7%   -12.3%   -99.2%
    -6%     20%   49    27%     -4.0%   -12.4%   -99.2%
-   -6%     30%   49    24%     -5.1%   -14.3%   -99.2%
+   -6%     30%   49    22%     -5.4%   -14.3%   -99.2%
   -10%     12%   49    29%     -4.3%   -14.8%   -99.2%
   -10%     20%   49    29%     -5.2%   -16.4%   -99.2%
-  -10%     30%   49    24%     -7.1%   -17.7%   -99.2%
+  -10%     30%   49    22%     -7.4%   -17.7%   -99.2%
   -15%     12%   49    31%     -4.7%   -18.7%   -99.2%
   -15%     20%   49    31%     -5.9%   -20.3%   -99.2%
-  -15%     30%   49    27%     -8.8%   -21.3%   -99.2%
+  -15%     30%   49    24%     -9.1%   -21.3%   -99.2%
   -25%     12%   49    33%     -8.3%   -11.3%   -99.3%
   -25%     20%   49    33%    -11.9%   -28.4%   -99.8%
-  -25%     30%   49    29%    -17.7%   -30.0%   -99.8%
+  -25%     30%   49    27%    -18.0%   -30.0%   -99.8%
   best so far: stop -6%, trail from +12% -> avg -3.7% per trade over n=49
   WARNING: n < 100. This is noise, not evidence. Do not trade on it.
 
@@ -90,14 +90,14 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G             H             I             J             K             L
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50   12-20 09:30   12-20 09:30   12-20 09:40   12-22 13:00   12-22 13:00
-equity                       $480.29       $413.28       $500.00       $348.16       $432.16       $453.19       $490.80       $486.16       $473.68       $470.74       $495.12       $455.45
-return                         -3.9%        -17.3%         +0.0%        -30.4%        -13.6%         -9.4%         -1.8%         -2.8%         -5.3%         -5.9%         -1.0%         -8.9%
-closed trades                     36            26             0            47             9            57             2            16            17            11             2            12
-win rate                         25%           23%             -           19%            0%           28%            0%           31%           35%           18%           50%           25%
-avg net / trade                -1.4%        -14.4%             -        -15.0%        -32.0%         -6.5%        -46.2%         -2.2%         -5.4%        -11.1%         -9.4%        -17.3%
-expectancy $/trade            $-0.55        $-3.34             -        $-3.23        $-7.54        $-0.87        $-4.60        $-0.57        $-1.40        $-2.72        $-2.35        $-4.24
+equity                       $480.29       $413.28       $500.00       $348.16       $432.16       $453.22       $490.80       $486.32       $473.78       $475.69       $495.69       $455.53
+return                         -3.9%        -17.3%         +0.0%        -30.4%        -13.6%         -9.4%         -1.8%         -2.7%         -5.2%         -4.9%         -0.9%         -8.9%
+closed trades                     36            26             0            47             9            57             2            16            17            12             2            12
+win rate                         25%           23%             -           19%            0%           28%            0%           31%           35%           25%           50%           25%
+avg net / trade                -1.4%        -14.4%             -        -15.0%        -32.0%         -6.5%        -46.2%         -2.2%         -5.4%         -5.5%         -9.4%        -17.3%
+expectancy $/trade            $-0.55        $-3.34             -        $-3.23        $-7.54        $-0.87        $-4.60        $-0.57        $-1.40        $-1.43        $-2.35        $-4.24
 max drawdown                  -24.1%        -21.7%          0.0%        -34.2%        -14.7%        -19.1%         -2.6%         -5.1%         -9.0%         -7.9%         -1.8%        -11.3%
-open now                           0             0             0             0             0             1             0             3             2             5             4             1
+open now                           0             0             0             0             0             1             0             3             2             4             4             1
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
 ================================================================
@@ -138,7 +138,7 @@ last trades:
   Grinch       $20.89 -> $17.77 (-14.9%)  stop  0.7h
   SWEENY       $20.74 -> $21.20 (+2.2%)  trail  0.8h
   zSDOGE       $20.76 -> $18.81 (-9.4%)  trail  0.3h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 69, setup_rejected:few_buyers_now 60, setup_rejected:sellers_dominate_now 29, daily_loss_limit 24, setup_rejected:dumping_now 21, setup_rejected:b_fresh 10, setup_rejected:top10_concentrated 9, setup_rejected:volume_dried_up 8, setup_rejected:b_bundled 4, cooldown_after_loss 3, setup_rejected:unknown:lp_lock 1, already_traded_token 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 69, setup_rejected:few_buyers_now 60, setup_rejected:sellers_dominate_now 29, daily_loss_limit 24, setup_rejected:dumping_now 22, setup_rejected:b_fresh 10, setup_rejected:top10_concentrated 9, setup_rejected:volume_dried_up 8, setup_rejected:b_bundled 4, cooldown_after_loss 3, setup_rejected:unknown:lp_lock 1, already_traded_token 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -194,13 +194,13 @@ signals skipped by the sizer/risk rules: cs_e:liquidity_too_low 82, cs_e:bundler
 PAPER BOOK F: Velocity breakout (2x vol/liq, 1.5x buy skew, wide exits)
   pricing: model | start $500.00 on 2026-12-18 14:50 UTC
 ================================================================
-equity $453.19 (-9.4%) | cash $438.63 | open 1 | max drawdown -19.1%
+equity $453.22 (-9.4%) | cash $438.63 | open 1 | max drawdown -19.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 57 | win 16/57 (28%) | avg net -6.5% | realized $-49.86 | expectancy $-0.87/trade
 exits: stop 40, trail 16, time 1
   (n=57 < 100: noise, not evidence)
 open:
-  PRECIOUS     cost $11.51  now $14.56 (+26.5%)  held 2.4h
+  PRECIOUS     cost $11.51  now $14.60 (+26.8%)  held 2.5h
 last trades:
   GRINCH       $11.88 -> $9.41 (-20.8%)  stop  0.2h
   ZOLC         $11.82 -> $14.43 (+22.1%)  trail  0.8h
@@ -230,15 +230,15 @@ signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 35, cs_g:liquidity
 PAPER BOOK H: Mature survivor rotation (age >= 24h, liq >= $100k, fixed TP +35%)
   pricing: model | start $500.00 on 2026-12-20 09:30 UTC
 ================================================================
-equity $486.16 (-2.8%) | cash $418.45 | open 3 | max drawdown -5.1%
+equity $486.32 (-2.7%) | cash $418.45 | open 3 | max drawdown -5.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 16 | win 5/16 (31%) | avg net -2.2% | realized $-9.19 | expectancy $-0.57/trade
 exits: stop 9, time 4, tp 3
   (n=16 < 100: noise, not evidence)
 open:
-  PsyopAnime   cost $24.35  now $22.47 (-7.7%)  held 15.2h
-  TROLL        cost $24.11  now $23.11 (-4.2%)  held 11.9h
-  crypto       cost $23.90  now $22.13 (-7.4%)  held 2.0h
+  PsyopAnime   cost $24.35  now $22.49 (-7.6%)  held 15.4h
+  TROLL        cost $24.11  now $23.25 (-3.6%)  held 12.0h
+  crypto       cost $23.90  now $22.13 (-7.4%)  held 2.2h
 last trades:
   SOLC         $24.47 -> $19.39 (-20.8%)  stop  0.2h
   STONK        $24.93 -> $22.03 (-11.6%)  time  36.0h
@@ -248,20 +248,20 @@ last trades:
   mihao        $24.50 -> $29.04 (+18.5%)  time  36.2h
   67           $23.82 -> $33.78 (+41.8%)  tp  0.8h
   WhiteWhale   $24.57 -> $24.71 (+0.6%)  time  36.0h
-signals skipped by the sizer/risk rules: already_traded_token 735, max_open_positions 11
+signals skipped by the sizer/risk rules: already_traded_token 736, max_open_positions 11
 
 ================================================================
 PAPER BOOK I: Organic buyer breadth (age >= 12h, buyers >= 100, fixed TP +40%)
   pricing: model | start $500.00 on 2026-12-20 09:30 UTC
 ================================================================
-equity $473.68 (-5.3%) | cash $429.80 | open 2 | max drawdown -9.0%
+equity $473.78 (-5.2%) | cash $429.80 | open 2 | max drawdown -9.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 17 | win 6/17 (35%) | avg net -5.4% | realized $-23.75 | expectancy $-1.40/trade
 exits: time 9, stop 6, tp 2
   (n=17 < 100: noise, not evidence)
 open:
-  PINO         cost $23.21  now $21.45 (-7.6%)  held 17.4h
-  PRECIOUS     cost $23.24  now $22.43 (-3.5%)  held 1.5h
+  PINO         cost $23.21  now $21.50 (-7.4%)  held 17.5h
+  PRECIOUS     cost $23.24  now $22.48 (-3.2%)  held 1.7h
 last trades:
   SOLC         $24.00 -> $15.21 (-36.6%)  stop  3.2h
   Rings        $23.26 -> $21.18 (-8.9%)  time  24.2h
@@ -271,25 +271,23 @@ last trades:
   DOF          $23.58 -> $31.43 (+33.3%)  time  24.0h
   mihao        $23.43 -> $21.07 (-10.1%)  time  24.0h
   67           $23.24 -> $34.27 (+47.5%)  tp  1.0h
-signals skipped by the sizer/risk rules: already_traded_token 530, max_open_positions 48
+signals skipped by the sizer/risk rules: already_traded_token 532, max_open_positions 48
 
 ================================================================
 PAPER BOOK J: Midcap sweet-spot ($1M-$20M FDV, age >= 24h, fixed TP +45%)
   pricing: model | start $500.00 on 2026-12-20 09:40 UTC
 ================================================================
-equity $470.74 (-5.9%) | cash $353.45 | open 5 | max drawdown -7.9%
+equity $475.69 (-4.9%) | cash $389.59 | open 4 | max drawdown -7.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
-closed 11 | win 2/11 (18%) | avg net -11.1% | realized $-29.95 | expectancy $-2.72/trade
-exits: stop 7, time 3, tp 1
-  (n=11 < 100: noise, not evidence)
+closed 12 | win 3/12 (25%) | avg net -5.5% | realized $-17.10 | expectancy $-1.43/trade
+exits: stop 7, time 3, tp 2
+  (n=12 < 100: noise, not evidence)
 open:
-  mihao        cost $23.40  now $22.04 (-5.8%)  held 26.4h
-  PINO         cost $23.17  now $20.78 (-10.3%)  held 16.9h
-  crypto       cost $23.29  now $21.56 (-7.4%)  held 2.0h
-  67           cost $23.29  now $30.78 (+32.2%)  held 1.4h
-  SI           cost $23.45  now $22.12 (-5.7%)  held 0.7h
+  mihao        cost $23.40  now $21.54 (-7.9%)  held 26.5h
+  PINO         cost $23.17  now $20.83 (-10.1%)  held 17.0h
+  crypto       cost $23.29  now $21.56 (-7.4%)  held 2.2h
+  SI           cost $23.45  now $22.17 (-5.5%)  held 0.9h
 last trades:
-  AgenC        $25.00 -> $19.65 (-21.4%)  stop  30.3h
   TWO          $24.80 -> $26.31 (+6.1%)  time  36.0h
   CLAUDIA      $24.87 -> $22.21 (-10.7%)  time  36.0h
   SOLC         $24.10 -> $19.09 (-20.8%)  stop  0.2h
@@ -297,22 +295,23 @@ last trades:
   CATE         $24.27 -> $21.57 (-11.1%)  time  36.2h
   Rings        $23.98 -> $35.65 (+48.6%)  tp  33.2h
   SAPLING      $23.32 -> $18.32 (-21.5%)  stop  1.0h
-signals skipped by the sizer/risk rules: already_traded_token 703, max_open_positions 9
+  67           $23.29 -> $36.13 (+55.1%)  tp  1.5h
+signals skipped by the sizer/risk rules: already_traded_token 704, max_open_positions 9
 
 ================================================================
 PAPER BOOK K: Donchian 6h breakout (age >= 24h, anti-staircase, BE+trail)
   pricing: model | start $500.00 on 2026-12-22 13:00 UTC
 ================================================================
-equity $495.12 (-1.0%) | cash $395.67 | open 4 | max drawdown -1.8%
+equity $495.69 (-0.9%) | cash $395.67 | open 4 | max drawdown -1.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 2 | win 1/2 (50%) | avg net -9.4% | realized $-4.69 | expectancy $-2.35/trade
 exits: stop 1, breakeven 1
   (n=2 < 100: noise, not evidence)
 open:
-  CLAUDIA      cost $24.94  now $22.00 (-11.8%)  held 13.9h
-  STONK        cost $24.94  now $25.83 (+3.6%)  held 13.9h
-  DOF          cost $24.94  now $28.36 (+13.7%)  held 13.7h
-  SOLC         cost $24.82  now $23.27 (-6.3%)  held 0.4h
+  CLAUDIA      cost $24.94  now $22.16 (-11.1%)  held 14.0h
+  STONK        cost $24.94  now $25.77 (+3.3%)  held 14.0h
+  DOF          cost $24.94  now $28.37 (+13.8%)  held 13.9h
+  SOLC         cost $24.82  now $23.71 (-4.5%)  held 0.5h
 last trades:
   mihao        $25.00 -> $19.78 (-20.9%)  stop  13.7h
   TWO          $24.93 -> $25.46 (+2.1%)  breakeven  13.3h
@@ -322,13 +321,13 @@ signals skipped by the sizer/risk rules: max_open_positions 3
 PAPER BOOK L: EU/US velocity breakout (08-22 UTC, BE+trail)
   pricing: model | start $500.00 on 2026-12-22 13:00 UTC
 ================================================================
-equity $455.45 (-8.9%) | cash $425.55 | open 1 | max drawdown -11.3%
+equity $455.53 (-8.9%) | cash $425.55 | open 1 | max drawdown -11.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 12 | win 3/12 (25%) | avg net -17.3% | realized $-50.89 | expectancy $-4.24/trade
 exits: stop 9, trail 3
   (n=12 < 100: noise, not evidence)
 open:
-  PRECIOUS     cost $23.56  now $29.90 (+26.9%)  held 2.4h
+  PRECIOUS     cost $23.56  now $29.98 (+27.2%)  held 2.5h
 last trades:
   Grinch       $25.14 -> $20.87 (-17.0%)  stop  0.8h
   SWEENY       $23.65 -> $37.88 (+60.2%)  trail  0.7h
