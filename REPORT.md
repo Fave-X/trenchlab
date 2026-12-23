@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2026-12-23 05:52 UTC
+Updated: 2026-12-23 06:02 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           53451
+pools seen           53497
 passed SCOUT         108
   killed by SCORE    11
   killed by AUDIT    50
 FINAL PASS           47
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    52561
-  few_unique_buyers            50697
-  liquidity_low                49650
-  volume_below_liquidity       39450
-  sells_dominate               15940
-  wash_churn                   14523
-  overheated                    5783
+  too_young                    52607
+  few_unique_buyers            50742
+  liquidity_low                49695
+  volume_below_liquidity       39485
+  sells_dominate               15955
+  wash_churn                   14538
+  overheated                    5789
   missing                       1854
   too_old                        559
   coresight_call                  65
 
-OUTCOMES (median price change from first sighting / first pass; 3503 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 3509 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   47    +1.1%    -7.9%   -39.6%   -83.7%    55%
 SCOUT PASS, killed later     61   +11.7%   +28.2%   -12.0%   -53.6%    56%
-KILLED (tracked)           5965    +2.7%    -1.2%   -66.8%    -0.2%    26%
+KILLED (tracked)           5970    +2.7%    -1.2%   -66.8%    -0.2%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G             H             I             J             K             L
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50   12-20 09:30   12-20 09:30   12-20 09:40   12-22 13:00   12-22 13:00
-equity                       $480.29       $415.22       $500.00       $348.16       $432.16       $460.45       $490.80       $476.81       $465.77       $467.54       $495.93       $471.19
-return                         -3.9%        -17.0%         +0.0%        -30.4%        -13.6%         -7.9%         -1.8%         -4.6%         -6.8%         -6.5%         -0.8%         -5.8%
+equity                       $480.29       $415.22       $500.00       $348.16       $432.16       $460.45       $490.80       $476.70       $465.55       $467.32       $495.68       $471.19
+return                         -3.9%        -17.0%         +0.0%        -30.4%        -13.6%         -7.9%         -1.8%         -4.7%         -6.9%         -6.5%         -0.9%         -5.8%
 closed trades                     36            25             0            47             9            54             2            14            15            11             0             9
 win rate                         25%           24%             -           19%            0%           30%            0%           21%           33%           18%             -           33%
 avg net / trade                -1.4%        -14.6%             -        -15.0%        -32.0%         -5.2%        -46.2%         -5.6%         -8.7%        -11.1%             -        -12.5%
@@ -228,15 +228,15 @@ signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 35, cs_g:liquidity
 PAPER BOOK H: Mature survivor rotation (age >= 24h, liq >= $100k, fixed TP +35%)
   pricing: model | start $500.00 on 2026-12-20 09:30 UTC
 ================================================================
-equity $476.81 (-4.6%) | cash $407.68 | open 3 | max drawdown -5.0%
+equity $476.70 (-4.7%) | cash $407.68 | open 3 | max drawdown -5.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 14 | win 3/14 (21%) | avg net -5.6% | realized $-19.29 | expectancy $-1.38/trade
 exits: stop 9, time 3, tp 2
   (n=14 < 100: noise, not evidence)
 open:
-  WhiteWhale   cost $24.57  now $25.15 (+2.4%)  held 31.5h
-  PsyopAnime   cost $24.35  now $21.49 (-11.7%)  held 10.4h
-  TROLL        cost $24.11  now $22.48 (-6.8%)  held 7.0h
+  WhiteWhale   cost $24.57  now $25.15 (+2.4%)  held 31.7h
+  PsyopAnime   cost $24.35  now $21.50 (-11.7%)  held 10.5h
+  TROLL        cost $24.11  now $22.37 (-7.2%)  held 7.2h
 last trades:
   neet         $24.74 -> $20.97 (-15.2%)  stop  17.2h
   CLAUDIA      $24.84 -> $22.19 (-10.7%)  time  36.0h
@@ -252,14 +252,14 @@ signals skipped by the sizer/risk rules: already_traded_token 701, max_open_posi
 PAPER BOOK I: Organic buyer breadth (age >= 12h, buyers >= 100, fixed TP +40%)
   pricing: model | start $500.00 on 2026-12-20 09:30 UTC
 ================================================================
-equity $465.77 (-6.8%) | cash $420.94 | open 2 | max drawdown -9.0%
+equity $465.55 (-6.9%) | cash $420.94 | open 2 | max drawdown -9.0%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 15 | win 5/15 (33%) | avg net -8.7% | realized $-32.42 | expectancy $-2.16/trade
 exits: time 8, stop 6, tp 1
   (n=15 < 100: noise, not evidence)
 open:
-  mihao        cost $23.43  now $23.34 (-0.4%)  held 20.7h
-  PINO         cost $23.21  now $21.49 (-7.4%)  held 12.5h
+  mihao        cost $23.43  now $23.08 (-1.5%)  held 20.9h
+  PINO         cost $23.21  now $21.52 (-7.3%)  held 12.7h
 last trades:
   testicle     $23.42 -> $38.03 (+62.4%)  tp  6.8h
   WhiteWhale   $24.07 -> $19.21 (-20.2%)  stop  6.8h
@@ -275,14 +275,14 @@ signals skipped by the sizer/risk rules: already_traded_token 501, max_open_posi
 PAPER BOOK J: Midcap sweet-spot ($1M-$20M FDV, age >= 24h, fixed TP +45%)
   pricing: model | start $500.00 on 2026-12-20 09:40 UTC
 ================================================================
-equity $467.54 (-6.5%) | cash $423.48 | open 2 | max drawdown -7.9%
+equity $467.32 (-6.5%) | cash $423.48 | open 2 | max drawdown -7.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 11 | win 2/11 (18%) | avg net -11.1% | realized $-29.95 | expectancy $-2.72/trade
 exits: stop 7, time 3, tp 1
   (n=11 < 100: noise, not evidence)
 open:
-  mihao        cost $23.40  now $23.23 (-0.7%)  held 21.5h
-  PINO         cost $23.17  now $20.82 (-10.1%)  held 12.0h
+  mihao        cost $23.40  now $22.98 (-1.8%)  held 21.7h
+  PINO         cost $23.17  now $20.86 (-10.0%)  held 12.2h
 last trades:
   AgenC        $25.00 -> $19.65 (-21.4%)  stop  30.3h
   TWO          $24.80 -> $26.31 (+6.1%)  time  36.0h
@@ -298,14 +298,14 @@ signals skipped by the sizer/risk rules: already_traded_token 658, max_open_posi
 PAPER BOOK K: Donchian 6h breakout (age >= 24h, anti-staircase, BE+trail)
   pricing: model | start $500.00 on 2026-12-22 13:00 UTC
 ================================================================
-equity $495.93 (-0.8%) | cash $375.25 | open 5 | max drawdown -1.8%
+equity $495.68 (-0.9%) | cash $375.25 | open 5 | max drawdown -1.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 open:
-  mihao        cost $25.00  now $22.10 (-11.6%)  held 11.4h
-  TWO          cost $24.93  now $25.38 (+1.8%)  held 9.4h
-  CLAUDIA      cost $24.94  now $21.54 (-13.6%)  held 9.0h
-  STONK        cost $24.94  now $25.22 (+1.1%)  held 9.0h
-  DOF          cost $24.94  now $26.44 (+6.0%)  held 8.9h
+  mihao        cost $25.00  now $21.86 (-12.6%)  held 11.5h
+  TWO          cost $24.93  now $25.32 (+1.6%)  held 9.5h
+  CLAUDIA      cost $24.94  now $21.58 (-13.5%)  held 9.2h
+  STONK        cost $24.94  now $25.21 (+1.1%)  held 9.2h
+  DOF          cost $24.94  now $26.46 (+6.1%)  held 9.0h
 signals skipped by the sizer/risk rules: max_open_positions 3
 
 ================================================================
