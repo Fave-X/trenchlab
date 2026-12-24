@@ -1,40 +1,40 @@
 # TrenchLab report
 
-Updated: 2026-12-24 13:42 UTC
+Updated: 2026-12-24 13:52 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           63145
+pools seen           63191
 passed SCOUT         129
   killed by SCORE    15
   killed by AUDIT    56
 FINAL PASS           58
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                    62097
-  few_unique_buyers            60057
-  liquidity_low                58610
-  volume_below_liquidity       46927
-  sells_dominate               18978
-  wash_churn                   17377
-  overheated                    6751
-  missing                       2168
+  too_young                    62143
+  few_unique_buyers            60101
+  liquidity_low                58650
+  volume_below_liquidity       46964
+  sells_dominate               18995
+  wash_churn                   17392
+  overheated                    6757
+  missing                       2170
   too_old                        660
   coresight_call                  71
 
-OUTCOMES (median price change from first sighting / first pass; 4115 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 4121 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                   58    -3.2%   -13.3%   -40.8%   -81.2%    57%
 SCOUT PASS, killed later     71   +10.3%   +24.8%    -1.7%   -20.6%    55%
-KILLED (tracked)           7050    +1.9%    -1.0%   -65.3%    -0.9%    26%
+KILLED (tracked)           7058    +1.9%    -1.0%   -65.3%    -0.9%    26%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
 rule                            n   +4h med  +24h med   rug%
 too_young                     199    -22.7%       -      14%
-coresight_call                 70     -7.6%   +478.4%     6%
+coresight_call                 70    -11.6%   +478.4%     6%
 wash_churn                     33    -51.0%       -      27%
 overheated                     20    -72.4%       -      30%
 too_old                        17     -1.8%     +2.8%     6%
@@ -54,15 +54,15 @@ CABAL CHECK: tracked pools by largest linked-wallet cluster (% of supply)
 (bigger clusters should rug more / do worse; if not, the cluster rule is noise)
 cluster     n   +1h med   +4h med  +24h med   rug%
 none      563     +6.9%    -22.1%    -74.8%    35%
-<15%      339     +5.8%     +0.3%     +3.9%    16%
+<15%      339     +5.6%     +0.3%     +3.9%    16%
 15-30%      4    +13.5%     -9.7%    -44.7%    50%
 30%+       11     +1.0%     -0.4%     -0.2%     0%
 bundled     n   +1h med   +4h med  +24h med   rug%
-none      563     +1.1%     -3.9%    -26.1%    32%
-<20%      315    +21.2%     -7.8%    -50.2%    22%
+none      563     +1.1%     -3.8%    -26.1%    32%
+<20%      315    +20.9%     -7.8%    -50.2%    22%
 20%+       39    +19.4%     +1.1%       -       3%
 fresh       n   +1h med   +4h med  +24h med   rug%
-<20%      911     +6.1%     -4.0%    -26.1%    27%
+<20%      911     +6.0%     -4.0%    -26.1%    27%
 20-40%      3   +149.9%   +201.9%       -      33%
 40%+        3     +0.0%     +0.0%       -       0%
 tokens analysed: 769 | helius credits today: 4386/25000
@@ -90,8 +90,8 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G             H             I             J             K             L
 started                  12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-16 00:10   12-18 14:50   12-18 14:50   12-20 09:30   12-20 09:30   12-20 09:40   12-22 13:00   12-22 13:00
-equity                       $463.40       $394.75       $500.00       $344.96       $432.16       $433.00       $490.80       $489.08       $456.33       $486.08       $487.41       $401.48
-return                         -7.3%        -21.0%         +0.0%        -31.0%        -13.6%        -13.4%         -1.8%         -2.2%         -8.7%         -2.8%         -2.5%        -19.7%
+equity                       $463.40       $394.75       $500.00       $344.96       $432.16       $433.00       $490.80       $488.91       $456.91       $485.84       $487.47       $401.48
+return                         -7.3%        -21.0%         +0.0%        -31.0%        -13.6%        -13.4%         -1.8%         -2.2%         -8.6%         -2.8%         -2.5%        -19.7%
 closed trades                     38            29             0            48             9            70             2            18            20            16             7            20
 win rate                         26%           21%             -           19%            0%           27%            0%           28%           30%           25%           43%           20%
 avg net / trade                -3.1%        -16.1%             -        -15.1%        -32.0%         -7.4%        -46.2%         -2.3%         -8.4%         -3.1%         -4.1%        -21.3%
@@ -138,7 +138,7 @@ last trades:
   NOCLAUDE     $20.66 -> $18.37 (-11.1%)  stop  1.7h
   GPRO         $20.55 -> $16.78 (-18.4%)  stop  1.0h
   XMAS         $20.36 -> $7.89 (-61.2%)  stop  0.2h
-signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 95, setup_rejected:few_buyers_now 65, setup_rejected:sellers_dominate_now 41, setup_rejected:dumping_now 36, daily_loss_limit 34, setup_rejected:b_fresh 10, setup_rejected:volume_dried_up 9, setup_rejected:top10_concentrated 9, setup_rejected:b_bundled 4, cooldown_after_loss 3, setup_rejected:rc_danger:Symbol Mismatch 2, setup_rejected:unknown:lp_lock 1, already_traded_token 1
+signals skipped by the sizer/risk rules: setup_rejected:lp_not_locked 95, setup_rejected:few_buyers_now 66, setup_rejected:sellers_dominate_now 41, setup_rejected:dumping_now 36, daily_loss_limit 34, setup_rejected:b_fresh 10, setup_rejected:volume_dried_up 9, setup_rejected:top10_concentrated 9, setup_rejected:b_bundled 4, cooldown_after_loss 3, setup_rejected:rc_danger:Symbol Mismatch 2, setup_rejected:unknown:lp_lock 1, already_traded_token 1
 
 ================================================================
 PAPER BOOK C: copy-trading watched wallets (30s delay, mirror exits)
@@ -228,16 +228,16 @@ signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 39, cs_g:liquidity
 PAPER BOOK H: Mature survivor rotation (age >= 24h, liq >= $100k, fixed TP +35%)
   pricing: model | start $500.00 on 2026-12-20 09:30 UTC
 ================================================================
-equity $489.08 (-2.2%) | cash $392.75 | open 4 | max drawdown -5.1%
+equity $488.91 (-2.2%) | cash $392.75 | open 4 | max drawdown -5.1%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 18 | win 5/18 (28%) | avg net -2.3% | realized $-10.40 | expectancy $-0.58/trade
 exits: stop 9, time 6, tp 3
   (n=18 < 100: noise, not evidence)
 open:
-  crypto       cost $23.90  now $23.28 (-2.6%)  held 29.0h
-  CATE         cost $24.32  now $24.12 (-0.8%)  held 23.4h
-  PINO         cost $24.24  now $24.62 (+1.6%)  held 15.7h
-  baton        cost $24.39  now $24.31 (-0.3%)  held 2.4h
+  crypto       cost $23.90  now $23.00 (-3.8%)  held 29.2h
+  CATE         cost $24.32  now $23.86 (-1.9%)  held 23.5h
+  PINO         cost $24.24  now $24.95 (+2.9%)  held 15.9h
+  baton        cost $24.39  now $24.35 (-0.1%)  held 2.5h
 last trades:
   BANTHROPIC   $24.19 -> $19.58 (-19.1%)  stop  0.2h
   testicle     $24.63 -> $20.85 (-15.3%)  stop  8.7h
@@ -247,22 +247,22 @@ last trades:
   WhiteWhale   $24.57 -> $24.71 (+0.6%)  time  36.0h
   PsyopAnime   $24.35 -> $23.43 (-3.8%)  time  36.2h
   TROLL        $24.11 -> $23.81 (-1.2%)  time  36.2h
-signals skipped by the sizer/risk rules: already_traded_token 1122, max_open_positions 12
+signals skipped by the sizer/risk rules: already_traded_token 1124, max_open_positions 12
 
 ================================================================
 PAPER BOOK I: Organic buyer breadth (age >= 12h, buyers >= 100, fixed TP +40%)
   pricing: model | start $500.00 on 2026-12-20 09:30 UTC
 ================================================================
-equity $456.33 (-8.7%) | cash $367.03 | open 4 | max drawdown -10.8%
+equity $456.91 (-8.6%) | cash $367.03 | open 4 | max drawdown -10.8%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 20 | win 6/20 (30%) | avg net -8.4% | realized $-41.55 | expectancy $-2.08/trade
 exits: time 10, stop 8, tp 2
   (n=20 < 100: noise, not evidence)
 open:
-  CATE         cost $22.92  now $23.18 (+1.1%)  held 15.4h
-  DREGG        cost $22.89  now $21.34 (-6.8%)  held 5.7h
-  Imagine      cost $22.85  now $22.22 (-2.7%)  held 2.0h
-  GTFS         cost $22.76  now $22.57 (-0.8%)  held 0.9h
+  CATE         cost $22.92  now $22.93 (+0.0%)  held 15.5h
+  DREGG        cost $22.89  now $20.99 (-8.3%)  held 5.9h
+  Imagine      cost $22.85  now $23.52 (+2.9%)  held 2.2h
+  GTFS         cost $22.76  now $22.45 (-1.4%)  held 1.0h
 last trades:
   baton        $24.08 -> $25.56 (+6.1%)  time  24.0h
   PsyopAnime   $23.39 -> $18.69 (-20.1%)  stop  8.3h
@@ -278,14 +278,14 @@ signals skipped by the sizer/risk rules: already_traded_token 729, max_open_posi
 PAPER BOOK J: Midcap sweet-spot ($1M-$20M FDV, age >= 24h, fixed TP +45%)
   pricing: model | start $500.00 on 2026-12-20 09:40 UTC
 ================================================================
-equity $486.08 (-2.8%) | cash $439.20 | open 2 | max drawdown -7.9%
+equity $485.84 (-2.8%) | cash $439.20 | open 2 | max drawdown -7.9%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 16 | win 4/16 (25%) | avg net -3.1% | realized $-13.24 | expectancy $-0.83/trade
 exits: stop 10, time 3, tp 3
   (n=16 < 100: noise, not evidence)
 open:
-  crypto       cost $23.29  now $22.69 (-2.6%)  held 29.0h
-  baton        cost $24.27  now $24.19 (-0.3%)  held 2.4h
+  crypto       cost $23.29  now $22.41 (-3.8%)  held 29.2h
+  baton        cost $24.27  now $24.23 (-0.1%)  held 2.5h
 last trades:
   CATE         $24.27 -> $21.57 (-11.1%)  time  36.2h
   Rings        $23.98 -> $35.65 (+48.6%)  tp  33.2h
@@ -301,15 +301,15 @@ signals skipped by the sizer/risk rules: already_traded_token 1045, max_open_pos
 PAPER BOOK K: Donchian 6h breakout (age >= 24h, anti-staircase, BE+trail)
   pricing: model | start $500.00 on 2026-12-22 13:00 UTC
 ================================================================
-equity $487.41 (-2.5%) | cash $419.93 | open 3 | max drawdown -3.7%
+equity $487.47 (-2.5%) | cash $419.93 | open 3 | max drawdown -3.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 7 | win 3/7 (43%) | avg net -4.1% | realized $-7.03 | expectancy $-1.00/trade
 exits: stop 4, time 2, breakeven 1
   (n=7 < 100: noise, not evidence)
 open:
-  PsyopAnime   cost $24.48  now $22.90 (-6.5%)  held 18.2h
-  SLUSH        cost $24.33  now $22.98 (-5.5%)  held 12.4h
-  JOB          cost $24.23  now $21.60 (-10.9%)  held 10.2h
+  PsyopAnime   cost $24.48  now $22.90 (-6.5%)  held 18.4h
+  SLUSH        cost $24.33  now $22.98 (-5.5%)  held 12.5h
+  JOB          cost $24.23  now $21.66 (-10.6%)  held 10.4h
 last trades:
   mihao        $25.00 -> $19.78 (-20.9%)  stop  13.7h
   TWO          $24.93 -> $25.46 (+2.1%)  breakeven  13.3h
