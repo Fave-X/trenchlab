@@ -410,6 +410,11 @@ def build_report(db, cfg, now):
             if book == "C":
                 from .copytrade import wallet_report
                 lines.extend(wallet_report(db).split("\n"))
+    if db.hl_bank("M") or db.hl_bank("N"):
+        from .hyperliquid import hyperliquid_report
+        hl_rep = hyperliquid_report(db)
+        if hl_rep:
+            lines.extend(hl_rep.split("\n"))
     if db.coresight_count() > 0:
         from .coresight import coresight_report
         cs_rep = coresight_report(db)

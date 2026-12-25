@@ -379,6 +379,37 @@
     "min_buy_sell_ratio": 1.5,
     "min_buyers_h1": 50
   },
+  "hyperliquid": {
+    "enabled": true,
+    "book_m": {
+      "enabled": true,
+      "start_usd": 500,
+      "k_top": 5,
+      "lookback_hours": 72,
+      "rebalance_hours": 48,
+      "min_vol_usd": 500000,
+      "min_oi_usd": 500000,
+      "max_universe": 35,
+      "fee_side_pct": 0.06
+    },
+    "book_n": {
+      "enabled": true,
+      "start_usd": 500,
+      "lookback_hours": 72,
+      "z_short": 2.5,
+      "z_long": 2.8,
+      "btc_ema_hours": 168,
+      "stop_pct": 10,
+      "tp_pct": 12,
+      "max_hold_hours": 72,
+      "max_open_positions": 5,
+      "cooldown_hours": 24,
+      "min_vol_usd": 500000,
+      "min_oi_usd": 500000,
+      "max_universe": 35,
+      "fee_side_pct": 0.06
+    }
+  },
   "bot": {
     "enabled": true,
     "dry_run": true,

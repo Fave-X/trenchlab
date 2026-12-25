@@ -180,6 +180,44 @@ CREATE TABLE IF NOT EXISTS bot_orders (
     tx_sig            TEXT
 );
 CREATE INDEX IF NOT EXISTS bot_orders_mint ON bot_orders(mint, ts);
+
+CREATE TABLE IF NOT EXISTS hl_banks (
+    book           TEXT PRIMARY KEY,
+    start_usd      REAL NOT NULL,
+    cash           REAL NOT NULL,
+    created_ts     REAL NOT NULL,
+    last_action_ts REAL NOT NULL DEFAULT 0
+);
+CREATE TABLE IF NOT EXISTS hl_positions (
+    id              INTEGER PRIMARY KEY AUTOINCREMENT,
+    book            TEXT NOT NULL,
+    coin            TEXT NOT NULL,
+    side            INTEGER NOT NULL,
+    entry_ts        REAL NOT NULL,
+    entry_px        REAL NOT NULL,
+    notional_usd    REAL NOT NULL,
+    entry_fee_usd   REAL NOT NULL DEFAULT 0,
+    stop_pct        REAL,
+    tp_pct          REAL,
+    max_hold_hours  REAL,
+    last_px         REAL,
+    last_mark_ts    REAL NOT NULL,
+    cum_funding_usd REAL NOT NULL DEFAULT 0,
+    exit_ts         REAL,
+    exit_px         REAL,
+    exit_fee_usd    REAL NOT NULL DEFAULT 0,
+    exit_reason     TEXT,
+    realized_pnl    REAL,
+    meta_json       TEXT
+);
+CREATE INDEX IF NOT EXISTS hl_pos_book_open ON hl_positions(book, exit_ts);
+CREATE TABLE IF NOT EXISTS hl_equity (
+    ts         REAL NOT NULL,
+    book       TEXT NOT NULL,
+    equity     REAL NOT NULL,
+    cash       REAL NOT NULL,
+    open_count INTEGER NOT NULL
+);
 """
 
 
@@ -521,3 +559,43 @@ class DB:
 
     def all_coresight_calls(self):
         return self.conn.execute("SELECT * FROM coresight_calls ORDER BY called_at DESC").fetchall()
+
+    # ---- Hyperliquid paper trading (Books M & N) ----
+    def ensure_hl_bank(self, book, start_usd, now):
+        if not self.conn.execute("SELECT 1 FROM hl_banks WHERE book=?", (book,)).fetchone():
+            self.conn.execute(
+                "INSERT INTO hl_banks(book, start_usd, cash, created_ts, last_action_ts) VALUES (?,?,?,?,0)",
+                (book, start_usd, start_usd, now),
+            )
+            self.conn.commit()
+
+    def hl_bank(self, book):
+        return self.conn.execute("SELECT * FROM hl_banks WHERE book=?", (book,)).fetchone()
+
+    def hl_open_positions(self, book):
+        return self.conn.execute(
+            "SELECT * FROM hl_positions WHERE book=? AND exit_ts IS NULL ORDER BY entry_ts ASC",
+            (book,),
+        ).fetchall()
+
+    def hl_closed_positions(self, book):
+        return self.conn.execute(
+            "SELECT * FROM hl_positions WHERE book=? AND exit_ts IS NOT NULL ORDER BY exit_ts ASC",
+            (book,),
+        ).fetchall()
+
+    def hl_snapshots(self, book):
+        return self.conn.execute(
+            "SELECT * FROM hl_equity WHERE book=? ORDER BY ts ASC",
+            (book,),
+        ).fetchall()
+
+    def hl_set_last_action(self, book, ts):
+        self.conn.execute("UPDATE hl_banks SET last_action_ts=? WHERE book=?", (ts, book))
+
+    def hl_meta_get(self, key):
+        r = self.conn.execute("SELECT value FROM meta WHERE key=?", (key,)).fetchone()
+        return r[0] if r else None
+
+    def hl_meta_set(self, key, val):
+        self.conn.execute("INSERT OR REPLACE INTO meta(key, value) VALUES (?, ?)", (key, str(val)))

@@ -318,4 +318,12 @@ def run_cycle(gecko, auditor, db, cfg, now=None, log=print, alert=True, cabal=No
         trader_k.manage(now)
     if trader_l is not None:
         trader_l.manage(now)
+    if cfg.get("hyperliquid", {}).get("enabled"):
+        try:
+            from . import hyperliquid
+            nm, nn = hyperliquid.sync_and_trade(db, cfg, now, log=log)
+            if nm or nn:
+                log(f"[HL] book M +{nm}, book N +{nn}")
+        except Exception as e:  # Hyperliquid must never break the main scan
+            log(f"[HL] sync failed: {e}")
     return [r for r in results if r[0] == "pool"], len(to_track)
