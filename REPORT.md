@@ -1,34 +1,34 @@
 # TrenchLab report
 
-Updated: 2027-01-01 07:32 UTC
+Updated: 2027-01-01 07:42 UTC
 
 ```
 ================================================================
 TRENCHLAB REPORT
 ================================================================
-pools seen           4552
+pools seen           4597
 passed SCOUT         5
   killed by SCORE    1
   killed by AUDIT    2
 FINAL PASS           2
 
 top kill reasons at first sighting (a pool can have several):
-  too_young                     4370
-  few_unique_buyers             4342
-  liquidity_low                 4158
-  volume_below_liquidity        3382
-  wash_churn                    1579
-  sells_dominate                1359
-  overheated                     401
-  missing                        161
-  too_old                        134
+  too_young                     4413
+  few_unique_buyers             4385
+  liquidity_low                 4198
+  volume_below_liquidity        3413
+  wash_churn                    1599
+  sells_dominate                1375
+  overheated                     405
+  missing                        162
+  too_old                        135
   lp_not_locked                    1
 
-OUTCOMES (median price change from first sighting / first pass; 194 pools had zero-liquidity/frozen-price data gaps, ignored)
+OUTCOMES (median price change from first sighting / first pass; 197 pools had zero-liquidity/frozen-price data gaps, ignored)
 group                         n     +15m      +1h      +4h     +24h   rug%
 FINAL PASS                    2   +10.6%   -11.1%    -1.7%      -       0%
 SCOUT PASS, killed later      3   +12.1%   +10.1%   -72.5%      -      67%
-KILLED (tracked)            513    +0.0%    -0.5%    -2.9%      -      23%
+KILLED (tracked)            520    +0.0%    -0.5%    -3.2%      -      22%
 
 NEAR MISSES: pools killed by exactly ONE rule
 (if these do as well as FINAL PASS, that rule may be killing winners)
@@ -84,13 +84,13 @@ C copies watched wallets with a 30s delay and mirror exits)
 ================================================================
                                    A             B             C             D             E             F             G             H             I             J             K             L
 started                  12-31 18:10   12-31 18:10   12-31 18:10   12-31 18:10   12-31 18:10   12-31 18:10   12-31 18:10   12-31 18:10   12-31 18:10   12-31 18:10   12-31 18:10   12-31 18:10
-equity                       $489.15       $489.13       $500.00       $479.97       $500.00       $491.35       $500.00       $501.32       $495.26       $488.97       $489.49       $495.97
-return                         -2.2%         -2.2%         +0.0%         -4.0%         +0.0%         -1.7%         +0.0%         +0.3%         -0.9%         -2.2%         -2.1%         -0.8%
+equity                       $489.15       $489.13       $500.00       $479.97       $500.00       $491.35       $500.00       $505.41       $492.60       $487.09       $492.44       $495.97
+return                         -2.2%         -2.2%         +0.0%         -4.0%         +0.0%         -1.7%         +0.0%         +1.1%         -1.5%         -2.6%         -1.5%         -0.8%
 closed trades                      2             3             0             1             0             3             0             4             2             1             2             1
 win rate                          0%            0%             -            0%             -            0%             -           25%            0%            0%            0%            0%
 avg net / trade               -21.8%        -14.6%             -        -80.1%             -        -23.2%             -         -0.6%        -22.1%        -30.4%        -21.9%        -16.1%
 expectancy $/trade            $-5.42        $-3.62             -       $-20.03             -        $-2.88             -        $-0.17        $-5.50        $-7.70        $-5.45        $-4.03
-max drawdown                   -3.4%         -2.2%          0.0%         -4.0%          0.0%         -1.8%          0.0%         -1.7%         -3.8%         -3.8%         -3.3%         -0.8%
+max drawdown                   -3.4%         -2.2%          0.0%         -4.0%          0.0%         -1.8%          0.0%         -1.7%         -4.2%         -4.2%         -3.3%         -0.8%
 open now                           0             0             0             0             0             0             0             5             3             5             4             0
 Judge on expectancy after >=100 trades each, not on win rate or a few days.
 
@@ -181,17 +181,17 @@ signals skipped by the sizer/risk rules: cs_g:tier_2_excluded 2, cs_g:tier_3_exc
 PAPER BOOK H: Mature survivor rotation (age >= 24h, liq >= $100k, fixed TP +35%)
   pricing: model | start $500.00 on 2026-12-31 18:10 UTC
 ================================================================
-equity $501.32 (+0.3%) | cash $374.21 | open 5 | max drawdown -1.7%
+equity $505.41 (+1.1%) | cash $374.21 | open 5 | max drawdown -1.7%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 4 | win 1/4 (25%) | avg net -0.6% | realized $-0.69 | expectancy $-0.17/trade
 exits: stop 3, tp 1
   (n=4 < 100: noise, not evidence)
 open:
-  TROLL        cost $25.00  now $25.56 (+2.2%)  held 13.4h
-  STONK        cost $24.88  now $24.52 (-1.4%)  held 12.7h
-  CLAUDIA      cost $25.23  now $24.80 (-1.7%)  held 7.4h
-  Punch        cost $25.04  now $25.20 (+0.6%)  held 5.7h
-  KINS         cost $24.95  now $27.03 (+8.3%)  held 1.5h
+  TROLL        cost $25.00  now $25.56 (+2.2%)  held 13.5h
+  STONK        cost $24.88  now $24.50 (-1.5%)  held 12.9h
+  CLAUDIA      cost $25.23  now $24.89 (-1.3%)  held 7.5h
+  Punch        cost $25.04  now $25.27 (+0.9%)  held 5.9h
+  KINS         cost $24.95  now $30.98 (+24.2%)  held 1.7h
 last trades:
   SOLC         $25.00 -> $36.24 (+45.0%)  tp  0.8h
   Max          $25.00 -> $21.16 (-15.4%)  stop  0.9h
@@ -203,15 +203,15 @@ signals skipped by the sizer/risk rules: already_traded_token 126, max_open_posi
 PAPER BOOK I: Organic buyer breadth (age >= 12h, buyers >= 100, fixed TP +40%)
   pricing: model | start $500.00 on 2026-12-31 18:10 UTC
 ================================================================
-equity $495.26 (-0.9%) | cash $413.94 | open 3 | max drawdown -3.8%
+equity $492.60 (-1.5%) | cash $413.94 | open 3 | max drawdown -4.2%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 2 | win 0/2 (0%) | avg net -22.1% | realized $-11.01 | expectancy $-5.50/trade
 exits: stop 2
   (n=2 < 100: noise, not evidence)
 open:
-  SOLC         cost $25.00  now $26.49 (+6.0%)  held 13.0h
-  STONK        cost $25.12  now $24.95 (-0.7%)  held 12.5h
-  Max          cost $24.93  now $29.87 (+19.8%)  held 10.2h
+  SOLC         cost $25.00  now $26.07 (+4.3%)  held 13.2h
+  STONK        cost $25.12  now $24.96 (-0.6%)  held 12.7h
+  Max          cost $24.93  now $27.63 (+10.8%)  held 10.4h
 last trades:
   AINN         $24.93 -> $19.18 (-23.0%)  stop  9.5h
   three        $24.99 -> $19.73 (-21.1%)  stop  9.0h
@@ -221,17 +221,17 @@ signals skipped by the sizer/risk rules: already_traded_token 58, max_open_posit
 PAPER BOOK J: Midcap sweet-spot ($1M-$20M FDV, age >= 24h, fixed TP +45%)
   pricing: model | start $500.00 on 2026-12-31 18:10 UTC
 ================================================================
-equity $488.97 (-2.2%) | cash $367.08 | open 5 | max drawdown -3.8%
+equity $487.09 (-2.6%) | cash $367.08 | open 5 | max drawdown -4.2%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 1 | win 0/1 (0%) | avg net -30.4% | realized $-7.70 | expectancy $-7.70/trade
 exits: stop 1
   (n=1 < 100: noise, not evidence)
 open:
-  SOLC         cost $25.00  now $28.05 (+12.2%)  held 13.4h
-  Max          cost $25.00  now $26.93 (+7.7%)  held 13.4h
-  three        cost $25.15  now $22.06 (-12.3%)  held 10.9h
-  CLAUDIA      cost $25.29  now $24.86 (-1.7%)  held 7.4h
-  PINO         cost $24.78  now $19.98 (-19.4%)  held 5.4h
+  SOLC         cost $25.00  now $27.61 (+10.4%)  held 13.5h
+  Max          cost $25.00  now $24.91 (-0.4%)  held 13.5h
+  three        cost $25.15  now $22.29 (-11.4%)  held 11.0h
+  CLAUDIA      cost $25.29  now $24.95 (-1.3%)  held 7.5h
+  PINO         cost $24.78  now $20.25 (-18.3%)  held 5.5h
 last trades:
   AINN         $25.33 -> $17.63 (-30.4%)  stop  1.2h
 signals skipped by the sizer/risk rules: already_traded_token 122, max_open_positions 15
@@ -240,16 +240,16 @@ signals skipped by the sizer/risk rules: already_traded_token 122, max_open_posi
 PAPER BOOK K: Donchian 6h breakout (age >= 24h, anti-staircase, BE+trail)
   pricing: model | start $500.00 on 2026-12-31 18:10 UTC
 ================================================================
-equity $489.49 (-2.1%) | cash $391.19 | open 4 | max drawdown -3.3%
+equity $492.44 (-1.5%) | cash $391.19 | open 4 | max drawdown -3.3%
 ledger reconciles: YES (cash + open cost = start + realized P&L)
 closed 2 | win 0/2 (0%) | avg net -21.9% | realized $-10.90 | expectancy $-5.45/trade
 exits: stop 2
   (n=2 < 100: noise, not evidence)
 open:
-  AgenC        cost $24.50  now $23.46 (-4.3%)  held 7.2h
-  PINO         cost $24.54  now $22.39 (-8.8%)  held 7.2h
-  Max          cost $24.42  now $24.27 (-0.6%)  held 6.4h
-  KINS         cost $24.45  now $28.18 (+15.3%)  held 3.2h
+  AgenC        cost $24.50  now $23.80 (-2.9%)  held 7.4h
+  PINO         cost $24.54  now $22.70 (-7.5%)  held 7.4h
+  Max          cost $24.42  now $22.45 (-8.1%)  held 6.5h
+  KINS         cost $24.45  now $32.31 (+32.1%)  held 3.4h
 last trades:
   AINN         $25.00 -> $19.08 (-23.7%)  stop  0.8h
   Snape        $24.70 -> $19.73 (-20.1%)  stop  1.3h
@@ -271,31 +271,31 @@ signals skipped by the sizer/risk rules: already_traded_token 4
 HYPERLIQUID PERPS BOOK M: Hyperliquid Funding Carry (5L/5S dollar-neutral, 48h rebal)
   pricing: live Hyperliquid mark (0.06%/side) | start $500.00 on 2026-12-31 18:10 UTC
 ================================================================
-equity $510.30 (+2.1%) | cash $499.70 | open 10 | funding $+0.98 | max drawdown -1.8%
+equity $509.65 (+1.9%) | cash $499.70 | open 10 | funding $+0.99 | max drawdown -1.8%
 ledger reconciles: YES
 open:
-  LONG  MINA       $50.00  entry 0.041988 -> 0.040549 (-1.21, fnd +0.504)
-  LONG  BANANA     $50.00  entry 4.2221 -> 5.1044 (+10.82, fnd +0.370)
-  LONG  TAO        $50.00  entry 156.86 -> 154.93 (-0.61, fnd +0.001)
-  LONG  CC         $50.00  entry 0.097939 -> 0.10438 (+3.31, fnd +0.018)
-  LONG  WLD        $50.00  entry 0.22677 -> 0.24187 (+3.38, fnd +0.052)
-  SHORT LTC        $50.00  entry 39.967 -> 39.671 (+0.38, fnd +0.008)
-  SHORT MON        $50.00  entry 0.008422 -> 0.009355 (-5.54, fnd +0.002)
-  SHORT NEAR       $50.00  entry 2.5275 -> 2.5704 (-0.84, fnd +0.008)
-  SHORT VVV        $50.00  entry 34.51 -> 35.385 (-1.26, fnd +0.008)
-  SHORT USELESS    $50.00  entry 0.10121 -> 0.096825 (+2.17, fnd +0.008)
+  LONG  MINA       $50.00  entry 0.041988 -> 0.040515 (-1.25, fnd +0.508)
+  LONG  BANANA     $50.00  entry 4.2221 -> 5.0806 (+10.54, fnd +0.372)
+  LONG  TAO        $50.00  entry 156.86 -> 154.71 (-0.68, fnd +0.002)
+  LONG  CC         $50.00  entry 0.097939 -> 0.10454 (+3.39, fnd +0.018)
+  LONG  WLD        $50.00  entry 0.22677 -> 0.23884 (+2.71, fnd +0.052)
+  SHORT LTC        $50.00  entry 39.967 -> 39.601 (+0.47, fnd +0.008)
+  SHORT MON        $50.00  entry 0.008422 -> 0.00934 (-5.45, fnd +0.002)
+  SHORT NEAR       $50.00  entry 2.5275 -> 2.5611 (-0.66, fnd +0.008)
+  SHORT VVV        $50.00  entry 34.51 -> 35.308 (-1.15, fnd +0.008)
+  SHORT USELESS    $50.00  entry 0.10121 -> 0.097127 (+2.03, fnd +0.008)
 
 ================================================================
 HYPERLIQUID PERPS BOOK N: Hyperliquid Regime Z-Score (short +2.5s; long -2.8s if BTC>EMA168)
   pricing: live Hyperliquid mark (0.06%/side) | start $500.00 on 2026-12-31 18:10 UTC
 ================================================================
-equity $514.14 (+2.8%) | cash $499.76 | open 4 | funding $+0.04 | max drawdown -1.2%
+equity $514.84 (+3.0%) | cash $499.76 | open 4 | funding $+0.04 | max drawdown -1.2%
 ledger reconciles: YES
 open:
-  LONG  ONDO       $100.00  entry 0.1331 -> 0.13824 (+3.94, fnd +0.074)
-  LONG  USELESS    $100.00  entry 0.10121 -> 0.096825 (-4.35, fnd -0.017)
-  LONG  FARTCOIN   $100.00  entry 0.05999 -> 0.06223 (+3.72, fnd -0.015)
-  LONG  MON        $100.00  entry 0.008422 -> 0.009355 (+11.07, fnd -0.003)
+  LONG  ONDO       $100.00  entry 0.1331 -> 0.13823 (+3.93, fnd +0.074)
+  LONG  USELESS    $100.00  entry 0.10121 -> 0.097127 (-4.05, fnd -0.017)
+  LONG  FARTCOIN   $100.00  entry 0.05999 -> 0.06258 (+4.30, fnd -0.016)
+  LONG  MON        $100.00  entry 0.008422 -> 0.00934 (+10.90, fnd -0.003)
 
 CORESIGHT ARCHIVE (492 calls archived, 492 measured)
 group                      n  meas  med peak  >=2x%  >=5x%
